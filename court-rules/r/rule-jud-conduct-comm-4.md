@@ -1,6 +1,6 @@
 # R. Jud. Conduct Comm. 4 — DISCIPLINARY COUNSEL
 
-A. Appointment. The commission shall appoint disciplinary counsel. Full-time disciplinary counsel shall not otherwise engage in the private practice of law or serve in a judicial capacity.
+A. Appointment. The commission may appoint disciplinary counselor may contract with the lawyer disciplinary board's operations committee for disciplinary counsel services. Disciplinary counselshall not otherwise engage in the private practice of law or serve in a judicial capacity.
 
 B. Powers and Duties. Disciplinary counsel shall:
 
@@ -17,3 +17,5 @@ B. Powers and Duties. Disciplinary counsel shall:
 > (6) employ private investigators or experts as necessary to investigate and process matters before the commission, hearing panel , and the Supreme Court; and
 
 > (7) perform other duties at the direction of the commission.
+
+[Adopted effective August 1, 1997; Amended on an emergency basis effective July 16, 1998.]
