@@ -6,7 +6,7 @@ I. The minimum qualification of the Clerk of the Supreme Court is completion of 
 
 II. The Clerk of the Supreme Court is appointed by the Chief Justice with the approval of the justices of the Supreme Court and serves at the pleasure of the Court.
 
-III. The Clerk of the Supreme Court serves as Secretary-Treasurer of the State Bar Board as provided by Section 27-11-10 NDCC and serves as Secretary of the Disciplinary Board of the Supreme Court.
+III. The Clerk of the Supreme Court serves as Secretary-Treasurer of the State Board of Law Examiners as provided by Section 27-11-10 NDCC and serves as Secretary of the Disciplinary Board of the Supreme Court.
 
 IV. Under the authority of the justices of the Supreme Court and the supervision of the Chief Justice or Administrative Justice, the Clerk of the Supreme Court has authority to:
 
@@ -74,4 +74,4 @@ Dated at Bismarck, North Dakota, this 27th day of February, 1997.
 
 > North Dakota Supreme Court
 
-> [Adopted effective January 1, 1980; Amended effective August 1, 1997.]
+> [Adopted effective January 1, 1980; amended effective August 1, 1997, August 1, 2001.]
