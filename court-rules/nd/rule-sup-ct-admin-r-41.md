@@ -1,7 +1,5 @@
 # N.D. Sup. Ct. Admin. R. 41 — Administrative Rule 41 - ACCESS TO COURT RECORDS
 
-**ACCESS TO JUDICIAL RECORDS - Administrative Rule 41**
-
 **SECTION 1. POLICY.**
 
 Judicial records are generally open to the public for examination, inspection, and copying during regular office hours, subject to reasonable inspection restrictions to ensure the integrity of those records. This rule, does not affect the confidential status of certain records whose confidentiality is required by state or federal law or court rule or policy. This rule seeks to balance the competing interests of disclosure and confidentiality by providing guidelines to courts and court personnel in determining the accessibility of judicial records in the custody of the judicial system.
@@ -14,9 +12,11 @@ In this Rule:
 
 > (2) "Custodial judge" means, for any record of a judicial proceeding in a case file in the district court, the judge presiding in that case or the judge designated in writing by the presiding judge of the judicial district; and, for any record not in a case file in the district court, the presiding judge of the judicial district or the judge designated in writing by the presiding judge.
 
-> (3) "Personnel" means clerks, judges, and staff of a district court.
+> (3) "Personal information" means a person's social security number, any credit, debit, or electronic fund transfer card numbers, and any other financial account numbers.
 
-> (4) "Records" means all documents and things filed or docketed in the office of clerk of district court and does not include administrative records.
+> (4)"Personnel" means clerks, judges, and staff of a district court.
+
+> (5) "Records" means all documents and things filed or docketed in the office of clerk of district court and does not include administrative records.
 
 **SECTION 3. RECORDS SUBJECT TO EXAMINATION, INSPECTION, AND COPYING.**
 
@@ -37,6 +37,8 @@ The following records are confidential and exempt from disclosure:
 > (5) Except for orders of the court, domestic violence protection order files and disorderly conduct restraining order files when the restraining order is sought due to domestic violence.
 
 > (6) Names of qualified jurors and contents of jury qualification forms if disclosure is prohibited or restricted by order of the court.
+
+> (7) Any personal information contained in any documents or records filed or docketed with the court, except that all documents or records filed in a matter must be made available in their entirety to parties to the matter.
 
 **SECTION 5. OTHER PROHIBITIONS OR LIMITATIONS ON DISCLOSURE.**
 
@@ -72,7 +74,7 @@ The custodian or custodial judge shall determine the cost to be charged to a per
 
 **SECTION 13. APPLICATION.**
 
-This rule applies to all judicial records existing on or after the date of adoption of this rule. This rule does not preclude access to records by the following persons in the following situations:
+This rule applies to all judicial records existing on or after the date of adoption of this rule.This rule does not preclude access to records by the following persons in the following situations:
 
 > (1) Federal, state, and local officials, or their agent, examining a judicial record in the exercise of their official duties and powers.
 
@@ -80,19 +82,19 @@ This rule applies to all judicial records existing on or after the date of adopt
 
 > (3) Disclosure by the custodian of statistical information that is not descriptive of an identifiable person.
 
-Dated at Bismarck, North Dakota, November 12, 1997.
+Dated at Bismarck, North Dakota, November 17, 2004.
 
 Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
 William A. Neumann, Justice
 Dale V. Sandstrom, Justice
 Mary Muehlen Maring, Justice
+Carol Ronning Kapsner, Justice
 
 ATTEST:
 
 Penny Miller, Clerk
 
-Adopted on an emergency basis effective October 1, 1996; Amended and adopted effective November 12, 1997; March 1, 2001.
+Adopted on an emergency basis effective October 1, 1996; Amended and adopted effective November 12, 1997; March 1, 2001; Appendix amended effective August 1, 2001, to reflect the name change of State Bar Board to State Board of Law Examiners.
 
 **APPENDIX**
 
@@ -119,6 +121,8 @@ ND Century Code
 23-02.1-27 Certain information in birth and death certificates
 
 25-03.1-43 Mental health commitments
+
+25-03.3-03 Commitment proceedings for sexually dangerous individuals
 
 27-20-51 Juvenile court records
 
@@ -150,4 +154,4 @@ Administrative Policy 402 Access to Juvenile Court Records
 
 22 C.F.R. Section 51.33 Passport records
 
-Boards and commissions governed by rules adopted by the Supreme Court include: Commission for Continuing Legal Education; Disciplinary Board; Judicial Conduct Commission, State Bar Board.
+Boards and commissions governed by rules adopted by the Supreme Court include: Commission for Continuing Legal Education; Disciplinary Board; Judicial Conduct Commission, State Board of Law Examiners.
