@@ -1,0 +1,6 @@
+# Chapter 81-03-07 - 81-03-07
+
+CHAPTER 81-03-07
+BUSINESS AND CORPORATION PRIVILEGE TAX
+[Repealed effective June 1, 2002]
+1
