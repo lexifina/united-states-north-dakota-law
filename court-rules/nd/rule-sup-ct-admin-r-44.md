@@ -32,13 +32,13 @@ The requirements of N.D.R. Prof. Conduct 8.3 and N.D. Code Jud. Conduct Canon 3D
 
 **Section 5.Report.**
 
-The Panel shall submit a report, which includes information on the number and nature of complaints, and the methods used to address the complaints, to the Supreme Court by July 1, 2002, and October 1, 2003.
+The Panel shall submit a report, which includes information on the number and nature of complaints, and the methods used to address the complaints, to the Supreme Court by October 1 of each year.
 
 **Section 6. Effective Date.**
 
-This rule is effective March 1, 2001, and remains in effect until December 31, 2003.
+This rule is effective March 1, 2001; amended effective November 12, 2003.
 
-Dated at Bismarck, North Dakota, December 13, 2000.
+Dated at Bismarck, North Dakota, November 12, 2003.
 
 Gerald W. VandeWalle, Chief Justice
 William A. Neumann, Justice
