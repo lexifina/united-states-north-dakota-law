@@ -1,7 +1,15 @@
 # N.D.R.App.P. 26 — COMPUTING AND EXTENDING TIME
 
-**(a) Computation of Time.** In computing any period of time prescribed by these rules, by an order of court, or by any applicable statute, the day of the act, event, or default from which the designated period of time begins to run must not be included. The last day of the period must be included, unless it is a Saturday, a Sunday, or a legal holiday, in which event the period extends until the end of the next day which is not a Saturday, a Sunday, or a legal holiday. If the period of time prescribed or allowed is less than 11 days, intermediate Saturdays, Sundays, and legal holidays must be excluded in the computation. As used in this rule "legal holiday" includes all those days specified as holidays in Section 1-03-01, North Dakota Century Code, and amendments thereto.
+**(a) Computing Time.** The following rules apply in computing any period of time specified in these rules or in any local rule, court order, or applicable statute:
 
-**(b) Enlargement of Time.** The supreme court for good cause shown upon motion may enlarge the time prescribed by these rules or by its order for doing any act, or may permit an act to be done after the expiration of that time; but the court may not enlarge the time for filing a notice of appeal.
+> (1) Exclude the day of the act, event, or default that begins the period;
 
-**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party is required or permitted to do an act within a prescribed period after service of a paper and the paper is served by mail or third-party commercial carrier, 3 days must be added to the prescribed period.
+> (2) Exclude intermediate Saturdays, Sundays, and legal holidays when the period is less than 11 days;
+
+> (3) Include the last day of the period unless it is a Saturday, Sunday, or legal holiday;
+
+> (4) As used in this rule, "legal holiday" means a day specified as a holiday in N.D.C.C. § 1-03-01.
+
+**(b) Extending Time.** For good cause, the court may extend the time prescribed by these rules or by its order to perform any act, or may permit an act to be done after that time expires. The court may not extend the time to file a notice of appeal, except as authorized by law.
+
+**(c) Additional Time after Service by Mail or Commercial Carrier.** When a party is required or permitted to act within a prescribed period after a paper is served by mail or third-party commercial carrier on that party, 3 days must be added to the prescribed period.
