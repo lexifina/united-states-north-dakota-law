@@ -6,8 +6,6 @@
 
 > (2) In determining the date for the Omnibus Hearing the court shall allow counsel sufficient time:
 
-> 
-
 > > (i) to initiate and complete discovery required or authorized under this Rule;
 
 > > (ii) to conduct further investigation necessary to the defendant's case; and
@@ -17,8 +15,6 @@
 **(b) Omnibus Hearing.**
 
 > (1) At the Omnibus Hearing, the trial court, in the presence of counsel and the defendant, unless the defendant waives the right to be present, shall proceed in accordance with the following checklist:
-
-> 
 
 > > (i) ensure that rules regarding provisions of counsel have been complied with;
 
@@ -30,7 +26,7 @@
 
 > > (v) ascertain whether there are any procedural or constitutional issues which should be considered;
 
-> > (vi) upon agreement of counsel, or upon a finding that the trial is likely to be protracted or otherwise unusually complicated, set a time for a Pretrial Conference under Subdivision (c); and
+> > (vi) upon agreement of counsel, or upon a finding that the trial is likely to be protracted or otherwise unusually complicated, set a time for a Pretrial Conference under Subdivision (c);and
 
 > > (vii) upon the defendant's request, permit a change of plea.
 
@@ -44,32 +40,32 @@
 
 **(c) Pretrial Conference.**
 
-(1) If a trial is likely to be protracted or otherwise unusually complicated, or upon request by agreement of counsel, the trial court may (in addition to the Omnibus Hearing) hold one or more Pretrial Conferences, with counsel and the defendant present, unless the defendant waives the right to be present, to consider such matters as will promote a fair and expeditious trial, including:
+> (1) If a trial is likely to be protracted or otherwise unusually complicated, or upon request by agreement of counsel, the trial court may (in addition to the Omnibus Hearing) hold one or more Pretrial Conferences, with counsel and the defendant present, unless the defendant waives the right to be present, to consider such matters as will promote a fair and expeditious trial, including:
 
-> (i) making stipulations as to facts;
+> > (i) making stipulations as to facts;
 
-> (ii) marking exhibits;
+> > (ii) marking exhibits;
 
-> (iii) waiving foundation as to exhibits;
+> > (iii) waiving foundation as to exhibits;
 
-> (iv) deleting from statements material prejudicial to a co-defendant;
+> > (iv) deleting from statements material prejudicial to a co-defendant;
 
-> (v) severance of defendants or offenses;
+> > (v) severance of defendants or offenses;
 
-> (vi) arranging for seating of defendants and counsel;
+> > (vi) arranging for seating of defendants and counsel;
 
-> (vii) examining juror lists and questionnaires;
+> > (vii) examining juror lists and questionnaires;
 
-> (viii) instructing as to conduct of voir dire;
+> > (viii) instructing as to conduct of voir dire;
 
-> (ix) deciding the number and use of peremptory challenges;
+> > (ix) deciding the number and use of peremptory challenges;
 
-> (x) establishing procedure on objections when there are multiple counsel;
+> > (x) establishing procedure on objections when there are multiple counsel;
 
-> (xi) establishing order of presentation of evidence and arguments when there are multiple defendants;
+> > (xi) establishing order of presentation of evidence and arguments when there are multiple defendants;
 
-> (xii) establishing order of cross-examination when there are multiple defendants; and
+> > (xii) establishing order of cross-examination when there are multiple defendants;and
 
-> (xiii) providing for necessary temporary absence of defense counsel during trial.
+> > (xiii) providing for necessary temporary absence of defense counsel during trial.
 
-(2) Conferences must be recorded verbatim. At the conclusion of a conference, a pretrial order, or memorandum of the matters agreed upon, must be signed by counsel, approved by the court and filed, which is binding upon the parties at trial, on appeal, and in post-conviction proceedings unless set aside or modified by the court in the interests of justice. However, admissions of fact by a defendant if present bind the defendant only if included in the pretrial order and signed by the defendant as well as by the defendant's attorney.
+> (2) Conferences must be recorded verbatim. At the conclusion of a conference, a pretrial order, or memorandum of the matters agreed upon, must be signed by counsel, approved by the court and filed, which is binding upon the parties at trial, on appeal, and in post-conviction proceedings unless set aside or modified by the court in the interests of justice. However, admissions of fact by a defendant if present bind the defendant only if included in the pretrial order and signed by the defendant as well as by the defendant's attorney.
