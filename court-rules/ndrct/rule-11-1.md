@@ -1,0 +1,3 @@
+# N.D.R.Ct. 11.1 — NONRESIDENT ATTORNEYS NOT LICENSED IN NORTH DAKOTA
+
+An attorney admitted and licensed to practice in a foreign state or country, but not licensed to practice in North Dakota, may appear in a proceeding in a court of this state if the attorney first designates an associate attorney admitted and licensed to practice law in this state. The name and address of the associate attorney must be shown on all pleadings. The associate attorney must appear personally and, unless excused by the court, remain in attendance with the nonresident attorney in all appearances before the court.
