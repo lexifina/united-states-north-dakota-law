@@ -24,7 +24,7 @@ Interim suspension is the temporary suspension of a lawyer from the practice of 
 
 > (a) suspension upon conviction of a "serious crime" or,
 
-> (b) suspension when the lawyer's continuing conduct is or is likely to cause immediate and serious injury to a client or the public .
+> (b) suspension when the lawyer's continuing conduct is or is likely to cause immediate and serious [injury ](../ndcodejudconduct/rule-terminology.md)to a client or the public.
 
 2.4 Reprimand
 
@@ -52,9 +52,11 @@ Other sanctions and remedies which may be imposed include:
 
 > (e) requirement that the lawyer take the bar examination or professional responsibility examination,
 
-> (f) requirement that the lawyer attend continuing education courses, and
+> (f) requirement that the lawyer attend continuing education courses,
 
-> (g) other requirements that the state's highest court or disciplinary board deems consistent with the purposes of lawyer sanctions.
+> (g) requirement that the lawyer participate in a lawyer assistance program, and
+
+> (h) other requirements that the state's highest court or disciplinary board deems consistent with the purposes of lawyer sanctions.
 
 2.8 Reciprocal Discipline
 
