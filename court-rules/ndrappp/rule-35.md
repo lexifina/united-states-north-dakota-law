@@ -1,9 +1,23 @@
 # N.D.R.App.P. 35 — SCOPE OF REVIEW
 
-**(a) Civil Appeals; Intermediate Orders.** Upon an appeal from a judgment, the supreme court may review any intermediate order or determination of the court below which involves the merits and necessarily affects the judgment appearing upon the record transmitted or returned from the trial court.
+**(a) Civil Appeals.**
 
-**(b) Civil Appeals; Power of Court on Review.** Upon an appeal from a judgment or order, the supreme court may reverse, affirm, or modify the judgment or order as to any and all of the parties, and if necessary or proper may order a new trial of the entire cause or of some specific issue or issues, and if the appeal is from a part of the judgment or order, may reverse, affirm, or modify it as to the part appealed from. If, in the consideration of any appeal, it becomes apparent to the supreme court that some issue involved in the case has not been tried, or if tried has not been determined by the trial court, and that it is necessary or desirable to proper disposition of the case on appeal that the issue be determined, the supreme court may remand the case to the trial court for the determination of the issue, without relinquishing jurisdiction of the appeal, and the supreme court may hold the determination of the appeal in abeyance until the issue has been determined by the trial court and the determination certified to the supreme court. In that case the proceedings had and the determination made in the trial court, upon remand, are deemed part of the record on appeal in the case. In all cases the supreme court shall remit its final judgment or decision to the court from which the appeal was taken to be enforced accordingly, and if from a judgment, final judgment thereupon shall be entered in the court below in accordance therewith, except when ordered otherwise.
+> **(1) Power of Court on Appeal.** Upon an appeal from a judgment or order, the court may reverse, affirm, or modify the judgment or order as to any party. If the appeal is from a part of the judgment or order, the court may reverse, affirm, or modify that part of the judgment or order.
 
-**(c) Criminal Appeals; Intermediate Orders.** Upon an appeal from a verdict or judgment, the supreme court may review any intermediate order or ruling which involves the merits or which may have affected the verdict or judgment adversely to the appellant.
+> **(2) Intermediate Orders.** Upon an appeal from a judgment, the court may review any intermediate order or ruling which involves the merits and affects the judgment appearing upon the record.
 
-**(d) Criminal Appeals; Power of Court on Review.** The supreme court may reverse, affirm, or modify the verdict or judgment or order appealed from, and may set aside, affirm, or modify any or all of the proceedings subsequent to or dependent upon the verdict, judgment, or order, and, if proper, may order a new trial. In either case, the action must be remanded to the trial court with proper instructions, together with the opinion of the court.
+> **(3) Order for New Trial or Determination of Issue.** The court may order a new trial of the case or of an issue or issues. If an issue or issues have not been tried or, if tried, not determined, the court may remand the case to the district court for a determination of the issue or issues, without relinquishing jurisdiction of the appeal. The court may defer determination of the appeal until the issue or issues have been determined and certified to the court by the district court. The proceedings and the determination of the district court, upon remand, are deemed to be part of the record on appeal.
+
+> **(4) Judgment or Decision of Court.** The court must remit its final judgment or decision to the district court from which the appeal was taken to be enforced accordingly. If the appeal was from a judgment, the district court must enter final judgment in accordance with the court's judgment or decision, unless the court orders otherwise.
+
+**(b) Criminal Appeals.**
+
+> **(1) Power of Court on Review.** Upon an appeal from a verdict, judgment, or order, the court may reverse, affirm, or modify the verdict, judgment, or order, and may do any of the following:
+
+> > (A) set aside, affirm, or modify any or all of the proceedings subsequent to or dependent upon the verdict, judgment, or order;
+
+> > (B) order a new trial;
+
+> > (C) remand the case, with proper instructions and its opinion, to the district court.
+
+> **(2) Intermediate Orders.** Upon an appeal from a verdict, judgment, or order, the court may review any intermediate order or ruling which involves the merits or which may haveaffected the verdict or the judgment adversely to the appellant.
