@@ -32,6 +32,8 @@
 
 > (4) Any dispute with respect to the certificate of readiness or the certificate of nonreadiness must be brought before the court by motion of a party or the court. The court may impose appropriate sanctions, including payment of the reasonable expense incurred in bringing the motion.
 
+> (5) If the trial judge issues a scheduling order in a case, the parties are not required to file a certificate of readiness and note of issue in order to have the case placed on calendar for trial.
+
 **(c) Trial Dates.** All contested cases will be assigned trial dates by the trial judge under the direction and supervision of the presiding judge of the district.
 
 **(d) Trial Date Continuances.** No continuance on trial dates will be given unless formally approved by the trial judge scheduled to hear the case. A request to continue a trial must be made within 10 days after receipt of notice of trial given by the court. If unavoidable circumstances should arise, the trial judge may consider waiving the 10-day requirement.
