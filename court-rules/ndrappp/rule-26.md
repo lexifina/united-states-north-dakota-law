@@ -4,6 +4,4 @@
 
 **(b) Enlargement of Time.** The supreme court for good cause shown upon motion may enlarge the time prescribed by these rules or by its order for doing any act, or may permit an act to be done after the expiration of that time; but the court may not enlarge the time for filing a notice of appeal.
 
-**(c) Additional Time After Service by Mail.** Whenever a party is required or permitted to do an act within a prescribed period after service of a paper upon that party and the paper is served by mail, 3 days must be added to the prescribed period.
-
-[Amended effective January 1, 1988.]
+**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party is required or permitted to do an act within a prescribed period after service of a paper and the paper is served by mail or third-party commercial carrier, 3 days must be added to the prescribed period.
