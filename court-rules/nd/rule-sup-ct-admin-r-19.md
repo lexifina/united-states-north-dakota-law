@@ -2,7 +2,7 @@
 
 **Section 1. Statement of Authority and Policy.**
 
-a. Under Article VI, Section 3 of the North Dakota Constitution, the Supreme Court has authority to promulgate rules of procedure to be followed by all courts of this state, including rules regarding the administration of court records. The Legislative Assembly has encouraged this process under Sections 27-02-05.1 and 54-46-06, NDCC.
+a. Under Article VI, Section 3 of the North Dakota Constitution, the Supreme Court has authority to promulgate rules of procedure to be followed by all courts of this state, including rules regarding the administration of court records. The Legislative Assembly has encouraged this process under Sections 27­02­05.1 and 54­46­06, NDCC.
 
 b. A goal of the North Dakota Judicial System is to establish a uniform judicial records management program.
 
@@ -10,7 +10,7 @@ c. The Supreme Court recognizes the need to provide a court records policy that 
 
 **Section 2. Administrative Responsibilities.**
 
-a. The State Court Administrator is the court records administrator and is responsible for developing a retention and disposition schedule of court records.
+a. The State Court Administrator is the court records administrator and is responsible for developing a retention and disposition schedule of court records. The State Court Administrator may obtain the services of the State Records Administrator to develop and monitor the record disposal report identified in Section 9 and to otherwise provide program services described in Chapter 54-46, NDCC.
 
 b. The clerk of district court in each county is responsible for the retention and disposition of all district court records in accordance with the records retention schedule.
 
@@ -44,7 +44,7 @@ The clerk or judge having jurisdiction over the records shall keep a record of t
 
 **Section 7. Records Disposition Process.**
 
-The State Court Administrator will provide each clerk or judge having jurisdiction over court records with a records retention schedule. The records retention schedule must identify and describe each record series, provide the retention period based upon the fiscal, legal, administrative, and archival value of the records, and describe the method of destruction for each series that may be destroyed. The State Court Administrator shall file a copy of the records retention schedule with the Clerk of the Supreme Court. The records retention scheduleconstitutes approval for disposition of all records that have met the timeframes established in the schedule.
+The State Court Administrator will provide each clerk or judge having jurisdiction over court records with a records retention schedule. The records retention schedule must identify and describe each record series, provide the retention period based upon the fiscal, legal, administrative, and archival value of the records, and describe the method of destruction for each series that may be destroyed. The State Court Administrator shall file a copy of the records retention schedule with the Clerk of the Supreme Court. The records retention schedule constitutes approval for disposition of all records that have met the timeframes established in the schedule.
 
 **Section 8. Procedures to Modify Record Retention Values.**
 
@@ -52,7 +52,7 @@ The following procedures apply when adding, changing, or deleting a record serie
 
 a. The person suggesting the changes must complete the Record Series Description, State Form Number 2042, with the exception of the legal value, fiscal value, archival value, and records control number.
 
-b. The completed Record Series Description must be sent to the State Court Administrator who shall obtain the advice of the State Auditor, Attorney General, State Archivist and State Records Manager, to determine the administrative, legal, fiscal, and archival values of the records.
+b. The completed Record Series Description must be sent to the State Court Administrator who shall obtain the advice of the State Auditor, Attorney General, State Archivist and State Records Administrator, to determine the administrative, legal, fiscal, and archival values of the records.
 
 c. A draft of the proposed addition, modification, or deletion of a record series must be submitted to the Court Services Administration Committee for comments.
 
@@ -60,7 +60,7 @@ d. The State Court Administrator shall issue a revision to the retention schedul
 
 **Section 9. Records Disposal Procedures.**
 
-Each clerk or judge having jurisdiction over court records may dispose of records as designated in a records disposal report provided by the State Court Administrator. All non-confidential records may be disposed of by landfill. All confidential records must be shredded or burned.
+Each clerk or judge having jurisdiction over court records may dispose of records as designated in a records disposal report provided by the State Court Administrator or State Records Administrator. All non-confidential records may be disposed of by landfill. All confidential records must be shredded or burned.
 
 A record series must not be disposed of before the time approved in the retention schedule. If a situation warrants early disposal of a record within a record series, the clerk or judge may petition the State Court Administrator for early disposal of that record or may obtain an order from the judge of the court.
 
@@ -68,20 +68,20 @@ A record series must not be disposed of before the time approved in the retentio
 
 The State Court Administrator will provide in the Clerk of Court Procedures Manual procedures for the transfer to the State Archives of records determined to be of archival value. The clerk of court or judge will contact the State Archivist when the records are ready for transfer. Arrangements will be made by the State Archivist to take possession of the records within 60 days of notice to the State Archivist. The State Archivist shall complete a certification for archival transfer and send it to the clerk or judge after all records have been transferred.
 
-**Section 11. Effective Date.**
+**Section 11. Microfilming Records.**
 
-This rule is effective January 1, 1995.
+Records subject to this rule may be microfilmed for purposes of retention and storage. Records microfilmed under this section must be microfilmed and maintained in accordance with the State Standards for Microfilming North Dakota Public Records developed by the Information Services Division. A copy of the standards must be included in the North Dakota Clerk of Court Manual.
 
-Dated this 30th day of November, 1994.
+**Section 12. Effective Date.**
 
-Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
+This rule is effective November 1, 1998.
+
+Dated at Bismarck, North Dakota, October 28, 1998.
+
+|  | Gerald W. VandeWalle, Chief JusticeWilliam A. Neumann, JusticeDale V. Sandstrom, JusticeMary Muehlen Maring, Justice |
 
 ATTEST:
 Penny Miller, Clerk
 North Dakota Supreme Court
 
-SOURCE: Adopted effective January 1, 1995.
+SOURCE: Adopted effective January 1, 1995; Amended effective November 1, 1998.
