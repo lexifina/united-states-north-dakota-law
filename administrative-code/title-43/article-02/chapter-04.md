@@ -1,0 +1,6 @@
+# Chapter 43-02-04 - 43-02-04
+
+CHAPTER 43-02-04
+NATURAL GAS WELL STATUS DETERMINATIONS
+[Repealed effective July 1, 1996]
+1
