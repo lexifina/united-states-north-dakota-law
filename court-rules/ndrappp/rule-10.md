@@ -4,7 +4,7 @@
 
 > (1) the original papers and exhibits filed in the district court;
 
-> (2) three copies of the transcript, if any; and
+> (2) two copies of the transcript, if any; and
 
 > (3) a certified copy of the docket entries prepared by the clerk of district court.
 
@@ -12,7 +12,7 @@
 
 > **(1) Appellant's Duty to Order.** If an appeal is taken in a case in which an evidentiary hearing was held, the appellant must order a transcript of the proceedings as follows:
 
-> > (A) three copies of the transcript must be ordered for the supreme court;
+> > (A) two copies of the transcript must be ordered for the supreme court;
 
 > > (B) one copy of the transcript must be ordered for each party separately represented;
 
@@ -48,7 +48,7 @@
 
 > > > (ii) proof of service of the transcript must be filed with the supreme court clerk;
 
-> > > (iii) three copies of the transcript must be filed with the supreme court clerk;
+> > > (iii) two copies of the transcript must be filed with the supreme court clerk;
 
 > > > (iv) a 3. 5 inch computer diskette of the transcript must be filed with, or the transcript must be electronically transmitted to, the supreme court clerk. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
 
