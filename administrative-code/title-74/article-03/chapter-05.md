@@ -1,0 +1,6 @@
+# Chapter 74-03-05 - 74-03-05
+
+CHAPTER 74-03-05
+SPECIFIC CROP REQUIREMENTS - RED CLOVER
+[Repealed effective May 1, 1986]
+1
