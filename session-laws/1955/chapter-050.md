@@ -1,0 +1,11 @@
+# Chapter 50
+
+CHAPTER 50
+H. B. No. 517
+(Committee on Appropriations)
+NORTH DAKOTA RESEARCH FOUNDATION
+AN ACT
+Approved February 28, 1955.
+
+
+APPROPRIATIONS 53CHAPTER 51
