@@ -16,8 +16,10 @@
 
 > (7) a previous controlling appellate decision is dispositive of the appeal,
 
-the court may affirm by an opinion citing this rule and indicating which one or more of the above criteria applies and citing any previous controlling appellate decision. The opinion may be in the following form: "Affirmed under NDRAppP 35.1(a)(1), (2), (3), (4), (5), (6), or (7)."
+the court may affirm by an opinion citing this rule and indicating which one or more of the above criteria applies and citing any previous controlling appellate decision. The opinion may be in the following form: "Affirmed under N.D.R.App.P. 35.1(a)(1), (2), (3), (4), (5), (6), or (7)."
 
-**(b) Quarterly Publication.** A list indicating the disposition of all decisions rendered by the supreme court under subdivision (a) must be submitted for quarterly publication in the North Western Reporter, except for those decisions the supreme court specially orders to be published in the regular manner.
+**(b) Reversal by Summary Opinion.** In any case in which the court determines after argument, unless waived, that a previous controlling appellate decision is dispositive of the appeal, the court may reverse by an opinion citing this rule and the controlling appellate decision.
+
+**(c) Quarterly Publication.** A list indicating the disposition of all decisions rendered by the supreme court under subdivision (a) must be submitted for quarterly publication in the North Western Reporter, except for those decisions the supreme court specially orders to be published in the regular manner.
 
 [Adopted effective March 1, 1986.]
