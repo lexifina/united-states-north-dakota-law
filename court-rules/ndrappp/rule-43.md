@@ -2,7 +2,7 @@
 
 **(a) Death of a Party.**
 
-> **(1) After Notice of Appeal is Filed.** If a party dies after a notice of appeal has been filed or while a proceeding is pending in the supreme court, the decedent's personal representative may be substituted as a party on motion filed with the supreme court clerk by the representative or by any party. A party's motion must be served upon the personal representative in accordance with Rule 25. If the decedent has no personal representative, any party may suggest the death on the record and the court may then direct appropriate proceedings.
+> **(1) After Notice of Appeal is Filed.** If a party dies after a notice of appeal has been filed or while a proceeding is pending in the supreme court, the decedent's personal representative may be substituted as a party on motion filed with the supreme court clerk by the representative or by any party. A party's motion must be served upon the personal representative in accordance with Rule 25. If the decedent has no personal representative, any party may seek appointment of a personal representative or move to substitute another appropriate party. If no action is taken to substitute the decedent's personal representative or other appropriate party, the appeal must be dismissed unless otherwise ordered by the court.
 
 > **(2) Before Notice of Appeal is Filed -- Potential Appellee.** If a party against whom an appeal may be taken dies after entry of a judgment or order in the district court but before a notice of appeal is filed, an appellant may proceed as if death had not occurred. After the notice of appeal is filed, substitution must be in accordance with paragraph (a) (1).
 
