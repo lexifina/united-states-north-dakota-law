@@ -34,4 +34,4 @@
 
 **(g) Appeal.** An appeal to the North Dakota Supreme Court may be taken by a party as in any civil action.
 
-**(h) Term.** This proceeding shall be implemented on a trial basis for 18-months from the effective date of this rule. Upon consultation with the presiding judge from the Northeast Central Judicial District and the presiding judge from at least one other judicial district, the Supreme Court shall designate the judges who will use the proceeding during the trial period. After the trial period, the Court will decide if statewide implementation of the process is feasible and warranted.
+**(h) Term.** This proceeding shall be implemented on a trial basis until October 1, 1999. Upon consultation with the presiding judge from the Northeast Central Judicial District and the presiding judge from at least one other judicial district, the Supreme Court shall designate the judges who will use the proceeding during the trial period. After the trial period, the Court will decide if statewide implementation of the process is feasible and warranted.
