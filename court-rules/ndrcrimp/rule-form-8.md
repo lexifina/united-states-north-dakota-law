@@ -1,36 +1,21 @@
 # N.D.R.Crim.P. Form 8 — Order Deferring Imposition of Sentence Under Chapter 12-53, N.D.C.C.
 
-STATE OF NORTH DAKOTA IN (COUNTY COURT) COUNTY OF _______ (DISTRICT COURT) (_______ JUDICIAL DISTRICT) The State of North Dakota, ) Plaintiff,) vs. ) Criminal No. _______ ) Defendant.)
-ORDER DEFERRING IMPOSITION OF SENTENCE UNDER CHAPTER 12-53, N.D.C.C.
+| STATE OF NORTH DAKOTA COUNTY OF _______ | IN DISTRICT COURT (DISTRICT COURT) (_______ JUDICIAL DISTRICT) |
 
-On _______, 19__, _______ State's Attorney being present and the defendant having appeared in person [with] [without] _______ counsel, being the date fixed by the Court for pronouncement of judgment and sentence upon a [plea] [verdict] of Guilty of the offense of:
+| The State of North Dakota, Plaintiff, vs _________________________, Defendant. | ) ) ) ) ) ) ) | ORDER DEFERRING IMPOSITION OF SENTENCE Criminal No. ______ |
 
-The defendant having been asked by the Court whether [she] [he] had any statement to make in [her] [his] own behalf or wished to present any information in mitigation of punishment or which would require the Court to withhold pronouncement of judgment and sentence, the Court having considered the same, and sufficient cause having been shown why judgment and sentence should not be pronounced.
+On _______, 19__, __________________, ___________________ County State's Attorney, and the above-named defendant appeared in person (with                                 as) (without) counsel, for pronouncement of judgment upon a (plea) (verdict) of guilty to the offense of:
 
-IT IS ORDERED that imposition of sentence of the Defendant be deferred under the provisions of Section 12-53-13 of the North Dakota Century Code for a period of _______ commencing at 12:00 noon _______, 19___.
+The defendant was asked by the court whether (he) (she) had any statement to make in (his)(her) own behalf or wished to present any information in mitigation of punishment or which would require the court to withhold pronouncement of judgment and sentence. The court found no sufficient cause why judgment should not be pronounced,
 
-IT IS FURTHER ORDERED that the Defendant, during that period, be [on supervised probation subject to the supervision, management and control of the Board of Pardons and its officers and agents] [on unsupervised probation], and subject to the conditions set forth in the attached Appendix A, any violation of which may result in a revocation and termination of probation.
+IT IS ORDERED imposition of sentence of the defendant be deferred under N.D.C.C. 12.1-32-02(4) for a period of _______ beginning at 12:00 noon on the            day of                   , 19   .
 
-Dated at _______, North Dakota, _______, 19__.
+IT IS FURTHER ORDERED during the period of deferment, the defendant be (on supervised probation subject to the supervision, management and control of the North Dakota Department of Corrections and Rehabilitation and its officers ) (on unsupervised probation), and subject to the conditions (in attached Appendix A) (following:               ). A violation of the rules or conditions may result in revocation and termination of probation.
 
-BY THE COURT,
+Dated this                   day of, 19__.
+
+BY THE COURT:
 
 __________________________
 
-Judge
-
-Original to Court file with Appendix A attached
-
-___ 1 Copy to Defendant
-
-___ 1 Copy to Sheriff
-
-___ 1 Copy to State's Attorney
-
-___ 1 Copy to Parole/Probation Department, P.O. Box 5521,
-
-Bismarck, ND 58502-5521--if on supervised probation
-
-___ 1 Copy to Local Probation Officer--if on supervised probation
-
-(See Form 9 for Appendix "A")
+DISTRICT JUDGE
