@@ -12,7 +12,7 @@ If a negative recommendation or decision is based on the grounds that the applic
 
 a. the applicant must be furnished with a copy of any essay portion of the applicant's examination and a copy of a set of model essay examination analyses prepared by or under the supervision of the Board; or
 
-b.if any part or all of the exam is prepared by or under the supervision of the National Conference of Bar Examiners, the applicant shall be given the opportunity to inspect that part of the examination and the appropriate grading key, point sheet or model analyses, prepared by or under the supervision of the National Conference of Bar Examiners, for that part of the applicant's examination. Inspection and copying of the examination prepared and scored by or under the supervision of the National Conference of Bar Examiners will be as permitted by the guidelines and limitations prescribed by the National Conference of Bar Examiners or its designee.
+b.if any part or all of the exam is prepared by or under the supervision of the National Conference of Bar Examiners, the applicant shall be given the opportunity to inspect that part of the examination and the appropriate point sheet or model analyses, prepared by or under the supervision of the National Conference of Bar Examiners, for that part of the applicant's examination. Inspection and copying of the examination prepared and scored by or under the supervision of the National Conference of Bar Examiners will be as permitted by the guidelines and limitations prescribed by the National Conference of Bar Examiners or its designee.
 
 2.Within 30 days after the mailing of the notification, the applicant may demand a formal hearing by written petition directed to the Board.
 
@@ -32,4 +32,4 @@ b.if any part or all of the exam is prepared by or under the supervision of the 
 
 4.The applicant has a burden of proof by a preponderance of the evidence.
 
-[Amended effective August 9, 1999; March 1,1999; August 1, 2001.]
+[Amended effective August 9, 1999; March 1,1999; August 1, 2001; June 16, 2004.]
