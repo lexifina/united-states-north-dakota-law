@@ -1,0 +1,6 @@
+# Chapter 54-07-04 - 54-07-04
+
+CHAPTER 54-07-04
+NURSE ASSISTANT DISCIPLINARY ACTION
+[Repealed effective December 1, 1995]
+1
