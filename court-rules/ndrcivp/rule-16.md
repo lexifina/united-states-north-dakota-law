@@ -1,6 +1,6 @@
 # N.D.R.Civ.P. 16 — PRETRIAL CONFERENCES; SCHEDULING; MANAGEMENT
 
-**(a) Pretrial Conferences; Objectives.** In any action after issue is joined, the court in its discretion may, and upon written request of a party shall, direct the attorneys for the parties and any unrepresented parties to appear before it for a conference or conferences in advance of trial for such purposes as:
+**(a) Pretrial Conferences; Objectives.** The court in its discretion may, and upon written request of a party shall, direct the attorneys for the parties and any unrepresented parties to appear before it for a conference or conferences in advance of trial for such purposes as:
 
 > (1) expediting the disposition of the action;
 
@@ -8,9 +8,11 @@
 
 > (3) discouraging wasteful pretrial activities;
 
-> (4) improving the quality of the trial through more thorough preparation, and;
+> (4) improving the quality of the trial through more thorough preparation;
 
-> (5) facilitating the settlement of the case.
+> (5) facilitating the settlement of the case; and
+
+> (6) discussing the desirability of using an alternative dispute resolution process.
 
 **(b) Subjects for Consideration at Pretrial Conferences.** At any conference under this rule consideration may be given, and the court may take appropriate action, with respect to:
 
