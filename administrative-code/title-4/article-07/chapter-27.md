@@ -1,0 +1,6 @@
+# Chapter 4-07-27 - 4-07-27
+
+CHAPTER 4-07-27
+MERIT SYSTEM CERTIFICATES OF ELIGIBLES
+[Repealed effective July 1, 1995]
+1
