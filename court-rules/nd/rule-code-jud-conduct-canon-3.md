@@ -8,7 +8,7 @@
 
 > **(1) A judge shall hear and decide matters assigned to the judge except those in which disqualification is required.**
 
-> **(2) A judge shall be faithful to the law* and maintain professional competence in it. A judge shall not be swayed by partisan interests, public clamor or fear of criticism.**
+> **(2) A judge shall be faithful to the law* and maintain professional competence in it .A judge shall not be swayed by partisan interests, public clamor or fear of criticism.**
 
 > **(3) A judge shall require* order and decorum in proceedings before the judge.**
 
@@ -18,15 +18,19 @@ Commentary:
 
 The duty to hear all proceedings fairly and with patience is not inconsistent with the duty to dispose promptly of the business of the court. Judges can be efficient and businesslike while being patient and deliberate.
 
-> **(5) A judge shall perform judicial duties without bias or prejudice. A judge shall not, in the performance of judicial duties, by words or conduct manifest bias or prejudice, including but not limited to bias or prejudice based upon race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, and shall not permit staff, court officials and others subject to the judge's direction and control to do so.**
+> **(5)A judge shall perform judicial duties without bias or prejudice .A judge shall not, in the performance of judicial duties, by words or conduct manifest bias or prejudice, including but not limited to bias or prejudice based upon race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, and shall not permit staff, court officials and others subject to the judge's direction and control to do so.**
 
 Commentary:
 
-A judge must refrain from speech, gestures or other conduct that could reasonably be perceived as sexual harassment and must require the same standard of conduct of others subject to the judge's direction and control.
-
 A judge must perform judicial duties impartially and fairly. A judge who manifests bias on any basis in a proceeding impairs the fairness of the proceeding and brings the judiciary into disrepute. Facial expression and body language, in addition to oral communication, can give to parties or lawyers in the proceeding, jurors, the media and others an appearance of judicial bias. A judge must be alert to avoid behavior that may be perceived as prejudicial.
 
-> **(6) A judge shall require* lawyers in proceedings before the judge to refrain from manifesting, by words or conduct, bias or prejudice based upon race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, against parties, witnesses, counsel or others. This Section 3B(6) does not preclude legitimate advocacy when race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, or other similar factors, are issues in the proceedings.**
+A judge must refrain from speech, gestures or other conduct that could reasonably be perceived as sexual harassment or gender bias and must require the same standard of conduct of others subject to the judge's direction and control. Examples of conduct that may not be sexual harassment but may exhibit bias based on gender include using terms of endearment or inappropriate forms of address or making assumptions based on gender stereotypes. See, e.g., Huesers v. Huesers, 560 N.W.2d 219, 223-224 (N.D. 1997) (Maring, J., concurring).
+
+> **(6)A judge shall require* lawyers in proceedings before the judge to refrain from manifesting, by words or conduct, bias or prejudice based upon race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, against parties, witnesses, counsel or others. This Section 3B(6) does not preclude legitimate advocacy when race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, or other similar factors, are issues in the proceedings.**
+
+Commentary:
+
+A judge must establish, maintain, and enforce high standards of conduct to preserve the integrity of the judiciary and judicial proceedings. A judge has the duty under Section 3B(6) to intervene when inappropriate conduct occurs in proceedings before the judge. See, Johnson v. Johnson, 544 N.W.2d 519, 522 (N.D. 1996); Vitko v. Vitko, 524 N.W.2d 102, 105-106 (N.D. 1994) (Levine, J., concurring).
 
 > **(7) A judge shall accord to every person who has a legal interest in a proceeding, or that person's lawyer, the right to be heard according to law***. **A judge shall not initiate, permit, or consider ex parte communications, or consider other communications made to the judge outside the presence of the parties concerning a pending or impending proceeding except that:**
 
@@ -68,7 +72,7 @@ If communication between the trial judge and the appellate court with respect to
 
 Commentary:
 
-In disposing of matters promptly, efficiently and fairly, a judge must demonstrate due regard for the rights of the parties to be heard and to have issues resolved without unnecessary cost or delay. Containing costs while preserving fundamental rights of parties also protects the interests of witnesses and the general public. A judge should monitor and supervise cases so as to reduce or eliminate dilatory practices, avoidable delays and unnecessary costs. A judge should encourage and seek to facilitate settlement, but parties should not feel coerced into surrendering the right to have their controversy resolved by the courts.
+In disposing of matters promptly, efficiently and fairly, a judge must demonstrate due regard for the rights of the parties to be heard and to have issues resolved without unnecessary cost ordelay. Containingg costs while preserving fundamental rights of parties also protects the interests of witnesses and the general public. A judge should monitor and supervise cases so as to reduce or eliminate dilatory practices, avoidable delays and unnecessary costs. A judge should encourage and seek to facilitate settlement, but parties should not feel coerced into surrendering the right to have their controversy resolved by the courts.
 
 Prompt disposition of the court's business requires a judge to devote adequate time to judicial duties, to be punctual in attending court and expeditious in determining matters under submission, and to insist that court officials, litigants and their lawyers cooperate with the judge to that end.
 
@@ -154,15 +158,15 @@ The fact that a lawyer in a proceeding is affiliated with a law firm with which 
 
 Commentary:
 
-A remittal procedure provides the parties an opportunity to proceed without delay if they wish to waive the disqualification. To assure that consideration of the question of remittal is made independently of the judge, a judge must not solicit, seek or hear comment on possible remittal or waiver of the disqualification unless the lawyers jointly propose remittal after consultation as provided in the rule. A party may act through counsel if counsel represents on the record that the party has been consulted and consents. As a practical matter, a judge may wish to have all parties and their lawyers sign the remittal agreement. 
-*See Terminology, "law." 
-*See Terminology, "require." 
-*See Terminology, "court personnel." 
-*See Terminology, "nonpublic information." 
-*See Terminology, "knowingly," "knowledge," "known" and "knows." 
-*See Terminology, "appropriate authority." 
-*See Terminology, "member of the judge's family residing in the judge's household." 
-*See Terminology, "economic interest." 
-*See Terminology, "de minimis." 
-*See Terminology, "third degree of relationship." 
+A remittal procedure provides the parties an opportunity to proceed without delay if they wish to waive the disqualification. To assure that consideration of the question of remittal is made independently of the judge, a judge must not solicit, seek or hear comment on possible remittal or waiver of the disqualification unless the lawyers jointly propose remittal after consultation as provided in the rule. A party may act through counsel if counsel represents on the record that the party has been consulted and consents. As a practical matter, a judge may wish to have all parties and their lawyers sign the remittal agreement.
+*See Terminology, "law."
+*See Terminology, "require."
+*See Terminology, "court personnel."
+*See Terminology, "nonpublic information."
+*See Terminology, "knowingly," "knowledge," "known" and "knows."
+*See Terminology, "appropriate authority."
+*See Terminology, "member of the judge's family residing in the judge's household."
+*See Terminology, "economic interest."
+*See Terminology, "de minimis."
+*See Terminology, "third degree of relationship."
 *See Terminology, "fiduciary."
