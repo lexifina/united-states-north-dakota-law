@@ -18,8 +18,7 @@ A lawyer shall not reveal, or use to the disadvantage of a client, information r
 
 **(h)** permitted when information has become generally known.
 
-**COMMENT**
-
+COMMENT
 The observance of the ethical obligation of a lawyer to hold inviolate confidential information of the client not only facilitates the full development of facts essential to proper representation of the client but also encourages people to seek early legal assistance. Almost without exception, clients come to lawyers in order to determine what their rights are and what is, in the maze of laws and regulations, deemed to be legal and correct. Based upon experience, lawyers know that almost all clients follow the advice given, and the law is upheld. In order to foster the continued willingness of clients to seek early counsel, to reveal freely to counsel all facts, and thus to assure that most conduct will be lawful, the law recognizes that the client's confidences must be protected from disclosure or improper use.
 
 A fundamental principle in the client-lawyer relationship is that the lawyer maintain confidentiality of information relating to the representation. The client is thereby encouraged to communicate fully and frankly with the lawyer even as to embarrassing or legally damaging subject matter.
@@ -58,7 +57,7 @@ If the lawyer is charged with wrongdoing in which the client's conduct is implic
 
 **Lawyer Copying of Items Related to Representation**
 
-For the lawyer's own purposes, including facilitation of any revelation that might be permitted by paragraph (e), a lawyer is permitted to make copies of items in a file. The protection of this Rule, and the circumstances in which revelation is required or permitted, are applicable to the lawyer's copy or copies.
+For the lawyer's own purposes, including facilitation of any revelation that might be permitted by paragraph (e), a lawyer is permitted to make copies of items in a file. The lawyer may charge the client for this copying only if allowed by Rule 1.19. The protection of this Rule, and the circumstances in which revelation is required or permitted, are applicable to the lawyer's copy or copies.
 
 **Disclosures Otherwise Required or Authorized**
 
@@ -76,6 +75,4 @@ The duty of confidentiality continues after the client-lawyer relationship has t
 
 Use by the lawyer of confidential information to the disadvantage of a client is equivalent to revelation. This Rule and comment permits neither revelation nor use to the disadvantage of a client except as required or permitted by the Rule.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 03/16/84, 05/23/84, 06/27/84, 08/17/84, 09/13/84, 10/19/84, 12/14/84, 02/08/85, 03/11/85, 04/26/85, 08/23/85 and 03/15/86; Minutes of the Joint Committee on Attorney Standards on 6/8/99, 9/16/99, 11/19/99, 3/23/00, 6/13/00, 9/15/00, and 11/17/00.
-
-[Amended effective August 1, 2001.]
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 03/16/84, 05/23/84, 06/27/84, 08/17/84, 09/13/84, 10/19/84, 12/14/84, 02/08/85, 03/11/85, 04/26/85, 08/23/85 and 03/15/86; Minutes of the Joint Committee on Attorney Standards on 6/8/99, 9/16/99. 11/19/99. 3/23/00, 6/13/00, 9/15/00, 11/17/00, and 6/12/01.
