@@ -56,6 +56,10 @@ Where a legal claim or disciplinary charge alleges complicity of the lawyer in a
 
 If the lawyer is charged with wrongdoing in which the client's conduct is implicated, the rule of confidentiality should not prevent the lawyer from defending against the charge. Such a charge can arise in a civil, criminal or professional disciplinary proceeding, and can be based on a wrong allegedly committed by the lawyer against the client, or on a wrong alleged by a third person, such as when a person claims to have been defrauded by the lawyer and client acting together. A lawyer entitled to a fee is permitted by paragraph (e) to prove the services rendered in an action to collect it. This aspect of the rule expresses the principle that the beneficiary of a fiduciary relationship may not exploit it to the detriment of the fiduciary. As stated above, the lawyer must make every effort practicable to avoid unnecessary disclosure of information relating to a representation, to limit disclosure to those having the need to know it, and to obtain protective orders or make other arrangements minimizing the risk of disclosure.
 
+**Lawyer Copying of Items Related to Representation**
+
+For the lawyer's own purposes, including facilitation of any revelation that might be permitted by paragraph (e), a lawyer is permitted to make copies of items in a file. The protection of this Rule, and the circumstances in which revelation is required or permitted, are applicable to the lawyer's copy or copies.
+
 **Disclosures Otherwise Required or Authorized**
 
 This Rule and other provisions in these Rules (see Rules 2.2, 2.3, and 3.3), in some circumstances permit and in others require a lawyer to disclose information relating to the representation. In these instances, the obligation not to reveal is not breached by disclosure.
@@ -72,4 +76,6 @@ The duty of confidentiality continues after the client-lawyer relationship has t
 
 Use by the lawyer of confidential information to the disadvantage of a client is equivalent to revelation. This Rule and comment permits neither revelation nor use to the disadvantage of a client except as required or permitted by the Rule.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 03/16/84, 05/23/84, 06/27/84, 08/17/84, 09/13/84, 10/19/84, 12/14/84, 02/08/85, 03/11/85, 04/26/85, 08/23/85 and 03/15/86
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 03/16/84, 05/23/84, 06/27/84, 08/17/84, 09/13/84, 10/19/84, 12/14/84, 02/08/85, 03/11/85, 04/26/85, 08/23/85 and 03/15/86; Minutes of the Joint Committee on Attorney Standards on 6/8/99, 9/16/99, 11/19/99, 3/23/00, 6/13/00, 9/15/00, and 11/17/00.
+
+[Amended effective August 1, 2001.]
