@@ -38,7 +38,7 @@ Absent aggravating or mitigating circumstances, upon application of the factors 
 
 > 4.32 Suspension is generally appropriate when a lawyer knows of a conflict of interest and does not fully disclose to a client the possible effect of that conflict, and causes injury or potential injury to a client.
 
-> 4.33 Reprimand is generally appropriate when a lawyer is negligent in determining whether the representation of a client may be materially affected by the lawyer's own interests, or whether the representation will adversely affect another client, and causes injury or potential injury to a client. The issuance of a private reprimand should be limited to cases of negligence which cause no serious injury or little or no injury to a client. A public reprimand is not a sufficiently harsh sanction in an instance where the lawyer's negligence causes substantial injury to a client.
+> 4.33 Reprimand is generally appropriate when a lawyer is negligent in determining whether the representation of a client may be materially affected by the lawyer's own interests, or whether the representation will adversely affect another client, and causes injury or potential injury to a client. The issuance of an admonition should be limited to cases of negligence which cause no serious injury or little or no injury to a client. A reprimand is not a sufficiently harsh sanction in an instance where the lawyer's negligence causes substantial injury to a client.
 
 > 4.34 Admonition is generally appropriate when a lawyer engages in an isolated instance of negligence in determining whether the representation of a client may be materially affected by the lawyer's own interests, or whether the representation will adversely affect another client, and causes little or no actual or potential injury to a client.
 
@@ -70,7 +70,7 @@ Absent aggravating or mitigating circumstances, upon application of the factors 
 
 > 4.51 Disbarment is generally appropriate when a lawyer's course of conduct demonstrates that the lawyer does not understand the most fundamental legal doctrines or procedures, and the lawyer's conduct causes injury or potential injury to a client.
 
-> 4.52 Suspension is generally appropriate when a lawyer engages in an area of practice in which the lawyer href="/court/rules/Standards/Definitions.htm#Knowledge">knows he or she is not competent, and causes injury or potential injury to a client.
+> 4.52 Suspension is generally appropriate when a lawyer engages in an area of practice in which the lawyer knows he or she is not competent, and causes injury or potential injury to a client.
 
 > 4.53 Reprimand is generally appropriate when a lawyer:
 
@@ -86,7 +86,7 @@ Absent aggravating or mitigating circumstances, upon application of the factors 
 
 > 4.61 Disbarment is generally appropriate when a lawyer knowingly deceives a client with the intent to benefit the lawyer or another, and causes serious injury or potential serious injury to a client.
 
-> 4.62 Suspension is generally appropriate when a lawyer knowingly deceives a client, and causes injury or potential injuryto the client.
+> 4.62 Suspension is generally appropriate when a lawyer knowingly deceives a client, and causes injury or potential injury to the client.
 
 > 4.63 Reprimand is generally appropriate when a lawyer negligently fails to provide a client with accurate or complete information, and causes injury or potential injury to the client.
 
