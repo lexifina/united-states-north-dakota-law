@@ -1,6 +1,6 @@
 # N.D.R.Crim.P. 43 — DEFENDANT'S PRESENCE
 
-**(a) Presence Required.** The defendant must be present at the arraignment, at the time of the plea, at every stage of the trial including the impaneling of the jury and the return of the verdict, and at the imposition of sentence, except as otherwise provided by this Rule.
+**(a) Presence Required.** The defendant must be present at the arraignment, at the time of the plea, at every stage of the trial including the impaneling of the jury and the return of the verdict, and at the imposition of sentence, except as otherwise provided by this rule. Presence by interactive television under Rule 5 or Rule 10 is presence for the purposes of this rule.
 
 **(b) Continued Presence Not Required.** The further progress of the trial, including the return of the verdict and the imposition of sentence may not be prevented and the defendant waives the right to be present if the defendant, initially present at trial, or having pleaded guilty,
 
