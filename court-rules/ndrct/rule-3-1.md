@@ -10,8 +10,8 @@
 
 **(e) Non-conforming Instruments--Sanctions.** If a party fails to comply with this rule, the court on motion of a party or its own motion, may order the pleading or other instrument to be reformed. If the order is not obeyed, the court may order the instrument to be regarded as stricken and its service to be of no effect.
 
-**(f) Copy of Lost Papers.** If any original paper is lost or withheld by any person, the court may authorize a copy thereof to be filed and used instead of the original.
+**(f) Copy of Lost Papers.** If any original paper is lost or withheld by any person, the court May authorize a copy thereof to be filed and used instead of the original.
 
-**(g) File Numbers.** The clerk, at the time of the filing of a case and at the time of the filing of any responsive pleading, shall assign a file number to the case and immediately notify, by mail, the attorney of record of the file number assigned to the proceedings. Thereafter, all instruments and pleadings to be filed must bear the assigned file number on the front or title page in the upper righthand portion of the instrument to be filed. Instruments and pleadings that do not conform to this rule will not be filed by the clerk until they are in compliance with this rule.
+**(g) File Numbers.** The clerk, at the time of the filing of a case and at the time of the filing of any responsive pleading, shall assign a file number to the case and immediately notify the attorney of record of the file number assigned to the proceedings. Thereafter, all instruments and pleadings to be filed must bear the assigned file number on the front or title page in the upper righthand portion of the instrument to be filed. Instruments and pleadings that do not conform to this rule will not be filed by the clerk until they are in compliance with this rule.
 
 **(h) Proof of Service Attached.** Proof of service must be securely attached to the original papers when they are presented to the clerk for filing.
