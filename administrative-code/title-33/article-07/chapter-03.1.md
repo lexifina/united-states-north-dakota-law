@@ -1,0 +1,6 @@
+# Chapter 33-07-03.1 - 33-07-03.1
+
+CHAPTER 33-07-03.1
+LONG-TERM CARE FACILITIES
+[Repealed effective July 1, 1996]
+1
