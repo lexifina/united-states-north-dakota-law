@@ -1,0 +1,6 @@
+# Chapter 69-04-02 - 69-04-02
+
+CHAPTER 69-04-02
+LOSS AND DAMAGE CLAIMS - COMMON CARRIERS
+[Repealed effective May 1, 1996]
+1
