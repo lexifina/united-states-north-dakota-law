@@ -4,19 +4,19 @@ A. **Initiation of Disciplinary Process.** The board or district inquiry committ
 
 B. **Initial Consideration**. The chair or, upon designation by the chair, the vice-chair of the district inquiry committee shall evaluate complaints received. If the lawyer is not subject to the jurisdiction of the court, the chair or vice-chair shall refer the matter to the appropriate entity in the jurisdiction in which the lawyer is admitted.
 
-C. **Summary Dismissal**. A complaint must be summarily dismissed by the district inquiry committee if the alleged facts, if true, are not grounds for disciplinary action or disability. After summary dismissal of a complaint, the chair or vice-chair, as appropriate, shall promptly notify the lawyer and complainant of the action and furnish a copy of the complaint to the lawyer. The lawyer is not required to respond to the complaint. There is no appeal from a summary dismissal.
+C. **Summary Dismissal**. A complaint must be summarily dismissed by the district inquiry committee if the alleged facts, if true, are not grounds for disciplinary action or disability.After summary dismissal of a complaint, the chair or vice-chair, as appropriate, shall promptly notify the lawyer and complainant of the action and furnish a copy of the complaint to the lawyer.The lawyer is not required to respond to the complaint. There is no appeal from a summary dismissal.
 
 D. **Investigation and District Inquiry Committee Procedures**.
 
 > (1) Complaints not summarily dismissed must be promptly investigated by a member of the district inquiry committee or counsel.
 
-> (2) Upon assignment of the investigator, a copy of the complaint must be provided to the lawyer.
+> (2) Upon assignment of the investigator, a copy of the complaint must be served on the lawyer.
 
-> (3) The lawyer, within twenty days of receiving the complaint, shall submit a written response to the allegations in the complaint. An extension may be granted by the chair only upon a showing of good cause. Failure to make a timely response is an admission that the factual allegations of the complaint are true for purposes of proceedings before the district inquiry committee.
+> (3) The lawyer, within twenty days of service of the complaint, shall serve a written response to the allegations in the complaint upon the assigned investigator. An extension may be granted by the chair only upon a showing of good cause. Failure to make a timely response is an admission that the factual allegations of the complaint are true for purposes of proceedings before the district inquiry committee.
 
-> (4) Concurrent with submission of the lawyer's written response under section D(3), the lawyer shall serve a copy of the response, including all attachments, upon the complainant. The lawyer shall provide to the assigned investigator proof of service of the response upon the complainant.
+> (4) Concurrent with submission of the lawyer's written response under section D(3), the lawyer shall serve a copy of the response, including all attachments, upon the complainant. The lawyer shall provide to the assigned investigator proof of service of the response upon the complainant. Any subsequent written reply to the lawyer's response by the complainant must be provided to the lawyer within a reasonable time after receipt by the investigator.
 
-> (5) Within 60 days of assignment, absent an extension from the chair, the investigator shall file a written report with the chair containing a summary of the investigation and conclusions, the response received from the lawyer, and relevant documents. An extension may be granted by the chair only upon a showing of good cause.
+> (5) Within 60 days of assignment, absent an extension from the chair, the investigator shall file a written report with the chair containing a summary of the investigation and conclusions, the response received from the lawyer, and relevant documents.An extension may be granted by the chair only upon a showing of good cause.
 
 > (6) Notice of the opportunity to appear before the district inquiry committee must be provided to the complainant unless the complaint is subject to summary dismissal under Rule 3.1C or unless in the chair's opinion the complainant poses a threat of harm to the committee.
 
@@ -44,4 +44,4 @@ F. **Review by the Court**.
 
 G. **Reserved Authority**. Nothing in these rules prevents the court from instituting disability or disciplinary proceedings on its own initiative.
 
-[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001.]
+[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001; January 16, 2002.]
