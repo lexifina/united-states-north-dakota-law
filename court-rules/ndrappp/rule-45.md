@@ -1,13 +1,19 @@
 # N.D.R.App.P. 45 — DUTIES OF CLERK
 
-**(a) General Provisions.** The clerk of the supreme court shall take the oath and give the bond required by law. Neither the clerk nor any deputy clerk shall practice as an attorney or as counselor in any court while in office. The supreme court is deemed always open for the purpose of filing any proper paper, of issuing and returning process, and of making motions and orders. The office of the clerk, with the clerk or a deputy in attendance, must be open during business hours on all days except Saturdays, Sundays, and legal holidays. The clerk is under no obligation to give notice to the parties of time deadlines.
+**(a) General Provisions.**
 
-**(b) The Docket; Calendar; Other Records Required.** The clerk shall keep a book known as the docket, and shall enter therein each case. Cases must be assigned consecutive file numbers. The file number of each case must be noted on the folio of the docket whereon the first entry is made. All papers filed with the clerk and all process, orders, and judgments must be entered chronologically in the docket on the folio assigned to the case. Entries must be brief and show the nature of each paper filed or judgment or order entered. The entry of an order or judgment must show the date the entry is made. The clerk shall keep a suitable index of cases contained in the docket.
+> **(1) Qualifications.** The supreme court clerk must take the oath and give the bond required by law. Neither the clerk nor any deputy clerk may practice as an attorney or as counselor in any court while in office.
 
-The clerk shall prepare, under the direction of the supreme court, a calendar of cases awaiting argument. In placing cases on the calendar for argument, the clerk shall give preference to habeas corpus proceedings, to appeals in criminal cases, and to appeals and other proceedings entitled to preference by law.
+> **(2) When Court is Open; Deadlines.** The supreme court is deemed always open for filing any proper paper, issuing and returning process, making a motion, and entering an order. The clerk's office, with the clerk or a deputy in attendance, must be open during business hours on all days except Saturdays, Sundays, and legal holidays. The clerk is under no obligation to give notice to the parties of time deadlines.
 
-The clerk shall keep such other books and records as may be required by the supreme court.
+**(b) Records.**
 
-**(c) Notice of Orders or Judgments.** Immediately upon the entry of an order or judgment the clerk shall serve a notice of entry by mail or third-party commercial carrier upon each party to the proceeding together with a copy of any opinion respecting the order or judgment. The clerk shall note in the docket the notice and opinion were served. Service on a party represented by counsel must be made on counsel.
+> **(1) The Docket.** The clerk must maintain a docket and an index of all docketed cases. Cases must be assigned consecutive file numbers. All papers filed with the clerk and all process, orders, and judgments must be entered chronologically on the docket. Entries must show the nature of each paper filed or judgment or order entered. The entry of an order or judgment must show the date the entry is made.
 
-**(d) Custody of Records and Papers.** The clerk shall have custody of the records and papers of the court. The clerk may not permit any original record or paper to be taken from the clerk's custody except as authorized by the orders or instructions of the supreme court. Original papers transmitted as the record on appeal or review must be returned upon disposition of the case to the court or agency from which they were received. The clerk shall preserve copies of briefs and appendices and other papers filed.
+> **(2) The Calendar.** Under the court's direction, the clerk must prepare a calendar of cases awaiting argument. In placing cases on the calendar for argument, the clerk must give preference to habeas corpus proceedings, appeals in criminal cases, and appeals and other proceedings entitled to preference by law.
+
+> **(3) Other Records.** The clerk must keep records required by the court.
+
+**(c) Notice of Orders or Judgments.** Upon the entry of an order or judgment, the clerk must immediately serve a notice of entry by mail or third-party commercial carrier upon each party to the proceeding, with a copy of the order, judgment or opinion. The clerk must note the mailing on the docket. Service on a party represented by counsel must be made on counsel.
+
+**(d) Custody of Records and Papers.** The clerk has custody of the records and papers of the court. The clerk must not permit an original record or paper to be taken from the clerk's office unless the court orders. Upon disposition of a case, original papers transmitted as the record on appeal or review must be returned to the court or agency from which they were received. The clerk must preserve records as required by the court.
