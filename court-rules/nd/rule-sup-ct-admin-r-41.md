@@ -2,83 +2,83 @@
 
 **SECTION 1. POLICY.**
 
-The policy of the North Dakota judicial system is judicial system records are generally open to the public for examination, inspection, and copying during regular office hours, subject to reasonable inspection restrictions to ensure the integrity of those records. This rule, however, retains the confidential status of certain records the confidentiality of which is dictated by state or federal law or court rule. This rule seeks to balance the competing interests of disclosure and confidentiality by providing a mechanism to guide courts and court personnel in determining the accessibility of records in the custody of the judicial system.
+Judicial records are generally open to the public for examination, inspection, and copying during regular office hours, subject to reasonable inspection restrictions to ensure the integrity of those records. This rule, does not affect the confidential status of certain records whose confidentiality is required by state or federal law or court rule or policy. This rule seeks to balance the competing interests of disclosure and confidentiality by providing guidelines to courts and court personnel in determining the accessibility of judicial records in the custody of the judicial system.
 
 **SECTION 2. DEFINITIONS.**
 
-As used in this Rule:
+In this Rule:
 
-> (1) "Custodian" means the person responsible for the safekeeping of any records held by a court or any judicial records held by a court administrator or clerk of court. In the absence of the person usually responsible, the person who is temporarily responsible for the records is the custodian.
+> (1) "Custodian" means the clerk of the district court.
 
-> (2) "Custodian judge" means, for any record in a case file in the district court, the presiding judge of that case or the judge designated in writing by the presiding judge of the judicial district; and, for any record not in a case file in the district court, the presiding judge of the judicial district or the judge designated in writing by the presiding judge.
+> (2) "Custodial judge" means, for any record of a judicial proceeding in a case file in the district court, the judge presiding in that case or the judge designated in writing by the presiding judge of the judicial district; and, for any record not in a case file in the district court, the presiding judge of the judicial district or the judge designated in writing by the presiding judge.
 
-> (3) "Personnel" means clerks, judges, and staff of a court.
+> (3) "Personnel" means clerks, judges, and staff of a district court.
 
-> (4) "Records" means any recorded information that is collected, created, received, maintained, or disseminated by a court or court personnel.
+> (4) "Records" means all documents and things filed or docketed in the office of clerk of district court and does not include administrative records.
 
 **SECTION 3. RECORDS SUBJECT TO EXAMINATION, INSPECTION, AND COPYING.**
 
-Except as provided in Sections 4, 7 and 8, all case records and administrative records are subject to examination, inspection, and copying.
+Except as provided in Sections 4, 5, 8, and 9, all records are subject to examination, inspection, and copying.
 
 **SECTION 4. RECORDS EXEMPT FROM DISCLOSURE.**
 
 The following records are confidential and exempt from disclosure:
 
-> (1) Documents and records to which access is otherwise restricted by state or federal law or court rule. A partial list is contained in the Appendix to this rule.
+> (1) Documents and records to the extent access is otherwise restricted by state or federal law or court rule or policy. A partial list is contained in the Appendix to this rule.
 
-> (2) Affidavits or sworn testimony and records of proceedings in support of the issuance of search or arrest warrant pending the return of the warrant.
+> (2) Affidavits or sworn testimony and records of proceedings in support of the issuance of a search or arrest warrant pending the return of the warrant.
 
-> (3) Information in a complaint and associated arrest or search warrant if ordered confidential by the court under Section 29-05-32 or 29-29-22, NDCC.
+> (3) Information in a complaint and associated arrest or search warrant to the extent confidentiality is ordered by the court under Section 29-05-32 or 29-29-22, NDCC.
 
-> (4) Documents filed or lodged with the court for in camera examination pending disclosure.
+> (4) Documents filed with the court for in-camera examination pending disclosure.
 
 > (5) Except for orders of the court, domestic violence protection order files and disorderly conduct restraining order files when the restraining order is sought due to domestic violence.
 
-> (6) Judicial work product or drafts, including all notes, memoranda or drafts prepared by a judge or a court-employed attorney, law clerk, legal assistant or secretary and used in the process of preparing a final decision or order, except official minutes prepared pursuant to law.
+> (6) Names of qualified jurors and contents of jury qualification forms if disclosure is prohibited or restricted by order of the court.
 
-> (7) Computer programs and related records, including technical and user manuals, which the judicial branch has acquired and agreed to maintain on a confidential basis.
+**SECTION 5. OTHER PROHIBITIONS OR LIMITATIONS ON DISCLOSURE.**
 
-> (8) Names of qualified jurors and contents of jury qualification forms if disclosure is prohibited or limited by the court.
+Records subject to inspection, examination, and copying under Section 3 and not exempt from disclosure under Section 4, may be prohibited or limited from disclosure by order of the court on a case-by-case basis. In ruling on whether specific records should be disclosed or sealed by order of the court, the court shall determine and make a finding of fact as to whether the interest for closure exceeds the interest in public disclosure. If the court prohibits or limits a disclosure, it must fashion the least restrictive exception from disclosure. In applying these rules, the court is referred to traditional legal concepts in the law of North Dakota.
 
-**SECTION 5. REQUEST FOR RECORDS.**
+**SECTION 6. REQUEST FOR RECORDS.**
 
-Any person desiring to inspect, examine or copy judicial records shall make an oral or written request to the custodian. If the request is oral, the custodian may require a written request if the custodian determines that the disclosure of the records is questionable or the request is so involved or lengthy as to need further definition. The request must clearly identify each record requested so that the custodian can locate the record without doing extensive research. Continuing requests for documents not yet in existence will not be considered. A clerk of court is not required to allow access to more than ten files per day per requestor but may do so in the exercise of the clerk's discretion if such access will not cause disruption to the clerk's primary function.
+Any person desiring to inspect, examine, or copy a judicial record shall make an oral or written request to the custodian. If the request is oral, the custodian may require a written request if the custodian determines that the disclosure of the record is questionable or the request is so involved or lengthy as to need further definition. The request must clearly identify the record requested so the custodian can locate the record without doing extensive research. Continuing requests for a document not yet in existence may not be considered. A clerk of court is not required to allow access to more than ten files per day per requestor but may do so in the exercise of the clerk's discretion if the access will not disrupt the clerk's primary function.
 
-**SECTION 6. RESPONSE TO REQUEST.**
+**SECTION 7. RESPONSE TO REQUEST.**
 
-The custodian shall respond to the request as promptly as practical. If the request for access and inspection is granted, the custodian may set reasonable time and manner of inspection requirements that ensure timely access while protecting the integrity of the records and preserving the affected office from undue disruption. The inspection area must be within full view of court personnel whenever possible. The person inspecting the records may not leave the court facility until the records are returned and examined for completeness. If a request cannot be granted promptly, or at all, an explanation must be given to the requesting person as soon as possible. The requesting person has the right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requesting person.
+The custodian shall respond to the request as promptly as practical. If the request for access and inspection is granted, the custodian may set reasonable time and manner of inspection requirements that ensure timely access while protecting the integrity of the records and preserving the affected office from undue disruption. The inspection area must be within full view of court personnel whenever possible. The person inspecting the records may not leave the court facility until the records are returned and examined for completeness. If a request cannot be granted promptly, or at all, an explanation must be given to the requestor as soon as possible. The requesting person has a right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requestor.
 
-**SECTION 7. RESPONSE BY CUSTODIAN JUDGE.**
+**SECTION 8. RESPONSE BY CUSTODIAL JUDGE.**
 
-If a custodian determines there is a question as to whether records should be disclosed, or if a request is made for a ruling by a judge after the custodian denies the request, the custodian shall refer the request to the custodian judge for determination. The custodian judge shall make a written determination as promptly as possible as to whether the records should be disclosed . In the sole discretion of the custodian judge, an informal hearing may be held by the custodian judge on the question of whether the records should be disclosed. The custodian judge shall determine the time and place of the hearing and the notice to be given by the custodian to the person requesting the records and any other interested person. If a hearing is held under this rule, the response to the person requesting the record may be delayed a reasonable time after the conclusion of the hearing.
+If a custodian determines there is a question as to whether a record should be disclosed, or if a written request is made for a ruling by a judge after the custodian denies or grants the request, the custodian shall refer the request to the custodial judge for determination. The custodial judge shall make a written determination as promptly as possible as to whether the record should be disclosed. In the sole discretion of the custodial judge, an informal hearing may be held by the judge on the question of whether the record should be disclosed. The custodial judge shall determine the time and place of the hearing and the notice to be given by the custodian to the requestor. If a hearing is held under this rule, the response to the requestor may be delayed a reasonable time after the conclusion of the hearing.
 
-**SECTION 8. MOTION REGARDING THE SEALING OF RECORDS.**
+**SECTION 9. MOTION REGARDING SEALING OF RECORDS.**
 
-Any interested person or the court on its own motion may move to seal or unseal a part or all of the records in any judicial proceeding. The custodian judge shall hold a hearing on the motion after the moving party gives notice of the hearing to all parties to the judicial proceeding and any other interested party designated by the custodian judge. The custodian judge shall issue a written decision on the motion to seal or unseal records which may be reconsidered, altered or amended by the court at any time.
+Any person, or the court on its own motion, may move, in the judicial proceeding in which records are filed, to seal or unseal a part or all of the records in the proceeding. The custodial judge shall hear the motion after the moving party gives notice of the hearing to all parties to the proceeding and any other person designated by the judge. The custodial judge shall issue a written decision on the motion to seal or unseal records, which the court may reconsider, alter, or amend at any time. A record that is the subject of a motion to seal is confidential until a written decision on the motion is issued.
 
-**SECTION 9. PROCEEDINGS AFTER DENIAL.**
+**SECTION 10. REVIEW OF DECISION ON ACCESS, SEALING, OR UNSEALING**.
 
-If a custodian denies a request for the examination or copying of records, the aggrieved party may file a request for a ruling by the custodian judge. If the custodian judge denies a request for the examination or copying of records, the sole remedy of any aggrieved person is to institute proceedings for disclosure in the district court.
+If a custodian denies or grants a request for the examination or copying of a record under Section 7, the requestor may file a request for a ruling by the custodial judge. If the custodial judge denies or grants a request for the examination or copying of a record under Section 8, the sole remedy of the requestor is to institute a proceeding in district court.
 
-**SECTION 10. COST OF COPYING RECORDS**
+**SECTION 11. STATUS OF RECORDS ON APPEAL.**
 
-The cost to be charged to the person requesting that records be copied will be determined by the custodian or the custodian judge.
+The status of a record transmitted to the Supreme Court on appeal continues unless the Supreme Court orders otherwise.
 
-**SECTION 11. APPLICATION.**
+**SECTION 12. COST OF COPYING RECORDS**
 
-This rule applies to all judicial records existing on or after the date of adoption of this rule. This rule does not prevent access to records by the following persons in the following situations:
+The custodian or custodial judge shall determine the cost to be charged to a person requesting a copy of a record.
 
-> (1) Federal, state and local officials or their agent examining a judicial record in the exercise of their official duties and powers.
+**SECTION 13. APPLICATION.**
 
-> (2) Parties to an action and their attorney examining the court file of the action, unless restricted by order of the court.
+This rule applies to all judicial records existing on or after the date of adoption of this rule. This rule does not preclude access to records by the following persons in the following situations:
 
-> (3) Disclosure by the custodian of statistical information that is not descriptive of identifiable persons.
+> (1) Federal, state, and local officials, or their agent, examining a judicial record in the exercise of their official duties and powers.
 
-**SECTION 12. EXPIRATION DATE.**
+> (2) Parties to an action and their attorneys examining the court file of the action, unless restricted by order of the court.
 
-This rule expires on December 31, 1997.
+> (3) Disclosure by the custodian of statistical information that is not descriptive of an identifiable person.
 
-Dated at Bismarck, North Dakota, September 25, 1996.
+Dated at Bismarck, North Dakota, November 12, 1997.
 
 Gerald W. VandeWalle, Chief Justice
 Herbert L. Meschke, Justice
@@ -87,16 +87,12 @@ Dale V. Sandstrom, Justice
 Mary Muehlen Maring, Justice
 
 ATTEST:
-Penny Miller,Clerk
-North Dakota Supreme Court
 
-[Adopted on an emergency basis effective October 1, 1996, subject to comment.]
+Penny Miller, Clerk
+Adopted on an emergency basis effective October 1, 1996; Amended and adopted effective November 12, 1997.
+**APPENDIX**Statutes, court rules and policies, and federal regulations making certain records confidential, in whole or in part, include:
 
-**APPENDIX**
-
-Statutes, court rules, and federal regulations making certain case records and administrative records confidential, in whole or in part, include:
-
-**ND Century Code**
+ND Century Code
 
 12.1-32-07.2(2) Records and papers concerning deferred imposition of sentence when guilty plea is withdrawn or guilty verdict set aside
 
@@ -128,12 +124,22 @@ Statutes, court rules, and federal regulations making certain case records and a
 
 37-01-34 Recorded military discharge papers
 
-**Court Rules**
+50-06-05.1(15) Social-psychological evaluations and predisposition reports provided by department of human services
+
+**Court Rules and Policies**
+
+Rule 26(c), NDRCivP Protective orders
 
 Rule 32(c), NDRCrimP Presentence investigation reports
+
+Administrative Rule 40 Audiotapes of closed or confidential proceedings
+
+Administrative Policy 215 Access to computer-based data
+
+Administrative Policy 402 Access to Juvenile Court Records
 
 **Federal Regulations**
 
 22 C.F.R. Section 51.33 Passport records
 
-Boards and commissions that are governed by rules adopted by the Supreme Court include: Commission for Continuing Legal Education; Disciplinary Board; Judicial Conduct Commission, State Bar Board.
+Boards and commissions governed by rules adopted by the Supreme Court include: Commission for Continuing Legal Education; Disciplinary Board; Judicial Conduct Commission, State Bar Board.
