@@ -30,7 +30,7 @@ B. Non-Employees
 
 A. Court Reporter
 
-The court reporter of any district court in which a criminal or civil action or proceeding has been tried shall prepare a transcript of the original shorthand notes of the action or proceeding, or of any part thereof, upon receiving an order from the court or an order for transcript from the clerk of district court and upon payment of fees as provided by court rule or when requested to do so by any party thereto with the approval of the presiding judge and upon payment of fees as provided by court rule.
+The court reporter of any district court in which a criminal or civil action or proceeding has been tried shall prepare a transcript of the original shorthand notes of the action or proceeding, or of any part thereof, upon receiving an order from the court or an order for transcript from the clerk of district court and upon payment of fees as provided by court rule or when requested to do so by any party with the approval of the presiding judge and upon payment of fees as provided by court rule.
 
 B. Electronic Recordings
 
@@ -50,39 +50,24 @@ The transcript must be certified by the person preparing the transcript in accor
 
 **SECTION 9. FEES**
 
-A. Court Reporters Employed by the Judiciary
+A. Individuals Employed by the Judiciary
 
-> 1. Until July 1, 1997, the court reporter is entitled to receive the preparation fee as established by administrative policy and is responsible for all associated expenses.
+Court reporters and other individuals employed by the judiciary to make the record shall receive a transcript preparation fee as established by administrative policy.
 
-> 2. For any transcript where the notice of appeal is filed after June 30, 1997, fees for preparation of transcripts will be paid to the state of North Dakota as established by administrative policy. The state will be responsible for expenses.
+B. Non-Judicial Employees
 
-B. Other Individuals or Companies
-
-> 1. Judicial Employees
-
-> If the transcript is prepared by a judicial employee, other than a court reporter, the requesting party will make payment to the state of North Dakota at the rate established by administrative policy, and in accordance with Rule 10, NDRAppP. The state will be responsible for expenses.
-
-> 2. Non-Judicial Employees
-
-> If the transcript is prepared by an individual who is not a judicial employee, payment will be made directly to the preparer, at a rate not to exceed administrative policy, and in accordance with Rule 10, NDRAppP.
+If the transcript is prepared by an individual who is not a judicial employee, payment will be made directly to the preparer, at a rate not to exceed administrative policy, and in accordance with Rule 10, NDRAppP.
 
 C. Originals and Copies
 
-The original shorthand notes or tape of the proceeding are the property of the state of North Dakota and must be filed with the clerk of court. The transcript is the property of the state of North Dakota after it has been filed with the clerk of district court or clerk of the supreme court.
+The original shorthand notes or tape of the proceeding are the property of the State of North Dakota and must be filed with the clerk of court. The transcript is the property of the State of North Dakota after it has been filed with the clerk of district court or clerk of the Supreme Court.
 
-Dated at Bismarck, North Dakota, March 1, 1995.
+Dated at Bismarck, North Dakota, June 5, 1997.
 
-Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
-William A. Neumann, Justice
-
-There are too many unknowns to embark on this dramatic change at this time, therefore, I dissent.
-
-Dale V. Sandstrom, Justice
+|  | Gerald W. VandeWalle, Chief JusticeWilliam A. Neumann, JusticeDale V. Sandstrom, JusticeMary Muehlen Maring, Justice
+I dissent from the action taken by the majority.Herbert L. Meschke, Justice |
 
 ATTEST:
-Colette M. Bruggman
-Chief Deputy Clerk
+Penny Miller, Clerk
 
-[Adopted effective March 1, 1995.]
+[Adopted effective March 1, 1995; amended effective July 1, 1997.]
