@@ -34,7 +34,7 @@
 
 > (3) A magistrate authorizing the release of a person under this section shall issue an appropriate order containing a statement of the conditions imposed, if any, shall inform the person of the penalties applicable to violations of the conditions of the person's release and shall advise the person that a warrant for the person's arrest will be issued immediately upon any violation.
 
-> (4) A person for whom conditions of release are imposed and who after 48 hours from the time of the release hearing continues to be detained as a result of the person's inability to meet the conditions of release, is entitled, upon request, to have the conditions reviewed by the magistrate.
+> (4) A person for whom conditions of release are imposed and who after 48 hours from the time of the release hearing continues to be detained as a result of the person's inability to meet the conditions of release, is entitled, upon request, to have the conditions reviewed by a magistrate.
 
 > (5) A magistrate ordering the release of a person on any condition specified in this section may amend the order at any time to impose additional or different conditions of release.
 
@@ -42,7 +42,7 @@
 
 > (7) This section does not prevent the disposition of any case or class of cases by forfeiture of collateral security where that disposition is authorized by the court.
 
-**(b) Amendment of Conditions of Release by Other Magistrate.** A person who is detained, or whose release on a condition requiring such person to return to custody after specified hours is continued, after review of the person's application pursuant to Subsection (a)(1)(4) or (a)(1)(5) by a magistrate other than a magistrate of the trial court in the jurisdiction in which the offense was committed, may apply to the latter magistrate to amend the order. The motion shall be determined promptly.
+**(b) [Repealed]**
 
 **(c) Release During Trial.** A person released before trial must continue on release during trial under the same terms and conditions as were previously imposed, unless the court determines that other terms and conditions or termination or release are necessary to assure the person's presence during the trial or to assure that the person's conduct will not obstruct the orderly and expeditious progress of the trial.
 
