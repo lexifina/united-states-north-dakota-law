@@ -14,7 +14,7 @@ D. **Investigation and District Inquiry Committee Procedures**.
 
 > (3) The lawyer, within twenty days of receiving the complaint, shall submit a written response to the allegations in the complaint. An extension may be granted by the chair only upon a showing of good cause. Failure to make a timely response is an admission that the factual allegations of the complaint are true for purposes of proceedings before the district inquiry committee.
 
-> (4) Before consideration by the district inquiry committee, a copy of the lawyer's written response must be provided to the complainant.
+> (4) Concurrent with submission of the lawyer's written response under section D(3), the lawyer shall serve a copy of the response, including all attachments, upon the complainant. The lawyer shall provide to the assigned investigator proof of service of the response upon the complainant.
 
 > (5) Within 60 days of assignment, absent an extension from the chair, the investigator shall file a written report with the chair containing a summary of the investigation and conclusions, the response received from the lawyer, and relevant documents. An extension may be granted by the chair only upon a showing of good cause.
 
@@ -44,4 +44,4 @@ F. **Review by the Court**.
 
 G. **Reserved Authority**. Nothing in these rules prevents the court from instituting disability or disciplinary proceedings on its own initiative.
 
-[Amended effective July 1, 1999. Adopted effective January 1, 1995.]
+[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001.]
