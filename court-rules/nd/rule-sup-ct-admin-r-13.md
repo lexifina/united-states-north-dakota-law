@@ -20,7 +20,7 @@ Minimum qualifications for judicial referees shall include:
 
 **Section 4. Appointment.**
 
-The presiding judge, on behalf of all of the district court judges of the judicial district, shall execute in writing the appointment of all judicial referees, to serve at the pleasure of the district court judges of the judicial district. Judicial referees must be compensated under the personnel system of the North Dakota Judicial System
+The presiding judge, on behalf of all of the district court judges of the judicial district, shall execute in writing the appointment of all judicial referees, to serve at the pleasure of the district court judges of the judicial district. Judicial referees must be compensatedunder the personnel system of the North Dakota Judicial System
 
 **Section 5. Scope of Delegable Duties.**
 
@@ -58,9 +58,9 @@ The Rules of Judicial Conduct must be observed by each judicial referee.
 
 **Section 10. Findings and Order.**
 
-(a) The findings and order of the judicial referee are deemed to have the effect of an order of the district court until superseded by a written order of a district court judge.
+(a) The findings and order of the judicial referee have the effect of an order of the district court until superseded by a written order of a district court judge.
 
-(b) Copies of the findings and order together with written notice of the right of review must be promptly given to the parties.
+(b) Copies of the findings and order together with written notice of the right of review must be promptly served on the parties in accordance with N.D.R.Civ.P. 5.
 
 **Section 11. Procedure for Review.**
 
@@ -70,6 +70,6 @@ The Rules of Judicial Conduct must be observed by each judicial referee.
 
 Dated at Bismarck, November 17, 1999.
 
-SOURCE: Joint Procedure Committee Meeting Minutes of May 6-7, 1999, pages 14-15; April 29-30, 1993, page 2. Court Services Administration Committee Meeting Minutes of May 17, 1985, pages 2-4. Family Caselaw Referee Study Subcommittee of Court Services Administration Committee Meeting Minutes of April 19, 1985, pages 3-8; March 15, 1985, pages 1-6; February 22, 1985, pages 1-9; January 11, 1985, pages 2-8; and December 17, 1984, page 5. North Dakota Constitution, Article VI, Section 3; and Section 27-05-30 NDCC.
+SOURCE: Joint Procedure Committee Meeting Minutes of April 25-26, 2002, pages 16-17; May 6-7, 1999, pages 14-15; April 29-30, 1993, page 2.Court Services Administration Committee Meeting Minutes of May 17, 1985, pages 2-4. Family Caselaw Referee Study Subcommittee of Court Services Administration Committee Meeting Minutes of April 19, 1985, pages 3-8; March 15, 1985, pages 1-6; February 22, 1985, pages 1-9;January 11, 1985, pages 2-8; and December 17, 1984, page 5. North Dakota Constitution, Article VI, Section 3; and Section 27-05-30 NDCC.
 
-[Adopted as emergency rule effective June 13, 1985; readopted September 17, 1985; amended effective March 1, 1994; January 1, 1995, Supreme Court No. 940197; March 1, 2000, Supreme Court No. 990237.]
+[Adopted as emergency rule effective June 13, 1985; readopted September 17, 1985;amended effective March 1, 1994; January 1, 1995, Supreme Court No. 940197; March 1, 2000, Supreme Court No. 990237; March 1, 2003.]
