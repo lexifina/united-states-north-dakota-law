@@ -20,7 +20,7 @@
 
 > > (H) Require the person to refrain from possessing a firearm, destructive device, or other dangerous weapon;
 
-> > (I) Require the person to refrain from any use of alcohol, or any use of a narcotic drug or other controlled substance, as defined in Chapter 19-03.1, N.D.C.C., without a prescription by a licensed medical practitioner;
+> > (I) Require the person to refrain from any use of alcohol, or any use of a narcotic drug or other controlled substance, as defined in N.D.C.C. ch. 19-03.1, without a prescription by a licensed medical practitioner;
 
 > > (J) Require the person to undergo available medical, psychological, or psychiatric treatment, including treatment for drug or alcohol dependency, and to remain in a specified institution if required for that purpose;
 
@@ -46,7 +46,11 @@
 
 **(c) Release During Trial.** A person released before trial must continue on release during trial under the same terms and conditions as were previously imposed, unless the court determines that other terms and conditions or termination or release are necessary to assure the person's presence during the trial or to assure that the person's conduct will not obstruct the orderly and expeditious progress of the trial.
 
-**(d) Release Pending Appeal From a Judgment of Conviction.** Application for release, modification of the conditions of release, or revocation of release after a notice of appeal from a judgment of conviction has been filed shall be made in the first instance in the trial court. If the trial court refuses release pending appeal, or imposes conditions of release, or revokes release, the court shall state in writing the reasons for the action taken. Thereafter, a motion for release, or for modification of the conditions of release, or for revocation of release, pending review may be made to the supreme court or to a justice thereof. The motion shall be determined promptly upon such papers, affidavits, and portions of the record as the parties shall present and after reasonable notice. The supreme court or a justice thereof may order the release of the appellant pending disposition of the motion.
+**(d) Motion for Release.**
+
+> **(1) Motion to District Court.**Any application for release, modification of the conditions of release, or revocation of release after a notice of appeal from a judgment of conviction has been filed, must first be made to the district court before the motion may be made to the supreme court. If the district court refuses release pending appeal, or imposes conditions of release, or revokes release, the court must state in writing the reasons for the action taken.
+
+> **(2) Motion to Supreme Court.**After having first been made to the district court, a motion for release, or for modification of the conditions of release, or for revocation of release pending review may be made to the supreme court or to one of its justices. After reasonable notice to the appellee, the motion must be determined promptly upon such papers, affidavits, and portions of the record as the parties present. The supreme court or one of its justices may order the release of the appellant pending disposition of the motion.
 
 **(e) Release of Material Witnesses.** If it appears by affidavit that the testimony of a person is material in any criminal proceeding and it is shown that it may become impracticable to secure the person's presence by subpoena, a magistrate may issue a warrant for the person's detention and impose conditions of release pursuant to Subsection (a)(1). A material witness may not be detained because of inability to comply with any condition of release if the testimony of the witness can adequately be secured by deposition, and further detention is not necessary to prevent a failure of justice. Release may be delayed for a reasonable time until the deposition of the witness can be taken pursuant to these Rules.
 
@@ -54,7 +58,7 @@
 
 **(g) Forfeiture.**
 
-> (1) *Declaration*. If there is a breach of condition of a bond, the court shall declare a forfeiture of the bail.
+> (1) *Declaration*. If there is a breach of condition of a bond, the court shall declare aforfeiture of the bail.
 
 > (2) *Setting Aside*. The court may direct a forfeiture be set aside, upon such conditions as the court may impose, if it appears justice does not require enforcement of forfeiture.
 
