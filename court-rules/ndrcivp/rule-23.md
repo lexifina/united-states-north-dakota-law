@@ -78,13 +78,13 @@
 
 > (1) Following certification, the court by order, after hearing, shall direct the giving of notice to the class.
 
-> (2) The notice, based on the certification order and any amendment of the order, shall include:
+> (2) The notice, based on the certification order and any amendment of the order, must include:
 
 > > (A) a general description of the action, including the relief sought, and the names and addresses of the representative parties;
 
 > > (B) a statement of the right of a member of the class under subdivision (h) to be excluded from the action by filing an election to be excluded, in the manner specified, by a certain date;
 
-> > (C) a description of possible financial consequences on the class;
+> > (C) a description of possible financial consequences for the class;
 
 > > (D) a general description of any counterclaim being asserted by or against the class, including the relief sought;
 
@@ -96,13 +96,13 @@
 
 > > (H) other information the court deems appropriate;
 
-> (3) the order shall prescribe the manner of notification to be used and specify the members of the class to be notified. In determining the manner and form of the notice to be given, the court shall consider the interests of the class, the relief requested, the cost of notifying the members of the class, and the possible prejudice to members who do not receive notice.
+> (3) The order must prescribe the manner of notification to be used and specify the members of the class to be notified. In determining the manner and form of the notice to be given, the court shall consider the interests of the class, the relief requested, the cost of notifying members of the class, and the possible prejudice to members who do not receive notice.
 
-> (4) Each member of the class, not a representative party, whose potential monetary recovery or liability is estimated to exceed $100 shall be given personal or mailed notice if his identity and whereabouts can be ascertained by the exercise of reasonable diligence.
+> (4) Each member of the class, not a representative party, whose potential monetary recovery or liability is estimated to exceed $100 must be given personal notice, mailed notice, or notice via third-party commercial carrier if the person's identity and whereabouts can be ascertained by the exercise of reasonable diligence.
 
-> (5) For members of the class not given personal or mailed notice under paragraph (4), the court shall provide, as a minimum, a means of notice reasonably calculated to apprise the members of the class of the pendency of the action. Techniques calculated to assure effective communication of information concerning commencement of the action shall be used. The techniques may include personal or mailed notice, notification by means of newspaper, television, radio, posting in public or other places, and distribution through trade, union, public interest, or other appropriate groups.
+> (5) For members of the class not given notice under paragraph (4), the court shall provide, as a minimum, a means of notice reasonably calculated to apprise the members of the class of the pendency of the action. Techniques calculated to assure effective communication of information concerning commencement of the action must be used. The techniques may include personal notice, mailed notice, or notice via third-party commercial carrier, newspaper, television, radio, posting in public or other places, and distribution through trade, union, public interest, or other appropriate groups.
 
-> (6) The plaintiff shall advance the expense of notice under this subdivision if there is no counterclaim asserted. If a counterclaim is asserted the expense of notice shall be allocated as the court orders in the interest of justice.
+> (6) The plaintiff shall advance the expense of notice under this subdivision if there is no counterclaim asserted. If a counterclaim is asserted the expense of notice must be allocated as the court orders in the interest of justice.
 
 > (7) The court may order that steps be taken to minimize the expense of notice.
 
