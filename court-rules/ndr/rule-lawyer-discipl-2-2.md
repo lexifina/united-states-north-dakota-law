@@ -8,6 +8,8 @@ C. **Secretary.** The executive director of the association is the ex officio se
 
 D. **Compensation.** Members receive no compensation for their services, but are reimbursed for reasonable and necessary expenses incurred in the performance of their duties. Costs associated with the administrative duties of the secretary are paid by the board from funds appropriated, deposited, or dedicated for its purposes.
 
-E. **Powers and Duties.** The committee is responsible for the fiscal management of the lawyer disciplinary system, including all issues related to personnel management. The committee shall adopt rules for internal operations and procedures.
+E. **Powers and Duties.** The committee is responsible for the fiscal management of the lawyer disciplinary system, including all issues related to personnel management. The committee shall adopt rules for internal operations and procedures. The disciplinary board retains responsibility for issues of discipline.
 
-[Adopted on an emergency basis effective July 16, 1998.]
+The committee shall make an annual written report to the court, the association's board of governors, the disciplinary board, the state bar board, and the judicial conduct commission.
+
+[Adopted on an emergency basis effective July 16, 1998; Adopted, as further amended, on a final basis effective September 8, 1998.]
