@@ -10,9 +10,11 @@ A. **Confidentiality**. Before the filing of the petition with the board by coun
 
 > (4) It involves matters alleging any form of disability and the court enters an order transferring the lawyer to disability inactive or incapacitated status.
 
-All officials and employees of the board, hearing panels, or district inquiry committees in the proceedings shall conduct themselves so as to maintain the confidentiality of the proceedings.This rule does not deny access to relevant information to authorized agencies investigating qualifications for admission to practice, to the client protection fund operated by the association investigating the validity of a client's claim, to law enforcement agencies investigating qualifications for government employment, or to any judicial nominating committee. Upon the filing of a formal petition with the board, counsel shall inform the appropriate local prosecutor, by mailing a copy of the petition to the local prosecutor, if counsel determines the facts alleged in the petition may constitute a criminal violation.
+All officials and employees of the board, hearing panels, or district inquiry committees in the proceedings shall maintain the confidentiality of the proceedings.This rule does not deny access to relevant information to authorized agencies investigating qualifications for admission to practice, to the client protection fund operated by the association investigating the validity of a client's claim, to law enforcement agencies investigating qualifications for government employment, or to any judicial nominating committee. Upon the filing of a formal petition with the board, counsel shall inform the appropriate local prosecutor, by mailing a copy of the petition to the local prosecutor, if counsel determines the facts alleged in the petition may constitute a criminal violation.
 
 The confidentiality established by this rule does not apply to the dissemination or exchange of information concerning any proceeding involving an allegation of misconduct or disability between district inquiry committees or between district inquiry committees and the board.
+
+This rule does not require the disclosure of any records concerning a lawyer's screening for or participation in the lawyer assistance program.
 
 B. **Public Proceedings**. Upon filing of the petition with the board by counsel, the proceedings are public, except for:
 
@@ -28,4 +30,4 @@ C. **Expunction of Records**. The secretary shall expunge records relating to di
 
 > (2) *Retention of Records*. Upon application to the board by counsel, for good cause shown and with notice to the lawyer and opportunity to be heard, records that should otherwise be expunged under this rule may be retained for additional time not exceeding three years as the board directs. Counsel may, for good cause shown and with notice to the lawyer and opportunity to be heard, seek a further extension of the period for which retention of the records is authorized whenever a previous application has been granted for the maximum period of three years permitted under this paragraph.
 
-[Amended effective July 1, 1999. Adopted effective January 1, 1995.]
+[Amended effective August 1, 2004. Amended effective July 1, 1999. Adopted effective January 1, 1995.]
