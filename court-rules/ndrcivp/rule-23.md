@@ -22,7 +22,7 @@
 
 > > (B) whether the prosecution of separate actions by or against individual members of the class would create a risk of inconsistent or varying adjudications with respect to individual members of the class that would establish incompatible standards of conduct for a party opposing the class;
 
-> > (C) whether adjudications with respect to individual members of the class as a practical matterwould be dispositive of the interests of other members not parties to the adjudication or substantially impair or impede their ability to protect their interests;
+> > (C) whether adjudications with respect to individual members of the class as a practical matter would be dispositive of the interests of other members not parties to the adjudication or substantially impair or impede their ability to protect their interests;
 
 > > (D) whether a party opposing the class has acted or refused to act on grounds generally applicable to the class, thereby making final injunctive relief or corresponding declaratory relief appropriate with respect to the class as a whole;
 
@@ -112,7 +112,7 @@
 
 > (2) Any member of a plaintiff class entitled to be excluded under paragraph (1) who files an election to be excluded, in the manner and in the time specified in the notice, is excluded from and not bound by the judgment in the class action.
 
-> (3) the elections shall be made a part of the record in the action.
+> (3) The elections shall be made a part of the record in the action.
 
 > (4) A member of a defendant class may not elect to be excluded.
 
@@ -158,7 +158,7 @@
 
 > (1) Unless certification has been refused under subdivision (b), a class action, without the approval of the court after hearing, may not be (A) dismissed voluntarily, (B) dismissed involuntarily without an adjudication on the merits, or (C) compromised.
 
-> (2) If the court has certified the action under subdivision (b), notice of hearing on the proposed dismissal or compromise shall be given to all members of the class in a manner the court directs. If the court has not ruled on certification, notice of hearing on the proposed dismissal or compromise may be ordered by the court which shall specify the persons to be notified and the manner in which notice is to be given.
+> (2) If the court has certified the action under subdivision (b), notice of hearing on the proposed dismissal or compromise shall be given to all members of the class in a manner the court directs.If the court has not ruled on certification, notice of hearing on the proposed dismissal or compromise may be ordered by the court which shall specify the persons to be notified and the manner in which notice is to be given.
 
 > (3) Notice given under paragraph (2) shall include a full disclosure of the reasons for the dismissal or compromise including, but not limited to, (A) any payments made or to be made in connection with the dismissal or compromise, (B) the anticipated effect of the dismissal or compromise on the class members, (C) any agreement made in connection with the dismissal or compromise, (D) a description and evaluation of alternatives considered by the representative parties and (E) an explanation of any other circumstances giving rise to the proposal. The notice also shall include a description of the procedure available for modification of the dismissal or compromise.
 
@@ -248,4 +248,6 @@
 
 **(s) Uniformity of Application and Construction.** This Rule shall be construed and applied to effectuate its general purpose to make uniform the law with respect to the subject of this Rule among states enacting it.
 
-**(t) Short Title**. This Rule may be cited as the "Model Class Actions Rule."
+**(t) Stay on Appeal Only Upon Order.** An appeal from an order of a district court certifying an action as a class action or modifying an order of certification, or refusing to certify an action as a class action or modify an order of certification, does not stay proceedings in the district court unless the district court or the supreme court so orders.
+
+**(u) Short Title.**This rule may be cited as the "Model Class Actions Rule."
