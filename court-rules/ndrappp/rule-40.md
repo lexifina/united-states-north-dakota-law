@@ -1,5 +1,21 @@
 # N.D.R.App.P. 40 — PETITION FOR REHEARING
 
-**(a) Time for Filing; Content; Answer; Action by Court if Granted.** A petition for rehearing may be filed within 14 days after entry of judgment unless the time is shortened or enlarged by order. The petition shall state with particularity the points of law or fact which in the opinion of the petitioner the court has overlooked or misapprehended and shall contain such argument in support of the petition as the petitioner desires to present. Oral argument in support of the petition will not be permitted. No answer to a petition for rehearing will be received unless requested by the court, but a petition for rehearing will ordinarily not be granted in the absence of such a request. If a petition for rehearing is granted the court may make a final disposition of the cause without reargument or may restore it to the calendar for reargument or resubmission or may make such other orders as are deemed appropriate under the circumstances of the particular case.
+**(a) Time to File; Content; Answer; Action by Court if Granted.**
 
-**(b) Form of Petition; Length.** The petition shall be in a form prescribed by Rule 32, and copies shall be served and filed as prescribed by Rule 31(b) for the service and filing of briefs. Except by permission of the court, a petition for rehearing must not exceed 10 pages.
+> **(1) Time.** A petition for rehearing may be filed within 14 days after entry of judgment unless the time is shortened or enlarged by order.
+
+> **(2) Contents.** The petition must state with particularity each point of law or fact that the petitioner believes the court has overlooked or misapprehended and must argue in support of the petition. Oral argument is not permitted.
+
+> **(3) Answer.** Unless the court requests, no answer to a petition for rehearing is permitted. Ordinarily, rehearing will not be granted in the absence of such a request.
+
+> **(4) Action by the Court.** If a petition for rehearing is granted the court may do any of the following:
+
+> > (A) make a final disposition of the case without reargument;
+
+> > (B) restore the case to the calendar for reargument or resubmission;
+
+> > (C) issue any other appropriate order.
+
+**(b) Form of Petition.** A petition for rehearing must comply with the requirements of Rule 32.
+
+**(c) Service and Filing.** Copies of a petition for rehearing must be served and filed as prescribed by Rule 31(b).
