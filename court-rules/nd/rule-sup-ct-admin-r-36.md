@@ -1,6 +1,6 @@
 # N.D. Sup. Ct. Admin. R. 36 — Administrative Rule 36 - JUDICIAL BRANCH EDUCATION
 
-**Rule 1. Continuing Judicial Education Commission Created.**
+**Rule 1. Continuing Judicial Education Commission.**
 
 (a) There is established within the North Dakota judicial system the Continuing Judicial Education Commission consisting of nine members. All members shall be appointed by the executive committee of the Judicial Conference. Five members must be appointed from among the judges of the courts of record of this state. One member must be appointed from each of the following classes:
 
@@ -30,7 +30,7 @@
 
 The director shall:
 
-> (1) assist the commission in planning an integrated, continuing judicial education program for all personnel of the unified judicial system;
+> (1) assist the commission in planning an integrated, continuing education program for all personnel of the unified judicial system;
 
 > (2) provide all administrative assistance for the presentation of educational conferences and programs;
 
@@ -42,35 +42,39 @@ The director shall:
 
 > (6) perform other additional duties assigned by the commission from time to time.
 
-**Rule 4. Mandatory Continuing Judicial Education Requirements.**
+**Rule 4. Mandatory Continuing Education Requirements.**
 
-(a) Each judge of a court of record of this state, including the surrogate judges and justices of the supreme court, must complete at least 45 hours of approved course work in continuing judicial education, at least three of which must be in judicial ethics, during each three-year period of tenure, commencing July 1, 1993.
+(a) Each judge of a court of record of this state, including the surrogate judges, justices of the supreme court, and each judicial referee, must complete at least 45 hours of approved course work in continuing judicial education, at least three of which must be in judicial ethics, during each three-year period of tenure, commencing July 1, 1993.
 
 (b) Each municipal judge must complete at least eight hours of approved continuing judicial training per year. In addition, each new municipal judge must complete a judicial orientation course within the first three months of taking office.
+
+(c) Each magistrate appointed under Section 27-05-31, NDCC, must attend a continuing education program every odd calendar year as provided by the Continuing Judicial Education Commission.
+
+(d) Each juvenile court director and court officer must complete at least 40 hours of approved course work during each three-year period, commencing July 1, 2005. In addition, each new court officer must complete an orientation program within the first six months of taking office.
 
 **Rule 5. Duties of Commission.**
 
 The commission shall:
 
-> (1) develop high quality judicial training and continuing judicial education programs in this state for individuals required to have judicial training or continuing judicial education to enhance performance of their duties in the unified judicial system and their professional growth, and to provide them with a reasonable opportunity to fulfill mandatory continuing legal educational requirements;
+> (1) develop high quality judicial training and continuing education programs in this state for individuals required to have judicial training or continuing education to enhance performance of their duties in the unified judicial system and their professional growth, and to provide them with a reasonable opportunity to fulfill mandatory continuing legal educational requirements;
 
-> (2) develop and cooperate with other states, Canadian Provinces, and judicial training and continuing judicial educational organizations, in presenting regional training and educational programs;
+> (2) develop and cooperate with other states, Canadian Provinces, and judicial training and continuing educational organizations, in presenting regional training and educational programs;
 
-> (3) develop and recommend to the Supreme Court a biennial budget for mandatory judicial training and continuing judicial education;
+> (3) develop and recommend to the Supreme Court a biennial budget for mandatory judicial training and continuing education;
 
-> (4) seek, apply for, and administer grants to fund other judicial training and continuing judicial educational projects approved by the commission;
+> (4) seek, apply for, and administer grants to fund other judicial training and continuing educational projects approved by the commission;
 
-> (5) develop a resource library of materials on judicial training and continuing judicial education, including bench books, manuals, instructional materials, video tapes, and other judicial aids;
+> (5) develop a resource library of materials on judicial training and continuing education, including bench books, manuals, instructional materials, video tapes, and other judicial aids;
 
-> (6) receive, review, and grant applications for funds for expenses of attendees for attending judicial training and continuing judicial educational programs conducted out of state, in accordance with policies adopted by the commission;
+> (6) receive, review, and grant applications for funds for expenses of attendees for attending judicial training and continuing educational programs conducted out of state, in accordance with policies adopted by the commission;
 
-> (7) draft, review, and recommend appropriate legislation and rules of court relating to judicial training and continuing judicial education; and
+> (7) draft, review, and recommend appropriate legislation and rules of court relating to judicial training and continuing education; and
 
-> (8) perform such related functions as may be necessary or desirable to improve the delivery of judicial training and continuing judicial educational services to the unified judicial system of this state.
+> (8) perform such related functions as may be necessary or desirable to improve the delivery of judicial training and continuing educational services to the unified judicial system of this state.
 
 **Rule 6. Crediting Attendance of Programs.**
 
-(a) The commission shall give credit for attendance at a judicial training or continuing judicial educational program sponsored or approved for credit by the commission on the basis of one hour for each hour of attendance. If a program is attended out of state, an applicant for credit must furnish the commission a description of the program and the number of qualifying hours. The commission will review the information and promptly notify the applicant of the number of credits to be approved. If any financial assistance is to be provided from the judicial education budget, application and approval by the commission must be in advance of attendance.
+(a) The commission shall give credit for attendance at a judicial training or continuing educational program sponsored or approved for credit by the commission on the basis of one hour for each hour of attendance. If a program is attended out of state, an applicant for credit must furnish the commission a description of the program and the number of qualifying hours. The commission will review the information and promptly notify the applicant of the number of credits to be approved.
 
 (b) The commission shall determine what shall constitute "approved course work." Courses sponsored by the following organizations and their associated entities shall be presumptively approved:
 
@@ -94,9 +98,7 @@ The commission shall:
 
 > (10) Accredited law schools.
 
-(c) The commission, by written policy, shall determine eligibility of applicants for attendance of out-of-state educational programs and the amount of financial assistance to be provided. If no financial assistance is requested through the Commission, the attendee does not need prior approval to attend presumptively approved courses.
-
-(d) The commission may grant credit for self-study courses and other educational means approved in advance on a case-by-case basis.
+(c) The commission may grant credit for self-study courses and other educational means approved in advance on a case-by-case basis. Twenty percent of the required hours for any reporting period may be acquired through self-study
 
 **Rule 7. Crediting Attendance as Faculty.**
 
@@ -110,7 +112,7 @@ Within 30 days after the end of each reporting period, commencing July 1, 1993, 
 
 **Rule 9. Noncompliance.**
 
-The commission may grant an extension of time for completion of the requirements of this Rule, including the duty to self report, to an individual who fails to meet the requirements and shows good cause for noncompliance. If the individual fails to comply within the extended time, the commission shall report the dereliction to the North Dakota Judicial Conduct Commission for appropriate action against the individual.
+The commission may grant an extension of time for completion of the requirements of this Rule, including the duty to self report, to an individual who fails to meet the requirements and shows good cause for noncompliance. If the individual fails to comply within the extended time, the commission shall report the dereliction to the North Dakota Judicial Conduct Commission or the employee's supervisor for appropriate action against the individual.
 
 **Rule 10. Transitional Provisions.**
 
@@ -122,18 +124,19 @@ Administrative Rule 30.1, Mandatory Continuing Judicial Education for Municipal 
 
 **Rule 12. Effective Date.**
 
-This Rule, as further amended, is effective April 13, 1994.
+This Rule, as further amended, is effective March 1, 2005.
 
-Dated this 13th day of April, 1994.
+Dated at Bismarck, North Daktoa, December 22, 2004.
 
 Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
 William A. Neumann, Justice
 Dale V. Sandstrom, Justice
+Mary Muehlen Maring, Justice
+Carol Ronning Kapsner
 
 ATTEST:
-Colette M. Bruggman
-Chief Deputy Clerk
+Penny Miller
+Clerk
+North Dakota Supreme Court
 
-SOURCE: Adopted June 23, 1993, as an emergency rule effective July 1, 1993. Amendments adopted December 29, 1993, effective January 1, 1994. Emergency amendments adopted effective April 13, 1994 (repeal of AR 30.1 effective April 13, 1994).
+SOURCE: Adopted June 23, 1993, as an emergency rule effective July 1, 1993.Amendments adopted December 29, 1993, effective January 1, 1994. Emergency amendments adopted effective April 13, 1994 (repeal of AR 30.1 effective April 13, 1994); Amended effective April 1, 1998; Amended effective March 1, 2005.
