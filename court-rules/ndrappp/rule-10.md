@@ -1,31 +1,85 @@
 # N.D.R.App.P. 10 — THE RECORD ON APPEAL
 
-**(a) Composition of the Record on Appeal.** The original papers and exhibits filed in the trial court, three copies of the transcript of proceedings, if any, and a certified copy of the docket entries prepared by the clerk of the trial court constitute the record on appeal in all cases.
+**(a) Composition of Record on Appeal.** The following items constitute the record on appeal:
 
-**(b) The Transcript; Duty of Appellant to Order; Time for Ordering.** If an appeal is taken in a case in which an evidentiary hearing was held, it is the duty of the appellant to order a transcript of the proceedings. Three copies must be ordered for the supreme court and one copy must be ordered for each party separately represented. The order must be filed with the clerk of the trial court and must be for a complete transcript of the proceedings, unless a stipulation is obtained from all affected parties specifying portions which are not required for the purposes of the appeal. Within three days of filing, the clerk shall transmit the order to the person designated by the trial court to prepare the transcript. If a party affected by the appeal unreasonably refuses to stipulate to exclude from the transcript portions of the record not necessary to the resolution of issues raised by the appellant, the party proposing the stipulation may apply to the trial court for an order requiring the refusing party to pay for the unnecessary portions of the transcript and reasonable attorney's fees for making the application. The order for transcript and a copy of the stipulation of excluded portions, if applicable, must be filed with the clerk of the trial court with the notice of appeal. A party shall include in the order for transcript the following information:
+> (1) the original papers and exhibits filed in the district court;
 
-> 1. Caption of the case;
+> (2) three copies of the transcript, if any; and
 
-> 2. Date or dates of trial;
+> (3) a certified copy of the docket entries prepared by the clerk of district court.
 
-> 3. Number of copies required; and
+**(b) Order for Transcript of Proceeding.**
 
-> 4. Names and addresses of the parties to be served with copies.
+> **(1) Appellant's Duty to Order.** If an appeal is taken in a case in which an evidentiary hearing was held, the appellant must order a transcript of the proceedings as follows:
 
-**(c) Time for Furnishing Transcript; Filing of Transcript; Financial Arrangements.** The transcript must be completed within 50 days after the order for the transcript is filed unless the person preparing the transcript or a party applies for and receives an extension of time under subdivision (d). The person preparing the transcript shall file three copies of the transcript and proof of service of other copies of the transcript with the clerk of the supreme court. The other copies must be served on parties designated in the order for transcript. The person preparing the transcript shall also file a 3.5 inch computer diskette of the transcript, or electronically transmit the transcript to the clerk of the supreme court. In an appeal of the determination of an administrative agency, the agency shall file a diskette of the transcript or electronically transmit the transcript to the clerk of the supreme court unless the agency certifies the transcript was not prepared on a computer or word processor. All electronic transcripts shall contain in a single file all the information contained in the paper transcript, including cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
+> > (A) three copies of the transcript must be ordered for the supreme court;
 
-If demanded by the person preparing the transcript, the appellant or a party obliged by an order of the court under subdivision (b) to pay for the transcript or a portion thereof shall advance the payment of his portion of the estimated cost of any transcript ordered, provided a written estimate of the amount and a demand for payment is served on any obligated party within 10 days after receipt of the order for transcript or an order of the trial court under subdivision (b). Failure to furnish a written estimate and make a timely demand for payment waives the right to demand advance payment. No advance payment is required if the transcript is to be paid for by the state or any agency or subdivision thereof. If an obligated party fails to make the advance payment within 10 days after service of the demand, the person preparing the transcript may suspend preparation of the transcript until payment is made.
+> > (B) one copy of the transcript must be ordered for each party separately represented;
 
-**(d) Extension of Time.** If the person preparing the transcript is unable to complete and file the transcript within 50 days after the order for transcript is filed, the trial court for good cause shown may extend the time for completion of the transcript.
+> > (C) a complete transcript must be ordered, unless a stipulation is obtained from all affected parties specifying the portions that are not required for the purposes of the appeal;
 
-If preparation of the transcript has been suspended for failure of any party to make a timely advance payment upon demand, the party responsible for the delay, for good cause shown, may move the trial court for an extension of time in which to file the transcript, on such terms as the court may order.
+> > (D) the order for a transcript, and a copy of the stipulation of excluded portions, if applicable, must be filed with the clerk of district court with the notice of appeal.
 
-A request for extension must be made within the time originally prescribed or within an extension previously granted, but the trial court may not extend the time to more than 90 days from the date of the filing of the first notice of appeal. If the trial court is without authority to grant the relief sought or has denied a request therefor the supreme court may on motion for good cause shown extend the time for completion of the transcript to be filed after the expiration of the time allowed or fixed. If the request for extension of time for completion of the transcript has been previously denied, the motion must set forth the denial and must state the reasons therefor, if any were given.
+> **(2) Information for Order.** An order for a transcript must include the following information:
 
-**(e) Form of Transcript.** Each transcript must conform to the requirements of Rules 31(b)(2) and 32 except as otherwise provided in this rule. Lines must be numbered on the left margin, and each page may not contain more than 27 lines or less than 25 lines. The left margin may not be more than 1 3/4 inches wide, and the right margin may not be more than 3/8 inches wide. Each question and answer must begin on a new line, and an indentation for a new speaker or paragraph may not be more than 10 spaces from the left margin. Each volume must be indexed as to every witness and exhibit, and each page must be numbered consecutively. The accuracy of the transcript must be certified by the person preparing the transcript.
+> > (A) the caption of the case;
 
-**(f) Statement of the Evidence or Proceedings if No Verbatim Record Was Made or Transcript Is Unavailable.** If no verbatim record of the evidence or proceedings at a hearing or trial was made or a transcript is unavailable, the appellant may prepare a statement of the evidence or proceedings from the best available means, including his recollection. The statement must be served on the appellee, who may serve objections or propose amendments thereto within 10 days after service. Thereupon the statement and any objections or proposed amendments must be submitted to the trial court for settlement and approval and, as settled and approved, must be filed with the clerk of the supreme court by the appellant within 60 days after the notice of appeal is filed.
+> > (B) the date or dates of trial;
 
-**(g) Agreed Statement as the Record on Appeal.** In lieu of the record on appeal as defined in subdivision (a), the parties may prepare and sign a statement of the case showing how the issues presented by the appeal arose and were decided in the trial court and setting forth only so many of the facts averred and proved or sought to be proved as are essential to a decision of the issues presented. If the statement conforms to the truth, it, together with any additions the trial court may consider necessary to present the issues raised on appeal, shall be approved by the trial court and shall then be certified to the supreme court as the record on appeal and transmitted thereto by the clerk of the trial court within the time provided by Rule 11.
+> > (C) the number of copies required; and
 
-**(h) Correction or Modification of the Record.** If any difference arises as to whether the record truly discloses what occurred in the trial court, the difference shall be submitted to and settled by that court and the record made to conform to the truth. If anything material to either party is omitted from the record by error or accident or is misstated therein, the parties by stipulation, or the trial court either before or after the record is transmitted to the supreme court, or the supreme court, on proper suggestion or of its own initiative, may direct that the omission or misstatement be corrected, and, if necessary, that a supplemental record be certified and transmitted. All other questions as to the form and content of the record shall be presented to the supreme court.
+> > (D) the names and addresses of the parties to be served with copies.
+
+> **(3) Unreasonable Refusal to Stipulate.** If a party affected by the appeal unreasonably refuses to stipulate to exclude from the transcript portions of the record not necessary to the resolution of the issues raised by the appellant, the party proposing the stipulation may apply to the district court for an order requiring the refusing party to pay for the unnecessary portions of the transcript and reasonable attorney's fees for making the application.
+
+> **(4) Clerk of District Court to Transmit Order.** Within 3 days after an order for transcript is filed, the clerk must transmit the order to the person designated by the district court to prepare the transcript.
+
+**(c) Preparation of Transcript.**
+
+> **(1) Time for Furnishing Transcript.** Within 50 days after the order for transcript is filed with the clerk of district court, the person preparing the transcript must complete and file the transcript with the supreme court clerk unless an extension of time is received under subdivision (d).
+
+> **(2) Submission of Transcript.**
+
+> > (A) The person preparing the transcript must serve and file the transcript as follows:
+
+> > > (i) a copy of the transcript must be served on each party designated in the order for transcript;
+
+> > > (ii) proof of service of the transcript must be filed with the supreme court clerk;
+
+> > > (iii) three copies of the transcript must be filed with the supreme court clerk;
+
+> > > (iv) a 3. 5 inch computer diskette of the transcript must be filed with, or the transcript must be electronically transmitted to, the supreme court clerk. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
+
+> > (B) In an appeal of the determination of an administrative agency, the agency must file a diskette of the transcript or electronically transmit the transcript to the supreme court clerk unless the agency certifies the transcript was not prepared on a computer or word processor.
+
+> **(3) Financial Arrangements.** The appellant or a party obligated under paragraph (b) (3) to pay transcription costs must provide advance payment for the estimated cost of preparing the transcript, provided:
+the person preparing the transcript serves a written estimate of the cost and a demand for payment on the appellant within 10 days after receipt of the order for transcript; or
+the person preparing the transcript serves a written estimate of the cost and a demand for payment on a party obligated by court order to pay transcription costs within 10 days after receipt of the order.
+If the person preparing the transcript fails to serve a timely written estimate and a timely demand for payment, the right to demand advance payment is waived. Advance payment is not required if transcription costs are to be paid by the state or an agency or subdivision of the state. If the appellant or obligated party fails to make the advance payment within 10 days after service of the demand, the person preparing the transcript may suspend preparation of the transcript until paid.
+
+**(d) Extension of Time.**
+
+> **(1) Good Cause.** If the person preparing the transcript is unable to complete and file the transcript within 50 days after the order for transcript is filed, the district court for good cause shown may extend the time for completion of the transcript.
+
+> If preparation of the transcript has been suspended for failure of any party to make a timely advance payment upon demand, the district court for good cause shown by the party responsible for the delay, may extend the time for completion of the transcript, on such terms as the court may order.
+
+> **(2) Request for Extension.** A request for an extension of time must be made within the time originally prescribed or within an extension previously granted for completion of the transcript. A district court may not extend the time for more than 90 days from the date when the first notice of appeal was filed. If the district court is without authority to grant the relief sought or has denied a request for an extension of time, the supreme court may on motion for good cause shown extend the time for completion of the transcript beyond the time allowed or fixed. If a request for an extension of time has been previously denied, the motion must set forth the denial and state the reasons for the denial, if any were given by the district court.
+
+**(e) Form of Transcript.** Each transcript must conform to the requirements of Rules 31(b) (2) and 32 except as otherwise provided:
+
+- the accuracy of the transcript must be certified by the person preparing thetranscript.
+
+**(f) Statement of Evidence When Proceedings Not Recorded or When Transcript Unavailable.** If a transcript of a hearing or trial is unavailable, the appellant may prepare a statement of the evidence or proceedings from the best available means, including the appellant's recollection. The statement must be served on the appellee, who may serve objections or proposed amendmentswithin 10 days after being served. The statement and any objections or proposed amendments must then be submitted to the district court for settlement and approval. As settled and approved, the statement must be filed with the supreme court clerk by the appellant within 60 days after the notice of appeal is filed.
+
+**(g) Agreed Statement as Record on Appeal.** In place of the record on appeal as defined in subdivision (a) , the parties may prepare, sign, and submit to the district court  a statement of the case showing how the issues presented by the appeal arose and were decided in the district court. The statement must set forth only those facts averred and proved or sought to be proved that are essential to the supreme court's resolution of the issues. If the statement is truthful, it, -- together with any additions that the district court may consider necessary to a full presentation of the issues on appeal -- must be approved by the district court and must then be certified to the supreme court as the record on appeal. The clerk of district court must then send the statement to the supreme court within the time provided by Rule 11.
+
+**(h) Correction or Modification of Record.**
+
+> (1) If any difference arises about whether the record truly discloses what occurred in the district court, the difference must be submitted to and settled by the district court and the record conformed accordingly.
+
+> (2) If anything material to either party is omitted from or misstated in the record by error or accident, the omission or misstatement may be corrected and a supplemental record may be certified and forwarded:
+on stipulation of the parties; or
+
+> by the district court before or after the record has been forwarded.
+
+> The supreme court, on proper suggestion or of its own initiative, may direct that an omission or misstatement be corrected, and, if necessary, that a supplemental record be certified and transmitted. All other questions as to the form and content of the record must be presented to the supreme court.
