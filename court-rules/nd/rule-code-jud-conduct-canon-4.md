@@ -52,7 +52,7 @@ Section 4C(2) does not govern a judge's service in a nongovernmental position. S
 
 Commentary:
 
-The changing nature of some civic and charitable organizations and of their relationship to the law makes it necessary for a judge regularly to reexamine the activities of each organization with which the judge is affiliated to determine if it is proper to continue the judge's relationship with it.For example, in many jurisdictions, charitable hospitals are in court now more frequently than in the past. Similarly, the boards of some organizations now make policy decisions that may have political significance or imply commitment to causes that may come before the courts for adjudication.
+The changing nature of some civic and charitable organizations and of their relationship to the law makes it necessary for a judge regularly to reexamine the activities of each organization with which the judge is affiliated to determine if it is proper to continue the judge's relationship with it .For example, in many jurisdictions, charitable hospitals are in court now more frequently than in the past. Similarly, the boards of some organizations now make policy decisions that may have political significance or imply commitment to causes that may come before the courts for adjudication.
 
 **D****. Financial Activities.**
 
@@ -66,7 +66,7 @@ Commentary:
 
 The Effective Date for Compliance provision of this Code postpones the time for compliance with certain provisions of this Section in some cases.
 
-When a judge acquires in a judicial capacity information, such as material contained in filings with the court, that is not yet generally known, the judge must not use the information for private gain.See Section 2B; see also Section 3B(11).
+When a judge acquires in a judicial capacity information, such as material contained in filings with the court, that is not yet generally known, the judge must not use the information for private gain. See Section 2B; see also Section 3B(11).
 
 A judge must avoid financial and business dealings that involve the judge in frequent transactions or continuing business relationships with persons likely to come either before the judge personally or before other judges on the judge's court. In addition, a judge should discourage members of the judge's family from engaging in dealings that would reasonably appear to exploit the judge's judicial position. This rule is necessary to avoid creating an appearance of exploitation of office or favoritism and to minimize the potential for disqualification. With respect to affiliation of relatives of a judge with law firms appearing before the judge, see Commentary to Section 3E(1) relating to disqualification.
 
@@ -142,9 +142,9 @@ Commentary:
 
 The Effective Date for Compliance provision of this Code postpones the time for compliance with certain provisions of this Section in some cases.
 
-The restrictions imposed by this Canon may conflict with the judge's obligation as a fiduciary.For example, a judge should resign as trustee if detriment to the trust would result from divestiture of holdings the retention of which would place the judge in violation of Section 4D(4).
+The restrictions imposed by this Canon may conflict with the judge's obligation as a fiduciary .For example, a judge should resign as trustee if detriment to the trust would result from divestiture of holdings the retention of which would place the judge in violation of Section 4D(4).
 
-> **F. Service as Arbitrator or Mediator. A judge shall not act as an arbitrator or mediator or otherwise perform judicial functions in a private capacity unless expressly authorized by law*.**
+> **F. Service as Arbitrator or Mediator. A judge shall not act as an arbitrator or mediator or otherwise perform judicial functions in a private capacity unless expressly authorized by** **law*.**
 
 Commentary:
 
@@ -158,6 +158,8 @@ This prohibition refers to the practice of law in a representative capacity and 
 
 The Code allows a judge to give legal advice to and draft legal documents for members of the judge's family, so long as the judge receives no compensation. A judge must not, however, act as an advocate or negotiator for a member of the judge's family in a legal matter.
 
+For purposes of the prohibition under this Canon and N. D. Const. art. VI, � 10, against the practice of law, service in a judge advocate position in a military reserve or guard unit may constitute the practice of law, unless the duties are judicial in nature.
+
 **H****. Compensation, Reimbursement and Reporting.**
 
 > **(1) Compensation and Reimbursement. A judge may receive compensation and reimbursement of expenses for the extra-judicial activities permitted by this Code, if the source of such payments does not give the appearance of influencing the judge's performance of judicial duties or otherwise give the appearance of impropriety.**
@@ -166,7 +168,7 @@ The Code allows a judge to give legal advice to and draft legal documents for me
 
 > > **(b) Expense reimbursement shall be limited to the actual cost of travel, food and lodging reasonably incurred by the judge and, where appropriate to the occasion, by the judge's spouse or guest. Any payment in excess of such an amount is compensation.**
 
-> **(2) Public Reports. A judge shall report the date, place and nature of any activity for which the judge received compensation, and the name of the payor and the amount of compensation so received. Compensation or income of a spouse attributed to the judge by operation of a community property law is not extra-judicial compensation to the judge. The judge 's report shall be made at least annually and shall be filed as a public document in the office of the clerk of the supreme court and must be retained for a period of not less than ten years.**
+> **(2) Public Reports. A judge shall report the date, place and nature of any activity for which the judge received compensation, and the name of the payor and the amount of compensation so received. Compensation or income of a spouse attributed to the judge by operation of a community property law is not extra-judicial compensation to the judge. The judge's report shall be made at least annually and shall be filed as a public document in the office of the clerk of the supreme court and must be retained for a period of not less than ten years.**
 
 Commentary:
 
@@ -174,7 +176,7 @@ See Section 4D(5) regarding reporting of gifts, bequests and loans.
 
 The Code does not prohibit a judge from accepting honoraria or speaking fees provided that the compensation is reasonable and commensurate with the task performed. A judge should ensure, however, that no conflicts are created by the arrangement. A judge must not appear to trade on the judicial position for personal advantage. Nor should a judge spend significant time away from court duties to meet speaking or writing commitments for compensation. In addition, the source of the payment must not raise any question of undue influence or the judge's ability or willingness to be impartial.
 
-**I****. Disclosure of a judge's income, debts, investments or other assets is required only to the extent provided in this Canon and in Sections 3E and 3F, or as otherwise required by law*.**
+**I****. Disclosure of a judge's income, debts, investments or other assets is required only to the extent provided in this Canon and in Sections 3E and law*.**
 
 Commentary:
 
