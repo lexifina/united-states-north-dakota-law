@@ -6,9 +6,11 @@ It is professional misconduct for a lawyer to:
 
 **(b)** knowingly assist a judge or judicial officer in conduct that is a violation of applicable rules of judicial conduct or other law;
 
-**(c)** state or imply an ability to influence improperly a government agency or official; or
+**(c)** state or imply an ability to influence improperly a government agency or official;
 
-**(d)** engage in other conduct that is enumerated in the North Dakota Century Code as a basis for revocation or suspension of a lawyer's certificate of admission.
+**(d)** engage in conduct that is prejudicial to the administration of justice, including to knowingly manifest through words or conduct in the course of representing a client, bias or prejudice based upon race, sex, religion, national origin, disability, age, or sexual orientation, against parties, witnesses, counsel or others, except when those words or conduct are legitimate advocacy because race, sex, religion, national origin, disability, age, or sexual orientation is an issue in the proceeding; or
+
+**(e)** engage in other conduct that is enumerated in the North Dakota Century Code as a basis for revocation or suspension of a lawyer's certificate of admission.
 
 **COMMENT**
 
@@ -18,6 +20,6 @@ The legislature has adopted the functional test; it has provided, in Section 27-
 
 A lawyer may refuse to comply with an obligation imposed by law upon a good faith belief that no valid obligation exists. The provisions of Rule 1.2(d) concerning a good faith challenge to the validity, scope, meaning or application of the law apply to challenges to the regulation of the practice of law.
 
-Lawyers holding public office assume legal responsibilities going beyond those of other citizens. A lawyer's abuse of public office can suggest an inability to fulfill the professional role of attorney. The same is true of abuse of positions of private trust such as trustee, executor, administrator, guardian, agent, and officer, director or manager of a corporation or other organization.
+Lawyers holding public office assume legal responsibilities going beyond those of other citizens.A lawyer's abuse of public office can suggest an inability to fulfill the professional role of attorney.The same is true of abuse of positions of private trust such as trustee, executor, administrator, guardian, agent, and officer, director or manager of a corporation or other organization.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 12/13/85, 01/10/86 and 01/31/86
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 12/13/85, 01/10/86 and 01/31/86; Minutes of the Joint Committee on Attorney Standards on 06/16/98, 10/14/98, 06/08/99, 11/19/99, and 03/23/00.
