@@ -16,6 +16,6 @@
 
 > > (C) issue any other appropriate order.
 
-**(b) Form of Petition.** A petition for rehearing must comply with the requirements of Rule 32.
+**(b) Form of Petition.** A petition for rehearing must comply with the requirements of Rule 32. A petition for rehearing must contain all applicable items listed in Rule 28(b).
 
 **(c) Service and Filing.** Copies of a petition for rehearing must be served and filed as prescribed by Rule 31(b).
