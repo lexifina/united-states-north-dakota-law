@@ -1,0 +1,23 @@
+# N.D.R.Crim.P. 37 — APPEAL AS OF RIGHT TO DISTRICT COURT; HOW TAKEN
+
+**(a) Filing the Notice of Appeal.** An appeal permitted by law as of right from a trial court to the appellate court shall be taken by filing a notice of appeal with the clerk of the trial court within the time allowed by Subdivision (b) of this Rule. Failure of an appellant to take any step other than the timely filing of a notice of appeal does not affect the validity of the appeal, but is ground only for such action as the court deems appropriate, which may include dismissal of the appeal.
+
+**(b) Time for Appeal; When Taken.**
+
+> (1) The notice of appeal by a defendant must be filed with the clerk of the trial court within 10 days after the entry of the judgment or order appealed from. If a timely motion in arrest of judgment or for a new trial on any ground other than newly discovered evidence has been made, an appeal from a judgment of conviction may be taken within 10 days after the entry of an order denying the motion. A motion for a new trial based on the ground of newly discovered evidence will similarly extend the time for appeal from a judgment of conviction if the motion is made before or within 10 days after entry of the judgment.
+
+> (2) If an appeal by the prosecution is authorized by statute, the notice of appeal must be filed with the clerk of the trial court within 30 days after entry of judgment or order appealed from.
+
+> (3) A judgment or order is entered within the meaning of this subdivision when it is entered in the criminal docket. A notice of appeal filed after the announcement of the verdict, decision, sentence, or order but before entry of the judgment or order must be treated as filed after the entry and on the day thereof. Upon a showing of excusable neglect the trial court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+
+**(c) Content of the Notice of Appeal.** The notice of appeal shall specify the party or parties taking the appeal; shall designate the verdict, judgment, order, or part thereof appealed from; and shall name the court to which the appeal is taken.
+
+**(d) Service of the Notice of Appeal.** The clerk of the trial court shall serve notice of the filing of the notice of appeal either by personal service on the defendant or by mail addressed to him, and by mailing a copy thereof to the prosecutor and to the defendant's counsel, if any, of record. The clerk shall also mail a copy of the notice of appeal and of the docket entries to the clerk of the appellate court. The clerk shall note on each copy served the date on which the notice of appeal was filed. Failure of the clerk to serve notice shall not affect the validity of the appeal. Service shall be sufficient notwithstanding the death of a party or his counsel. The clerk shall note in the docket the names of the parties to whom he mails copies, with the date of mailing.
+
+**(e) Transmittal to Appellate Court.** Within five days after the notice of appeal is filed with the court from which the appeal is taken, the clerk of the court, or the judge if there is no clerk, shall transmit to the clerk of the court to which the appeal is taken the notice of appeal, the verdict, the judgment, or any order of the court from which the appeal is taken, the complaint or information, and the undertaking on appeal, if any, and all documents and papers filed in the action, which shall be docketed by the clerk of the appellate court without charge to the appellant.
+
+**(f) Designation of Parties on Appeal.** A party appealing shall be known as appellant and an adverse party shall be known as appellee, but the title of the action shall not be changed in consequence of the appeal.
+
+**(g) Effect and Scope of Appeal.** An appeal to the district court when perfected, transfers the action for trial anew. An appeal from a judgment of conviction constitutes an appeal from any verdict of guilty upon which the judgment is rendered.
+
+**(h) Supervision in Appellate Court.** The supervision and control of the proceedings on appeal shall be in the appellate court from the time an appeal is taken except as otherwise provided in these Rules. The appellate court, at any time after an appeal is taken, may entertain a motion to dismiss the appeal or direct the trial court to modify or vacate any order made by the trial court or by any judge relating to the prosecution of the appeal, including any order fixing or denying bail.
