@@ -1,0 +1,8 @@
+# Chapter 92
+
+CHAPTER 92
+S. B. No. 71— (Committee on Appropriations)
+STATE MILL AND ELEVATOR ASSOCIATION
+AN ACT
+General Expense 118,550.00
+APPROPRIATIONS CHAPTER 91 107
