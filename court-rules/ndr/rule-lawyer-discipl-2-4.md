@@ -18,9 +18,13 @@ E. **Powers and Duties.** Each district inquiry committee shall:
 
 > (1) Through members designated by its chair or by using the services of counsel, investigate all information about a lawyer which, if true, would be grounds for discipline or transfer to disability inactive or incapacitated status, and provide a report of the investigation to counsel for distribution to the district inquiry committee;
 
-> (2) Review investigative reports and recommendations; and
+> (2) Review investigative reports and recommendations;
 
-> (3) Act on each complaint by dismissal, by issuance of an admonition or consent probation or both, or by directing counsel to file a petition with the board initiating formal disciplinary or disability proceedings.
+> (3) Act on each complaint by dismissal, by approval of diversion from discipline, by issuance of an admonition or consent probation or both, by directing participation in a lawyer assistance program in conjunction with an admonition or consent probation, or by directing counsel to file a petition with the board initiating formal disciplinary or disability proceedings;
+
+> (4) Dismiss a complaint after a lawyer's completion of all conditions of diversion from discipline; and
+
+> (5) Discontinue diversion from discipline if a lawyer does not complete all conditions of that diversion.
 
 F. **Failure to complete reports or investigation.** Failure of the investigator designated under section E(1) to complete reports in a timely fashion may result in reassignment of the investigation and removal, unless counsel is the investigator, of the investigator from the district inquiry committee by the association president. Failure of an investigator to timely complete an investigation under Rule 3.1Ddoes not prejudice the complaint.
 
@@ -28,4 +32,4 @@ G. **Compensation.** All expenses of the district inquiry committees incurred in
 
 [Adopted effective January 1, 1995; amended on an emergency basis effective may 28, 1997 (See Order in Sup.Ct. No. 970152); amended on an emergency basis effective July 16, 1998; Adopted on a final basis effective September 8, 1998.]
 
-[Amended effective July 1, 1999. Adopted effective January 1, 1995.]
+[Amended effective August 1, 2004. Amended effective July 1, 1999. Adopted effective January 1, 1995.]
