@@ -1,0 +1,5 @@
+# N.D.R.Crim.P. 35 — CORRECTING OR REDUCING A SENTENCE
+
+**(a) Correction of Sentence.** The sentencing court may correct an illegal sentence at any time and may correct a sentence imposed in an illegal manner within the time provided herein for the reduction of sentence.
+
+**(b) Reduction of Sentence.** The sentencing court may reduce a sentence within 120 days after the sentence is imposed or probation is revoked, or within 120 days after receipt by that court of a mandate issued upon affirmance of the judgment or dismissal of the appeal, or within 120 days after entry of any order or judgment of the Supreme Court of the United States denying review of, or having the effect of upholding a judgment of conviction or probation revocation. Changing a sentence from a sentence of incarceration to a grant of probation constitutes a permissible reduction of sentence under this subdivision. Relief under this Rule may be granted by the court only upon motion of a party or its own motion and notice to the parties. If the sentencing court grants relief under this Rule, it shall state its reasons therefor in writing.
