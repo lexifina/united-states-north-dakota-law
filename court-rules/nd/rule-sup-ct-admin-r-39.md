@@ -42,7 +42,7 @@ A judge of a district court in which a criminal action or proceeding has been tr
 
 **SECTION 7. FORM OF TRANSCRIPT**
 
-A page must consist of not less than twenty-five lines written on paper eight and one-half inches by eleven inches [21.59 centimeters by 27.94 centimeters] in size, prepared for binding on the left side, with margins of not more than one and three-fourths inches [44.45 millimeters] on the left nor three-eighths inch [9.53 millimeters] on the right. Type must be standard pica with ten letters to the inch [2.54 centimeters]. Questions and answers must each begin a new line. Indentations for speakers or paragraphs may not be more than ten spaces from the left margin. Pages must be numbered consecutively. Transcripts must be indexed as to witnesses and exhibits.
+The transcript must be prepared in the form prescribed by Rule 10, NDRAppP.
 
 **SECTION 8. CERTIFICATION**
 
@@ -61,13 +61,3 @@ If the transcript is prepared by an individual who is not a judicial employee, p
 C. Originals and Copies
 
 The original shorthand notes or tape of the proceeding are the property of the State of North Dakota and must be filed with the clerk of court. The transcript is the property of the State of North Dakota after it has been filed with the clerk of district court or clerk of the Supreme Court.
-
-Dated at Bismarck, North Dakota, June 5, 1997.
-
-|  | Gerald W. VandeWalle, Chief JusticeWilliam A. Neumann, JusticeDale V. Sandstrom, JusticeMary Muehlen Maring, Justice
-I dissent from the action taken by the majority.Herbert L. Meschke, Justice |
-
-ATTEST:
-Penny Miller, Clerk
-
-[Adopted effective March 1, 1995; amended effective July 1, 1997.]
