@@ -1,0 +1,7 @@
+# Chapter 79
+
+CHAPTER 79
+H. B. No.30 — (Committee on Appropriations)
+TEACHERS INSURANCE AND RETIREMENT FUND
+Dakota:
+N CBAPTBB 'l8 APPltQPIUATIONB
