@@ -54,13 +54,13 @@
 
 **(g) Forfeiture.**
 
-> (1) Declaration. If there is a breach of condition of a bond, the court shall declare a forfeiture of the bail.
+> (1) *Declaration*. If there is a breach of condition of a bond, the court shall declare a forfeiture of the bail.
 
-> (2) Setting Aside. The court may direct that a forfeiture be set aside, upon such conditions as the court may impose, if it appears that justice does not require the enforcement of the forfeiture.
+> (2) *Setting Aside*. The court may direct a forfeiture be set aside, upon such conditions as the court may impose, if it appears justice does not require enforcement of forfeiture.
 
-> (3) Enforcement. If a forfeiture has not been set aside, the court on motion shall enter a judgment of default and execution may issue thereon. By entering into a bond the obligors submit to the jurisdiction of any appropriate court and irrevocably appoint the clerk of the court as their agent upon whom any papers affecting their liability may be served. Their liability may be enforced on motion without the necessity of an independent action. The motion and such notice of the motion as the court prescribes may be served on the clerk of the court, who shall forthwith mail copies to the obligors at their respective last-known addresses.
+> (3) *Enforcement*. If a forfeiture has not been set aside, the court on motion shall enter a judgment of default and execution may issue thereon. By entering into a bond the obligors submit to the jurisdiction of any appropriate court and irrevocably appoint the clerk of the court as their agent upon whom any papers affecting their liability may be served. Their liability may be enforced on motion without the necessity of an independent action. The motion and such notice of the motion as the court prescribes may be served on the clerk of the court, who shall forthwith mail or send by third-party commercial carrier copies to the obligors at their respective last-known addresses.
 
-> (4) Remission. After entry of judgment, the court may remit it in whole or in part under the conditions applying to the setting aside of forfeiture in paragraph (2) of this Subdivision.
+> (4) *Remission*. After entry of judgment, the court may remit it in whole or in part under the conditions applying to the setting aside of forfeiture in paragraph (2) of this Subdivision.
 
 **(h) Exoneration.** If the condition of the bond has been satisfied or the forfeiture thereof has been set aside or remitted, the court shall exonerate the obligor and release any bail. A surety may be exonerated by a deposit of cash in the amount of the bond or by a timely surrender of the defendant into custody.
 
