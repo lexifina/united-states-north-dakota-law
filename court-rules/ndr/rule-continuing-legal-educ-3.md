@@ -16,4 +16,4 @@
 
 > (2) The reporting periods for all other attorneys begin on July 1 succeeding the date the attorney initially secures a license to practice in this State, or succeeding the date the attorney secures relicensure after a period of nonlicensure in this State of one or more years, and concludes on June 30 three years later. Subsequent reporting periods will conclude on June 30 every three years thereafter.
 
-(c) Each attorney shall pay a fee of $25.00 for expenses for operation of the Commission, to the State Bar Association of North Dakota -- Commission for Continuing Legal Education, at the time of filing the Report of Compliance.
+(c) Each attorney shall pay a fee not to exceed $25.00 as prescribed by the Commission for expenses for operation of the Commission, to the State Bar Association of North Dakota -- Commission for Continuing Legal Education, at the time of filing the Report of Compliance.
