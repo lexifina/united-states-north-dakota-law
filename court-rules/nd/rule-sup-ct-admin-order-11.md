@@ -48,9 +48,9 @@ D. Protocol.
 
 9.In the event of equipment failure, such failure is "good cause" for purposes of a continuance, and the proceeding must be continued until reset by the clerk of court or district court administrator.
 
-E. Effective Date. This Order is effective March 20, 2000, and remains in effect until June 30, 2003, or further order of this court.
+E. Effective Date. This Order is effective March 20, 2000, and remains in effect until further order of this court.
 
-Dated at Bismarck, North Dakota, July 11, 2001.
+Dated at Bismarck, North Dakota, September 24, 2003.
 
 Gerald W. VandeWalle, Chief Justice
 William A. Neumann, Justice
