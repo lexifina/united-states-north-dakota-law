@@ -1,7 +1,5 @@
 # N.D. Sup. Ct. Admin. R. 20 — Administrative Rule 20 - MAGISTRATES—QUALIFICATIONS, AUTHORITY, EDUCATION AND PROCEDURES
 
-**PROCEDURES**
-
 **Section 1. Authority.**
 
 The 1991 Legislative Assembly provided for the appointment of magistrates under Section 27-05-31, NDCC. In accordance with Article VI, Section 3, North Dakota Constitution, and Section 27-05-31, NDCC, the Supreme Court adopts the following administrative rule relating to magistrates.
@@ -30,7 +28,7 @@ The presiding judge of the judicial district may appoint a magistrate to serve a
 
 > 2. To issue administrative search warrants pursuant to Section 29-29.1-01, NDCC.
 
-> 3. To approve complaints and to issue summons or warrants pursuant to Chapter 29-05, NDCC, and Rules 3and 4, NDRCrimP.
+> 3. To approve complaints and to issue summons or warrants pursuant to Chapter 29-05, NDCC, and Rules 3 and 4, NDRCrimP.
 
 > 4. To hold initial appearance pursuant to Rule 5, NDRCrimP, and to set bail pursuant to Chapter 29-08, NDCC, and Rule 46, NDRCrimP.
 
@@ -68,24 +66,24 @@ The Code of Judicial Conduct is the standard of conduct which shall be observed 
 
 **Section 12. Continuing Education.**
 
-(a) Each magistrate is required, within one year after appointment, and at least once each calendar year thereafter, to attend and participate in an educational session designated for that purpose by the State Court Administrator, unless the magistrate is excused from attendance by the State Court Administrator. The magistrate must be reimbursed for necessary expenses, travel, and subsistence by the judicial system.
+(a) Each magistrate appointed under Section 27-05-31, NDCC, must attend a continuing education program every odd calendar year as provided by the Continuing Judicial Education Commission. The magistrate must be reimbursed for necessary expenses, travel, and subsistence by the judicial system.
 
-(b) If any magistrate fails to attend an educational session within any calendar year without being excused by the State Court Administrator, the State Court Administrator shall report such fact to the presiding judge of the judicial district, and to the Judicial Conduct Commission for such action as it deems appropriate.
+(b) If any magistrate fails to attend an educational session without being excused by the State Court Administrator, the State Court Administrator shall report such fact to the presiding judge of the judicial district and to the Judicial Conduct Commission, for such action as it deems appropriate.
 
 **Section 13. Effective Date.**
 
-This Rule, as amended, is effective January 1, 1995.
+This Rule, as amended, is effective April 1, 1998.
 
-Dated this 16th day of November, 1994.
+Dated this 1st day of April 1998.
 
 Gerald W. VandeWalle, Chief Justice
 Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
 William A. Neumann, Justice
 Dale V. Sandstrom, Justice
+Mary Muehlen Maring, Justice
 
 ATTEST:
 Penny Miller, Clerk
 North Dakota Supreme Court
 
-SOURCE: N.D. Const., Art. VI, Sec. 3; Sec. 27-07.1-07, NDCC. AR 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; Sec. 27-05-31, NDCC; amended November 16, 1994, with amendments effective January 1, 1995.
+SOURCE: N.D. Const., Art. VI, Sec. 3; Sec. 27�07.1�07, NDCC. AR 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; Sec. 27�05�31, NDCC;amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998.
