@@ -42,7 +42,7 @@ All objections made at the time of the examination to the qualifications of the 
 
 **(f) Certification; Copies.**
 
-> (1) The officer shall certify on the deposition that the witness was duly sworn by the officer and that the deposition is a true record of the testimony given by the witness. Unless otherwise ordered by the court, the officer shall securely seal the original transcript of the deposition in an envelope indorsed with the title of the action and marked "Deposition of (here insert name of witness)" and shall promptly deliver it or send it by registered or certified mail to the party noticing the deposition, who must be identified on the record.
+> (1) The officer shall certify on the deposition the witness was duly sworn by the officer and the deposition is a true record of the testimony given by the witness. Unless otherwise ordered by the court, the officer shall securely seal the original transcript of the deposition in an envelope indorsed with the title of the action and marked "Deposition of (here insert name of witness)" and shall promptly deliver or send the transcript by registered or certified mail or a traceable third-party commercial delivery service to the party noticing the deposition, who must be identified on the record.
 
 > Documents and things produced for inspection during the examination of the witness, upon the request of a party, must be marked for identification and annexed to the deposition, and may be inspected and copied by any party, but if the person producing the materials desires to retain them the person may
 
