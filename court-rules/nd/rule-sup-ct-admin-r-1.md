@@ -4,9 +4,9 @@ Pursuant to Article VI, Section 3, of the North Dakota Constitution, the Supreme
 
 1. The minimum qualifications of the State Court Administrator of the unified judicial system shall include:
 
-> a. A bachelor's degree.
+> a. A master's degree in judicial administration, public administration, business administration or other area related to court administration or a law degree. Certification from the Institute for Court Management's Court Executive Development Program is strongly preferred.
 
-> b. Experience or special training in law and court services.
+> b. Seven years of progressively more responsible or expansive experience, four of which must have been in a managerial capacity in a court or a closely related setting.
 
 2. The State Court Administrator shall be appointed by the Chief Justice to serve at the pleasure of the Chief Justice.
 
@@ -18,12 +18,15 @@ Pursuant to Article VI, Section 3, of the North Dakota Constitution, the Supreme
 
 6. Nothing herein shall be construed to interfere with the primary authority of the Clerk of the Supreme Court over the staff of the Clerk of the Supreme Court, or of the authority of the State Law Librarian over the staff of the Law Library or of the authority of the respective justices over their respective secretaries and law clerks.
 
-Dated this 15th day of January, 1992.
+Dated this 30th day of January, 2002.
 
-Ralph J. Erickstad, Chief Justice
-Gerald W. VandeWalle, Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
+Gerald W. VandeWalle, Chief Justice
+William A. Neumann, Justice
+Dale V. Sandstrom, Justice
+Mary Muehlen Maring, Justice
+Carol Ronning Kapsner, Justice
 
 ATTEST:
-Luella Dunn, Clerk, Supreme Court
+Penny Miller, Clerk, Supreme Court
+
+[Adopted May 12, 1978; amended January 15, 1992; amended January 30, 2002.]
