@@ -23,3 +23,5 @@ C. Application information may be released to agencies authorized by the State B
 D. If the State Bar Board makes a negative recommendation for admission to practice based upon lack of good moral character, the applicant is entitled to disclosure of records pertaining to the applicant's moral character.
 
 E. Upon an applicant's request for Supreme Court review of a negative recommendation for admission or licensure, the records pertaining to an applicant shall be public records.
+
+[Amended effective March 1,1999.]
