@@ -1,0 +1,6 @@
+# Chapter 74-03-06 - 74-03-06
+
+CHAPTER 74-03-06
+SPECIFIC CROP REQUIREMENTS - SWEETCLOVER
+[Repealed effective May 1, 1986]
+1
