@@ -6,13 +6,13 @@
 
 > (2) In all other cases, the court, before directing the entry of judgment, shall require such proof as may be necessary to enable it to determine and grant the relief, if any, to which the plaintiff may be entitled. To this end, the court may:
 
-> > 1. Hear the evidence and assess the damages;
+> > (A) Hear the evidence and assess the damages;
 
-> > 2. Direct a reference for the purpose of an accounting or for the taking of testimony or for a determination of the facts; or
+> > (B) Direct a reference for the purpose of an accounting or for the taking of testimony or for a determination of the facts;or
 
-> > 3. Submit any issue of fact to a jury.
+> > (C) Submit any issue of fact to a jury.
 
-> (3) No judgment by default may be entered against an infant or incompetent person unless represented in the action by a general guardian, or other representative who has appeared therein. If the party against whom judgment by default is sought has appeared in the action, the party (or if appearing by representative, the party's representative) must be served with written notice of the application for judgment at least 8 days before the hearing on the application.
+> (3) No judgment by default may be entered against an infant or incompetent person unless represented in the action by a general guardian, or other representative who has appeared therein .If the party against whom judgment by default is sought has appeared in the action, the party (or if appearing by representative, the party's representative) must be served with a motion for judgment .Notice must be served with the motion and must comply with N.D.R.Ct. 3.2(a).
 
 > (4) When service of the summons has been made by published notice, or by delivery of a copy without the state, no judgment shall be entered on default until the plaintiff, if required by the court, shall have filed a bond, approved by the court, conditioned to abide such order as the court may make touching the restitution of any property collected or obtained by virtue of the judgment in case a defense is thereafter permitted and sustained; provided, that in actions involving the title to real estate or to foreclose mortgages or other liens thereon such bond shall not be required.
 
