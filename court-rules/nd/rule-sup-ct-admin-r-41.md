@@ -1,5 +1,7 @@
 # N.D. Sup. Ct. Admin. R. 41 — Administrative Rule 41 - ACCESS TO COURT RECORDS
 
+**ACCESS TO JUDICIAL RECORDS - Administrative Rule 41**
+
 **SECTION 1. POLICY.**
 
 Judicial records are generally open to the public for examination, inspection, and copying during regular office hours, subject to reasonable inspection restrictions to ensure the integrity of those records. This rule, does not affect the confidential status of certain records whose confidentiality is required by state or federal law or court rule or policy. This rule seeks to balance the competing interests of disclosure and confidentiality by providing guidelines to courts and court personnel in determining the accessibility of judicial records in the custody of the judicial system.
@@ -89,8 +91,12 @@ Mary Muehlen Maring, Justice
 ATTEST:
 
 Penny Miller, Clerk
-Adopted on an emergency basis effective October 1, 1996; Amended and adopted effective November 12, 1997.
-**APPENDIX**Statutes, court rules and policies, and federal regulations making certain records confidential, in whole or in part, include:
+
+Adopted on an emergency basis effective October 1, 1996; Amended and adopted effective November 12, 1997; March 1, 2001.
+
+**APPENDIX**
+
+Statutes, court rules and policies, and federal regulations making certain records confidential, in whole or in part, include:
 
 ND Century Code
 
@@ -128,9 +134,11 @@ ND Century Code
 
 **Court Rules and Policies**
 
-Rule 26(c), NDRCivP Protective orders
+N.D.R,Civ.P. 26(c) Protective orders
 
-Rule 32(c), NDRCrimP Presentence investigation reports
+N.D.R.Crim.P. 32(c) Presentence investigation reports
+
+N.D.R.Crim.P. 44(b) Ex parte application for financial assistance
 
 Administrative Rule 40 Audiotapes of closed or confidential proceedings
 
