@@ -1,50 +1,27 @@
 # N.D.R.Crim.P. Form 7 — Criminal Judgment And Commitment [Partial Suspension] (Rule 32)
 
-| STATE OF NORTH DAKOTA COUNTY OF _____ |  | IN DISTRICT COURT ______ JUDICIAL DISTRICT |
+| STATE OF NORTH DAKOTA COUNTY OF _______ | IN DISTRICT COURT _______ JUDICIAL DISTRICT |
 
-| The State of North Dakota, vs. | ) Plaintiff, ) ) ) Defendant. ) | Criminal No. _______ |
+| State of North Dakota, Plaintiff, vs _________________________, Defendant. | ) ) ) ) ) ) ) | CRIMINAL JUDGMENT AND COMMITMENT Criminal No. ______ |
 
-**CRIMINAL JUDGMENT AND COMMITMENT**
+On ___________________, 19___, _______________________, _________________________ County State's Attorney, and the above-named defendant appeared in person (withas) (without) counsel; for pronouncement of judgment upon a (plea) (verdict) of guilty to the offense(s) of:
 
-On _______, 19__, _______ State's Attorney being present and the defendant having appeared in person [with] [without] _______ counsel, being the date fixed by the Court for pronouncement of judgment and sentence upon a [plea] [verdict] of Guilty of the offense of:
+The defendant was asked by the court whether (he) (she) had any statement to make in (his) (her) own behalf or wished to present any information in mitigation of punishment or which would require the court to withhold pronouncement of judgment and sentence. The court found no sufficient cause why judgment should not be pronounced.
 
-The defendant having been asked by the Court whether [she] [he] had any statement to make in [her] [his] own behalf or wished to present any information in mitigation of punishment or which would require the Court to withhold pronouncement of judgment and sentence, the Court having considered the same, and no sufficient cause to the contrary having been shown why judgment should not be pronounced,
+IT IS THE SENTENCE AND JUDGMENT OF THIS COURT:
 
-IT IS THE JUDGMENT AND SENTENCE OF THE COURT:
+Count _________
 
-(___) 1. The Defendant be committed to the:
+1. The defendant be committed to (the custody of the North Dakota Department of Corrections and Rehabilitation for imprisonment in a state correctional facility) (theCounty Jail for imprisonment) (the Regional Corrections Center for imprisonment) for a period of ____________________________ beginning on the ________ day of _________, 19___.
 
-| [ ] | Custody of the North Dakota Department of Corrections and Rehabilitation for imprisonment in a state correctional facility |
-| [ ] | _______ County Jail for imprisonment |
-| [ ] | _______ Regional Correction Center for imprisonment |
+2.Credit of _________ days must be given for previous custody time.
 
-for a period _______ commencing at 12:00 o'clock noon on _______, 19___, giving credit of _______ days for custodial time.
+IT IS FURTHER ORDERED, the clerk of this court shall deliver a certified copy of this Judgment and Commitment to the sheriff or other appropriate officer as a commitment of the defendant.
 
-(___) 2. Execution of the sentence of imprisonment is suspended for a period of _______ commencing _______, during which period the Defendant is placed on [supervised probation subject to the supervision, management and control of the North Dakota Division of Parole and Probation and its officers] [unsupervised probation], and subject to the conditions set forth in the attached Appendix A, any violation of which may result in a revocation and termination of probation.
+Dated this _______ day of _____________________, 19___.
 
-(___) 3. The Defendant first serve a period of _______ in the
+BY THE COURT:
 
-| [ ] | Custody of the North Dakota Department of Corrections and Rehabilitation for imprisonment in a state correctional facility |
-| [ ] | _______ County Jail |
-| [ ] | _______ Regional Correction Center |
+________________________
 
-with the balance of _______ suspended for a period of _______, commencing _______, during which period the Defendant is placed on [supervised probation subject to the supervision, management, and control of the North Dakota Division of Parole and Probation and its officers] [unsupervised probation], and subject to the conditions set forth in the attached Appendix A, any violation of which may result in a revocation and termination of probation.
-
-IT IS FURTHER ORDERED, unless otherwise stated in this Judgment, the Defendant is committed to the custody of
-
-___ The North Dakota Department of Corrections and Rehabilitation
-
-___ Sheriff of ______ County or the Sheriff's authorized representative
-
-for incarceration at hard labor in accordance with the Judgment until expiration of the sentence or until discharged by proper authority.
-
-IT IS FURTHER ORDERED, the Clerk of this Court deliver a certified copy of this Judgment and Commitment to the Sheriff or other appropriate officer as a commitment of the Defendant.
-
-Dated at _______, North Dakota, _______, 19__.
-
-BY THE COURT,
-
-_________________________
-Judge
-
-(See Form 9 for Appendix "A")
+DISTRICT JUDGE
