@@ -10,7 +10,7 @@ Proportionately spaced typeface or monospaced typeface may be used which conform
 
 Margins must be at least one and one-half inch at the left and at least one inch on all other sides. Briefs, appendices, and petitions for rehearing must be bound separately at the left-margin; but not with staples, slide-lock or slide-grip bindings.
 
-All pages must be numbered at the bottom. Copies of papers reproduced in the appendix May be informally renumbered if necessary. Carbon copies will not be accepted.
+All pages must be numbered at the bottom. Copies of papers reproduced in the appendix may be informally renumbered if necessary. Carbon copies will not be accepted.
 
 The cover of the appellant's brief must be blue; the appellee's and cross-appellant's brief, red; an intervenor's or amicus curiae brief, green; a cross-appellee's and any reply brief, gray. The cover of the appendix must be white. Covers of petitions for rehearing must be the same color as the principal brief.
 
@@ -18,7 +18,7 @@ The front covers of the briefs, appendices, and petitions for rehearing, must co
 
 > 1. the name of the court and the number of the case;
 
-> 2. the title of the case (see Rule 12(a));
+> 2. the title of the case (see Rule 3(d));
 
 > 3. the nature of the proceeding below (e.g., Appeal from Order Denying Summary Judgment), and the name of the court, agency, or board below;
 
