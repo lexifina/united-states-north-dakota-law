@@ -6,10 +6,8 @@
 
 **(c) Content of the Notice of Appeal.** The notice of appeal shall specify the party or parties taking the appeal; shall designate the judgment, order, or part thereof appealed from; and shall name the court to which the appeal is taken.
 
-**(d) Service of the Notice of Appeal.** The clerk of the trial court shall cause a copy of the notice of appeal to be mailed to the clerk of the supreme court and to counsel of record for each party other than the appellant, or, if a party is not represented by counsel, to the party's last known address.
+**(d) Service of the Notice of Appeal.** The clerk of the trial court shall mail or send by third-party commercial carrier a copy of the notice of appeal to the clerk of the supreme court and to counsel of record for each party other than the appellant, or, if a party is not represented by counsel, to the party's last known address.
 
-In criminal cases, habeas corpus proceedings, or post-conviction proceedings, the clerk shall also mail a copy of the docket entries to the clerk of the supreme court. The clerk shall note on each copy mailed the date on which the notice of appeal was filed. Failure of the clerk to cause the notice to be mailed does not affect the validity of the appeal. Service is sufficient notwithstanding the death of a party or the party's counsel. The clerk shall note in the docket the names of the parties to whom copies are mailed, with the date of mailing.
+In criminal cases, habeas corpus proceedings, or post-conviction proceedings, the clerk shall also send a copy of the docket entries to the clerk of the supreme court. The clerk shall note on each copy sent the date on which the notice of appeal was filed. Failure of the clerk to send the notice does not affect the validity of the appeal. Service is sufficient notwithstanding the death of a party or the party's counsel. The clerk shall note in the docket the names of the parties to whom copies are sent, and the date they were sent.
 
 The title of the action is not to be changed in consequence of the appeal.
-
-[Amended effective January 1, 1988.]
