@@ -1,0 +1,6 @@
+# Chapter 50-02-09 - 50-02-09
+
+CHAPTER 50-02-09
+INFORMAL DISCIPLINARY ACTION
+[Repealed effective December 1, 1988]
+1
