@@ -1,0 +1,6 @@
+# Chapter 69-10-05 - 69-10-05
+
+CHAPTER 69-10-05
+OIL AND GAS METERING SYSTEMS
+[Repealed effective August 1, 1994]
+1
