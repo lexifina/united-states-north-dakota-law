@@ -1,0 +1,6 @@
+# Chapter 45-05-03 - 45-05-03
+
+CHAPTER 45-05-03
+AUTOMOBILE WARRANTY INSURANCE
+[Repealed effective December 1, 2001]
+1
