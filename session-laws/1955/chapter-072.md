@@ -1,0 +1,10 @@
+# Chapter 72
+
+CHAPTER 72
+S. B. No. 9
+(Committee on Appropriations)
+NORTH DAKOTA STATE FARM
+AN ACT
+
+
+76 APPROPRIATIONSCHAPTER 73
