@@ -1,0 +1,3 @@
+# N.D.R.App.P. 36 — ENTRY OF JUDGMENT
+
+The notation of a judgment in the docket constitutes entry of the judgment. The clerk shall prepare, sign and enter the judgment following receipt of the opinion of the court unless the opinion directs settlement of the form of the judgment, in which event the clerk shall prepare, sign and enter the judgment following final settlement by the court. If a judgment is rendered without an opinion, the clerk shall prepare, sign and enter the judgment following instruction from the court. The clerk shall, on the date judgment is entered, mail to all parties a copy of the opinion, if any, or of the judgment if no opinion was written, and notice of the date of entry of the judgment.
