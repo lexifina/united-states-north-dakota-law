@@ -2,11 +2,11 @@
 
 **Section 1. Authority.**
 
-The 1991 Legislative Assembly provided for the appointment of magistrates under Section 27-05-31, NDCC. In accordance with Article VI, Section 3, North Dakota Constitution, and Section 27-05-31, NDCC, the Supreme Court adopts the following administrative rule relating to magistrates.
+In accordance with Article VI, Section 3, North Dakota Constitution, and Section 27-05-31, NDCC, the Supreme Court adopts the following administrative rule relating to magistrates appointed by a presiding judge.
 
 **Section 2. Statement of Policy.**
 
-It is the policy of the North Dakota Judicial System to provide for the qualifications, the extent and assignment of authority, and the conduct of the office of magistrate within the North Dakota Judicial System in each judicial district.
+The North Dakota Judicial System's policy is to provide for the qualifications, the extent and assignment of authority, and the conduct of the office of magistrate within the North Dakota Judicial System in each judicial district.
 
 **Section 3. Qualifications of Magistrates.**
 
@@ -24,17 +24,21 @@ The presiding judge of the judicial district may appoint a magistrate to serve a
 
 (a) The presiding judge of the judicial district may delegate the following duties and authority to a magistrate who has met the qualifications in Section 3:
 
-> 1. To issue search warrants pursuant to Section 29-29-01, NDCC, and Rule 41, NDRCrimP.
+> 1. To issue search warrants under Section 29-29-01, NDCC, and Rule 41, NDRCrimP.
 
-> 2. To issue administrative search warrants pursuant to Section 29-29.1-01, NDCC.
+> 2. To issue administrative search warrants under Section 29-29.1-01, NDCC.
 
-> 3. To approve complaints and to issue summons or warrants pursuant to Chapter 29-05, NDCC, and Rules 3 and 4, NDRCrimP.
+> 3. To approve complaints and to issue summons or warrants under Chapter 29-05, NDCC, and Rules 3 and 4, NDRCrimP.
 
-> 4. To hold initial appearance pursuant to Rule 5, NDRCrimP, and to set bail pursuant to Chapter 29-08, NDCC, and Rule 46, NDRCrimP.
+> 4. To hold initial appearance under Rule 5, NDRCrimP, and to set bail pursuant to Chapter 29-08, NDCC, and Rule 46, NDRCrimP.
 
-> 5. To perform registrar and clerk duties pursuant to the Uniform Probate Code, Title 30.1, NDCC, particularly Sections 30.1-14-02 and 30.1-14-07, NDCC, in informal probate proceedings and Section 30.1-15-05, NDCC, in uncontested formal probate proceedings.
+> 5. To perform registrar and clerk duties under the Uniform Probate Code, Title 30.1, NDCC, particularly Sections 30.1-14-02 and 30.1-14-07, NDCC, in informal probate proceedings and Section 30.1-15-05, NDCC, in uncontested formal probate proceedings.
 
-> 6. To conduct preliminary mental health commitment proceedings pursuant to Section 25-03.1-09, NDCC, notwithstanding and consistent with Section 25-03.1-02(2) and (8).
+> 6. To conduct preliminary mental health commitment proceedings under Section 25-03.1-09, NDCC, notwithstanding and consistent with Section 25-03.1-02(3) and (8).
+
+> 7. To issue domestic violence protection orders under N.D.C.C. ch. 14-07.1.
+
+> 8. To issue disorderly conduct restraining orders under N.D.C.C. ch. 12.1-31.2.
 
 (b) The duties delegated to each magistrate under this section must be reduced to writing and signed by the presiding judge of the judicial district.
 
@@ -46,11 +50,11 @@ Each magistrate has the geographical jurisdiction within the judicial district a
 
 **Section 7. Alternate Magistrate.**
 
-The presiding judge of the judicial district may appoint an alternate magistrate in a county in which the presiding judge or another district judge does not reside. The alternate magistrate shall meet the qualifications of Section 3 and may be delegated duties pursuant to Section 5. The alternate magistrate shall serve as magistrate whenever the magistrate for the county is unavailable to fulfill the duties of magistrate.
+The presiding judge of the judicial district may appoint an alternate magistrate in a county in which the presiding judge or another district judge does not reside. The alternate magistrate shall meet the qualifications of Section 3 and may be delegated duties under Section 5. The alternate magistrate shall serve as magistrate whenever the magistrate for the county is unavailable to fulfill the duties of magistrate.
 
 **Section 8. Vacancy.**
 
-The presiding judge of the judicial district may fill any vacancy in the office of magistrate or alternate magistrate pursuant to Section 4 and Section 7.
+The presiding judge of the judicial district may fill any vacancy in the office of magistrate or alternate magistrate under Section 4 and Section 7.
 
 **Section 9. Proceedings on the Record.**
 
@@ -72,18 +76,18 @@ The Code of Judicial Conduct is the standard of conduct which shall be observed 
 
 **Section 13. Effective Date.**
 
-This Rule, as amended, is effective April 1, 1998.
+This Rule, as amended, is effective March 1, 2005.
 
-Dated this 1st day of April 1998.
+Dated this November 17, 2004.
 
 Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
 William A. Neumann, Justice
 Dale V. Sandstrom, Justice
 Mary Muehlen Maring, Justice
+Carol Ronning Kapsner
 
 ATTEST:
 Penny Miller, Clerk
 North Dakota Supreme Court
 
-SOURCE: N.D. Const., Art. VI, Sec. 3; Sec. 27�07.1�07, NDCC. AR 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; Sec. 27�05�31, NDCC;amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998.
+SOURCE: N.D. Const., Art. VI, Sec. 3; Sec. 27�07.1�07, NDCC. AR 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; Sec. 27�05�31, NDCC;amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998; amended March 1, 2005.
