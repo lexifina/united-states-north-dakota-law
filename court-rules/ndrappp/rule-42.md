@@ -1,7 +1,7 @@
 # N.D.R.App.P. 42 — DISMISSAL
 
-(**a) Voluntary Dismissal.** If the parties to an appeal or other proceeding sign and file with the clerk of the supreme court an agreement that the proceeding be dismissed, which specifies the terms as to payment of costs, and the parties pay whatever fees are due, the clerk shall enter the case dismissed, but no mandate or other process may issue without an order of the court. An appeal may be dismissed on motion of the appellant upon such terms as may be agreed upon by the parties or fixed by the court.
+**(a) Voluntary Dismissal.** The supreme court clerk may dismiss an appeal if the parties file a signed dismissal agreement specifying how costs are to be paid and pay any fees that are due. An appeal may be dismissed on motion of the appellant upon terms agreed to by the parties or fixed by the court.
 
-**(b) Involuntary Dismissal.** When an appellant is in violation of any appellate rule and no motion to dismiss has been filed by the appellee, the clerk of the supreme court shall notify the appellant that unless the appellant gives reason within ten days why the case should not be dismissed, the case will be dismissed.
+**(b) Involuntary Dismissal.** When an appellant is in violation of any appellate rule and no motion to dismiss has been filed by the appellee, the supreme court clerk must notify the appellant that the case will be dismissed unless the appellant gives reason within ten days why the case should not be dismissed.
 
-**(c) Mootness.** When an issue before the court may have become moot due to a change in circumstance, the parties shall advise the court in writing about the change in circumstance and explain why appeal of the issue should or should not be dismissed.
+**(c) Dismissal of Moot Issue.** When an issue before the court may have become moot due to a change in circumstance, the parties shall advise the court in writing and explain why appeal of the issue should or should not be dismissed.
