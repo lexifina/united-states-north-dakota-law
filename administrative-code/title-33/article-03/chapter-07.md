@@ -1,0 +1,6 @@
+# Chapter 33-03-07 - 33-03-07
+
+CHAPTER 33-03-07
+CARE AND DISPOSAL OF REFUSE AND GARBAGE
+[Repealed effective August 1, 1999]
+1
