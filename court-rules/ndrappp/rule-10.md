@@ -18,7 +18,9 @@
 
 > > (C) a complete transcript must be ordered, unless a stipulation is obtained from all affected parties specifying the portions that are not required for the purposes of the appeal;
 
-> > (D) the order for a transcript, and a copy of the stipulation of excluded portions, if applicable, must be filed with the clerk of district court with the notice of appeal.
+> > (D) a transcript of any record of jury voir dire is not required, unless specifically requested by a party;
+
+> > (E) the order for a transcript, and a copy of the stipulation of excluded portions, if applicable, must be filed with the clerk of district court with the notice of appeal.
 
 > **(2) Information for Order.** An order for a transcript must include the following information:
 
