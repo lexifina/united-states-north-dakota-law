@@ -1,0 +1,3 @@
+# R. Jud. Conduct Comm. 11 — FORMAL CHARGES
+
+The formal charges must give fair and adequate notice of the nature of the alleged misconduct or incapacity. Disciplinary counsel shall file the formal charges with the chair of the hearing panel appointed by the commission chair. Disciplinary counsel shall cause a copy of the formal charges to be personally served upon the respondent or respondent's counsel and shall file proof of service with the commission. If it appears to counsel, after reasonable effort for a period of 10 days, personal service cannot be made, service may be made upon the judge by certified mail at the judge's chambers or last known address.
