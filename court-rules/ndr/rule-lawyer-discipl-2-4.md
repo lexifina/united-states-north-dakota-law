@@ -1,25 +1,27 @@
 # N.D.R. Lawyer Discipl. 2.4 — DISTRICT INQUIRY COMMITTEES.
 
-A. **Qualifications of Counsel.**
+A. **Disciplinary Districts**. The state is divided into disciplinary districts:
 
-> (1) Counsel and substitute temporary counsel must be admitted to the practice of law in North Dakota; and
+> (1) **Eastern District**. The Eastern District includes the following counties: Barnes, Benson, Cass, Cavalier, Dickey, Eddy, Foster, Grand Forks, Griggs, Kidder, LaMoure, Logan, McIntosh, Nelson, Pembina, Pierce, Ramsey, Ransom, Richland, Rolette, Sargent, Steele, Stutsman, Towner, Traill, Walsh, and Wells.
 
-> (2) With the exception of substitute temporary counsel, counsel may not engage in the private practice of law.
+> (2) **Western District**. The Western District includes the following counties: Adams, Billings, Bottineau, Bowman, Burleigh, Burke, Divide, Dunn, Emmons, Golden Valley, Grant, Hettinger, McHenry, McKenzie, McLean, Mercer, Morton, Mountrail, Oliver, Renville, Sheridan, Sioux, Slope, Stark, Ward, and Williams.
 
-B. **Powers and Duties**. Counsel shall:
+B. **Appointment - Special Members**. The association president shall appoint a nine-member district inquiry committee, consisting of six lawyers and three public members, within each disciplinary district. Upon the request of an inquiry committee chair, the association president may appoint not more than three special members to an inquiry committee for purposes of conducting investigations of complaints and preparing and presenting investigative reports. A special member need not be a resident of or practice law in the disciplinary district for the inquiry committee to which the member is appointed. A special member is appointed for a term of three months but, the association president may extend the term for up to an additional nine months. A special member may not vote on the disposition of a complaint under section E(3).
 
-> (1) Upon referral by a district inquiry committee, investigate all information about a lawyer which, if true, would be grounds for discipline or transfer to disability inactive or incapacitated status and prepare an investigative report and recommendations for the district inquiry committee's disposition;
+C. **Terms of Office**. All terms are for three years and a member of a district inquiry committee may not serve for more than two consecutive three-year terms. Terms must be staggered so that no more than two lawyer members and one public member are appointed for full three-year terms in any one year. A member who has served two consecutive three-year terms may not be reappointed before the expiration of at least one year.
 
-> (2) Advise the board and the district inquiry committees on legal issues relating to lawyer discipline and disability;
+D. **Chair**. At the first meeting of each district inquiry committee in each calendar year, the members of the committee shall elect a chair who shall preside at all meetings, perform the usual duties of a chair, and be responsible for preparation of a report of the meeting to file with the board. A vice-chair shall be similarly elected to act in the absence of the chair.
 
-> (3) Prosecute disciplinary, disability, and reinstatement proceedings before hearing bodies, the board, and the court;
+E. **Powers and Duties.** Each district inquiry committee shall:
 
-> (4) Employ and supervise staff needed for the performance of investigative and prosecutorial functions, as authorized by the board and within limits of appropriations and funds available;
+> (1) Through members designated by its chair or by using the services of counsel, investigate all information about a lawyer which, if true, would be grounds for discipline or transfer to disability inactive or incapacitated status, and provide a report of the investigation to counsel for distribution to the district inquiry committee;
 
-> (5) Promptly notify the complainant and the lawyer of the disposition of each matter;
+> (2) Review investigative reports and recommendations; and
 
-> (6) Notify each jurisdiction in which a lawyer is admitted of a transfer to or from disability inactive or incapacitated status, a reinstatement, or any public discipline imposed in this state;
+> (3) Act on each complaint by dismissal, by issuance of an admonition or consent probation or both, or by directing counsel to file a petition with the board initiating formal disciplinary or disability proceedings.
 
-> (7) When a lawyer is convicted in this state of a serious crime in Rule 4.1C, forward a certified copy of the judgment of conviction to the disciplinary agency in each jurisdiction in which the lawyer is admitted; and
+F. **Failure to complete reports or investigation.** Failure of the investigator designated under section E(1) to complete reports in a timely fashion may result in reassignment of the investigation and removal, unless counsel is the investigator, of the investigator from the district inquiry committee by the association president. Failure of an investigator to timely complete an investigation under Rule 3.1Ddoes not prejudice the complaint.
 
-> (8) Provide regular reports on all complaints filed with the secretary to the district inquiry committees and the board at their scheduled meetings.
+G. **Compensation.** All expenses of the district inquiry committees incurred in connection with the enforcement of these rules must be paid from association funds. 
+
+[Adopted effective January 1, 1995; amended on an emergency basis effective May 28, 1997 (See Order in Sup.Ct. No. 970152); amended on an emergency basis effective July 16, 1998; Adopted on a final basis effective September 8, 1998.]
