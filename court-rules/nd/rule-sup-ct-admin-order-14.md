@@ -12,7 +12,7 @@ A. Electronic Filing.
 
 B. Filing Formats.
 
-> 1. Documents filed electronically may be submitted by e-mail to supclerkofcourt@ndcourts.gov. E-mailed documents must be in portable document format or approved word processing format.
+> 1. Documents filed electronically may be submitted by e-mail tosupclerkofcourt@ndcourts.com. E-mailed documents must be in portable document format (pdf) or approved word processing format.
 
 > > a. Approved word processing formats for documents filed electronically are WordPerfect, Word, and ASCII. Parties must obtain permission from the supreme court clerk in advance if they seek to submit documents in another word processing format.
 
@@ -26,9 +26,9 @@ B. Filing Formats.
 
 > 
 
-> > d. If permission is granted to file electronically an appendix, the appendix must be submitted in portable document format.
+> > d. An appendix may be filed electronically in portable document format (pdf) or by facsimile transmission. Except for limited excerpts showing a court's reasoning, district court transcripts that have been filed electronically with the supreme court may not be included in an appendix filed electronically.
 
-> 2. Documents filed electronically may be submitted to the supreme court clerk by facsimile only if e-mail submission is not possible. Documents filed by facsimile must be submitted to the supreme court clerk at 701-328-4480.
+> 2. Documents other than the appendix may be filed electronically with the supreme court clerk by facsimile only if e-mail submission is not possible. Documents filed by facsimile must be submitted to the supreme court clerk at 701-328-4480.
 
 C. Time of Filing.
 
@@ -38,19 +38,19 @@ C. Time of Filing.
 
 > 3. A party filing a document electronically must pay any required filing fee.
 
-> 4. A party filing electronically must pay a surcharge for internal reproduction of the document by the supreme court.
+> 4. A party filing electronically must pay for internal reproduction of the document by the supreme court.
 
-> > a. No surcharge payment is required for motions and comments less than 20 pages in length, including appendices or attachments. A party electronically filing a motion or comment must pay $.50 per page for each page in excess of 20 pages.
-
-> 
-
-> > b. A party electronically filing any brief, whether in an appeal, request for supervision, or request for extraordinary writ, must pay a surcharge of $25. No surcharge payment is required for a reply brief or a petition for rehearing.
+> > a. No payment is required for motions and comments less than 20 pages in length, including appendices or attachments. A party electronically filing a motion or comment must pay $.50 per page for each page in excess of 20 pages.
 
 > 
 
-> > c. A party electronically filing an appendix with a brief must pay an additional surcharge of $15. If the appendix is more than 50 pages in length, a party must pay $.50 per page for each page in excess of 50 pages. The charges under this subparagraph also apply to a party electronically filing an appendix with a request for supervision, a request for extraordinary writ, or a response to any of these.
+> > b. A party electronically filing any brief, whether in an appeal, request for supervision, or request for extraordinary writ, must pay $25. No payment is required for a reply brief or a petition for rehearing.
 
-> 5. A party must pay all required fees within five days of submitting a document filed electronically. If fees are not paid within five days of submission, the document will be returned by the supreme court clerk and the party will be required to refile the document.
+> 
+
+> > c. No payment is required for an appendix 100 pages or less in length. A party must pay $.50 per page for each appendix page in excess of 100 pages. The charges under this subparagraph apply to any appendix that is electronically filed, regardless of whether it is filed separately or with a brief, motion, or other request.
+
+> 5. A party must pay all required fees and payments within five days of submitting a document filed electronically. If fees and payments are not paid within five days of submission, the document will be returned by the supreme court clerk and the party will be required to refile the document.
 
 D. Electronic Service
 
@@ -62,9 +62,9 @@ D. Electronic Service
 
 > 4. If a recipient cannot accept electronic service of a document, service under another means specified by N.D.R.App.P. 25(c) is required.
 
-E. Effective Date. This Order is effective August 1, 2003, and remains in effect until further order of the Court.
+E. Effective Date. This Order is effective December 1, 2004, and remains in effect until further order of the Court.
 
-Dated at Bismarck, North Dakota, July 9, 2003.
+Dated at Bismarck, North Dakota, November 24, 2004.
 
 Gerald W. VandeWalle, Chief Justice
 William A. Neumann, Justice
@@ -75,4 +75,4 @@ Carol Ronning Kapsner, Justice
 ATTEST: 
 Penny Miller, Clerk
 
-[Adopted effective March 1, 2003; amended effective August 1, 2003.]
+[Adopted effective March 1, 2003; amended effective August 1, 2003; further amended effective December 1, 2004.]
