@@ -12,7 +12,7 @@
 
 > > (C) One electronic copy of each brief must be filed with the clerk of the supreme court on a 3.5 inch diskette, or electronically transmitted to the clerk of the supreme court, unless the filing party certifies the brief was not prepared on a computer or word processor. All electronic copies of briefs shall contain in a single file all information contained in the paper brief, including cover, table of contents, and certifications, in the same order as in the paper brief.
 
-> (2) The diskette must be formatted in WordPerfect; or, if WordPerfect is not available, Microsoft Word; or, if Microsoft Word is not available, ASCII; or other compatible electronic language. The diskette must contain a label indicating:
+> (2) The diskette must be formatted in WordPerfect; or, if WordPerfect is not available, Microsoft Word; or, if Microsoft Word is not available, ASCII; or other compatible electronic language authorized by the clerk of the supreme court. The diskette must contain a label indicating:
 
 > > (A) the title and docket number of the case;
 
