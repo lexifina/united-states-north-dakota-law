@@ -1,6 +1,6 @@
 # N.D. Sup. Ct. Admin. Order 4 — Administrative Order 4 - VIDEO-RECORDING OF TRIAL COURT PROCEEDINGS
 
-This Order applies to the video-recording of proceedings in Cass County on an experimental basis and shall be in effect until July 1, 1995. No other video-recording of court trials is allowed, except as provided in Administrative Rule 21.
+This Order applies to the video-recording of proceedings in Cass County on an experimental basis and shall be in effect until further order. No other video-recording of court trials is allowed, except as provided in Administrative Rule 21.
 
 A. Trial Courts.
 
@@ -26,30 +26,29 @@ C. Appeals.
 
 D. Retention of Tapes.
 
-1. One of the tapes shall be retained consistent with the Records Retention Schedule ([Administrative Rule 19](http://www.ndcourts.gov/court/rules/Administrative/AR19.htm)). If the tape is used for more than one hearing, the tape shall be retained for the longest retention period of any of the hearings.
+> 1. One of the tapes shall be retained consistent with the Records Retention Schedule ([Administrative Rule 19](../ndsupctadminr/rule-19.md)). If the tape is used for more than one hearing, the tape shall be retained for the longest retention period of any of the hearings.
 
-2. The second tape may be erased and reused (or otherwise destroyed) after the period allowed for appeal as provided in [Rule 4, NDRAppP](http://www.ndcourts.gov/court/rules/appellat/rule04.htm), for each hearing on the tape has expired.
+> 2. The second tape may be erased and reused (or otherwise destroyed) after the period allowed for appeal as provided in Rule 4[, NDRAppP](../ndrappp/rule-4.md), for each hearing on the tape has expired.
 
 E. Court Technology Committee.
 
-The Court Technology Committee will conduct an evaluation of the experimental program and will file with the Supreme Court a report by July 1, 1995.
+The Court Technology Committee will conduct an evaluation of the experimental program and will file with the Supreme Court a report by July 1, 1998.
 
 F. Effective Date.
 
-Administrative Order 4, amended effective July 26, 1995.
+Administrative Order 4 amended nunc pro tunc effective July 1, 1996.
 
-Dated at Bismarck, North Dakota, July 26, 1995.
+Dated at Bismarck, North Dakota, January 22, 1997.
 
 Gerald W. VandeWalle, Chief Justice
 Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
 William A. Neumann, Justice
 Dale V. Sandstrom, Justice
+Mary Muehlen Maring, Justice
 
 ATTEST:
-Colette M. Bruggman
-Chief Deputy Clerk
-
+Penny Miller
+Clerk
 North Dakota Supreme Court
 
-SOURCES: AO 4, adopted on an emergency basis, effective April 7, 1994 through July 1, 1995; administratively amended, without substantive change, to extend AO 4 through July 1, 1996, effective July 26, 1995.
+SOURCES: AO 4, adopted on an emergency basis, effective April 7, 1994 through July 1, 1995; administratively amended, without substantive change, to extend AO 4 through July 1, 1996, effective July 26, 1995; amended until further order, effective July 1, 1996.
