@@ -1,11 +1,13 @@
 # N.D.R. Lawyer Discipl. 2.2 — OPERATIONS COMMITTEE
 
-A. **Appointment**. When the board refers a matter to a hearing body, other than the board en banc, the chair of the board shall appoint a hearing body to conduct the hearing, make findings, and recommend action to the board. A hearing body may consist of a three-member panel of two lawyers and one public member appointed from current or former board members, or may be a hearing officer designated from among sitting or retired state-court judges.
+A. **Appointment.** The operations committee consists of three members: one former or current board member appointed by the court from a list of three nominations submitted by the disciplinary board, one appointed by the court from a list of three nominations submitted by the association's board of governors, and one former or current commission member appointed by the court from a list of three nominations submitted by the judicial conduct commission. The state court administrator or designee serves as an ex officio, non-voting member. Committee members each serve for a term of three-years and until a successor is appointed and qualifies. Terms must be staggered so that no more than one member is appointed for a full three-year term in any one year. Except when filling an unexpired term, a member may not serve for more than two consecutive three-year terms.
 
-B. **Powers and Duties**. Each hearing body shall:
+B. **Election of Chair.** At the first meeting of the committee in each calendar year, the members of the committee shall elect a chair and vice chair. The chair, and in the chair's absence the vice-chair, performs the duties normally associated with the office and presides over all meetings of the full committee.
 
-> (1) Conduct hearings on matters referred by the board; and
+C. **Secretary.** The executive director of the association is the ex officio secretary to the committee. The secretary shall maintain permanent financial and non-disciplinary case administrative records regarding the lawyer disciplinary system and disciplinary personnel. The secretary shall regularly provide financial statements to the committee.
 
-> (2) Submit findings and recommendations, together with the record of the hearing, to the board.
+D. **Compensation.** Members receive no compensation for their services, but are reimbursed for reasonable and necessary expenses incurred in the performance of their duties. Costs associated with the administrative duties of the secretary are paid by the board from funds appropriated, deposited, or dedicated for its purposes.
 
-C. **Abstention**. A member of the hearing body shall refrain from taking part in any proceedings in which a judge, similarly situated, would be required to disqualify.
+E. **Powers and Duties.** The committee is responsible for the fiscal management of the lawyer disciplinary system, including all issues related to personnel management. The committee shall adopt rules for internal operations and procedures.
+
+[Adopted on an emergency basis effective July 16, 1998.]
