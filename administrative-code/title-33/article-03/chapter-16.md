@@ -1,0 +1,6 @@
+# Chapter 33-03-16 - 33-03-16
+
+CHAPTER 33-03-16
+CONSTRUCTION AND LOCATION OF TOILETS
+[Repealed effective August 1, 1999]
+1
