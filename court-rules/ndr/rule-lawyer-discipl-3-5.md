@@ -8,11 +8,11 @@ C. **Standard of Proof**. Disposition of formal charges of misconduct, petitions
 
 D. **Burden of Proof**. Counsel has the burden of proof in proceedings seeking discipline or transfer to disability inactive or incapacitated status. The lawyer has the burden of proof in proceedings seeking reinstatement or transfer from disability inactive or incapacitated status.
 
-E. **Prehearing Conference**. At the discretion of the hearing body or upon request of either party, a prehearing conference may be ordered for any purpose available under Rule 16 of the North Dakota Rules of Civil Procedure.
+E. **Prehearing Conference**. At the discretion of the hearing panel or upon request of either party, a prehearing conference may be ordered for any purpose available under Rule 16 of the North Dakota Rules of Civil Procedure.
 
 F. **Related Litigation**. Except as authorized in Rules 4.1 and 5.1, a disability or disciplinary matter may not be delayed because of pending criminal or civil litigation, unless the board in its discretion authorizes a stay for good cause shown.
 
-G. **No Abatement.** Unwillingness of a complainant to pursue a complaint, settlement, compromise between a complainant and the lawyer, or restitution by the lawyer does not in itself abate any proceeding, whether before the court, board, or district inquiry committee.
+G. **No Abatement.** Restitution by the lawyer; unwillingness of a complainant to pursue a complaint; settlement of the complaint; or compromise between a complainant and the lawyer does not in itself abate any proceeding before the court,hearing panel, or district inquiry committee.
 
 H. **Time Limitations**. Except as otherwise provided in these rules, time is directory and not jurisdictional. Failure to observe prescribed time intervals may result in discipline against the violator but does not abate any proceeding.
 
@@ -20,6 +20,8 @@ I. **Organizational Members**. If a complaint is filed against counsel, a member
 
 > (1) If the lawyer is counsel, the board shall appoint a special substitute temporary counsel to present the case;
 
-> (2) If the lawyer is a member of a district inquiry committee, the complaint must be referred to the other district inquiry committee; or
+> (2) If the lawyer is a member of a district inquiry committee, the complaint must be referred to another district inquiry committee; or
 
 > (3) If the lawyer is a member of the board and the remaining members decline to act, the chief justice shall appoint a special board of not less than three persons for the case.
+
+[Amended effective July 1, 1999. Adopted effective January 1, 1995.]
