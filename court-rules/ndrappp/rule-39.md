@@ -1,17 +1,35 @@
 # N.D.R.App.P. 39 — COSTS
 
-**(a) To Whom Allowed.** In all civil cases, except as otherwise provided by law, if an appeal is dismissed, costs shall be taxed against the appellant unless otherwise agreed by the parties or ordered by the court; if a judgment is affirmed, costs shall be taxed against the appellant unless otherwise ordered; if a judgment is reversed, costs shall be taxed against the appellee unless otherwise ordered; and if a judgment is affirmed or reversed in part, or is vacated, costs shall be allowed only as ordered by the court.
+**(a) Against Whom Assessed.** Unless the law provides or the court orders otherwise:
 
-**(b)** [Reserved for Future Use].
+> (1) if an appeal is dismissed, costs are taxed against the appellant, unless the parties agree otherwise;
 
-**(c)** [Reserved for Future Use].
+> (2) if a judgment is affirmed, costs are taxed against the appellant;
 
-**(d)** [Reserved for Future Use].
+> (3) if a judgment is reversed, costs are taxed against the appellee;
 
-**(e)** **Costs on Appeal in Civil Cases Taxable in the Trial Court.** Costs incurred in the preparation and transmission of the record, the costs of the reporter's transcript, if necessary for the determination of the appeal, the premiums paid for costs of supersedeas bonds or other bonds to preserve rights pending appeal, the reasonable and necessary costs of preparing briefs under the rules (presumed to be $100.00 for appellant's brief and $75.00 for appellee's brief), and the fee for filing the notice of appeal shall be taxed in the trial court as costs of the appeal in favor of the party entitled to costs under this rule.
+> (4) if a judgment is affirmed in part, reversed in part, modified, or vacated, costs are taxed only as the court orders.
 
-**(f) Costs Taxable in the Supreme Court.** In original proceedings before the court, costs as applicable in (e) above may be taxed by the clerk in favor of the party entitled to costs.
+(b) [Reserved for Future Use].
 
-**(g) Execution for Costs Taxable in the Supreme Court.** An execution signed by the clerk of the supreme court may issue upon direction of the supreme court to enforce any judgment for costs made and entered in a case which originated in that court. The execution may issue and be directed to the marshal, or to the sheriff of any county, and may be enforced in any county in the state in which a transcript of the judgment for costs is filed and docketed.
+(c) [Reserved for Future Use].
 
-**(h) Costs on Appeal of Criminal Actions.** Costs incurred in the appeal of a criminal action shall be taxed in the trial court only upon motion of a party to the appeal and order of the supreme court.
+**(d) [Reserved for Future Use].**
+
+**(e) Costs on Appeal in Civil Cases Taxable in District Court.** The following costs on appeal are taxable in the district court for the benefit of the party entitled to costs:
+
+> (1) the preparation and transmission of the record;
+
+> (2) the transcript, if necessary to determine the appeal;
+
+> (3) premiums paid for a supersedeas bond or other bond to preserve rights pending appeal;
+
+> (4) the fee for filing the notice of appeal.
+
+**(f) Costs in Supreme Court.**
+
+> **(1) Taxable Costs.** In original proceedings before the court, costs as applicable under subdivision (e) may be taxed by the supreme court clerk in favor of the party entitled to costs.
+
+> **(2) Execution for Costs.** An execution signed by the supreme court clerk may issue upon direction of the court to enforce any judgment for costs made and entered in an original proceeding before the court. The execution may issue and be directed to the sheriff of any county, and may be enforced in any county in the state in which a transcript of the judgment for costs is filed and docketed.
+
+**(g) Costs on Appeal in Criminal Actions.** Costs incurred in the appeal of a criminal action may be taxed in the district court upon motion of a party to the appeal and order of the supreme court.
