@@ -2,7 +2,7 @@
 
 A. **Appointment**. The board consists of ten members: seven lawyer members, one from each judicial district of North Dakota, and three public members from the state at large. Board members each serve for a term of three years and until a successor is appointed and qualifies. Terms must be staggered so that no more than three lawyer members and one public member are appointed for full three-year terms in any one year. Except when filling an unexpired term, a member may not serve for more than two consecutive three-year terms. Past members may serve on hearing bodies. Vacancies must be filled by appointment by the court.
 
-B. **Nominations**. Each lawyer member is appointed by the court from a list of three practicing lawyers submitted by the association's governing board. Each public member is appointed by the court from a list of three nominees submitted by a committee consisting of the president of the association, the attorney general, and the chair of the judicial conference.
+B. **Nominations**. Each lawyer member is appointed by the court from a list of three practicing lawyers submitted by the association's governing board. Each public member is appointed by the court from a list of three nominees submitted by a committee consisting of the president of the association, the attorney general, and the chair of the judicial conference. If a lawyer member or public member is nominated for reappointment, a list of nominees is not required unless requested by the court.
 
 C. **Election of Officers**. At the first meeting of the board in each calendar year, the members of the board shall elect a chair and vice-chair. The chair, and in the chair's absence the vice-chair, performs the duties normally associated with that office and presides over all meetings of the full board.
 
@@ -32,4 +32,4 @@ H. **Powers and Duties**. The board shall:
 
 > (8) Propose amendments to these rules for adoption by the court.
 
-[Adopted effective January 1, 1995; amended on an emergency basis effective July 16, 1998; Adopted on a final basis effective September 8, 1998.]
+[Adopted effective January 1, 1995; amended on an emergency basis effective July 16, 1998; adopted on a final basis effective September 8, 1998; amended effective November 15, 1998.]
