@@ -20,7 +20,7 @@
 
 > B. That unless the motion is served and filed in the office of the clerk of district court within 10 days after service of the interim order, the order becomes final and is nonappealable, pending a final determination of the issues raised by the pleadings or until further order of the court in the event of a material change of circumstances.
 
-> C. That any hearing on the order must be held within 30 days from the date the motion is filed, unless an earlier hearing is required under chapter 14-07.1, N.D.C.C., or an application for change of venue is pending. . If the ex parte order contains provisions delineated in chapter 14-07.1, N.D.C.C., the hearing must be scheduled in a timely manner to conform with the chapter.
+> C. That any hearing on the order must be held within 30 days from the date the motion is filed, unless an earlier hearing is required under N.D.C.C. ch. 14-07.1, or an application for change of venue is pending. If the ex parte order contains provisions delineated in N.D.C.C. ch. 14-07.1, the hearing must be scheduled in a timely manner to conform with the chapter.
 
 > (6) The ex parte interim order remains in effect until it is amended following a court hearing.
 
@@ -34,12 +34,18 @@
 
 > (4) Use of Property. An interim order may provide for the use of real or personal property, and for restraining and eviction.
 
-**(c) Payments to Clerk.** The interim order must provide that all support payments be paid to and through the clerk of the district court. Payments must be in a manner acceptable to the clerk unless otherwise ordered by the court.
+(5) An interim order may not be amended except upon stipulation of the parties or in the event of a material change of circumstances.
+
+**(c) Payment.** The interim order must provide: for any spousal support payment to be paid to and through the clerk of district court, and for any child support payment, or combined payment of child support and spousal support, to be paid to and through the State Disbursement Unit. Payment must be in a manner acceptable to the clerk or State Disbursement Unit unless otherwise ordered by the court.
 
 **(d) Time for Hearing Upon Notice.** If a notice of motion and motion are served to obtain an interim order, the court shall hold a hearing no later than 30 days from the date of filing the motion. If venue is changed before the hearing for an interim order is held, the hearing for an interim order must be held no later than 30 days after venue is changed.
 
 **(e) Submission of Evidence.**
 
-> (1) In any proceedings under this rule, each party shall file an itemized financial statement prepared as illustrated in appendix B.
+> (1) Financial Statement. In any proceedings under this rule, each party shall file an itemized financial statement prepared as illustrated in appendix B.
 
-> (2) Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by affidavit. Evidence presented by affidavit may not be considered unless, at the time of the evidentiary hearing, the party offering the affidavit makes the affiant available for cross examination. The party initially seeking interim relief shall proceed first at the hearing. The affidavits and itemized financial statement of the moving party must be served and filed no later than ten days prior to the commencement of the hearing. Respondent's affidavits and itemized financial statement must be served and filed no later than three days prior to the commencement of the hearing.
+> (2) Affidavit. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by affidavit. Evidence presented by affidavit may not be considered unless, at the time of the evidentiary hearing, the party offering the affidavit makes the affiant available for cross examination.
+
+> (3) Time for Service and Filing. The affidavits and itemized financial statement of the moving party must be served and filed no later than ten days prior to the commencement of the hearing. Respondent's affidavits and itemized financial statement must be served and filed no later than three days prior to the commencement of the hearing.
+
+> (4) Order of Proceeding. The party initially seeking interim relief shall proceed first at the hearing.
