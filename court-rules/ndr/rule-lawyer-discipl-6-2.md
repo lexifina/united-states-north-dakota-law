@@ -1,14 +1,14 @@
 # N.D.R. Lawyer Discipl. 6.2 — INFORMATION DISTRIBUTION.
 
-A. **Notice to Other Agencies**. The court shall notify the disciplinary enforcement agency of other jurisdictions in which the lawyer is admitted about any public discipline, transfer to or from disability inactive or incapacitated status, reinstatement, or certificate of conviction. The court shall notify the National Discipline Data Bank of the American Bar Association of any lawyer's public discipline, reinstatement, or transfer to disability inactive or incapacitated status.
+A. **Notice to Other Agencies**. The court, or board, shall notify the disciplinary enforcement agency of other jurisdictions in which the lawyer is admitted about any public discipline, transfer to or from disability inactive or incapacitated status, reinstatement, or certificate of conviction.The court, or board, shall notify the National Discipline Data Bank of the American Bar Association of any lawyer's public discipline, reinstatement, or transfer to disability inactive or incapacitated status.
 
 B. **Notice of Discipline**.
 
-> (1) The court shall promptly distribute a notice of an order issued under these rules which:
+> (1) The court, or board, shall promptly distribute a notice of an order issued under these rules which:
 
 > > (a) Imposes probation that limits the scope of a lawyer's license to practice law;
 
-> > (b) Directs issuance of a reprimand against a lawyer;
+> > (b) Issues a reprimand against a lawyer;
 
 > > (c) Suspends a lawyer's license to practice law;
 
