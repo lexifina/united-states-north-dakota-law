@@ -10,7 +10,7 @@ D. **Secretary**. The clerk of the court is the ex officio secretary of the boar
 
 E. **Quorum**. Six members are a quorum. The board may act only with the concurrence of a majority of the entire board except as to administrative matters, which only require a simple majority of a quorum.
 
-F. **Compensation**. Members receive no compensation for their services, but are reimbursed for reasonable and necessary expenses incurred in the performance of their duties. The salaries of counsel and staff, their expenses, administrative costs, and the expenses of the members of the board and of hearing bodies are paid by the board out of funds appropriated, deposited, or dedicated for its purposes.
+F. **Compensation**. Members receive no compensation for their services, but are reimbursed for reasonable and necessary expenses incurred in the performance of their duties. The salaries of counsel and staff, their expenses, administrative costs, and the expenses of the members of the board and of hearing bodies are paid out of funds deposited or dedicated for those purposes.
 
 G. **Abstention**. A board member shall refrain from taking part in any proceedings in which a judge, similarly situated, would be required to abstain.
 
@@ -24,14 +24,12 @@ H. **Powers and Duties**. The board shall:
 
 > (4) Act on each formal disciplinary proceeding, either by dismissing the petition, issuing a reprimand, imposing probation, or, if appropriate, recommending imposition of other sanctions;
 
-> (5) Appoint counsel to perform investigative and prosecutorial functions and authorize counsel to appoint assistants and staff necessary to perform those functions. The board may appoint substitute temporary counsel whenever counsel is disqualified or as the board otherwise deems appropriate;
+> (5) Inform the public about the existence and operation of the disability and disciplinary system, the disposition of each matter in which public discipline has been imposed, when a lawyer has been transferred to or from disability inactive or incapacitated status, or when a lawyer has been reinstated or readmitted;
 
-> (6) Appoint and supervise any necessary staff, separate from the investigative and prosecutorial staff, to assist the board in its adjudicative functions;
+> (6) Delegate, in its discretion, to the chair or vice-chair power to act for the board on administrative and procedural matters;
 
-> (7) Inform the public about the existence and operation of the disability and disciplinary system, the disposition of each matter in which public discipline has been imposed, when a lawyer has been transferred to or from disability inactive or incapacitated status, or when a lawyer has been reinstated or readmitted;
+> (7) Annually review the operation of the disability and disciplinary system with the court, counsel, and district inquiry committees; and
 
-> (8) Delegate, in its discretion, to the chair or vice-chair power to act for the board on administrative and procedural matters;
+> (8) Propose amendments to these rules for adoption by the court.
 
-> (9) Annually review the operation of the disability and disciplinary system with the court, counsel, and district inquiry committees; and
-
-> (10) Propose amendments to these rules for adoption by the court.
+[Adopted effective January 1, 1995; amended on an emergency basis effective July 16, 1998; Adopted on a final basis effective September 8, 1998.]
