@@ -10,6 +10,10 @@ As used in these rules:
 
 > D. "Court" means the North Dakota supreme court.
 
-> E. "Secretary" means secretary of the disciplinary board.
+> E. "Diversion from discipline" means a stay of proceedings before the district inquiry committee, the board, or the court, conditioned on participation in the lawyer assistance program.
+
+> F. "Lawyer assistance program" means a program established by the association to aid in preventing and alleviating problems that may adversely influence a lawyer's performance.
+
+> G. "Secretary" means secretary of the disciplinary board."Secretary" means secretary of the disciplinary board.
 
 For additional definitions concerning lawyer discipline, see Rule 4.1C of these rules ("serious crime") and also North Dakota Standards for Imposing Lawyer Sanctions (Definitions Section and Section B).
