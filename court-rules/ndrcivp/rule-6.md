@@ -8,4 +8,10 @@
 
 **(d) For Motions-Affidavits.** A written motion, other than one which may be heard ex parte, and notice of the motion must be served at least 18 days before the motion may be heard, unless a different period is fixed by rule or court order. A party may apply ex parte for the court to hear a motion sooner than 18 days after service of the motion.
 
-**(e) Additional Time After Service by Mail or Commercial Carrier.**Whenever a party has the right or is required to do an act within a prescribed period after service of a notice or other paper and the notice or paper is served by mail or third-party commercial carrier, 3 days must be added to the prescribed period. Service by facsimile transmission is not service by mail or third-party commercial carrier for purposes of this rule.
+**(e) Service by Mail or Commercial Carrier.**
+
+> (1) Whenever a party has the right or is required to do an act within a prescribed period after service of a notice or other paper and the notice or paper is served by mail or third-party commercial carrier under Rule 5, 3 days must be added to the prescribed period.
+
+> (2) If service is made by mail or third-party commercial carrier under Rule 4, the prescribed period begins running upon delivery.
+
+> (3) Service by facsimile transmission is not service by mail or third-party commercial carrier for purposes of this rule.
