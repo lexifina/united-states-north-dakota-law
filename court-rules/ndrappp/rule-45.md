@@ -8,8 +8,6 @@ The clerk shall prepare, under the direction of the supreme court, a calendar of
 
 The clerk shall keep such other books and records as may be required by the supreme court.
 
-**(c) Notice of Orders or Judgments.** Immediately upon the entry of an order or judgment the clerk shall serve a notice of entry by mail upon each party to the proceeding together with a copy of any opinion respecting the order or judgment, and shall make a note in the docket of the mailing. Service on a party represented by counsel shall be made on counsel.
+**(c) Notice of Orders or Judgments.** Immediately upon the entry of an order or judgment the clerk shall serve a notice of entry by mail or third-party commercial carrier upon each party to the proceeding together with a copy of any opinion respecting the order or judgment. The clerk shall note in the docket the notice and opinion were served. Service on a party represented by counsel must be made on counsel.
 
 **(d) Custody of Records and Papers.** The clerk shall have custody of the records and papers of the court. The clerk may not permit any original record or paper to be taken from the clerk's custody except as authorized by the orders or instructions of the supreme court. Original papers transmitted as the record on appeal or review must be returned upon disposition of the case to the court or agency from which they were received. The clerk shall preserve copies of briefs and appendices and other papers filed.
-
-[Amended effective January 1, 1988.]
