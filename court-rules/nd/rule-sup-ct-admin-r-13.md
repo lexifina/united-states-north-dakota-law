@@ -6,11 +6,11 @@ The 1985 Legislative Assembly provided for appointment of judicial referees unde
 
 **Section 2. Statement of Policy.**
 
-It is the policy of the North Dakota Judicial System to provide for the qualifications, the extent and assignment of authority, procedure and the conduct of the role of judicial referees within the North Dakota Judicial System in each judicial district.
+The North Dakota Judicial System's policy is to provide for the qualifications, the extent and assignment of authority, procedure and the conduct of the role of judicial referees within the North Dakota Judicial System in each judicial district.
 
 **Section 3. Qualifications of Judicial Referees.**
 
-Minimum qualifications for judicial referees shall include:
+Minimum qualifications for judicial referees include:
 
 (a) United States citizenship;
 
@@ -50,7 +50,7 @@ Proceedings must be heard on the record.
 
 **Section 8. Removal from Referee.**
 
-Any party to a proceeding before a judicial referee is entitled to have the matter heard by a district court judge, if written request therefor is filed by the party within three days after service of either initiating documents or other notice informing the party of this right.
+Any party to a proceeding before a judicial referee is entitled to have the matter heard by a district court judge, if written request therefor is filed by the party within five days after service of either initiating documents or other notice informing the party of this right.
 
 **Section 9. Standard of Conduct.**
 
@@ -64,12 +64,14 @@ The Rules of Judicial Conduct must be observed by each judicial referee.
 
 **Section 11. Procedure for Review.**
 
-(a) A review of the findings and order may be ordered at any time by a district court judge and must be ordered if a party files a written request for a review within three days after receiving the notice in Section 10(b). The request for review must state the reasons for the review.
+(a) A review of the findings and order may be ordered at any time by a district court judge and must be ordered if a party files a written request for a review within five days after service of the notice in Section 10(b). The request for review must state the reasons for the review. A party requesting review must give notice to all other parties. Parties seeking to respond to a request for review must file their response within 10 days after service of notice of the request.
 
-(b) The review by a district court judge must be a review of the record, unless the court orders a hearing of the proceeding.
+(b) The review by a district court judge must be a de novo review of the record. The district court may:
 
-Dated at Bismarck, November 17, 1999.
+(c) If the district court judge rejects the referee's findings, the court shall issue its own findings of fact, with or without a hearing.
 
-SOURCE: Joint Procedure Committee Meeting Minutes of April 25-26, 2002, pages 16-17; May 6-7, 1999, pages 14-15; April 29-30, 1993, page 2.Court Services Administration Committee Meeting Minutes of May 17, 1985, pages 2-4. Family Caselaw Referee Study Subcommittee of Court Services Administration Committee Meeting Minutes of April 19, 1985, pages 3-8; March 15, 1985, pages 1-6; February 22, 1985, pages 1-9;January 11, 1985, pages 2-8; and December 17, 1984, page 5. North Dakota Constitution, Article VI, Section 3; and Section 27-05-30 NDCC.
+Dated at Bismarck, N.D., October 23, 2003.
 
-[Adopted as emergency rule effective June 13, 1985; readopted September 17, 1985;amended effective March 1, 1994; January 1, 1995, Supreme Court No. 940197; March 1, 2000, Supreme Court No. 990237; March 1, 2003.]
+SOURCE: Joint Procedure Committee Meeting Minutes of April 24-25, 2003, page 3; January 30-31, 2003, pages 21-23;April 25-26, 2002, pages 16-17; May 6-7, 1999, pages 14-15; April 29-30, 1993, page 2.Court Services Administration Committee Meeting Minutes of May 17, 1985, pages 2-4. Family Caselaw Referee Study Subcommittee of Court Services Administration Committee Meeting Minutes of April 19, 1985, pages 3-8; March 15, 1985, pages 1-6; February 22, 1985, pages 1-9;January 11, 1985, pages 2-8; and December 17, 1984, page 5. North Dakota Constitution, Article VI, Section 3; and Section 27-05-30 NDCC.
+
+[Adopted as emergency rule effective June 13, 1985; readopted September 17, 1985; amended effective March 1, 1994; January 1, 1995; March 1, 2000; March 1, 2003; March 1, 2004.]
