@@ -1,0 +1,6 @@
+# Chapter 69-06-07 - 69-06-07
+
+CHAPTER 69-06-07
+EMERGENCY CERTIFICATE OR PERMIT
+[Repealed effective August 1, 1979]
+1
