@@ -1,0 +1,7 @@
+# Chapter 40
+
+CHAPTER 40
+S. B. No. 5— (Committee on Appropriations)
+POULTRY IMPROVEMENT BOARD
+Dakota:
+CHAPTER II APPBOPIUATIOJIB
