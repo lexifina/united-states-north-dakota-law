@@ -1,0 +1,6 @@
+# Chapter 33-31-02 - 33-31-02
+
+CHAPTER 33-31-02
+DEFINITIONS AND STANDARDS FOR FOOD PRODUCTS
+[Repealed effective August 1, 1999]
+1
