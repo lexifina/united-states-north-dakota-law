@@ -1,0 +1,6 @@
+# Chapter 33-03-05 - 33-03-05
+
+CHAPTER 33-03-05
+SCHOOL WATER AND SEWERAGE SYSTEMS
+[Repealed effective August 1, 1999]
+1
