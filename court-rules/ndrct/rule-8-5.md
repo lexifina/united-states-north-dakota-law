@@ -34,4 +34,4 @@
 
 **(g) Appeal.** An appeal to the North Dakota Supreme Court may be taken by a party as in any civil action.
 
-**(h) Term.** The implementation of this proceeding is extended to March 1, 2003. The presiding judge of each judicial district may designate one or more judges or referees who will use the proceeding.
+**(h) Option.** The presiding judge of each judicial district may designate one or more judges or referees who will use the proceeding.
