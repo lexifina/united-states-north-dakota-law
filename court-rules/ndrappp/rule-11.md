@@ -1,21 +1,47 @@
 # N.D.R.App.P. 11 — FORWARDING AND FILING THE RECORD
 
-**(a) Time for Transmission; Duty of Appellant.** The clerk of the trial court shall transmit the exhibits necessary for the determination of the appeal and the record on appeal, excluding the transcript, to the supreme court not less than 25 nor more than 30 days after the filing of the notice of appeal unless otherwise directed by the supreme court or a party or reporter pursuant to subdivision (c). After filing the notice of appeal the appellant shall take any action necessary to expedite the assembly and transmission of the record. If more than one appeal is taken, a single record must be transmitted within the period above stated.
+**(a) Time for Forwarding;Duty of Appellant.**
 
-**(b) Method of Transmitting the Record.** The clerk of the trial court shall number the documents comprising the record and shall transmit with the record a list of the documents correspondingly numbered and identified with reasonable definiteness. Documents of unusual bulk or weight and physical exhibits other than documents shall not be transmitted by the clerk unless he is directed to do so by a party or by the clerk of the supreme court. A party shall make advance arrangements with the clerk for the transportation and receipt of exhibits of unusual bulk or weight.
+> (1) The clerk of district court must forward the exhibits necessary for determination of the appeal and the record on appeal, excluding the transcript, to the supreme court not less than 25 nor more than 30 days after the filing of the notice of appeal unless otherwise directed by the supreme court, or by a party or the person preparing the transcript, as provided in subdivision (c).
 
-Transmission of the record is effected when the clerk of the trial court mails or otherwise forwards the record to the clerk of the supreme court. The clerk of the trial court shall indicate, by endorsement on the face of the record or otherwise, the date upon which it is transmitted to the supreme court.
+> (2) After filing the notice of appeal, the appellant must do what is necessary to enable the clerk of district court to assemble and forward the record.
 
-**(c) Temporary Retention of Record in Trial Court for Use in Preparing Briefs and Transcript.** A party or reporter may retain the record in the trial court by sending written request to the clerk of the trial court within the earliest time stated in subdivision (a) for transmission of the record. Copies of the request must be sent to all counsel of record and to the clerk of the supreme court. If the record is retained by a party under this subdivision, the appellant, upon receipt of the brief of the appellee, shall request the clerk of the trial court to transmit the record, unless transmission of the record at an earlier time is agreed upon by the parties or directed by the supreme court. If the record is retained by the reporter under this subdivision, the reporter, upon the filing of the transcript, shall request the clerk of the trial court to transmit the record, unless transmission of the record at an earlier time is directed by the supreme court.
+**(b) Method of Forwarding Record.**
 
-**(d) Retention of the Record in the Trial Court by Order of Court.** The supreme court may provide by rule or order that a certified copy of the docket entries shall be transmitted in lieu of the entire record, subject to the right of any party to request at any time during the pendency of the appeal that designated parts of the record be transmitted.
+> **(1) Documents Numbered and Listed.** The clerk of district court must number the documents constituting therecord and send them to the supreme court clerk, together with a list of the documents correspondingly numbered and reasonably identified.
 
-If the record or any part thereof is required in the trial court for use there pending the appeal, the trial court may make an order to that effect, and the clerk of the trial court shall retain the record or parts thereof subject to the request of the supreme court, and shall transmit a copy of the order and of the docket entries together with those parts of the record the trial court allows and copies of those parts the parties designate.
+> **(2) Unusual Bulk or Weight.** Unless directed to do so by a party or by the supreme court clerk, the clerk of district court must not forward to the court documents of unusual bulk or weight, or physical exhibits other than documents. If the exhibits are unusually bulky or heavy, a party must arrange with the clerks in advance for their transportation and receipt.
 
-**(e) Stipulation of Parties That Parts of the Record Be Retained in the Trial Court.** The parties may agree by written stipulation filed in the trial court that designated parts of the record shall be retained in the trial court unless thereafter the supreme court shall order or any party shall request their transmittal. The parts thus designated shall nevertheless be a part of the record on appeal for all purposes.
+> **(3) Mail or Other Means; Endorsement.** The clerk of district court may forward the record to the supreme court clerk by mail or other means. The clerk of district court must indicate, by endorsement on the face of the record or otherwise, the date the record is forwarded to the court.
 
-**(f) Record for Preliminary Hearing in the Supreme Court.** If before the record is transmitted a party desires to make in the supreme court a motion for dismissal, for release, for a stay pending appeal, for additional security on the bond on appeal or on a supersedeas bond, or for any intermediate order, the clerk of the trial court at the request of any party shall transmit to the supreme court those parts of the original record any party designates.
+**(c) Temporary Retention of Record in District Court for Use in Preparing Briefs and Transcript.**
 
-**(g) Filing of the Record.** Upon receipt of the record or of parts of the record authorized to be filed under the provisions of subdivision (d) by the clerk of the supreme court following timely transmittal, and after the appeal has been docketed, the clerk shall file the record. The clerk shall give notice immediately to all parties of the date on which the record is filed.
+> (1) A party or the person preparing the transcript may retain the record in the district court by sending a written request to the clerk of district court within the earliest time stated in subdivision (a) for forwarding the record. Copies of the request must be sent to all counsel of record and to the supreme court clerk.
 
-**(h) Dismissal for Failure of Appellant to Cause Timely Transmission.** If the appellant fails to cause timely transmission of the record, any appellee may file a motion in the supreme court to dismiss the appeal. The motion must be supported by a certificate of the clerk of the trial court showing the date and substance of the judgment or order from which the appeal was taken, the date on which the notice of appeal was filed, the expiration date of any order or request extending the time for transmitting the record, and by proof of service. The appellant may respond within 14 days after service on him.
+> (2) If the record is retained by a party under this subdivision, the appellant, upon receipt of the appellee's brief, must request the clerk of district court to forward the record, unless forwarding of the record at an earlier time is agreed upon by the parties or directed by the supreme court.
+
+> (3) If the record is retained by the person preparing the transcript under this subdivision, upon filing the transcript, that person must request the clerk of district court to forward the record, unless the supreme court directs the record to be forwarded at an earlier time.
+
+**(d) Retaining the Record by Court Order.**
+
+> (1) The supreme court may order that a certified copy of the docket entries be forwarded instead of the entire record. But a party may at any time during the appeal request that designated parts of the record be forwarded.
+
+> (2) The district court may order the record or some part of it retained if the court needs it while the appeal is pending, subject to call by the supreme court.
+
+> (3) If part or all of the record is ordered retained, the clerk of district court must send to the supreme court a copy of the order and the docket entries, together with the parts of the original record allowed by the district court and copies of any parts of the record designated by the parties.
+
+**(e) Retaining Parts of Record in District Court by Stipulation of Parties.** The parties may agree, by written stipulation filed in the district court, that designated parts of the record be retained in the district court, subject to call by the supreme court or request by a party. The parts of the record so designated remain a part of the record on appeal.
+
+**(f) Record for Preliminary Motion in Supreme Court.**  If, before the record is forwarded, a party makes any of the following motions in the supreme court:
+
+- for any other immediate order --
+
+the clerk of district court must send the supreme court any parts of the record designated by any party.
+
+**(g) Filing of Record.** Upon receipt of the record, or of the parts of the record authorized to be filed under the provisions of subdivision (d) , the supreme court clerk must file the record. The clerk must give notice immediately to all parties of the date on which the record is filed.
+
+**(h) Dismissal for Failure to Timely Forward Record.** If the appellant fails to cause timely forwarding of the record, any appellee may file a motion in the supreme court to dismiss the appeal. The motion must be supported by the following:
+
+- proof of service.
+
+The appellant may respond within 14 days after service of the motion.
