@@ -12,7 +12,7 @@ This rule provides a framework for the use of interactive television in North Da
 
 > (C) Parties must coordinate approved interactive television proceedings with the court to facilitate scheduling and ensure equipment compatibility.
 
-> (D) Each interactive television site must provide a facility for a confidential attorney-client conference.
+> (D) Each interactive television site must provide equipment or facilities for confidential attorney-client communication.
 
 > (E) A method for electronic transmission of documents must be available at each interactive television site for use in conjunction with an interactive television proceeding.
 
@@ -26,13 +26,19 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 > (B) Exceptions.
 
-> > (1) A defendant may not plead guilty to nor be sentenced for a felony by interactive television.
+> > (1) A defendant may not plead guilty nor be sentenced by interactive television unless the parties consent.
 
-> > (2) A defendant convicted of a misdemeanor may not be sentenced by interactive television unless the parties consent.
+> > (2) A witness may not testify by interactive television unless the defendant knowingly and voluntarily waives the right to have the witness testify in person.
 
-> > (3) A witness may not testify by interactive television unless the defendant knowingly and voluntarily waives the right to have the witness testify in person.
+> > (3) An attorney for a defendant must be present at the interactive television site where the defendant is located unless the attorney's participation from another location is approved by the court with the consent of the defendant. In a guilty plea proceeding, the court may not allow the defendant's attorney to participate from a site separate from the defendant unless:
 
-> > (4) An attorney for a defendant must be present at the interactive television site where the defendant is located unless the attorney's participation from another location is approved by the court with the consent of the defendant.
+> > 
+
+> > > (a) the court makes a finding on the record that the attorney's participation from the separate site is necessary;
+
+> > > (b) the court confirms on the record that the defendant has knowingly and voluntarily consented to the attorney's participation from a separate site; and
+
+> > > (c) the court allows confidential attorney-client communication, if requested.
 
 **Section 5. Mental Health Proceeding.**
 
@@ -66,15 +72,6 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 **Section 6. Effective Date.**
 
-This rule is effective May 1, 2005, and remains in effect until further order of the supreme court.
+This rule is effective June 1, 2005, and remains in effect until further order of the supreme court.
 
-Dated at Bismarck, North Dakota, this April 6, 2005.
-
-Gerald W. VandeWalle, Chief Justice 
-Dale V. Sandstrom, Justice 
-Mary Muehlen Maring, Justice 
-Carol Ronning Kapsner, Justice
-
-ATTEST: 
-Colette M. Bruggman 
-Chief Deputy Clerk
+[Adopted effective May 1, 2005; amended effective June 1, 2005.]
