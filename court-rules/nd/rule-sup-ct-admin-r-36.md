@@ -14,7 +14,7 @@
 
 (b) The members of the Commission shall designate one of the nine members to chair the commission.
 
-(c) The state court administrator, or designee, and the director of judicial education are ex officio members of the commission, but may not vote.
+(c) The state court administrator, or designee, and the education and special projects coordinator are ex officio members of the commission, but may not vote.
 
 (d) Of the members of the commission initially appointed, three must be for a one-year term, three for a two-year term, and three for a three-year term. Thereafter, each member must be appointed for a three-year term, except an appointment to an unexpired term. The initial term of each member of the commission must be determined by lot at the first meeting of the commission.
 
@@ -24,11 +24,11 @@
 
 (a) The commission has general supervisory authority over the administration of this Rule.
 
-(b) The state court administrator shall, with available funds, provide staff assistance to the commission including a director of continuing judicial education.
+(b) The state court administrator shall, with available funds, provide staff assistance to the commission including an education and special projects coordinator.
 
-**Rule 3. Powers and Duties of Director.**
+**Rule 3. Powers and Duties of Coordinator.**
 
-The director shall:
+The coordinator shall:
 
 > (1) assist the commission in planning an integrated, continuing education program for all personnel of the unified judicial system;
 
@@ -94,9 +94,31 @@ The commission shall:
 
 > (8) Institute for Court Management;
 
-> (9) State Bar Association; and
+> (9) State Bar Association;
 
-> (10) Accredited law schools.
+> (10) Accredited law schools;
+
+> (11) American Trial Lawyers Association;
+
+> (12) North Dakota Trial Lawyers Association;
+
+> (13) National Institute of Trial Advocacy;
+
+> (14) Defense Lawyers Institute;
+
+> (15) American Parole and Probation Association;
+
+> (16) Office of Juvenile Justice and Delinquency Prevention, U.S. Department of Justice;
+
+> (17) National Conference on Juvenile Justice;
+
+> (18) National Drug Court Institute;
+
+> (19) National Association of Drug Professionals;
+
+> (20) Native American Training Institute - Indian Child Welfare Act Conference; and
+
+> (21) National Center for State Courts.
 
 (c) The commission may grant credit for self-study courses and other educational means approved in advance on a case-by-case basis. Twenty percent of the required hours for any reporting period may be acquired through self-study
 
@@ -124,19 +146,16 @@ Administrative Rule 30.1, Mandatory Continuing Judicial Education for Municipal 
 
 **Rule 12. Effective Date.**
 
-This Rule, as further amended, is effective March 1, 2005.
+This Rule, as further amended, is effective August 1, 2005.
 
-Dated at Bismarck, North Daktoa, December 22, 2004.
+Dated at Bismarck, North Daktoa, July 14, 2005.
 
 Gerald W. VandeWalle, Chief Justice
-William A. Neumann, Justice
 Dale V. Sandstrom, Justice
 Mary Muehlen Maring, Justice
 Carol Ronning Kapsner
 
 ATTEST:
-Penny Miller
-Clerk
-North Dakota Supreme Court
+Penny Miller, Clerk
 
-SOURCE: Adopted June 23, 1993, as an emergency rule effective July 1, 1993.Amendments adopted December 29, 1993, effective January 1, 1994. Emergency amendments adopted effective April 13, 1994 (repeal of AR 30.1 effective April 13, 1994); Amended effective April 1, 1998; Amended effective March 1, 2005.
+SOURCE: Adopted June 23, 1993, as an emergency rule effective July 1, 1993.Amendments adopted December 29, 1993, effective January 1, 1994. Emergency amendments adopted effective April 13, 1994 (repeal of AR 30.1 effective April 13, 1994); Amended effective April 1, 1998; Amended effective March 1, 2005; Amended effecitve August 1, 2005.
