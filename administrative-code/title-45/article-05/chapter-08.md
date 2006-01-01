@@ -1,0 +1,6 @@
+# Chapter 45-05-08 - 45-05-08
+
+CHAPTER 45-05-08
+BINDING INTERCOMPANY ARBITRATION
+[Repealed effective January 1, 2006]
+1
