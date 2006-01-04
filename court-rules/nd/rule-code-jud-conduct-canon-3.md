@@ -78,17 +78,19 @@ Prompt disposition of the court's business requires a judge to devote adequate t
 
 > **(9) A judge shall not, while a proceeding is pending or impending in any court, make any public comment that might reasonably be expected to affect its outcome or impair its fairness or make any nonpublic comment that might substantially interfere with a fair trial or hearing. The judge shall require* similar abstention on the part of court personnel subject to the judge's direction and control. This Section does not prohibit judges from making public statements in the course of their official duties or from explaining for public information the procedures of the court. This Section does not apply to proceedings in which the judge is a litigant in a personal capacity.**
 
-Commentary:
-
-The requirement that judges abstain from public comment regarding a pending or impending proceeding continues during any appellate process and until final disposition. This Section does not prohibit a judge from commenting on proceedings in which the judge is a litigant in a personal capacity, but in cases such as a writ of mandamus where the judge is a litigant in an official capacity, the judge must not comment publicly. The conduct of lawyers relating to trial publicity is governed by Rule 3.6 of the North Dakota Code of Professional Conduct.
-
-> **(10) A judge shall not commend or criticize jurors for their verdict other than in a court order or opinion in a proceeding, but may express appreciation to jurors for their service to the judicial system and the community.**
+> **(10) A judge shall not, with respect to cases, controversies, or issues that are likely to come before the court, make pledges, promises, or commitments that are inconsistent with the impartial* performance of the adjudicative duties of the office.**
 
 Commentary:
 
-Commending or criticizing jurors for their verdict may imply a judicial expectation in future cases and may impair a juror's ability to be fair and impartial in a subsequent case.
+[1] Section 3B(9) and (10) restrictions on judicial speech are essential to the maintenance of the integrity, impartiality*, and independence of the judiciary. See also limitations imposed under Section 5A(3)(d). A pending proceeding is one that has begun but not yet reached final disposition. An impending proceeding is one that is anticipated but not yet begun. The requirement that judges abstain from public comment regarding a pending or impending proceeding continues during any appellate process and until final disposition. Section 3B(9) and (10) do not prohibit a judge from commenting on proceedings in which the judge is a litigant in a personal capacity, but in cases such as a writ of mandamus where the judge is a litigant in an official capacity, the judge must not comment publicly. The conduct of lawyers relating to trial publicity is governed by Rule 3.6 of the North Dakota Rules of Professional Conduct.
 
-> **(11) A judge shall not disclose or use, for any purpose unrelated to judicial duties, nonpublic information* acquired in a judicial capacity.**
+> **(11) A judge shall not commend or criticize jurors for their verdict other than in a court order or opinion in a proceeding, but may express appreciation to jurors for their service to the judicial system and the community.**
+
+Commentary:
+
+[1] Commending or criticizing jurors for their verdict may imply a judicial expectation in future cases and may impair a juror's ability to be fair and impartial in a subsequent case.
+
+> **(12) A judge shall not disclose or use, for any purpose unrelated to judicial duties, nonpublic information* acquired in a judicial capacity.**
 
 **C****. Administrative Responsibilities.**
 
@@ -161,6 +163,8 @@ The fact that a lawyer in a proceeding is affiliated with a law firm with which 
 Commentary:
 
 A remittal procedure provides the parties an opportunity to proceed without delay if they wish to waive the disqualification. To assure that consideration of the question of remittal is made independently of the judge, a judge must not solicit, seek or hear comment on possible remittal or waiver of the disqualification unless the lawyers jointly propose remittal after consultation as provided in the rule. A party may act through counsel if counsel represents on the record that the party has been consulted and consents. As a practical matter, a judge may wish to have all parties and their lawyers sign the remittal agreement.
+
+*See Terminology, "impartiality" or "impartial." 
 *See Terminology, "law."
 *See Terminology, "require."
 *See Terminology, "court personnel."
