@@ -1,5 +1,11 @@
 # N.D.R.Crim.P. 20 — TRANSFER FROM THE COUNTY FOR PLEA AND SENTENCE
 
-**(a) Indictment, Information, or Complaint Pending.** A defendant arrested, held, or present in any county other than that in which the indictment, information, or complaint is pending against the defendant may state in writing the intention to plead guilty, to waive trial in the county in which the indictment, information, or complaint is pending, and to consent to disposition of the case in the county in which the defendant was arrested, held, or present, subject to the approval of the prosecuting attorney for each county. Upon receipt of the defendant's statement and of the written approval of the prosecuting attorney, the clerk of the court or the court in which the indictment, information, or complaint is pending shall transmit the papers in the proceeding or certified copies thereof to the clerk of the court or court for the county in which the defendant is held or present and the prosecution continues in that county.
+**(a) Consent to Transfer.** A prosecution may be transferred from the county where the indictment, information, or complaint is pending to the county where the defendant is arrested, held or present if:
 
-**(b) Effect of Not Guilty Plea.** If, after the proceeding has been transferred pursuant to subdivision (a), the defendant pleads not guilty, the clerk of court or the court shall return the papers to the court in which the prosecution was commenced and the proceeding must be restored to the docket of that court. The defendant's statement of intention to plead guilty may not be used against that defendant without that defendant's consent.
+> (1) the defendant states in writing an intention to plead guilty and to waive trial in the county where the indictment, information, or complaint is pending, consents in writing to the court's disposing of the case in the transferee county and files the statement in the transferee county; and
+
+> (2) the prosecuting attorneys for each county approve the transfer in writing.
+
+**(b) Clerk's Duties.** After receiving the defendant's statement and the required approvals, the clerk of court where the indictment, information, or complaint is pending shall send the file, or a certified copy, to the clerk of court in the transferee county.
+
+**(c) Effect of Not Guilty Plea.** If the defendant pleads not guilty after the case has been transferred under Rule 20(a), the clerk of court shall return the documents to the court where the prosecution began, and the court must restore the proceeding to its docket. The defendant's statement of intention to plead guilty is not, in any civil or criminal proceeding, admissible against the defendant.
