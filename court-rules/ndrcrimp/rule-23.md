@@ -1,9 +1,23 @@
 # N.D.R.Crim.P. 23 — TRIAL BY JURY OR BY COURT
 
-**(a) Trial by Jury.** Trial must be by jury in all cases as provided by law unless the defendant waives a jury trial in writing or in open court with the approval of the court and consent of the prosecuting attorney.
+**(a) Jury Trial.** If the defendant is entitled to a jury trial, the trial must be by jury unless:
 
-**(b) Number of Jurors.** In felony cases in which a jury is impaneled, the jury shall consist of twelve qualified jurors. In class A misdemeanor cases in which a jury is impaneled, the jury shall consist of six qualified jurors unless a defendant makes a timely written demand for a jury of twelve. The demand must be in writing and filed with the clerk not later than the time set for making pretrial motions. In other misdemeanor cases in which a jury is impaneled, the jury shall consist of six qualified jurors.
+> (1) the defendant waives a jury trial in writing or in open court;
 
-**(c) Jury of Fewer Than Twelve by Stipulation.** At any time before verdict the parties may stipulate in writing or in open court, with the approval of the court, that the jury shall consist of fewer than twelve.
+> (2) the prosecuting attorney consents; and
 
-**(d) Trial Without a Jury.** In a case tried without a jury, the court shall make a general finding of guilty or not guilty.
+> (3) the court approves.
+
+**(b) Jury Size.**
+
+> (1) Felony Cases. In felony cases, a jury consists of twelve qualified jurors unless this rule provides otherwise.
+
+> (2) Misdemeanor Cases.
+
+> > (A) In Class A misdemeanor cases, a jury consists of six qualified jurors unless the defendant demands a jury of twelve. The defendant's demand must be in writing and filed with the clerk not later than the time set for making pretrial motions.
+
+> > (B) In other misdemeanor cases, a jury consists of six qualified jurors.
+
+**(c) Stipulation for a Smaller Jury.** At any time before verdict, the parties may stipulate in writing or in open court, with the court's approval, that the jury may consist of fewer than twelve persons.
+
+**(d) Court Trial.** In a case tried without a jury, the court must find the defendant guilty or not guilty.
