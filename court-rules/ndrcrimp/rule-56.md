@@ -1,3 +1,3 @@
 # N.D.R.Crim.P. 56 — WHEN COURT IS OPEN
 
-The courts governed by these Rules shall be deemed always open for the purpose of filing any proper paper, of issuing and returning process, and of making motions and orders.
+A court governed by these rules is considered always open for any filing, and for issuing and returning process, making a motion, or entering an order.
