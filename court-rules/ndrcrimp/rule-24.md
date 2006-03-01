@@ -1,11 +1,41 @@
 # N.D.R.Crim.P. 24 — TRIAL JURORS
 
-(a) Examination of jurors. The court may call for examination an initial venire of prospective jurors equal to the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties. If, after the parties have exercised their challenges, the venire size is larger than the number required under N.D.R.Crim.P. 23, the excess number of jurors will be excused in inverse order in which they were called. The court may allow singular examination of prospective jurors in chambers. The court shall permit the defendant or the defendant's attorney and the prosecuting attorney to participate in the examination of prospective jurors.
+**(a) Examination of Jurors.**
 
-(b) Challenges.
+> (1) Venire. The court may call for examination an initial venire of prospective jurors equal to the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties. If, after the parties have exercised their challenges, the venire size is larger than required by Rule 23, the excess jurors must be excused in the inverse order in which they were called.
 
-(1) Peremptory challenges. Each side is entitled to four (4) peremptory challenges when a six (6) person jury is to be impaneled and six (6) peremptory challenges when a twelve (12) person jury is to be impaneled except if the offense charged is a AA felony, each side is entitled to ten (10) peremptory challenges. If there is more than one defendant, the court may allow the defendants additional peremptory challenges and permit them to be exercised separately or jointly.
+> (2) Examination. The court must permit the defendant or the defendant's attorney and the prosecuting attorney to participate in the examination of prospective jurors. The court may allow individual examination of prospective jurors in chambers.
 
-(2) Challenges for cause. If the judge, after examination of any juror by the court or either side, is of the opinion that grounds for challenge for cause are present, the judge shall excuse that juror from the trial of the case. If the judge does not excuse a juror for cause, any party may challenge the juror for cause. A challenge to an individual juror must be made before the juror is sworn to try the case, unless the judge permits it to be made after the juror is sworn but before jeopardy has attached.
+**(b) Challenges.**
 
-(c) Alternate jurors. The court may direct that not more than four jurors in addition to the regular jury be called and impaneled to sit as alternate jurors. Alternate jurors in the order in which they are called shall replace jurors who, prior to the time the jury retires to consider its verdict, become unable or disqualified to perform their duties. Alternate jurors shall be drawn in the same manner, shall have the same qualifications, shall be subject to the same examination and challenges, shall take the same oath, and shall have the same functions, powers, facilities and privileges as the regular jurors. An alternate juror who does not replace a regular juror shall be discharged after the jury retires to consider its verdict. Each side is entitled to one peremptory challenge in addition to those otherwise allowed by law if one or two alternate jurors are to be impaneled, and two peremptory challenges if three or four alternate jurors are to be impaneled. The additional peremptory challenges may be used against an alternate juror only, and the other peremptory challenges allowed by these rules may not be used against an alternate juror.
+> (1) Peremptory Challenges. Each side is entitled to:
+
+> > (A) four peremptory challenges when a six person jury is to be impaneled; and
+
+> > (B) six peremptory challenges when a twelve person jury is to be impaneled, except when the offense charged is a AA felony, each side is entitled to ten peremptory challenges.
+
+> > If there is more than one defendant, the court may allow the defendants additional peremptory challenges and permit them to be exercised separately or jointly.
+
+> (2) Challenges for Cause.
+
+> > (A) By the Court. If the court, after examination of any juror, finds grounds for challenge for cause, the court must excuse that juror.
+
+> > (B) By a Party. If the court does not excuse a juror for cause, any party may make a challenge for cause. A challenge to a juror must be made before the juror is sworn to try the case, unless the court permits it to be made after the juror is sworn but before jeopardy has attached.
+
+**(c) Alternate Jurors.**
+
+> (1) In General. The court may impanel up to four alternate jurors to replace any jurors who are unable to perform or who are disqualified from performing their duties.
+
+> (2) Procedure.
+
+> > (A) Alternate jurors must have the same qualifications and be selected and sworn in the same manner as any other jurors.
+
+> > (B) Alternate jurors replace jurors in the same sequence in which the alternates were selected. An alternate juror who replaces a juror has the same authority as the other jurors.
+
+> (3) Release of Alternate Jurors. An alternate juror who does not replace a juror must be discharged after the jury retires to consider its verdict.
+
+> (4) Peremptory Challenges. Each side is entitled to the number of additional peremptory challenges to prospective alternate jurors specified below. These additional challenges may be used only to remove alternate jurors.
+
+> > (A) One or Two Alternates. One additional peremptory challenge is permitted when one or two alternate jurors are impaneled.
+
+> > (B) Three or Four Alternates. Two additional peremptory challenges are permitted when three or four alternate jurors are impaneled.
