@@ -1,19 +1,25 @@
 # N.D.R.Crim.P. 31 — JURY VERDICT
 
-**(a) Return.** A verdict must be unanimous. The verdict must be returned by the jury to the judge in open court.
+**(a) Return.** The jury must return its verdict to a judge in open court. The verdict must be unanimous.
 
-**(b) Several Defendants.** If there are two or more defendants, the jury at any time during its deliberations may return a verdict or verdicts with respect to a defendant or defendants as to whom it has agreed. If the jury cannot agree with respect to all of the defendants, the defendant or defendants as to whom it does not agree may be tried again.
+**(b) Partial Verdicts, Mistrial, and Retrial.**
 
-**(c) Conviction of Lesser Offense.** A defendant may be found guilty of an offense necessarily included in the offense charged. If attempt is an offense, a defendant may be found guilty of an attempt to commit either the offense charged or an offense necessarily included in the offense charged.
+> (1) Multiple Defendants. If there are multiple defendants, the jury may return a verdict at any time during its deliberations for any defendant about whom it has agreed.
 
-**(d) Poll of Jury.** After a verdict is returned but before the jury is discharged, the court shall, on a party's request, or may on its own motion, poll the jurors individually. If the poll reveals a lack of unanimity, the court may direct the jury to deliberate further or may declare a mistrial and discharge the jury.
+> (2) Multiple Counts. If the jury cannot agree on all counts for any defendant, the jury may return a verdict on those counts on which it has agreed.
 
-**(e) Special Verdict.**
+> (3) Mistrial and Retrial. If the jury cannot agree on a verdict on one or more counts, the court may declare a mistrial on those counts. The prosecution may retry any defendant on any count on which the jury could not agree.
 
-> (1) When a defendant interposes the defense of lack of criminal responsibility by mental disease or defect at the time of the alleged crime and evidence of the defense is presented at trial, the jury, if it finds the defendant not guilty based on the defense, shall declare that fact in its verdict.
+**(c) Lesser Offense.** A defendant may be found guilty of an offense necessarily included in the offense charged.
 
-> (2) When a defendant interposes the defense of having been formerly convicted or acquitted for the same offense or an offense necessarily included therein, or of having been once in jeopardy, and evidence thereof is given at trial, the jury, if it so finds, shall declare that fact in its verdict.
+**(d) Jury Poll.** After a verdict is returned but before the jury is discharged, the court must on a party's request, or may on its own, poll the jurors individually. If the poll reveals a lack of unanimity, the court may direct the jury to deliberate further or may declare a mistrial and discharge the jury.
 
-> (3) When a defendant is charged with treason or conspiracy to commit treason and more than one overt act is charged, the jury, before returning a verdict of guilty, shall return a special verdict with respect to each overt act charged.
+**(e) Special verdict.**
 
-> (4) When a defendant interposes any other defense which cannot be reflected in a general verdict, and evidence of the defense is given at trial, the jury, if it so finds, shall declare that fact in its verdict.
+> (1) Lack of Criminal Responsibility. If a defendant raises the defense of lack of criminal responsibility by mental disease or defect at the time of the alleged crime and evidence of the defense is presented at trial, the jury, if it finds the defendant not guilty based on the defense, must state that fact in its verdict.
+
+> (2) Double Jeopardy. If a defendant raises the defense of having been formerly convicted or acquitted of the same offense or an offense necessarily included in the same offense, or of having been once in jeopardy, and evidence of the defense is given at trial, the jury, if it finds the defendant proved the defense, must state that fact in its verdict.
+
+> (3) Treason. If a defendant is charged with treason or conspiracy to commit treason and more than one overt act is charged, the jury, before returning a verdict of guilty, must return a special verdict on each overt act charged.
+
+> (4) Other Defenses. If any other defense cannot be reflected in a general verdict, and evidence of the defense is given at trial, the jury, if it so finds, shall declare that fact in its verdict.
