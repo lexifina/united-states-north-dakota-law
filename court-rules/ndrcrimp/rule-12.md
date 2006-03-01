@@ -1,31 +1,37 @@
 # N.D.R.Crim.P. 12 — PLEADINGS AND PRETRIAL MOTIONS
 
-**(a) Pleadings and Motions.** Pleadings in criminal proceedings are the indictment, information and complaint in district court, the complaint in municipal court, and the pleas of not guilty and guilty. All other pleas, demurrers and motions to quash are abolished. Defenses and objections raised before trial must be raised only by motion to dismiss or to grant appropriate relief, as provided in these Rules. Motion to suppress must be made after entry of a plea.
+**(a) Pleadings.** The pleadings in a criminal proceeding are the indictment, information and complaint in district court, the complaint in municipal court, and the pleas of not guilty and guilty.
 
-**(b) Pretrial Motions.** Any defense, objection, or request which is capable of determination without the trial of the general issue may be raised before trial by motion. The following must be raised prior to trial:
+**(b) Pretrial Motions.**
 
-> (1) Defenses and objections based on defects in the institution of the prosecution;
+> (1) In General. Rule 47 applies to a pretrial motion.
 
-> (2) Defenses and objections based on defects in the indictment, information, or complaint other than that it fails to show jurisdiction in the court or to charge an offense, which objections must be noticed by the court at any time during the pendency of the proceeding;
+> (2) Motions That May Be Made Before Trial. A party may raise by pretrial motion any defense, objection, or request that the court can determine without a trial of the general issue.
 
-> (3) Motions to suppress evidence on the ground that it was illegally obtained;
+> (3) Motions That Must Be Made Before Trial. The following must be raised before trial:
 
-> (4) Requests for discovery under Rule 16; or
+> > (A) a motion alleging a defect in instituting the prosecution;
 
-> (5) Requests for a severance of charges or defendants under Rule 14.
+> > (B) a motion alleging a defect in the indictment, information, or complaint—but at any time while the case is pending, the court may hear a claim that the indictment, information or complaint fails to invoke the court's jurisdiction or to state an offense;
 
-**(c) Motion Date.** At the time of the arraignment or as soon thereafter as practicable, the court may set a time for making pretrial motions and, if required, a later date for hearing.
+> > (C) a motion to suppress evidence;
 
-**(d) Notice by the Prosecution of the Intention to Use Evidence.**
+> > (D) a Rule 14 motion to sever charges or defendants; and
 
-> (1) At the Discretion of the Prosecution. At the arraignment, or as soon thereafter as is practicable, the prosecution may give notice to the defendant of its intention to use specified evidence at trial in order to afford the defendant an opportunity to raise objections to that evidence prior to trial under Subsection (b)(3).
+> > (E) a Rule 16 motion.
 
-> (2) At the Request of the Defendant. At the arraignment or as soon thereafter as is practicable, the defendant, in order to afford an opportunity to raise objections to evidence prior to trial under Subsection (b)(3), may request notice of the prosecution's intention to use in its evidence in chief at trial any evidence to which the defendant is entitled to discovery under Rule 16 subject to any relevant limitations prescribed in Rule 16.
+> (4) Notice of the Prosecution's Intent to Use Evidence.
 
-**(e) Ruling on Motion.** A motion before trial shall be determined before trial unless the court, upon a finding of good cause, orders that it be deferred for determination at the trial of the general issue or until after verdict, but no determination may be deferred if a party's right to appeal is adversely affected. If factual issues are involved in determining a motion, the court shall state its essential findings on the record.
+> > (A) At the Prosecution's Discretion. At the arraignment or as soon afterward as practicable, the government may notify the defendant of its intent to use specified evidence at trial in order to afford the defendant an opportunity to object before trial under Rule 12(b)(3)(C).
 
-**(f) Effect of Failure to Raise Defenses or Objections.** Failure by the defendant to raise defenses or objections or to make requests which must be made prior to trial, at the time set by the court pursuant to Subdivision (c), or prior to any extension thereof made by the court, shall constitute a waiver thereof, but the court for cause shown may grant relief from the waiver.
+> > (B) At the Defendant's Request. At the arraignment or as soon afterward as practicable, the defendant may, in order to have an opportunity to move to suppress evidence under Rule 12(b)(3)(C), request notice of the prosecution's intent to use (in its evidence-in-chief at trial) any evidence that the defendant may be entitled to discover under Rule 16.
 
-**(g) Records.** Except in municipal courts, a verbatim record shall be made of all proceedings at the hearing, including any findings of fact and conclusions of law made orally.
+**(c) Motion Deadline.** The court may, at the arraignment or as soon afterward as practicable, set a deadline for the parties to make pretrial motions and may also schedule a motion hearing.
 
-**(h) Effect of Determination.** If the court grants a motion based on a defect in the institution of the prosecution or in the complaint, indictment, or information, it may also order that the defendant be held in custody or that bail be continued for a specified time pending the filing of a new indictment, information, or complaint.
+**(d) Ruling on a Motion.** The court must decide every pretrial motion before trial unless it finds good cause to defer a ruling. The court must not defer ruling on a pretrial motion if the deferral will adversely affect a party's right to appeal. When factual issues are involved in deciding a motion, the court must state its essential findings on the record.
+
+**(e) Waiver of a Defense, Objection, or Request.** A party waives any Rule 12(b)(3) defense, objection, or request not raised by the deadline the court sets under Rule 12(c) or by any extension the court provides. For good cause, the court may grant relief from the waiver.
+
+**(f) Recording the Proceedings.** Except in municipal courts, a verbatim record must be made of all proceedings at the motion hearing, including any findings of fact and conclusions of law made orally by the court.
+
+**(g) Defendant's Continued Custody or Release Status.** If the court grants a motion to dismiss based on a defect in instituting the prosecution, in the complaint, in the indictment, or in the information, it may order the defendant to be held in custody or that bail be continued for a specified time until a new indictment, information, or complaint is filed.
