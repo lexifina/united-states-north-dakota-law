@@ -1,0 +1,3 @@
+# N.D.R.Crim.P. 53 — REGULATION OF CONDUCT IN THE COURTROOM [REPEALED]
+
+Repealed effective March 1, 2006.
