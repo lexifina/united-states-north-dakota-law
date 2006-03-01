@@ -1,3 +1,3 @@
 # N.D.R.Crim.P. 36 — CLERICAL ERROR
 
-Clerical mistakes in judgments, orders, or other parts of the record and errors in the record arising from oversight or omission may be corrected by the court at any time and after such notice, if any, as the court orders.
+After giving any notice it considers appropriate, the court may at any time correct a clerical error in a judgment, order, or other part of the record, or correct an error in the record arising from oversight or omission.
