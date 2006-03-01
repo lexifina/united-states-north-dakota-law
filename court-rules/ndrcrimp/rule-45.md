@@ -1,11 +1,29 @@
 # N.D.R.Crim.P. 45 — COMPUTING AND EXTENDING TIME
 
-**(a) Computation.** In computing any period of time, the day of the act or event from which the designated period of time begins to run may not be included. The last day of the period so computed must be included, unless it is a Saturday, a Sunday, or a legal holiday, in which event the period runs until the end of the next day which is not a Saturday, a Sunday, or a legal holiday. When a period of time prescribed or allowed is less than 11 days, intermediate Saturdays, Sundays, and legal holidays must be excluded in the computation. Service by facsimile transmission must be completed by 5:00 p.m., receiver's time, on a weekday, which is not a legal holiday, or service is considered made on the following weekday which is not a legal holiday.
+**(a) Computing Time.** The following rules apply in computing any period of time specified in these rules, any local rule, or any court order:
 
-**(b) Enlargement.** When an act is required or allowed to be done at or within a specified time, the court for cause shown may at any time in its discretion (1) with or without motion or notice, order the period enlarged if a request for enlargement is made before expiration of the period originally prescribed or as extended by a previous order, or (2) upon motion made after expiration of the specified period permit the act to be done if the failure to act was the result of excusable neglect; but the court may not extend the time for taking any action under Rules 29, 33, 34, 35, and 37, except to the extent and under the conditions stated in them.
+> (1) Day of the Event Excluded. Exclude the day of the act, or event, or default that begins the period.
 
-**(c) Unaffected by Expiration of Term.** The period of time provided for the doing of any act or the taking of any proceeding is not affected or limited by the continued existence or expiration of a term of court. The continued existence or expiration of a term of court in no way affects the power of a court to do any act or take any proceeding in any criminal action which is pending.
+> (2) Exclusion from Brief Periods. Exclude intermediate Saturdays, Sundays and legal holidays when the period is less than 11 days.
 
-**(d) For Motions; Affidavits.** A written motion, other than one which may be heard ex parte, and notice of the motion must be served at least 18 days before the motion may be heard, unless a different period is fixed by rule or court order. A party may apply ex parte for the court to hear a motion sooner than 18 days after service of the motion. When a motion is supported by affidavit, the affidavit must be served with the motion; and opposing affidavits may be served not less than 1 day before the hearing unless the court permits them to be served at a later time.
+> (3) Last Day. Include the last day of the period unless it is a Saturday, Sunday, legal holiday, or day on which weather or other conditions make the clerk's office inaccessible. When the last day is excluded, the period runs until the end of the next day that is not a Saturday, Sunday, legal holiday or day when the clerk's office is inaccessible.
 
-**(e) Additional Time After Service by Mail or Commercial Carrier.**Whenever a party has the right or is required to do an act within a prescribed period after service of a notice or other paper and the notice or paper is served by mail or third-party commercial carrier, 3 days must be added to the prescribed period.Service by facsimile transmission is not service by mail or third-party commercial carrier for purposes of this rule.
+> (4) Facsimile Service. Service by facsimile transmission must be completed by 5:00 p.m., receiver's time, on a weekday that is not a legal holiday, or service is considered made on the following weekday that is not a legal holiday.
+
+> (5) "Legal Holiday" Defined. As used in this rule, "legal holiday" means:
+
+> > (A) a specific day set aside as a holiday under N.D.C.C. § 1-03-01; or
+
+> > (B) any other day declared a public holiday by the President of the United States or the governor of this state.
+
+**(b) Extending Time.**
+
+> (1) In General. When an act must or may be done within a specified time, the court on its own may extend the time, or for good cause may do so on a party's motion made:
+
+> > (A) before the originally prescribed period or previously extended time expires; or
+
+> > (B) after the time expires if the party failed to act because of excusable neglect.
+
+> (2) Exceptions. The court may not extend the time for taking any action under Rules 29, 33, 34, 35, and 37, except as stated in those rules.
+
+**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party must or may do an act within a prescribed period after service of a notice or other document, and the notice or document is served by mail or third-party commercial carrier, three days must be added to the prescribed period. Service by facsimile transmission is not service by mail or third-party commercial carrier.
