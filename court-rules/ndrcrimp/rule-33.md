@@ -1,15 +1,19 @@
 # N.D.R.Crim.P. 33 — NEW TRIAL
 
-**(a) Grounds for Motion.** On a defendant's motion, the court may grant a new trial to that defendant if the interests of justice so require. A motion for a new trial must specify the alleged defects and errors with particularity.
+**(a) Defendant's Motion.** On the defendant's motion, the court may vacate any judgment and grant a new trial to that defendant if the interest of justice so requires. A motion for a new trial must specify the alleged defects and errors with particularity. If the case was tried without a jury, the court may take additional testimony and enter a new judgment.
 
-**(b) Motion Based on Newly Discovered Evidence.** A motion for a new trial based on newly discovered evidence must be supported by an affidavit. A motion for a new trial based on newly discovered evidence may only be made within 30 days after discovery of the facts on which the motion is made and within three years after the verdict or finding of guilty. But if an appeal is pending, the court may grant the motion only on remand of the case.
+**(b) Motions.**
 
-**(c) Motion Based on Other Ground.** A motion for a new trial based on jury misconduct must be supported by an affidavit. A motion for a new trial based on any other grounds may be made on the file, exhibits, and minutes of the court. Pertinent facts not a part of the minutes may be shown by affidavit except as otherwise provided in these Rules. Either party may procure a complete or partial transcript of the proceedings for use upon the hearing of the motion. A motion may only be made within 7 days after the verdict or finding of guilty or within such further time as the court may fix during the 7-day period.
+> (1) Newly Discovered Evidence. Any motion for a new trial based on newly discovered evidence must be filed within three years after the verdict or finding of guilty and be supported by an affidavit.
 
-**(d) Affidavits.**
+> (2) Other Grounds. Any motion for a new trial based on any reason other than newly discovered evidence must be filed within 10 days after the verdict or finding of guilty, or within such further time frame as the court sets during the 10-day period. Any motion for a new trial based on jury misconduct must be supported by an affidavit. Any motion for a new trial based on any other grounds may be made on the file, exhibits, and minutes of the court. Pertinent facts not a part of the minutes may be shown by affidavit except as otherwise provided in these rules. Either party may procure a complete or partial transcript of the proceedings for use on the hearing of the motion.
 
-> 1. If a motion for a new trial is based on an affidavit, the affidavit must be served with the notice of motion. The opposing party shall have 7 days after service within which to serve opposing affidavits, which period may be extended by court order. The court may permit reply affidavits.
+> (3) Appeal Pending. If an appeal is pending, the court may not grant a motion for a new trial until the case is remanded.
 
-> 2. If an affidavit is presented to the court in support of or in opposition to a motion for a new trial and the affiant is a resident of this State, the court may compelthe affiant's attendance at a hearing for examination under oath.
+**(c) Affidavits.**
 
-**(e) Other Post-Conviction Remedies.** Nothing in this Rule may be construed to affect the remedies provided by N.D.C.C. Ch. 29-32.1.
+> (1) Response to Affidavit. If a motion for a new trial is based on an affidavit, the affidavit must be served with the notice of motion. The opposing party may respond with opposing affidavits, which must be served within 10 days after service of the motion for new trial. The court may extend the period for filing an opposing affidavit and may permit reply affidavits.
+
+> (2) Affiant's Attendance. If an affidavit is presented to the court in support of or in opposition to a motion for a new trial and the affiant is a resident of this state, the court may require the affiant to attend a hearing for examination under oath.
+
+**(d) Other Post-Conviction Remedies.** Nothing in this rule may be construed to affect the remedies provided by N.D.C.C. ch. 29-32.1.
