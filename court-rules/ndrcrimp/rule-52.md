@@ -1,5 +1,5 @@
 # N.D.R.Crim.P. 52 — HARMLESS AND OBVIOUS ERROR
 
-**(a) Harmless Error.** Any error, defect, irregularity or variance which does not affect substantial rights shall be disregarded.
+**(a) Harmless Error.** Any error, defect, irregularity or variance that does not affect substantial rights must be disregarded.
 
-**(b) Obvious Error.** Obvious errors or defects affecting substantial rights may be noticed although they were not brought to the attention of the court.
+**(b) Obvious Error.** An obvious error or defect that affects substantial rights may be considered even though it was not brought to the court's attention.
