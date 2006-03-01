@@ -1,15 +1,27 @@
 # N.D.R.Crim.P. 38 — STAY OF EXECUTION AND RELIEF PENDING REVIEW
 
-**(a) Stay of Execution.**
+**(a) Imprisonment.** If the defendant is released pending appeal under N.D.R.App.P. 9, the court must stay a sentence of imprisonment.
 
-> (1) Death. A sentence of death shall be stayed pending the determination of any appeal or other review by an appropriate court of this State.
+**(b) Fine.** If the defendant appeals, the court may stay a sentence to pay a fine, fee or costs. The court may stay the sentence on any terms considered appropriate and may require the defendant to:
 
-> (2) Imprisonment. A sentence of imprisonment is stayed if an appeal is taken and the defendant is released pending disposition of the appeal pursuant to Rule 9(b), North Dakota Rules of Appellate Procedure.
+> (1) deposit all or part of the fine, fee or costs with the clerk;
 
-> (3) Fine. A sentence to pay a fine or a fine and costs, if an appeal is taken, may be stayed by the trial court upon such terms as the court considers proper. The trial court may require the defendant pending appeal to deposit the whole or any part of the fine and costs with the clerk, or to give bond for the payment thereof, or to submit to an examination of assets, and it may make any appropriate order to restrain the defendant from dissipating assets.
+> (2) post a bond to pay the fine, fee or costs; or
 
-> (4) Probation. An order placing the defendant on probation may be stayed if an appeal is taken. If the order is stayed the court shall fix the terms of the stay.
+> (3) submit to an examination concerning the defendant's assets and, if appropriate, order the defendant to refrain from dissipating assets.
 
-**(b) [Reserved for Future Use.}**
+**(c) Probation.** If the defendant appeals, the court may stay a sentence of probation. The court must set the terms of any stay.
 
-**(c) [Reserved for Future Use.}**
+**(d) Restitution and Notice to Victims.**
+
+> (1) In General. If the defendant appeals, the court may stay, on any terms considered appropriate, any sentence providing for restitution or notice to victims.
+
+> (2) Ensuring Compliance. The court may issue any order reasonably necessary to ensure compliance with a restitution order or a notice order after disposition of an appeal, including:
+
+> > (A) a restraining order;
+
+> > (B) an injunction;
+
+> > (C) an order requiring the defendant to deposit all or part of any monetary restitution into the district court's registry; or
+
+> > (D) an order requiring the defendant to post a bond.
