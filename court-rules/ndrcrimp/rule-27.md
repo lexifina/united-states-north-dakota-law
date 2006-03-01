@@ -1,3 +1,3 @@
 # N.D.R.Crim.P. 27 — PROOF OF OFFICIAL RECORD
 
-An official record or an entry therein or the lack of such record or entry may be proved in the same manner as in civil actions.
+A party may prove an official record , an entry in such a record, or the lack of a record or entry in the same manner as in a civil action.
