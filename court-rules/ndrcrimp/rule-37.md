@@ -16,13 +16,13 @@
 
 **(d) Effect of a Motion on a Notice of Appeal.**
 
-> (1) If a defendant timely makes any of the following motions under the North Dakota Rules of Criminal Procedure, the notice of appeal from a judgment of conviction must be filed within 30 days after the entry of the order disposing of the last such remaining motion, or within 30 days after the entry of the judgment of conviction, whichever period ends later;
+> (1) If a defendant timely makes any of the following motions under the North Dakota Rules of Criminal Procedure, the notice of appeal from a judgment of conviction must be filed within 30 days after the entry of the order disposing of the last such remaining motion, or within 30 days after the entry of the judgment of conviction, whichever period ends later:
 
-> > (i) for a new trial under Rule 33, but if based on newly discovered evidence, only if the motion is made no later than 30 days after the entry of the judgment; or
+> > (A) for a new trial under Rule 33, but if based on newly discovered evidence, only if the motion is made no later than 30 days after the entry of the judgment; or
 
-> > (ii) for arrest of judgment under Rule 34.
+> > (B) for arrest of judgment under Rule 34.
 
-**(e) [Extension of Time].** Upon a finding of excusable neglect or good cause, the municipal court may, before or after the time has expired, with or without motion and notice, extend the time to file a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+**(e) Extension of Time.** Upon a finding of excusable neglect or good cause, the municipal court may, before or after the time has expired, with or without motion and notice, extend the time to file a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
 **(f) Content of the Notice of Appeal.** The notice of appeal must:
 
@@ -32,16 +32,16 @@
 
 > (3) name the district court to which the appeal is taken.
 
-**(g) Serving the Notice of Appeal.**
+**(g) Serving the notice of appeal.**
 
-> (1) The municipal court clerk shall promptly serve notice of the filing of the notice of appeal by mailing or sending by third-party commercial carrier a copy of the notice of appeal to the clerk of district court and each party's counsel of record -- excluding the appellant's -- or, if a party is proceeding pro se, to the party's last know address.The municipal court clerk shall note on, each copy, the date when the notice of appeal was filed.
+> (1) The municipal court clerk must promptly serve notice of the filing of the notice of appeal by mailing or sending by third-party commercial carrier a copy of the notice of appeal to the clerk of district court and each party's counsel of record--excluding the appellant's--or, if a party is proceeding pro se, to the party's last-known address. The municipal court clerk must note on each copy the date the notice of appeal was filed.
 
-> (2) The municipal court clerk's failure to serve a copy of the notice of appeal does not affect the validity of the appeal. The municipal court clerk shall note on the docket the names of the parties to whom the clerk sends copies and the date they were sent. Service is sufficient despite the death of a party or the party's counsel.
+> (2) The municipal court clerk's failure to serve a copy of the notice of appeal does not affect the validity of the appeal. The municipal court clerk must note on the docket the names of the parties to whom the clerk sends copies and the date they were sent. Service is sufficient despite the death of a party or the party's counsel.
 
-**(h) Transmittal to District Court.** Within five days after the notice of appeal is filed, the municipal court clerk, or the judge if there is no clerk, shall transmit to the clerk of district court all documents and papers filed in the action, which shall be docketed by the clerk of district court without charge to the appellant.
+**(h) Transmittal to District Court.** Within five days after the notice of appeal is filed, the municipal court clerk, or the judge if there is no clerk, must transmit to the clerk of district court all documents filed in the action, which must be docketed by the clerk of district court without charge to the appellant.
 
 **(i) Designation of Parties on Appeal.** A party appealing is the appellant and an adverse party is the appellee, but the title of the action is not changed as a consequence of the appeal.
 
-**(j) Effect and Scope of Appeal.** A perfected appeal to the district court transfers the action for trial anew.An appeal from a judgment of conviction constitutes an appeal from any verdict of guilty upon which the judgment is rendered.
+**(j) Effect and Scope of Appeal.** A perfected appeal to the district court transfers the action for trial anew. An appeal from a judgment of conviction constitutes an appeal from any verdict of guilty upon which the judgment is rendered.
 
-**(k) Supervision in District Court.** The supervision and control of the proceedings on appeal shall be in the district court from the time an appeal is taken except as otherwise provided in these rules.The district court, at any time after an appeal is taken, may entertain a motion to dismiss the appeal or direct the municipal court to modify or vacate any order made by the municipal court or by any judge relating to the prosecution of the appeal, including any order fixing or denying bail.
+**(k) Supervision in District Court.** The supervision and control of the proceedings on appeal will be in the district court from the time an appeal is taken except as otherwise provided in these rules. The district court, at any time after an appeal is taken, may hear a motion to dismiss the appeal or direct the municipal court to modify or vacate any order made by the municipal court or by any judge relating to the prosecution of the appeal, including any order fixing or denying bail.
