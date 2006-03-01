@@ -2,48 +2,128 @@
 
 **(a) Disclosure of Evidence by Prosecuting Attorney.**
 
-> 1) Information Subject to Disclosure.
+> (1) Information Subject to Disclosure.
 
-> > (A) Statement of Defendant. Upon written request of a defendant, the prosecuting attorney shall disclose to the defendant and make available for inspection, copying, or photographing: (i) any relevant written or recorded statements made by the defendant, or copies thereof, within the possession, custody, or control of the prosecution, the existence of which is known, or by the exercise of due diligence may become known, to the prosecuting attorney; (ii) that portion of any written record containing the substance of any oral statement made by the defendant, whether before or after arrest, in response to interrogation by any person then known to the defendant to be an agent of the government; (iii) recorded testimony of the defendant before a grand jury concerning the offense charged; and (iv) the substance of any other oral statement made by the defendant whether before or after arrest in response to interrogation by any person then known by the defendant to be a government agent. Upon request of a defendant, which is an organization such as a corporation, partnership, association, or labor union, the prosecution must disclose to the defendant any of the foregoing statements made by a person who the prosecution contends (i) was, at the time of making the statement so situated as a director, officer, employee, or agent as to have been legally able to bind the defendant in respect to the subject of the statement or (ii) was, at the time of the offense, personally involved in the alleged conduct constituting the offense and so situated as a director, officer, employee, or agent as to have been legally able to bind the defendant in respect to that alleged conduct in which the person was involved.
+> > (A) Statement of Defendant. Upon a defendant's written request, the prosecuting attorney must disclose to the defendant and make available for inspection, copying, or photographing all of the following:
 
-> > (B) Defendant's Previous Record. Upon written request of the defendant, the prosecution shall furnish to the defendant a copy of the defendant's previous criminal record, if any, as is within the possession, custody, or control of the prosecution, the existence of which is known, or by the exercise of due diligence may become known, to the prosecuting attorney.
+> > > (i) any relevant written or recorded statement by the defendant, if:
 
-> > (C) Documents and Tangible Objects. Upon written request of a defendant, the prosecuting attorney shall permit the defendant to inspect and copy or photograph books, papers, documents, photographs, tangible objects, buildings, or places, or copies or portions thereof, which are within the possession, custody, or control of the prosecution, and which are material to the preparation of the defendant's defense, or are intended for use by the prosecutor as evidence in chief at the trial, or were obtained from or belong to the defendant.
+> > > —the statement is within the prosecution's possession, custody, or control; and
 
-> > (D) Reports of Examinations and Tests. Upon written request of a defendant the prosecuting attorney shall permit the defendant to inspect and copy or photograph any results or reports of physical or mental examinations, and of scientific tests or experiments, or copies thereof, within the possession, custody, or control of the prosecution, the existence of which is known, or by the exercise of due diligence may become known, to the prosecuting attorney, and which are material to the preparation of the defense or are intended for use by the prosecutor as evidence in chief at the trial.
+> > > —the prosecuting attorney knows—or through due diligence could know—that the statement exists;
 
-> (2) Information Not Subject to Disclosure. Except as provided in paragraphs (A), (B), and (D) of paragraph (1), this rule does not authorize the discovery or inspection of reports, memoranda, or other internal prosecution documents made by prosecution agents in connection with the investigation or prosecution of the case, or of statements made by prosecution witnesses or prospective prosecution witnesses (other than the defendant) to agents of the prosecution except as provided in subdivision (f) of this Rule.
+> > > (ii) the portion of any written record containing the substance of any relevant oral statement made before or after arrest if the defendant made the statement in response to interrogation by a person the defendant knew was a government agent;
 
-**(b) Disclosure of Evidence by the Defendant.**
+> > > (iii) the defendant's recorded testimony before a grand jury relating to the charged offense; and
+
+> > > (iv) the substance of any other oral statement made by the defendant, before or after arrest, in response to interrogation by a person the defendant knew was a government agent.
+
+> > (B) Organizational Defendant. Upon a defendant's request, if the defendant is an organization such as a corporation, partnership, association, or labor union, the prosecution must disclose to the defendant any statements described in Rule 16(a)(1)(A) if the prosecution contends that the person making the statement:
+
+> > > (i) was legally able to bind the defendant regarding the subject of the statement because of that person's position as the defendant's director, officer, employee, or agent; or
+
+> > > (ii) was personally involved in the alleged conduct constituting the offense and was legally able to bind the defendant regarding that conduct because of that person's position as the defendant's director, officer, employee, or agent.
+
+> > (C) Defendant's Previous Record. Upon a defendant's written request, the prosecution must furnish the defendant with a copy of the defendant's prior criminal record, if any, that is within the prosecution's possession, custody, or control if the prosecuting attorney knows—or through due diligence could know—that the record exists.
+
+> > (D) Documents and Objects. Upon a defendant's written request, the prosecuting attorney must permit the defendant to inspect and to copy or photograph books, papers, documents, data, photographs, tangible objects, buildings, or places, or copies or portions of any of these items, if the item is within the prosecution's possession, custody, or control, and:
+
+> > > (i) the item is material to preparing the defense;
+
+> > > (ii) the prosecution intends to use the item in its case-in-chief at trial; or
+
+> > > (iii) the item was obtained from or belongs to the defendant.
+
+> > (E) Reports of Examinations and Tests. Upon a defendant's written request, the prosecuting attorney must permit a defendant to inspect and to copy or photograph the results or reports of any physical or mental examinations, and of any scientific tests or experiments if:
+
+> > > (i) the item is within the prosecution's possession, custody, or control;
+
+> > > (ii) the prosecuting attorney knows—or through due diligence could know—that the item exists; and
+
+> > > (iii) the item is material to preparing the defense or the prosecution intends to use the item in its case-in-chief at the trial.
+
+> > (F) Expert Witnesses. Upon a defendant's written request, the prosecution must give to the defendant a written summary of any testimony that the prosecution intends to use under N.D.R.Ev. 702, 703, or 705 during its case-in-chief at trial. If the prosecution requests discovery under Rule 16(b)(1)(C)(ii) and the defendant complies, the prosecution must, upon the defendant's written request, give to the defendant a written summary of testimony that the government intends to use under N.D.R.Ev. 702, 703, or 705 as evidence at trial on the issue of the defendant's mental condition. Expert witness summaries must describe the witness's opinions, the bases and reasons for those opinions, and the witness's qualifications.
+
+> (2) Information Not Subject to Disclosure. Except as Rule 16(a)(1) provides otherwise, this rule does not authorize the discovery or inspection of reports, memoranda, or other internal prosecution documents made by an attorney for the prosecution or other prosecution agent in connection with investigating or prosecuting the case. Nor does this rule authorize the discovery or inspection of statements made by prosecution witnesses or prospective prosecution witnesses (other than the defendant) to agents of the prosecution except as provided in Rule 16 (f).
+
+**(b) Defendant's Disclosure.**
 
 > (1) Information Subject to Disclosure.
 
-> > (A) Documents and Tangible Objects. If the defendant, in writing, requests disclosure under subdivision (a)(1)(C) or (D), upon compliance with the request by the prosecution, the defendant, upon written request of the prosecution, shall permit the prosecution to inspect and copy or photograph books, papers, documents, photographs, tangible objects, or copies or portions thereof, which the defendant intends to produce in chief at the trial and which are within its possession, custody, or control.
+> > (A) Documents and Objects. If a defendant, in writing, requests disclosure under Rule 16 (a)(1)(C) or (D), and the prosecution complies, then the defendant, upon written request of the prosecution, must permit the prosecution to inspect and to copy or photograph books, papers, documents, data, photographs, tangible objects, buildings or places, or copies or portions of any of these items if:
 
-> > (B) Reports of Examinations and Tests. If the defendant, in writing, requests disclosure under subdivision (a)(1)(C) or (D) upon compliance with the request by the prosecution, the defendant, on written request of the prosecution, shall permit the prosecution to inspect and copy or photograph any results or reports of physical or mental examinations and of scientific tests or experiments made in connection with the particular case, or copies thereof, within the possession or control of the defendant, which the defendant intends to introduce as evidence in chief at the trial or which were prepared by a witness whom the defendant intends to call at the trial when the results or reports relate to the witness' testimony.
+> > > (i) the item is within the defendant's possession, custody, or control: and
 
-> (2) Information Not Subject to Disclosure. Except as to scientific or medical reports, this subdivision does not authorize the discovery or inspection of reports, memoranda, or other internal defense documents made by the defendant or the defendant's attorneys or agents in connection with the investigation or defense of the case, or of statements made by the defendant, or by prospective prosecution or defense witnesses to the defendant or to the defendant's agents or attorneys.
+> > > (ii) the defendant intends to use the item in the defendant's case-in-chief at trial.
 
-**(c) Continuing Duty to Disclose.** If, before or during trial, a party discovers additional evidence or material previously requested or ordered which is subject to discovery or inspection under this Rule, the party shall promptly notify the other party or the other party's attorney or the court of the existence of the additional material.
+> > (B) Reports of Examinations and Tests. If a defendant, in writing, requests disclosure under Rule 16(a)(1)(C) or (D) and the prosecution complies, the defendant, upon written request of the prosecution, must permit the prosecution to inspect and to copy or photograph the results or reports of any physical or mental examination and of any scientific test or experiment if:
 
-**(d) Regulation of Discovery.**
+> > > (i) the item is within the defendant's possession, custody, or control; and
 
-> (1) Protective and Modifying Orders. Upon a sufficient showing the court at any time may order that the discovery or inspection be denied, restricted, or deferred or make such other order as is appropriate. Upon motion by a party, the court may permit the party to make the showing, in whole or in part, in the form of a written statement to be inspected by the court in camera. If the court enters an order granting relief following a showing in camera, the entire text of the party's statement must be sealed and preserved in the records of the court to be made available to the appellate court in the event of an appeal.
+> > > (ii) the defendant intends to use the item in the defendant's case-in-chief at trial or intends to call the witness who prepared the report and the report relates to the witness's testimony.
 
-> (2) Failure to Comply With Request. If at any time during the course of the proceedings it is brought to the attention of the court that a party has failed to comply with this Rule or with an order issued pursuant to this Rule, the court may order that party to permit the discovery or inspection of materials not previously disclosed, grant a continuance, prohibit the party from introducing in evidence the material not disclosed, relieve the requesting party from making a disclosure required by this Rule, or it may enter such other order as it deems just under the circumstances. The court may specify the time, place, and manner of making the discovery and inspection and may prescribe such terms and conditions as are just.
+> > (C) Expert Witnesses. The defendant must, upon written request of the prosecution, give to the prosecution a written statement of any testimony that the defendant intends to use under N.D.R.Ev. 702, 703, or 705 as evidence at trial, if:
+
+> > > (i) the defendant requests disclosure under Rule 16(a)(1)(E) and the prosecution complies; or
+
+> > > (ii) the defendant has given notice under Rule 12.2(b) of an intent to present expert testimony on the defendant's mental condition.
+
+> > > This summary must describe the witness's opinions, the bases and reasons for these opinions, and the witness's qualifications.
+
+> (2) Information not Subject to Disclosure. Except for scientific or medical reports, Rule 16(b) does not authorize the discovery or inspection of reports, memoranda, or other documents made by the defendant or the defendant's attorney or agent during the case's investigation or defense or of statements made to the defendant, or the defendant's attorney or agent, by the defendant, a prosecution or defense witness, or a prospective prosecution or defense witness.
+
+**(c) Continuing Duty to Disclose.** A party who discovers additional evidence or material before or during trial must promptly disclose its existence to the other party or the court if:
+
+> (1) the evidence or material is subject to discovery or inspection under this rule; and
+
+> (2) the other party previously requested, or the court ordered, its production.
+
+**(d) Regulating Discovery.**
+
+> (1) Protective and Modifying Orders. At any time the court may, for good cause, deny, restrict, or defer discovery or inspection, or grant other appropriate relief. Upon motion, the court may permit a party to show good cause by a written statement that the court will inspect in camera. If relief is granted following a showing in camera, the court must preserve the entire text of the party's statement under seal.
+
+> (2) Failure to Comply. If a party fails to comply with this rule or with an order issued under this rule, the court may:
+
+> > (i) order that party to permit the discovery or inspection: specify its time, place and manner; and prescribe other just terms and conditions;
+
+> > (ii) grant a continuance ;
+
+> > (iii) prohibit that party from introducing the undisclosed evidence;
+
+> > (iv) relieve the requesting party from making a disclosure required by this rule; or
+
+> > (v) enter any other order that is just under the circumstances.
 
 **(e) Alibi Witnesses.** Discovery of alibi witnesses is governed by Rule 12.1.
 
 **(f) Demands for Production of Names, Addresses, and Statements of Witnesses; Statements of Codefendants; Statements of Other Persons.**
 
-> (1) Names, Addresses, and Statements of Prosecution Witnesses. Upon written request of the defendant, the prosecution shall furnish to the defendant a written list of the names and addresses of all prosecution witnesses, and any statements made by them, whom the prosecuting attorney intends to call in the presentation of the case in chief, together with any records of prior criminal convictions of any of those witnesses which are within the knowledge of the prosecuting attorney. If a written request for discovery of the names, addresses, and statements of witnesses has been made by a defendant, the prosecuting attorney must be allowed to perpetuate the testimony of those witnesses in accordance with the provisions of Rule 15.
+> (1) Names, Addresses, and Statements of Prosecution Witnesses. Upon a defendant's written request, the prosecution must furnish the defendant:
 
-> (2) Statements of Codefendants. Upon written request of the defendant, the prosecution shall permit the defendant to inspect and copy or photograph any relevant written or recorded confession, admission, or statement of a codefendant, or copies thereof, within the possession, custody, or control of the prosecution, the existence of which is known, or by the exercise of due diligence may become known, to the prosecuting attorney.
+> > (A) a written list of the names and addresses of all prosecution witnesses whom the prosecution intends to call during its case-in-chief;
 
-> (3) Statements of Other Persons. Upon written request of the defendant, the prosecution shall permit the defendant to inspect and copy or photograph any relevant written or recorded statement of any person, or copies thereof, within the possession, custody, or control of the prosecution, the existence of which is known to the prosecuting attorney and which is not available to the defendant under subdivision (a) or paragraph (1) or (2) of this subdivision.
+> > (B) any statements made by the listed prosecution witnesses; and
 
-> (4) The term "statement," as used in this subdivision, means:
+> > (C) any records of prior criminal convictions of the listed prosecution witnesses that the prosecuting attorney knows—or by the exercise of due diligence could know—to exist.
 
-> > (i) a written statement made by the witness, codefendant, or other person and signed or otherwise adopted by the declarant; or
+> > If a defendant makes a written request for discovery of the names, addresses, and statements of witnesses, the prosecuting attorney must be allowed to perpetuate the testimony of those witnesses under Rule 15.
 
-> > (ii) a stenographic, mechanical, electrical, or other record, or a transcription thereof, which is a substantially verbatim recital of an oral statement made by the witness, codefendant, or other person to an agent of the prosecution and recorded contemporaneously with the making of the oral statement.
+> (2) Statements of Codefendants. Upon a defendant's written request the prosecution must permit the defendant to inspect and to copy or photograph any relevant written or recorded confession, admission, or statement of a codefendant, or copies of any of these items if:
+
+> > (A) the item is within the prosecution's possession, custody, or control; and
+
+> > (B) the prosecuting attorney knows—or through due diligence could know—that the item exists.
+
+> (3) Statements of Other Persons. Upon a defendant's written request, the prosecution must permit the defendant to inspect and to copy or photograph any relevant written or recorded statement of any person if:
+
+> > (A) the statement is within the prosecution's possession, custody, or control;
+
+> > (B) the prosecuting attorney knows—or through the exercise of due diligence could know—that the statement exists; and
+
+> > (C) the statement is not available to the defendant under Rule 16(a) or 16(f)(1) and (2).
+
+> (4) The term "statement," as used in Rule 16(f) means:
+
+> > (A) a written statement made by the witness, codefendant, or other person and signed or otherwise adopted by the declarant; or
+
+> > (B) a stenographic, mechanical, electronic, or other record, or a transcription of a record, which is a substantially verbatim recital of an oral statement made by the witness, codefendant, or other person to an agent of the prosecution and recorded contemporaneously with the making of the oral statement.
