@@ -1,7 +1,13 @@
 # N.D.R.Crim.P. 10 — ARRAIGNMENT
 
-**(a) In General.** Arraignment must be conducted in open court and consists of reading the indictment, information, or complaint to the defendant or stating to the defendant the substance of the charge and calling on the defendant to plead thereto.
+**(a) In General.** Arraignment must be conducted in open court and consists of:
 
-**(b) Defendant's Rights.** The defendant must be given a copy of the indictment, information, or complaint before being called upon to plead. If the defendant appears at the arraignment without counsel, the defendant must be informed of the right to counsel as provided in Rule 44.
+> (1) ensuring the defendant has a copy of the indictment, information, or complaint;
 
-**(c) Interactive Television.** Interactive television may be used to arraign a defendant if the defendant does not object.
+> (2) reading the indictment, information, or complaint to the defendant or stating to the defendant the substance of the charge; and then
+
+> (3) asking the defendant to plead to the indictment, information or complaint.
+
+If the defendant appears at the arraignment without counsel, the defendant must be informed of the right to counsel as provided in Rule 44.
+
+**(b) Interactive Television.** Interactive television may be used to arraign a defendant as permitted by N.D. Sup. Ct. Admin. R 52.
