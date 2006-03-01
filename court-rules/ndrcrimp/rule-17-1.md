@@ -2,70 +2,72 @@
 
 **(a) Setting of Omnibus Hearing.**
 
-> (1) If a plea of guilty is not entered at the arraignment, the court may, with agreement of the parties, set a time for an Omnibus Hearing.
+> (1) If a guilty plea is not entered at the arraignment, the court may, with agreement of the parties, schedule an omnibus hearing.
 
-> (2) In determining the date for the Omnibus Hearing the court shall allow counsel sufficient time:
+> (2) In scheduling an omnibus hearing the court must allow counsel time:
 
-> > (i) to initiate and complete discovery required or authorized under this Rule;
+> > (A) to initiate and complete discovery;
 
-> > (ii) to conduct further investigation necessary to the defendant's case; and
+> > (B) to conduct investigation necessary to the defendant's case; and
 
-> > (iii) to continue plea discussion.
+> > (C) to continue plea discussion.
 
 **(b) Omnibus Hearing.**
 
-> (1) At the Omnibus Hearing, the trial court, in the presence of counsel and the defendant, unless the defendant waives the right to be present, shall proceed in accordance with the following checklist:
+> (1) At the omnibus hearing, the court, in counsel and defendant's presence--unless the defendant waives the right to be present-- must:
 
-> > (i) ensure that rules regarding provisions of counsel have been complied with;
+> > (A) ensure that, if required, counsel has been appointed for the defendant;
 
-> > (ii) ascertain whether the parties have completed the discovery authorized under Rule 16, and if not, make orders appropriate to expedite completion;
+> > (B) determine whether discovery is complete, and, if not, make orders to expedite completion;
 
-> > (iii) ascertain whether there are requests for additional disclosures under Rule 16;
+> > (C) determine whether there are requests for additional disclosures under Rule16;
 
-> > (iv) make rulings on any motions or other requests then pending, and ascertain whether any additional motions or requests will be made at the hearing or continued portions thereof;
+> > (D) rule on any pending motion or request and determine whether any additional motion or request will be made at the hearing or a continued hearing;
 
-> > (v) ascertain whether there are any procedural or constitutional issues which should be considered;
+> > (E) determine whether any procedural or constitutional issues exist;
 
-> > (vi) upon agreement of counsel, or upon a finding that the trial is likely to be protracted or otherwise unusually complicated, set a time for a Pretrial Conference under Subdivision (c);and
+> > (F) on agreement of counsel, or on a finding that the trial may be protracted or complex, schedule a pretrial conference under Rule 17.1(c); and
 
-> > (vii) upon the defendant's request, permit a change of plea.
+> > (G) on the defendant's request, permit a change of plea.
 
-> (2) Unless the court otherwise directs, all motions and other requests prior to trial shall be reserved for and presented orally at the Omnibus Hearing. All issues presented at the Omnibus Hearing may be raised without prior notice either by counsel or by the court. If discovery, investigation, or preparation on an evidentiary hearing or a formal presentation is necessary for a fair determination of any issue, the Omnibus Hearing may be continued until all matters are properly disposed of.
+> (2) Unless the court otherwise directs, any pretrial motion or request must be presented at the omnibus hearing. All issues presented at the omnibus hearing may be raised without prior notice by counsel or the court. If discovery, investigation, an evidentiary hearing, or a formal presentation is necessary for a fair determination of any issue, the omnibus hearing may be continued.
 
-> (3) Any pretrial motion, request or issue which is not raised at the Omnibus Hearing shall be deemed waived, unless the party concerned did not have the information necessary to make the motion or request or raise the issue.
+> (3) Any pretrial motion, request or issue not raised at the omnibus hearing is waived, unless the party did not have the information necessary to make the motion or request or raise the issue.
 
-> (4) Stipulations by any party or the party's counsel are binding upon the parties at trial unless set aside or modified by the court in the interests of justice.
+> (4) Stipulations by any party or party counsel will bind the parties at trial unless set aside or modified by the court in the interests of justice.
 
-> (5) A record should be made of all proceedings at the hearing: such a record may be either a verbatim record, or a summary memorandum (dictated or written on an appropriate court-established form) indicating disclosures made, rulings and orders of the court, stipulations, and any other matters determined or pending.
+> (5) A record must be made of all proceedings at the hearing indicating disclosures made, rulings and orders of the court, stipulations, and any other matters determined or pending.
 
 **(c) Pretrial Conference.**
 
-> (1) If a trial is likely to be protracted or otherwise unusually complicated, or upon request by agreement of counsel, the trial court may (in addition to the Omnibus Hearing) hold one or more Pretrial Conferences, with counsel and the defendant present, unless the defendant waives the right to be present, to consider such matters as will promote a fair and expeditious trial, including:
+> (1) On its own, or on a party's motion, the court may hold one or more pretrial conferences--in addition to the omnibus hearing--to promote a fair and expeditious trial. Counsel and the defendant must be present at any pretrial conference, unless the defendant waives the right to be present.
 
-> > (i) making stipulations as to facts;
+> (2) A pretrial conference may be held for purposes including:
 
-> > (ii) marking exhibits;
+> > (A) making stipulations to facts;
 
-> > (iii) waiving foundation as to exhibits;
+> > (B) marking exhibits;
 
-> > (iv) deleting from statements material prejudicial to a co-defendant;
+> > (C) waiving foundation to exhibits;
 
-> > (v) severance of defendants or offenses;
+> > (D) deleting from statements material prejudicial to a codefendant;
 
-> > (vi) arranging for seating of defendants and counsel;
+> > (E) severance of defendants or offenses;
 
-> > (vii) examining juror lists and questionnaires;
+> > (F) arranging for seating of defendants and counsel;
 
-> > (viii) instructing as to conduct of voir dire;
+> > (G) examining juror lists and questionnaires;
 
-> > (ix) deciding the number and use of peremptory challenges;
+> > (H) instructing the conduct of voir dire;
 
-> > (x) establishing procedure on objections when there are multiple counsel;
+> > (I) deciding the number and use of peremptory challenges;
 
-> > (xi) establishing order of presentation of evidence and arguments when there are multiple defendants;
+> > (J) establishing procedure on objections when there are multiple counsel;
 
-> > (xii) establishing order of cross-examination when there are multiple defendants;and
+> > (K) establishing order of presentation of evidence and arguments when there are multiple defendants;
 
-> > (xiii) providing for necessary temporary absence of defense counsel during trial.
+> > (L) establishing order of cross-examination when there are multiple defendants; and
 
-> (2) Conferences must be recorded verbatim. At the conclusion of a conference, a pretrial order, or memorandum of the matters agreed upon, must be signed by counsel, approved by the court and filed, which is binding upon the parties at trial, on appeal, and in post-conviction proceedings unless set aside or modified by the court in the interests of justice. However, admissions of fact by a defendant if present bind the defendant only if included in the pretrial order and signed by the defendant as well as by the defendant's attorney.
+> > (M) providing for necessary temporary absence of defense counsel during trial.
+
+> (3) Pretrial conferences must be recorded verbatim. At the conclusion of a conference, a pretrial order, or memorandum of the matters agreed upon, must be signed by counsel, approved by the court and filed. The order will bind the parties at trial, on appeal, and in postconviction proceedings unless the court, in the interests of justice, sets it aside or modifies it. The prosecution may not use any statement or admission made during a pretrial conference by the defendant or the defendant's attorney unless it is in writing and is signed by the defendant and the defendant's attorney.
