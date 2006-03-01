@@ -1,3 +1,5 @@
 # N.D.R.Crim.P. 14 — RELIEF FROM PREJUDICIAL JOINDER
 
-If it appears that a defendant or the prosecution is prejudiced by a joinder of offenses or of defendants in an indictment, information, or complaint, or by such joinder for trial together, the court may order an election or separate trials of counts, grant a severance of defendants or provide whatever relief justice requires. In ruling on a motion by a defendant for severance the court may order the prosecuting attorney to deliver to the court for inspection in camera any statements or confessions made by the defendants which the prosecution intends to introduce in evidence at the trial.
+**(a) Relief.** If the joinder of offenses or defendants in an indictment, an information, a complaint, or a consolidation for trial appears to prejudice a defendant or the prosecution, the court may order separate trials of counts, sever the defendants' trials, or provide any other relief that justice requires.
+
+**(b) Defendant's Statements.** Before ruling on a defendant's motion to sever, the court may order the prosecuting attorney to deliver to the court for in camera inspection any defendant's statements that the prosecution intends to use as evidence.
