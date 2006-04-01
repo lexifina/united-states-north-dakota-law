@@ -8,7 +8,7 @@ The North Dakota Judicial System encourages greater understanding and exchange o
 
 The Committee on Tribal and State Court Affairs is a standing committee of the North Dakota Supreme Court. The Chief Justice appoints the chair and vice-chair of the Committee.
 
-**Section 3. Membership--Terms--Rotation.**
+**Section 3. Membership—Terms—Rotation.**
 
 A. The Committee on Tribal and State Court Affairs consists of eighteen members:
 
@@ -24,9 +24,9 @@ A. The Committee on Tribal and State Court Affairs consists of eighteen members:
 
 > 6. The Director, or designee, of the Northern Plains Tribal Judicial Training Institute.
 
-B. At the Committee's first meeting, the judge members of the Committee shall forward to the Chief Justice two nominations for each tribal and state court administrative support services representative. The Chief Justice shall appoint two members for each representative category.Before expiration of the term of a tribal or state court administrative support services representative, or in the event of a vacancy during a term, the judge members of the Committee shall forward to the Chief Justice two nominations for each present or impending vacancy. If a suitable replacement cannot be identified, the serving member may be reappointed.
+B. At the Committee's first meeting, the judge members of the Committee shall forward to the Chief Justice two nominations for each tribal and state court administrative support services representative. The Chief Justice shall appoint two members for each representative category. Before expiration of the term of a tribal or state court administrative support services representative, or in the event of a vacancy during a term, the judge members of the Committee shall forward to the Chief Justice two nominations for each present or impending vacancy. If a suitable replacement cannot be identified, the serving member may be reappointed.
 
-C. Each member who serves for a specified term serves until the member's successor is appointed.
+C. Each member who serves for a specified term serves until the member's successor is appointed. State court judges and public members may not serve more than three consecutive three-year terms. A state judge or public member who served three consecutive terms is eligible for reappointment after a six-year break in service.
 
 D. Members of the Committee serve without compensation for their services, but are entitled to reimbursement at state rates for actual expenses.
 
@@ -52,17 +52,6 @@ The Committee, at the direction of the Chair, shall periodically meet on each of
 
 Staffing for the Committee will be provided through staff of the Office of State Court Administrator.
 
-Dated at Bismarck, North Dakota, March 13, 1996.
+Dated March 1, 2006.
 
-Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-
-ATTEST:
-
-Colette M. Bruggman
-Chief Deputy Clerk
-North Dakota Supreme Court
-
-SOURCE: Adopted on an emergency basis effective May 18, 1994; amended and readopted effective October 3, 1994; amended and readopted under 6, effective March 13, 1996, and notice given under 7, North Dakota Procedural Rules, Administrative Rules and Administrative Orders of the Supreme Court (NDRPR). The Court does not apply the provisions of 3, NDRPR.
+SOURCE: Adopted on an emergency basis effective May 18, 1994; amended and readopted effective October 3, 1994; amended and readopted under § 6, effective March 13, 1996, and notice given N.D.R.Proc.R. § 7. The Court does not apply the provisions of N.D.R.Proc.R. § 3. Amended effective April 1, 2006 (Supreme Court No. 20060059).
