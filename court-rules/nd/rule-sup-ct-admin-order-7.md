@@ -4,7 +4,7 @@ This Order establishes a Gender Fairness Implementation Committee and is in effe
 
 A. Membership - Staffing
 
-> 1. The Chief Justice, in consultation with the President of the State Bar Association, appoints seven members of the bench and bar to serve on the Committee. Of the members initially appointed and as determined by lot, three will be appointed for three years, two will be appointed for two years, and two will be appointed for one year. Thereafter, each appointment is for a three-year term. Each member is eligible for reappointment and serves until the member's successor is appointed.
+> 1. The Chief Justice, in consultation with the President of the State Bar Association, appoints seven members of the bench and bar to serve on the Committee. Of the members initially appointed and as determined by lot, three will be appointed for three years, two will be appointed for two years, and two will be appointed for one year. Thereafter, each appointment is for a three-year term. Each member is eligible for reappointment and serves until the member's successor is appointed. A member may not serve more than three consecutive terms. A former member who served three consecutive terms is eligible for reappointment after a six-year break in service.
 
 > 2. The Committee is chaired by a member appointed by the Chief Justice.
 
@@ -28,17 +28,10 @@ D. **Report**
 
 The Committee shall submit a progress report to the Supreme Court by October first and April first of each year, beginning October 1, 1997.
 
-D. Effective Date
+E. Effective Date
 
 This Order is effective immediately and remains in effect until further Order of this Court.
 
-Dated at Bismarck, North Dakota, June 28, 2000.
+Dated March 1, 2006.
 
-Gerald W. VandeWalle, Chief Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
-Carol Ronning Kapsner, Justice
-
-ATTEST:
-Penny Miller, Clerk
+Source: Adopted March 5, 1997, effective immediately; further amended effective June 28, 2000; further amended effective April 1, 2006 (Supreme Court No. 20060059).
