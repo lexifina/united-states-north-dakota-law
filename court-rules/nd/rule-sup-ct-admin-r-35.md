@@ -12,7 +12,7 @@ The administrative policies adopted by the Supreme Court pursuant to this rule g
 
 **Section 3. Membership.**
 
-The Juvenile Policy Board shall consist of three district judges elected by members of the District Judges' Association, one district judge and one judicial referee appointed by the Council of Presiding Judges, one district judge or supreme court justice appointed by the Chief Justice and one juvenile court officer appointed by the Chief Justice from a list submitted by the Juvenile Court Association. Terms of the members shall be for a three-year period and shall be staggered in such a manner to ensure that at least two members shall be up for election or appointment annually. The Chief Justice may appoint members to fill vacancies which occur for an unexpired term. The membership shall reflect the geographic and population diversities of the state and no more than two judges may be from any one judicial district.
+The Juvenile Policy Board shall consist of three district judges elected by members of the District Judges' Association, one district judge and one judicial referee appointed by the Council of Presiding Judges, one district judge or supreme court justice appointed by the Chief Justice and one juvenile court officer appointed by the Chief Justice from a list submitted by the Juvenile Court Association. Terms of the members shall be for a three-year period and shall be staggered in such a manner to ensure that at least two members shall be up for election or appointment annually. A member may not serve more than three consecutive terms. A former member who served three consecutive terms is eligible for reappointment after a six-year break in service. The Chief Justice may appoint members to fill vacancies which occur for an unexpired term. The membership shall reflect the geographic and population diversities of the state and no more than two judges may be from any one judicial district.
 
 **Section 4. Development of Long Term Planning for Delivery of Juvenile Court Services.**
 
@@ -62,16 +62,6 @@ It is also the intent to assure the consistent delivery of programs and services
 
 B. The State Juvenile Services Coordinator shall have the responsibility and authority to assure implementation of policies as approved by the Supreme Court and procedures approved by the Board. The coordinator will work with the juvenile courts on a statewide basis and on an individual basis to assure implementation. The Coordinator shall make recommendations and reports to the judges of the district, the Policy Board, or the Supreme Court in matters relating to budget, staffing, personnel, programs, performance and other related matters.
 
-Dated this 16th day of November, 1994.
+Dated March 1, 2006.
 
-Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-
-ATTEST:
-Penny Miller, Clerk
-North Dakota Supreme Court
-
-SOURCE: N.D.Const., Art. VI, Sec. 3; Sec. 27-02-05.1, NDCC; Sec. 27-20-01, NDCC.AR 35 adopted as an emergency rule effective June 24, 1992; amended and readopted July 27, 1992;amended and readopted effective January 1, 1995.
+SOURCE: N.D.Const., Art. VI, Sec. 3; Sec. 27-02-05.1, NDCC; Sec. 27-20-01, NDCC.AR 35 adopted as an emergency rule effective June 24, 1992; amended and readopted July 27, 1992; amended and readopted effective January 1, 1995; amended effective April 1, 2006 (Supreme Court No. 20060059).
