@@ -4,11 +4,11 @@ This Order establishes a Court Technology Committee and is in effect until furth
 
 A. Membership - Staffing
 
-> 1.The Chief Justice, in consultation with the Supreme Court, appoints judges and administrative staff of the judiciary to serve on the Committee. No more than 11 members shall be appointed, for three year terms.
+> 1. The Chief Justice, in consultation with the Supreme Court, appoints judges and administrative staff of the judiciary to serve on the Committee. No more than 11 members shall be appointed, for three year terms. A member may not serve more than three consecutive terms. A former member who served three consecutive terms is eligilbe for reappointment after a six-year break in service.
 
-> 2.The Committee is chaired by a member appointed by the Chief Justice for a three-year term, or until the chair's term on the Committee expires.
+> 2. The Committee is chaired by a member appointed by the Chief Justice for a three-year term, or until the chair's term on the Committee expires.
 
-> 3.The Committee is staffed by the Director of Technology.
+> 3. The Committee is staffed by the Director of Technology.
 
 B.Expenses
 
@@ -16,13 +16,13 @@ B.Expenses
 
 C.**Purpose** The purpose of the Committee is to:
 
-> 1.Develop uniform rules for the management of data processing activities, including access to or release of information.
+> 1. Develop uniform rules for the management of data processing activities, including access to or release of information.
 
-> 2.Ensure the coordination of hardware and software acquisition and system development.
+> 2. Ensure the coordination of hardware and software acquisition and system development.
 
-> 3.Provide guidelines for the use and acquisition of new technologies.
+> 3. Provide guidelines for the use and acquisition of new technologies.
 
-> 4.Submit a biennial plan for the development and implementation of technologies in the various court systems, including priorities and budget impact, to the State Court Administrator for the Supreme Court's consideration.
+> 4. Submit a biennial plan for the development and implementation of technologies in the various court systems, including priorities and budget impact, to the State Court Administrator for the Supreme Court's consideration.
 
 > 5. Establish standards for communication, required information, and protocols, for any court information system developed locally.
 
@@ -30,14 +30,6 @@ D. Effective Date
 
 > This Order is effective immediately and remains in effect until further Order of this Court.
 
-Dated at Bismarck, North Dakota, December 17, 1997.
+Dated March 1, 2006.
 
-Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
-
-ATTEST:
-Penny Miller, Clerk
-North Dakota Supreme Court
+Source: Adopted effective immediately, December 17, 1997; amended effective April 1, 2006 (Supreme Court No. 20060059).
