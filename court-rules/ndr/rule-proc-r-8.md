@@ -22,7 +22,7 @@
 
 The Supreme Court may establish other committees and jurisdictional responsibilities as circumstances warrant.
 
-**8.2** The membership of each committee is composed of one liaison member appointed by the Board of Governors of the State Bar Association of North Dakota and such non-liaison members as are appointed by the Chief Justice after consultation with the Supreme Court. Each member of a committee, including the liaison member, will serve for a term not to exceed three years and is eligible for reappointment. At the end of a non-liaison member's term a successor will be appointed by the Chief Justice and at the end of a liaison member's term a successor will be appointed by the Board of Governors of the State Bar Association of North Dakota. A member of the Joint Procedure Committee is not eligible for reappointment if the person is no longer practicing law full time, teaching law full time, or serving as a judge full time. The Chief Justice shall designate a chair for each committee from among its members.
+**8.2** The membership of each committee is composed of one liaison member appointed by the Board of Governors of the State Bar Association of North Dakota and such non-liaison members as are appointed by the Chief Justice after consultation with the Supreme Court. Each member of a committee, including the liaison member, will serve for a term not to exceed three years and is eligible for reappointment. At the end of a non-liaison member's term a successor will be appointed by the Chief Justice and at the end of a liaison member's term a successor will be appointed by the Board of Governors of the State Bar Association of North Dakota. No member may serve more than three consecutive three-year terms. A former member who served three consecutive terms is eligible for reappointment after a six-year break in service. A member of the Joint Procedure Committee is not eligible for reappointment if the person is no longer practicing law full time, teaching law full time, or serving as a judge full time. The Chief Justice shall designate a chair for each committee from among its members.
 
 **8.3** Each committee shall be assigned appropriate staff assistance through the State Court Administrator.
 
@@ -32,7 +32,11 @@ The Supreme Court may establish other committees and jurisdictional responsibili
 
 **8.6** Each rule and order shall be reviewed by the appropriate Committee and its findings and recommendations reported to the Supreme Court at least once within a period of 10 years after the effective date for each rule and at least once within a period of five years after the effective date for each order.
 
-[Amended on an emergency basis September 7, 1994; permanently adopted November 16, 1994; Section 8.2 amended November 15, 1995, subject to comment; permanently adopted January 17, 1996.]
+[Amended on an emergency basis September 7, 1994; permanently adopted November 16, 1994; Section 8.2 amended November 15, 1995, subject to comment; permanently adopted January 17, 1996; Section 8.2 amended April 1, 2006.]
+
+**Comment (2006 Amendment)**
+
+The 2006 amendments to Sec. 8.2 establish term limits for committees operating under this rule. The intent of the amendments is that no member should serve more than three consecutive terms and that no member who has served three consecutive terms should be reappointed until after a six-year break in service.
 
 **Comment (1994 Amendment)**
 
@@ -48,7 +52,7 @@ Section 8(b) Amendment (07/01/82) deleted Mandatory Continuing Legal Education a
 
 **Cross Reference**
 
-Section 9A, NDRPR.
+[Section 9A, NDRPR](rule-9A.md).
 
 **Comment (Original Rule)**
 
