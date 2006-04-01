@@ -18,7 +18,7 @@
 
 (d) Of the members of the commission initially appointed, three must be for a one-year term, three for a two-year term, and three for a three-year term. Thereafter, each member must be appointed for a three-year term, except an appointment to an unexpired term. The initial term of each member of the commission must be determined by lot at the first meeting of the commission.
 
-(e) A member of the commission may not serve more than two successive three-year terms, but may serve until a successor is appointed and has qualified.
+(e) A member of the commission may not serve more than three consecutive three-year terms, but may serve until a successor is appointed and has qualified. A former member who served three consecutive terms is eligible for reappointment after a six-year break in service
 
 **Rule 2. Powers and Duties of Commission.**
 
@@ -146,16 +146,8 @@ Administrative Rule 30.1, Mandatory Continuing Judicial Education for Municipal 
 
 **Rule 12. Effective Date.**
 
-This Rule, as further amended, is effective August 1, 2005.
+This Rule, as further amended, is effective April 1, 2006.
 
-Dated at Bismarck, North Daktoa, July 14, 2005.
+Dated March 1, 2006.
 
-Gerald W. VandeWalle, Chief Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
-Carol Ronning Kapsner
-
-ATTEST:
-Penny Miller, Clerk
-
-SOURCE: Adopted June 23, 1993, as an emergency rule effective July 1, 1993.Amendments adopted December 29, 1993, effective January 1, 1994. Emergency amendments adopted effective April 13, 1994 (repeal of AR 30.1 effective April 13, 1994); Amended effective April 1, 1998; Amended effective March 1, 2005; Amended effecitve August 1, 2005.
+SOURCE: Adopted June 23, 1993, as an emergency rule effective July 1, 1993.Amendments adopted December 29, 1993, effective January 1, 1994. Emergency amendments adopted effective April 13, 1994 (repeal of AR 30.1 effective April 13, 1994); Amended effective April 1, 1998; Amended effective March 1, 2005; Amended effecitve August 1, 2005; Amended effective April 1, 2006 (Supreme Court No. 20060059).
