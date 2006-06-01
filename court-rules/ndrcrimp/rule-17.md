@@ -6,7 +6,7 @@
 
 > (2) The attorney for a party to any proceeding may issue a subpoena, or a subpoena for the production of documentary evidence or objects, in the court's name. A subpoena issued by an attorney has the same effect as a subpoena issued under Rule 17(a)(1). The subpoena must state the attorney's name, office address, and the party for whom the attorney appears.
 
-**(b) Defendant Unable to Pay.** Upon a defendant's ex parte application, the court must order that a subpoena be issued for a named witness if the defendant shows an inability to pay the witness's fees and the necessity of the witness's presence for an adequate defense. If the court orders a subpoena to be issued, the process costs and witness fees must be paid in the same manner as those paid for witnesses the prosecution subpoenas.
+**(b) [Deleted].**
 
 **(c) Producing Documents and Objects.**
 
