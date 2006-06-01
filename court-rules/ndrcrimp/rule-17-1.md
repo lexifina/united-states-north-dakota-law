@@ -14,13 +14,13 @@
 
 **(b) Omnibus Hearing.**
 
-> (1) At the omnibus hearing, the court, in counsel and defendant's presence--unless the defendant waives the right to be present-- must:
+> (1) At the omnibus hearing, the court, in counsel and defendant's presence—unless the defendant waives the right to be present—must:
 
-> > (A) ensure that, if required, counsel has been appointed for the defendant;
+> > (A) ensure that, if required, counsel has been provided for the defendant;
 
-> > (B) determine whether discovery is complete, and, if not, make orders to expedite completion;
+> > (B) determine whether discovery is complete and, if not, make orders to expedite completion;
 
-> > (C) determine whether there are requests for additional disclosures under Rule16;
+> > (C) determine whether there are requests for additional disclosures under Rule 16;
 
 > > (D) rule on any pending motion or request and determine whether any additional motion or request will be made at the hearing or a continued hearing;
 
@@ -40,7 +40,7 @@
 
 **(c) Pretrial Conference.**
 
-> (1) On its own, or on a party's motion, the court may hold one or more pretrial conferences--in addition to the omnibus hearing--to promote a fair and expeditious trial. Counsel and the defendant must be present at any pretrial conference, unless the defendant waives the right to be present.
+> (1) On its own, or on a party's motion, the court may hold one or more pretrial conferences—in addition to the omnibus hearing—to promote a fair and expeditious trial. Counsel and the defendant must be present at any pretrial conference, unless the defendant waives the right to be present.
 
 > (2) A pretrial conference may be held for purposes including:
 
