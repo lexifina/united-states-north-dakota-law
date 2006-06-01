@@ -16,7 +16,7 @@
 
 > > (B) the right to a jury trial;
 
-> > (C) the right to be represented by counsel at trial and at every other stage of the proceeding and, if necessary, the right to have the court appoint counsel under Rule 44;
+> > (C) the right to be represented by counsel at trial and at every other stage of the proceeding and, if necessary, the right to have the counsel provided under Rule 44;
 
 > > (D) the right at trial to confront and cross-examine adverse witnesses, to be protected from compelled self-incrimination, to testify and present evidence, and to compel the attendance of witnesses;
 
