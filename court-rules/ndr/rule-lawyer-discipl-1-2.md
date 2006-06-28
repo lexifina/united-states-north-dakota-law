@@ -24,4 +24,8 @@ A. **Grounds for Discipline**. A lawyer may be disciplined for the following mis
 
 > (11) Committing any act specified in Section 27-14-02 of the North Dakota Century Code as a cause for suspension or disbarment.
 
-B. **Exception**. A lawyer who acts with good faith and reasonable reliance on a written opinion or advisory letter of the ethics committee of the association is not subject to sanction for violation of the North Dakota Rules of Professional Conduct as to the conduct that is the subject of the opinion or advisory letter.
+B. **Exception**.
+
+A lawyer who acts with good faith and reasonable reliance on a written opinion or advisory letter of the ethics committee of the association is not subject to sanction for violation of the North Dakota Rules of Professional Conduct as to the conduct that is the subject of the opinion or advisory letter.
+
+In order to preserve the identities and confidentialities of attorneys' clients, all proceedings of the ethics committee of the association, the identity of requesting attorneys, and all requests, drafts and other records of the committee, other than its final opinions, are confidential.
