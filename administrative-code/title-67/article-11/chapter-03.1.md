@@ -1,0 +1,6 @@
+# Chapter 67-11-03.1 - 67-11-03.1
+
+CHAPTER 67-11-03.1
+READING AND MATHEMATICS CREDENTIALS
+[Repealed effective June 30, 2006]
+1
