@@ -2,7 +2,7 @@
 
 Under Article VI, Section 3, of the North Dakota Constitution and Chapter 27-03, NDCC, the Supreme Court of North Dakota promulgates the following Administrative Rule relating to the powers, duties, qualifications, and term of office of the Clerk of the Supreme Court:
 
-I. The minimum qualification of the Clerk of the Supreme Court is completion of four years of college or the equivalent in a court-related administrative position.
+I. The minimum qualification of the Clerk of the Supreme Court is a Juris Doctor degree and five years of experience in a court or closely related legal setting which would provide a working knowledge of appellate rules, procedures and practices.
 
 II. The Clerk of the Supreme Court is appointed by the Chief Justice with the approval of the justices of the Supreme Court and serves at the pleasure of the Court.
 
@@ -50,28 +50,12 @@ IV. Under the authority of the justices of the Supreme Court and the supervision
 
 > > 14. to rule on other purely procedural matters relating to any action, proceeding, or process in the Supreme Court preparatory to hearing or a decision on the merits.
 
-Any person adversely affected by orders issued by the Clerk of the Supreme Court under Section F may request reconsideration, vacation or modification of the order under Rule 27(b),NDRAppP.
+Any person adversely affected by orders issued by the Clerk of the Supreme Court under Section F may request reconsideration, vacation or modification of the order under Rule 27(c),NDRAppP.
 
 The Clerk of the Supreme Court shall perform other services and assume other responsibilities as the Chief Justice or Justices of the Supreme Court may direct.
 
-This Rule is **AMENDED** effective **August 1, 1997**.
+This Rule is amended effective July 19, 2006.
 
-Dated at Bismarck, North Dakota, this 27th day of February, 1997.
+Dated: July 19, 2006.
 
-> Gerald W. VandeWalle, Chief Justice
-
-> Herbert L. Meschke, Justice
-
-> William A. Neumann, Justice
-
-> Dale V. Sandstrom, Justice
-
-> Mary Muehlen Maring, Justice
-
-> ATTEST:
-
-> Penny Miller, Clerk
-
-> North Dakota Supreme Court
-
-> [Adopted effective January 1, 1980; amended effective August 1, 1997, August 1, 2001.]
+[Adopted effective January 1, 1980; amended effective August 1, 1997, August 1, 2001; amended effective July 19, 2006.]
