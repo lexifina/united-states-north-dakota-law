@@ -4,11 +4,12 @@
 
 **(b)** A lawyer who is a candidate for judicial office shall comply with the applicable provisions of the code of judicial conduct.
 
-COMMENT
-Assessments by lawyers are relied on in evaluating the professional or personal fitness of persons being considered for election or appointment to judicial office and to public legal offices, such as attorney general, prosecuting attorney and public defender. Expressing honest and candid opinions on such matters contributes to improving the administration of justice. Conversely, false statements by a lawyer can unfairly undermine public confidence in the administration of justice.
+**Comment**
 
-When a lawyer seeks judicial office, the lawyer should be bound by applicable limitations on political activity.
+[1] Assessments by lawyers are relied on in evaluating the professional or personal fitness of persons being considered for election or appointment to judicial office and to public legal offices, such as attorney general, prosecuting attorney and public defender. Expressing honest and candid opinions on such matters contributes to improving the administration of justice. Conversely, false statements by a lawyer can unfairly undermine public confidence in the administration of justice.
 
-To maintain the fair and independent administration of justice, lawyers are encouraged to continue traditional efforts to defend judges and courts unjustly criticized.
+[2] When a lawyer seeks judicial office, the lawyer should be bound by applicable limitations on political activity.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 12/13/85 and 01/31/86
+[3] To maintain the fair and independent administration of justice, lawyers are encouraged to continue traditional efforts to defend judges and courts unjustly criticized.
+
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 12/13/85 and 01/31/86: Minutes of the Joint Committee on Attorney Standards on 09/24/04, 04/08/05, 06/14/05.
