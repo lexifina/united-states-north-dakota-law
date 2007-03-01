@@ -26,4 +26,4 @@
 
 > (3) Non-Redacted Filings. If a party is required to include non-redacted personal information in a document that is filed, the document must be marked clearly to reflect that it contains confidential information. The clerk must then retain the document in a restricted part of the case file. The party shall file a redacted copy of the document for public access.
 
-> (4) Responsibility for Redaction. The responsibility for redacting personal information and marking documents containing non-redacted personal information rests solely with counsel and the parties. Court personnel will not review documents for compliance with this rule.
+> (4) Responsibility for Redaction. The responsibility for redacting personal information and marking documents containing non-redacted personal information rests solely with counsel and the parties. Court personnel have no duty to review documents for compliance with this rule.
