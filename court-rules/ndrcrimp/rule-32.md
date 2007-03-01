@@ -52,7 +52,7 @@
 
 > > (A) Confidentiality. The presentence report and any addendum are confidential. Neither the public nor the parties may read or copy the presentence report or any addendum, unless the court, in its discretion, gives permission.
 
-> > (B) Disclosure to Defendant. If the court allows the defendant to examine any part of the presentence report or any addendum, this disclosure must be made at least 10 days before sentence is imposed, unless the defendant waives the 10-day requirement. The court must provide the defendant and the defendant's counsel a copy of the disclosed material and give them an opportunity to comment. The court may allow the defendant and the defendant's counsel to introduce testimony or other information relating to any alleged factual inaccuracy in the disclosed material. Any material disclosed to the defendant and the defendant's counsel must also be disclosed to the prosecuting attorney.
+> > (B) Disclosure to Defendant. If the court allows the defendant to examine any part of the presentence report or any addendum, this disclosure must be made at least ten days before sentence is imposed, unless the defendant waives the ten-day requirement. The court must provide the defendant and the defendant's counsel a copy of the disclosed material and give them an opportunity to comment. The court may allow the defendant and the defendant's counsel to introduce testimony or other information relating to any alleged factual inaccuracy in the disclosed material. Any material disclosed to the defendant and the defendant's counsel must also be disclosed to the prosecuting attorney.
 
 > > (C) Disclosure to Attorney General. The court may disclose the presentence report and any addendum to the Attorney General or the Attorney General's designee only for purposes of the individual risk assessment required by N.D.C.C. § 12.1-32-15 (12) and (13). A presentence report and addendum disclosed to the Attorney General or the Attorney General's designee must remain confidential and may not be read or copied by anyone else except as allowed by Rule 32(c) or applicable federal law.
 
@@ -91,6 +91,8 @@
 > > > (ii) a prior written notice of the alleged violation given to the probationer; and
 
 > > > (iii) representation by retained or appointed counsel unless waived.
+
+> > The probationer must be given an opportunity to make a statement and present evidence in mitigation.
 
 > > (B) Resolution. If the probationer contests the violation, the prosecution must establish the violation by a preponderance of the evidence. After the hearing and subject to limitations imposed by law, the court may:
 
