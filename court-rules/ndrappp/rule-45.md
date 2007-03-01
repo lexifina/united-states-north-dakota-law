@@ -14,6 +14,6 @@
 
 > **(3) Other Records.** The clerk must keep records required by the court.
 
-**(c) Notice of Orders or Judgments.** Upon the entry of an order or judgment, the clerk must immediately serve a notice of entry by mail or third-party commercial carrier upon each party to the proceeding, with a copy of the order, judgment or opinion. The clerk must note the mailing on the docket. Service on a party represented by counsel must be made on counsel.
+**(c) Notice of Orders or Judgments.** Upon the entry of an order or judgment, the clerk must immediately serve a notice of entry on each party to the proceeding, with a copy of the order, judgment or opinion. The clerk must note the service on the docket. Service may be by mail, third-party commercial carrier, or electronic means. Service on a party represented by counsel must be made on counsel.
 
 **(d) Custody of Records and Papers.** The clerk has custody of the records and papers of the court. The clerk must not permit an original record or paper to be taken from the clerk's office unless the court orders. Upon disposition of a case, original papers transmitted as the record on appeal or review must be returned to the court or agency from which they were received. The clerk must preserve records as required by the court.
