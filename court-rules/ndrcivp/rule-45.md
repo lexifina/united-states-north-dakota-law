@@ -1,11 +1,67 @@
 # N.D.R.Civ.P. 45 — SUBPOENA
 
-**(a) Computation.** In computing any period of time, the day of the act or event from which the designated period of time begins to run may not be included. The last day of the period so computed must be included, unless it is a Saturday, a Sunday, or a legal holiday, in which event the period runs until the end of the next day which is not a Saturday, a Sunday, or a legal holiday. When a period of time prescribed or allowed is less than 11 days, intermediate Saturdays, Sundays, and legal holidays must be excluded in the computation. Service by facsimile transmission must be completed by 5:00 p.m., receiver's time, on a weekday, which is not a legal holiday, or service is considered made on the following weekday which is not a legal holiday.
+**(a) Form; Issuance**
 
-**(b) Enlargement.** When an act is required or allowed to be done at or within a specified time, the court for cause shown may at any time in its discretion (1) with or without motion or notice, order the period enlarged if a request for enlargement is made before expiration of the period originally prescribed or as extended by a previous order, or (2) upon motion made after expiration of the specified period permit the act to be done if the failure to act was the result of excusable neglect; but the court may not extend the time for taking any action under Rules 29, 33, 34, 35, and 37, except to the extent and under the conditions stated in them.
+> (1) Every subpoena must
 
-**(c) Unaffected by Expiration of Term.** The period of time provided for the doing of any act or the taking of any proceeding is not affected or limited by the continued existence or expiration of a term of court. The continued existence or expiration of a term of court in no way affects the power of a court to do any act or take any proceeding in any criminal action which is pending.
+> > (A) state the title of the action, the name of the court in which it is filed, and its civil action number; and
 
-**(d) For Motions; Affidavits.** A written motion, other than one which may be heard ex parte, and notice of the motion must be served at least 18 days before the motion may be heard, unless a different period is fixed by rule or court order. A party may apply ex parte for the court to hear a motion sooner than 18 days after service of the motion. When a motion is supported by affidavit, the affidavit must be served with the motion; and opposing affidavits may be served not less than 1 day before the hearing unless the court permits them to be served at a later time.
+> > (B) command each person to whom it is directed to attend and give testimony or to produce and permit inspection and copying of designated books, documents or tangible things in the possession, custody or control of that person, or upon order of the court for good cause shown, to permit inspection of premises, at a time and place therein specified. A copy of any court order must be attached to the subpoena.
 
-**(e) Additional Time After Service by Mail or Commercial Carrier.**Whenever a party has the right or is required to do an act within a prescribed period after service of a notice or other paper and the notice or paper is served by mail or third-party commercial carrier, 3 days must be added to the prescribed period.Service by facsimile transmission is not service by mail or third-party commercial carrier for purposes of this rule.
+> A command to produce evidence or to permit inspection may be joined with a command to appear at a trial or hearing or at a deposition, or may be issued separately.
+
+> (2) A subpoena must be issued by the clerk under the seal of the court or by an attorney for a party to the action or special proceeding. The subpoena must be issued in the name of the court for the county in which the action is filed. If issued by the clerk, it must be issued signed and sealed but otherwise blank, and the party requesting the subpoena shall complete it before service. If issued by an attorney for a party, the subpoena must be subscribed in the name of the attorney together with the attorney's office address and must identify the party for whom the attorney appears.
+
+> (3) A subpoena may be issued by the clerk, under seal of the court, to an attorney representing a party in a civil action pending in another state upon filing proof of service of notice under subdivision (b)(2), or to a party in a civil action pending in another state upon filing a letter of request from a foreign court. The subpoena must be issued in the name of the court for the county where the subpoena will be served. The subpoena may be used and discovery obtained within this state in the same manner and subject to the same conditions and limitations as if the action were pending within this state. Any dispute regarding the subpoena, or discovery demanded, needing judicial involvement must be submitted to the court for the county where the subpoena issued.
+
+**(b) Service; Notice.**
+
+> (1) Service of Subpoena.
+
+> > (A) Service of a subpoena upon a named person must be made by personal service under Rule 4(d). A subpoena may be served at any place within the state.
+
+> > (B) If a person's attendance is commanded, fees for one day's attendance and mileage and travel expense allowed by law must be tendered to the person. A witness need not obey a subpoena if the witness fee and payment for mileage and travel expense are not tendered with the subpoena. The witness fee, mileage and travel expense are not required to be tendered, if the witness fee, mileage and travel expense are to be paid by the state or a political subdivision.
+
+> (2) Service of Notices.
+
+> > (A) Service of a notice to take a deposition as provided in Rules 30(b) and 31(a) is a prerequisite for the issuance of a subpoena that commands a person to attend, give testimony and produce documents or things at a pretrial deposition.
+
+> > (B) If a deposition notice has not been served, service of a notice for production, inspection or copying, as provided in this rule, is a prerequisite for the issuance of a subpoena that commands production, inspection or copying before trial. A description of the material to be produced, inspected or copied, or a description of the premises to be inspected, must be included in the notice or attached to the notice.
+
+> > (C) Notice must be served on each party in the manner set by Rule 5(b). A copy of the notice and of the proof of service are sufficient authorization for the clerk to issue a subpoena for a pretrial deposition, pretrial production, pretrial inspection or pretrial copying. The attorney's signature on a subpoena issued by an attorney for a party constitutes certification that notice was served.
+
+> **(c) Protection of person subject to subpoenas:**
+
+> > (1) A party or an attorney responsible for the issuance and service of a subpoena shall take reasonable steps to avoid imposing undue burden or expense on a person subject to that subpoena. The court on behalf of which the subpoena was issued shall enforce this duty and impose upon the party or attorney in breach of this duty an appropriate sanction, which may include, but is not limited to, lost earnings and a reasonable attorney's fee.
+
+> > (2)
+
+> > > (A) A person commanded to produce and permit inspection and copying of designated books, papers, documents or tangible things or inspection of premises need not appear in person at the place of production, inspection or copying unless commanded to appear for a deposition, hearing or trial.
+
+> > > (B) Subject to paragraph (d)(2) of this rule, a person commanded to produce, permit inspection or copying before a trial or hearing may object in writing. The objection must be received by the party or attorney designated in the subpoena within 10 days after receipt of the subpoena. If the time specified in the subpoena for compliance is less than 10 days, any objection must be received at least 24 hours before the time specified for compliance. If objection is made, the party serving the subpoena is not entitled to production, inspection or copying except upon order of the court by which the subpoena was issued. If objection is made, the party serving the subpoena may, upon notice to the person commanded to produce, permit inspection or copying, move at any time for an order to compel production, inspection or copying. An order to compel production, inspection or copying must protect any person who is not a party or an officer of a party from significant expense resulting from production, inspection or copying.
+
+> > (3) A resident of this state may be required by subpoena to attend a deposition only in the county where that person resides, is employed or transacts business in person, or at such other convenient place as prescribed by order of court. A nonresident of this state may be required by subpoena to attend a deposition in any county of this state. A resident or nonresident may be required to attend a hearing or trial any place within this state.
+
+> > (4) On timely motion, the court by which a subpoena was issued shall quash or modify a subpoena that
+
+> > > (i) fails to allow reasonable time for compliance;
+
+> > > (ii) requires attendance beyond the requirements of paragraph (c)(3) of this rule;
+
+> > > (iii) subjects a person to undue burden; or
+
+> > > (iv) requires disclosure of an unretained expert's opinion or information not describing specific events or occurrences in dispute and resulting from the expert's study made not at the request of any party.
+
+> > **(d) Duties in Responding to Subpoena.**(1) A person responding to a subpoena to produce documents shall produce them as they are kept in the usual course of business or shall organize and label them to correspond with the categories in the demand.
+
+> > (2) When information subject to a subpoena is withheld on a claim that it is privileged or subject to protection as trial preparation materials, the claim must be made expressly and must be supported by a description of the nature of the documents, communications, or things not produced that is sufficient to enable the demanding party to contest the claim.
+
+> **(e) Contempt.** Failure by any person without adequate excuse to obey a subpoena served upon that person may be a contempt of the court from which the subpoena issued. An adequate cause for failure to obey exists when a subpoena purports to require a non-party to attend or produce at a place not within the limits provided by paragraph (c)(3).
+
+> **(f) Notice.** All subpoenas commanding pretrial or prehearing production, inspection or copying must contain the following notice:
+
+> > "You may object to this subpoena by sending or delivering a written objection, stating your valid reason, to {Insert the name and address of the party, or attorney representing the party seeking production, inspection or copying}. Any objection must be received within 10 days after you receive the subpoena. If the time specified in the subpoena for compliance is less than 10 days, any objection must be received at least 24 hours before the time specified for compliance.
+
+> > If you make a timely objection, you do not need to comply with this subpoena unless the court orders otherwise. You will be notified if the party serving the subpoena seeks a court order compelling compliance with this subpoena. You will then have the opportunity to contest enforcement.
+
+> > Failure to obey this subpoena, without making a timely objection, and stating a valid reason, may be contempt of court."
