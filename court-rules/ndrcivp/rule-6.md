@@ -10,7 +10,7 @@
 
 **(e) Service by Mail or Commercial Carrier.**
 
-> (1) Whenever a party has the right or is required to do an act within a prescribed period after service of a notice or other paper and the notice or paper is served by mail or third-party commercial carrier under Rule 5, 3 days must be added to the prescribed period.
+> (1) Whenever a party must or may act within a prescribed period after service and service is made by mail or third-party commercial carrier under Rule 5, three days are added after the prescribed period would otherwise expire under N.D.R.Civ.P. 6(a).
 
 > (2) If service is made by mail or third-party commercial carrier under Rule 4, the prescribed period begins running upon delivery.
 
