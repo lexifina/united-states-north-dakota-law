@@ -24,6 +24,6 @@
 
 > > (B) after the time expires if the party failed to act because of excusable neglect.
 
-> (2) Exceptions. The court may not extend the time for taking any action under Rules 29, 33, 34, 35, and 37, except as stated in those rules.
+> (2) Exceptions. The court may not extend the time for taking any action under Rules 35 and 37, except as stated in those rules.
 
-**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party must or may do an act within a prescribed period after service of a notice or other document, and the notice or document is served by mail or third-party commercial carrier, three days must be added to the prescribed period. Service by facsimile transmission is not service by mail or third-party commercial carrier.
+**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party must or may act within a prescribed period after service and service is made by mail or third-party commercial carrier, three days are added after the prescribed period would otherwise expire under Rule 45(a). Service by facsimile transmission is not service by mail or third-party commercial carrier.
