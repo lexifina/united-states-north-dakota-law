@@ -6,4 +6,4 @@
 
 > (2) if a judgment is rendered without an opinion, as the court instructs.
 
-**(b) Notice.** On the date the judgment is entered, the supreme court clerk must mail or send by third-party commercial carrier to all parties a copy of the opinion, or of the judgment if no opinion was written, and notice of the date the judgment was entered.
+**(b) Notice.** The supreme court clerk must send all parties a copy of the opinion, or of the judgment if no opinion was written, and notice of the date the judgment was entered. The opinion or judgment may be sent by mail, by third-party commercial carrier, or by electronic means.
