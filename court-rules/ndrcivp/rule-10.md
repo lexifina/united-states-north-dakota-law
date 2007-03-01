@@ -1,6 +1,6 @@
 # N.D.R.Civ.P. 10 — FORM OF PLEADINGS
 
-**(a) Caption-Names of Parties.** Every pleading shall contain a caption setting forth the name of the court and the county in which the action is brought, the title of the action, and a designation as in Rule 7(a). In the complaint the title of the action shall include the names of all the parties, but in other pleadings it is sufficient to state the name of the first party on each side with an appropriate indication of other parties.
+**(a) Caption-Names of Parties.** Every pleading shall contain a caption setting forth the name of the court and the county in which the action is brought, the title of the action, and a designation as in Rule 7(a). In the complaint the title of the action shall include the names of all the parties, but in other pleadings it is sufficient to state the name of the first party on each side with an appropriate indication of other parties. If the State of North Dakota is a real party in interest in an action and was not named as a party in the original title, its name must be added to the title.
 
 Whenever a public officer sues or is sued in his official capacity, he may be described as a party by his official title rather than by name; but the court may require his name to be added.
 
