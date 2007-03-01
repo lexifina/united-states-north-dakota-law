@@ -6,7 +6,7 @@
 
 **(c) After Jury Verdict or Discharge.**
 
-> (1) Time for a Motion. A defendant may move for a judgment of acquittal, or renew such a motion, within 10 days after a guilty verdict or after the court discharges the jury, whichever is later, or within any other time the court sets during the 10-day period.
+> (1) Time for a Motion. A defendant may move for a judgment of acquittal, or renew such a motion, within ten days after a guilty verdict or after the court discharges the jury, whichever is later.
 
 > (2) Ruling on the Motion. If the jury has returned a guilty verdict, the court may set aside the verdict and enter an acquittal. If the jury has failed to return a verdict, the court may enter a judgment of acquittal.
 
