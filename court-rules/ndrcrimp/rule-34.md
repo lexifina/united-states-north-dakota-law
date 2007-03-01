@@ -6,4 +6,4 @@
 
 > (2) the court does not have jurisdiction of the charged offense.
 
-**(b) Time to File.** The defendant must move to arrest judgment within 10 days after verdict or finding of guilty, or after a plea of guilty, or within a further time the court may set during the 10-day period.
+**(b) Time to File.** The defendant must move to arrest judgment within ten days after verdict or finding of guilty, or after a plea of guilty.
