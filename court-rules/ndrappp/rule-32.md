@@ -8,7 +8,7 @@
 
 > > (B) Photographs, illustrations, and tables may be reproduced by any method that results in a good copy of the original.
 
-> **(2) Cover.** The cover of the appellant's brief must be blue; the appellee's red; an intervenor's or amicus curiae's green; a cross-appellee's and any reply brief gray. The front cover of a brief must contain:
+> **(2) Cover.** The cover of the appellant's brief must be blue; the appellee's red; an intervenor's or amicus curiae's green; a cross-appellee's and any reply brief gray. Covers of petitions for rehearing must be the same color as the petitioning party's principal brief. The front cover of a brief must contain:
 
 > > (A) the number of the case;
 
@@ -30,7 +30,7 @@
 
 > > (A) A proportionally spaced face must be 12 point or larger with no more than 16 characters per inch. The text must be double-spaced, except quotations may be single-spaced and indented. Headings and footnotes may be single-spaced and must be in the same typeface as the text.
 
-> > (B) A monospaced face must be a 12-point font having 10 characters per inch. The text, including quotations and footnotes, must be double-spaced with no more than 27 lines of type per page.
+> > (B) A monospaced face must be a 12-point font having ten characters per inch. The text, including quotations and footnotes, must be double-spaced with no more than 27 lines of type per page.
 
 > **(6) Type Styles.** A brief must be set in a plain, roman style, although italics or boldface may be used for emphasis. Case names must be italicized or underlined.
 
@@ -38,7 +38,7 @@
 
 > > **(A) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used,a principal brief may not exceed 10,500 words, and a reply brief may not exceed 2,500 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
 
-> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a principal brief may not exceed 40 pages, and a reply brief may not exceed 10 pages, excluding the table of contents, the table of citations, and any addendum.
+> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a principal brief may not exceed 40 pages, and a reply brief may not exceed ten pages, excluding the table of contents, the table of citations, and any addendum.
 
 **(b) Form of an Appendix.** An appendix must comply with paragraphs (a) (1) , (2) , (3) , and (4) , with the following exceptions:
 
@@ -56,7 +56,7 @@ The appendix must be 8 ½ by 11 inches in size. Documents of a size other than 8
 
 > > **(A) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used, a petition for rehearing may not exceed 2,500 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
 
-> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a petition for rehearing may not exceed 10 pages, excluding the table of contents, the table of citations, and any addendum.
+> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a petition for rehearing may not exceed ten pages, excluding the table of contents, the table of citations, and any addendum.
 
 > **(3) Other Papers.** Any other paper must be reproduced in the manner prescribed by subdivision (a) , with the following exceptions:
 
