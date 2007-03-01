@@ -1,6 +1,6 @@
 # N.D.R.Crim.P. 3 — THE COMPLAINT
 
-**(a) General.** The complaint is a written statement of the essential facts constituting the offense charged and is the initial charging document for all criminal offenses. The complaint must be sworn to and subscribed before an officer authorized by law to administer oaths within this state and be presented to a magistrate.
+**(a) General.** The complaint is a written statement of the essential facts constituting the elements of the offense charged and is the initial charging document for all criminal offenses. The complaint must be sworn to and subscribed before an officer authorized by law to administer oaths within this state and be presented to a magistrate.
 
 **(b) Magistrate Review.** The magistrate may examine on oath the complainant and other witnesses and receive any affidavit filed with the complaint. If the magistrate examines the complainant or other witnesses on oath, the magistrate shall cause their statements to be reduced to writing and subscribed by the persons making them or to be recorded.
 
