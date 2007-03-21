@@ -1,6 +1,6 @@
 # N.D.R.App.P. 29 — BRIEF OF AN AMICUS CURIAE
 
-**(a) When Permitted.** An amicus curiae brief may be filed only with leave of court or at the court's request. An amicus brief must be limited to issues raised by the parties.
+**(a) When Permitted.** An amicus curiae brief may be filed only with leave of court or at the court's request. An amicus brief must be limited to issues raised on appeal by the parties.
 
 **(b) Motion for Leave to File.** The motion may be accompanied by the proposed brief. The motion must state:
 
