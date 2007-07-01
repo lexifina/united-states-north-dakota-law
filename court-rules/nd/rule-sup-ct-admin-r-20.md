@@ -18,7 +18,7 @@ Minimum qualifications for magistrates shall include:
 
 **Section 4. Appointment.**
 
-The presiding judge of the judicial district may appoint a magistrate to serve at the pleasure of the presiding judge. Magistrates may be paid a salary as determined by the Supreme Court.
+The presiding judge of the judicial district may appoint a magistrate to serve at the pleasure of the presiding judge. A copy of an order appointing a magistrate and designating delegated duties or an order modifying delegated duties must be filed with the State Court Administrator within three business days of the date of the order. Magistrates may be paid a salary as determined by the Supreme Court.
 
 **Section 5. Scope of Delegable Duties.**
 
@@ -62,7 +62,7 @@ Proceedings must be heard on the record as in district court.
 
 **Section 10. Removal From Office.**
 
-A magistrate may be removed from the office of magistrate by the presiding judge of the judicial district upon notice in writing to the magistrate.
+A magistrate may be removed from the office of magistrate by the presiding judge of the judicial district upon notice in writing to the magistrate. The presiding judge shall notify the State Court Administrator of the removal.
 
 **Section 11. Standard of Conduct.**
 
@@ -76,18 +76,8 @@ The Code of Judicial Conduct is the standard of conduct which shall be observed 
 
 **Section 13. Effective Date.**
 
-This Rule, as amended, is effective March 1, 2005.
+This Rule, as amended, is effective July 1, 2007.
 
-Dated this November 17, 2004.
+Dated: June 27, 2007. 
 
-Gerald W. VandeWalle, Chief Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
-Carol Ronning Kapsner
-
-ATTEST:
-Penny Miller, Clerk
-North Dakota Supreme Court
-
-SOURCE: N.D. Const., Art. VI, Sec. 3; Sec. 27�07.1�07, NDCC. AR 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; Sec. 27�05�31, NDCC;amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998; amended March 1, 2005.
+SOURCE: N.D. Const., Art. VI, Sec. 3; Sec. 27�07.1�07, NDCC. AR 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; Sec. 27�05�31, NDCC;amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998; amended March 1, 2005; amended effective July 1, 2007.
