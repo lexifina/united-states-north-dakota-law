@@ -1,0 +1,6 @@
+# Chapter 33-04-02 - 33-04-02
+
+CHAPTER 33-04-02
+DUTIES OF THE LOCAL REGISTRARS
+[Repealed effective January 1, 2008]
+1
