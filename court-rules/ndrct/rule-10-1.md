@@ -20,7 +20,7 @@
 
 (2) No arrangement as to time or order of trial will be recognized unless approved by the court.
 
-**(d) Cameras, Sound Apparatus, and Wireless Communication Devices Prohibited.** No camera, sound recorder, or other device, except one operated for an official purpose, by or under the direction of the court, may be used to photograph, record, or broadcast, a proceeding of the court, nor may those devices be brought in or allowed to remain in the courtroom while a proceeding is in progress. Unless the court permits otherwise, any wireless communication device in the courtroom must be turned off or muted.
+**(d) Cameras, Sound Apparatus, and Wireless Communication Devices Prohibited.** No camera, sound recorder, or other device, except one operated for an official purpose, by or under the direction of the court, may be used to photograph, record, or broadcast, a proceeding of the court, nor may those devices be brought in or allowed to remain in the courtroom while a proceeding is in progress. Unless the court permits otherwise, any wireless communication device in the courtroom must be turned off or muted. A juror may not possess any wireless communication device during deliberations.
 
 **(e) Arguments of Counsel.**
 
