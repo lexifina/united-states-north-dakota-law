@@ -45,3 +45,5 @@
 **(j) Effect and Scope of Appeal.** A perfected appeal to the district court transfers the action for trial anew. An appeal from a judgment of conviction constitutes an appeal from any verdict of guilty upon which the judgment is rendered.
 
 **(k) Supervision in District Court.** The supervision and control of the proceedings on appeal will be in the district court from the time an appeal is taken except as otherwise provided in these rules. The district court, at any time after an appeal is taken, may hear a motion to dismiss the appeal or direct the municipal court to modify or vacate any order made by the municipal court or by any judge relating to the prosecution of the appeal, including any order fixing or denying bail.
+
+**(l) Summary Affirmance.** If the appellant fails to appear at the trial anew, the district court must summarily affirm the judgment and enter it as a judgment of the district court unless the appellant on motion within five days after the date set for the trial anew shows good cause for failure to appear.
