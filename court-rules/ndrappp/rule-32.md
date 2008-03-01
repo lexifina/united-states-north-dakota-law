@@ -16,7 +16,7 @@
 
 > > (C) the title of the case (see Rule 3(d) ) ;
 
-> > (D) the nature of the proceeding (e. g. , Appeal from Order Denying Summary Judgment) and the name of the court, agency, or board below;
+> > (D) the nature of the proceeding (e. g. , Appeal from Summary Judgment) and the name of the court, agency, or board below;
 
 > > (E) the title of the brief, identifying the party or parties for whom the brief is filed;
 
@@ -30,7 +30,7 @@
 
 > > (A) A proportionally spaced face must be 12 point or larger with no more than 16 characters per inch. The text must be double-spaced, except quotations may be single-spaced and indented. Headings and footnotes may be single-spaced and must be in the same typeface as the text.
 
-> > (B) A monospaced face must be a 12-point font having ten characters per inch. The text, including quotations and footnotes, must be double-spaced with no more than 27 lines of type per page.
+> > (B) A monospaced face must be a 12-point font having ten characters per inch. The text, including quotations and footnotes, must be double-spaced with no more than 27 lines of type per page. Headings and footnotes must be in the same typeface as the text.
 
 > **(6) Type Styles.** A brief must be set in a plain, roman style, although italics or boldface may be used for emphasis. Case names must be italicized or underlined.
 
@@ -52,11 +52,7 @@ The appendix must be 8 ½ by 11 inches in size. Documents of a size other than 8
 
 > **(1) Motion.** Rule 27 governs motion content. The form of all motion papers must comply with the requirements of paragraph (c) (3) below.
 
-> **(2) Petition for Rehearing.** Rule 40 governs petition for rehearing content. Petitions for rehearing must comply with the following length requirements:
-
-> > **(A) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used, a petition for rehearing may not exceed 2,500 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
-
-> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a petition for rehearing may not exceed ten pages, excluding the table of contents, the table of citations, and any addendum.
+> **(2) Petition for Rehearing.** Rule 40 governs petition for rehearing content.
 
 > **(3) Other Papers.** Any other paper must be reproduced in the manner prescribed by subdivision (a) , with the following exceptions:
 
