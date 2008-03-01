@@ -14,7 +14,7 @@
 
 > > (A) two copies of the transcript must be ordered for the supreme court;
 
-> > (B) one copy of the transcript must be ordered for each party separately represented;
+> > (B) one copy of the transcript must be ordered for each unrepresented party and each party separately represented;
 
 > > (C) a complete transcript must be ordered, unless a stipulation is obtained from all affected parties specifying the portions that are not required for the purposes of the appeal;
 
@@ -50,9 +50,9 @@
 
 > > > (iii) two copies of the transcript must be filed with the supreme court clerk;
 
-> > > (iv) a 3. 5 inch computer diskette of the transcript must be filed with, or the transcript must be electronically transmitted to, the supreme court clerk. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
+> > > (iv) an electronic copy of the transcript must be filed with, or the transcript must be electronically transmitted to, the supreme court clerk. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
 
-> > (B) In an appeal of the determination of an administrative agency, the agency must file a diskette of the transcript or electronically transmit the transcript to the supreme court clerk unless the agency certifies the transcript was not prepared on a computer or word processor.
+> > (B) In an appeal of the determination of an administrative agency, the agency must file an electronic copy of the transcript or electronically transmit the transcript to the supreme court clerk unless the agency certifies the transcript was not prepared on a computer or word processor.
 
 > **(3) Financial Arrangements.** The appellant or a party obligated under paragraph (b) (3) to pay transcription costs must provide advance payment for the estimated cost of preparing the transcript, provided:
 the person preparing the transcript serves a written estimate of the cost and a demand for payment on the appellant within 10 days after receipt of the order for transcript; or
