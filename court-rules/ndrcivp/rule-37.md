@@ -58,8 +58,8 @@ If a party fails to admit the genuineness of any document or the truth of any ma
 
 The failure to act described in this subdivision may not be excused on the ground that the discovery sought is objectionable unless the party failing to act has a pending motion for a protective order as provided by Rule 26(c).
 
-**(e) [Abrogated].**
+**(e) Expenses Against the State.** Except to the extent permitted by statute, expenses and fees may not be awarded against the State of North Dakota under this rule.
 
-**(f) Expenses Against the State.** Except to the extent permitted by statute, expenses and fees may not be awarded against the State of North Dakota under this rule.
+**(f) Electronically Stored Information.** Absent exceptional circumstances, a court may not impose sanctions under these rules on a party for failing to provide electronically stored information lost as a result of the routine, good-faith operation of an electronic information system.
 
 **(g) Failure to Participate in the Framing of a Discovery Plan.** If a party or a party's attorney fails to participate in good faith in the framing of a discovery plan by agreement as is required by Rule 26(f), the court may, after opportunity for hearing, require that party or attorney to pay to any other party the reasonable expenses, including attorney's fees, caused by the failure.
