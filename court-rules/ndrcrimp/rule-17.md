@@ -14,7 +14,7 @@
 
 > (2) Quashing or Modifying the Subpoena. On motion made promptly, the court may quash or modify the subpoena if compliance would be unreasonable or oppressive.
 
-**(d) Service.** A peace officer or any nonparty who is at least 18 years old may serve a subpoena. The server must deliver a copy of the subpoena to the witness and must tender to the witness one day's witness attendance fee and the legal mileage allowance. The server need not tender the attendance fee or mileage allowance when the prosecution or a defendant unable to pay under Rule 17(b) has requested the subpoena.
+**(d) Service.** A peace officer or any nonparty who is at least 18 years old may serve a subpoena. The server must deliver a copy of the subpoena to the witness and must tender to the witness one day's witness attendance fee and the legal mileage allowance. The server need not tender the attendance fee or mileage allowance when the prosecution or an indigent defendant has requested the subpoena.
 
 **(e) Place of service.**
 
