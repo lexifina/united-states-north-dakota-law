@@ -18,7 +18,7 @@
 
 > (7) A specific date by which the parties will be prepared for the pretrial conference;
 
-> (8) A specific date by which the parties will be prepared for the trial, which once set will make the filing of a certificate of readiness and note of issue unnecessary; and
+> (8) A specific date by which the parties will be prepared for the trial; and
 
 > (9) A specific date for identification of witnesses and documents.
 
