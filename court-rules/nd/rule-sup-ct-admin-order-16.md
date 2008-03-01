@@ -2,17 +2,17 @@
 
 **A. Electronic Filing.**
 
-> 1. Except for initial pleadings, parties may electronically file documents in the district courts.
+> 1. A party may electronically file documents in the district courts.
 
 > 2. A document filed electronically has the same legal effect as a paper document.
 
-> 3. The typed attorney or party name or facsimile signature on a document filed electronically has the same effect as an original manually affixed signature.
+> 3. The typed attorney, party , notary public or other name or facsimile signature on a document filed electronically has the same effect as an original manually affixed signature.
 
-**B. Filing Formats.** Documents filed electronically may be submitted by e-mail to the district court clerk. A directory of district court clerk e-mail addresses is available online at the supreme court website. E-mailed documents must be in portable document format or approved word processing format.
+**B. Filing Formats.** Documents filed electronically may be submitted by e-mail to the district court clerk. A directory of district court e-mail addresses for electronic filing is available online at www.ndcourts.gov. E-mailed documents must be in portable document format (.pdf) or approved word processing format.
 
 > 1. Approved word processing formats for documents filed electronically are WordPerfect, Word, and ASCII. Parties must obtain permission from the district court clerk in advance if they seek to submit documents in another word processing format.
 
-> 2. All paragraphs must be numbered in approved word processing format documents. Reference to material in such documents must be to paragraph number, not page number.
+> 2. All paragraphs must be numbered in documents filed electronically. Reference to material in such documents must be to paragraph number, not page number.
 
 **C. Time of Filing.**
 
@@ -38,4 +38,4 @@
 
 **E. Effective Date.** This Order is effective March 1, 2006, and remains in effect until further order of the Court.
 
-[Adopted effective March 1, 2006.]
+[Adopted effective March 1, 2006. This Order was revised, effective March 1, 2008.]
