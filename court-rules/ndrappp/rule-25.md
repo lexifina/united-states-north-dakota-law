@@ -16,6 +16,20 @@
 
 **(b) Service of All Papers Required.** Unless a rule requires service by the clerk, a party must, at or before the time of filing a paper, serve a copy on the other parties to the appeal or review. Service on a party represented by counsel must be made on the party's counsel.
 
-**(c) Manner of Service.** Service may be personal, by mail, or via a third-party commercial carrier. Personal service includes delivery of the copy to a clerk or other responsible person at the office of counsel. Service by mail is complete upon mailing. Service via a third-party commercial carrier is complete upon deposit of the paper to be served with the commercial carrier.
+**(c) Manner of Service.**
 
-**(d) Proof of Service.** A paper presented for filing must contain an acknowledgment of service by the person served or proof of service by the person who made service. Proof of service may appear on or be affixed to the paper filed. The clerk may permit a paper to be filed without acknowledgment or proof of service but must require acknowledgment or proof of service to be filed promptly thereafter.
+> **(1)** Service may be any of the following:
+
+> > **(A)** personal, including delivery to a clerk or a responsible person at the office of counsel;
+
+> > **(B)** by mail;
+
+> > **(C)** by third-party commercial carrier for delivery within three calendar days; or
+
+> > **(D)** by electronic means.
+
+> **(2)** When reasonable, considering such factors as the immediacy of the relief sought, distance and cost, service on a party must be by a manner at least as expeditious as the manner used to file the paper with the court. If a party files a paper by electronic means, the party must serve the paper by electronic means unless the recipient of service cannot accept electronic service.
+
+> **(3)** Service by mail is complete upon mailing. Service via a third-party commercial carrier is complete upon deposit of the paper to be served with the commercial carrier. Service by electronic means is complete on transmission, unless the party making service is notified that the paper was not received by the party served.
+
+**(d) Proof of Service.** A paper presented for filing must contain an acknowledgment of service by the person served or proof of service by the person who made service. Proof of service may appear on or be affixed to the paper filed. The clerk may permit a paper to be filed without acknowledgment or proof of service but must require acknowledgment or proof of service to be filed promptly.
