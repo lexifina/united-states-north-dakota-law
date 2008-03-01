@@ -6,22 +6,12 @@
 
 > (1) Each brief must be served and filed as follows:
 
-> > (A) one copy of each brief must be served on counsel for each party separately represented;
+> > (A) one copy of each brief must be served on each unrepresented party and on counsel for each party separately represented;
 
 > > (B) seven bound copies and an unbound original of each brief must be filed with the supreme court clerk
 
-> > (C) one electronic copy of each brief must be filed with the supreme court clerk on a 3. 5 inch diskette, or electronically transmitted to the supreme court clerk, unless the filing party certifies the brief was not prepared on a computer or word processor.
+> > (C) one electronic copy of each brief must be filed with, or electronically transmitted to, the supreme court clerk, unless the filing party certifies the brief was not prepared on a computer or word processor.
 
-> (2) All electronic copies of briefs shall contain in a single file all information contained in the paper brief, including cover, table of contents, and certifications, in the same order as in the paper brief.
+> (2) All electronic copies of briefs must contain in a single file all information contained in the paper brief, including cover, table of contents, and certifications, in the same order as in the paper brief. The electronic copy of a brief must be formatted in WordPerfect; or, if WordPerfect is not available, Microsoft Word; or, if Microsoft Word is not available, ASCII; or other compatible electronic language authorized by the supreme court clerk.
 
-> > (A) A diskette copy of a brief must be formatted in WordPerfect; or, if WordPerfect is not available, Microsoft Word; or, if Microsoft Word is not available, ASCII; or other compatible electronic language authorized by the supreme court clerk.
-
-> > (B) A diskette copy must contain a label indicating:
-
-> > > (i) the title and docket number of the case;
-
-> > > (ii) the name of the document contained on the diskette; and
-
-> > > (iii) the language format of the document.
-
-**(c) Consequence of Failure to File.** If an appellant fails to file a brief within the time provided by this rule or within an extended time, an appellee may move to dismiss the appeal. An appellee who fails to file a brief will not be heard at oral argument.
+**(c) Consequence of Failure to File.** If an appellant fails to file a brief within the time provided by this rule or within a time extended by the court, the court on its own motion may dismiss the appeal or an appellee may move to dismiss the appeal. An appellee who fails to file a brief will not be heard at oral argument.
