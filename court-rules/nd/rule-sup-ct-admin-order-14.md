@@ -1,24 +1,22 @@
 # N.D. Sup. Ct. Admin. Order 14 — Administrative Order 14 - ELECTRONIC FILING PILOT PROJECT
 
-This order provides for electronic filing with the supreme court.
-
 A. Electronic Filing.
 
-> 1. Parties may electronically file documents with the supreme court.
+> 1. Parties may electronically file documents with the supreme court. Documents filed electronically must be submitted by email to supclerkofcourt@ndcourts.gov.
 
 > 2. A document filed electronically has the same legal effect as an original paper document.
 
 > 3. The typed attorney or party name or facsimile signature on a document filed electronically has the same effect as an original manually affixed signature.
 
-B. Filing Formats.
+B. Electronic Document Formats.
 
-> 1. Documents filed electronically may be submitted by e-mail tosupclerkofcourt@ndcourts.com. E-mailed documents must be in portable document format (pdf) or approved word processing format.
+> 1. All documents submitted to the court in electronic form must be in approved word processing format or portable document format (.pdf).
 
-> > a. Approved word processing formats for documents filed electronically are WordPerfect, Word, and ASCII. Parties must obtain permission from the supreme court clerk in advance if they seek to submit documents in another word processing format.
+> > a. Approved word processing formats for documents submitted in electronic form are WordPerfect, Word, and ASCII. Parties must obtain permission from the supreme court clerk in advance if they seek to submit documents in another word processing format.
 
 > 
 
-> > b. All paragraphs must be numbered in approved word processing format documents. Reference to material in such documents must be to paragraph number, not page number.
+> > b. All paragraphs must be numbered in documents submitted electronically. Reference to material in such documents must be to paragraph number, not page number.
 
 > 
 
@@ -26,15 +24,15 @@ B. Filing Formats.
 
 > 
 
-> > d. An appendix may be filed electronically in portable document format (pdf) or by facsimile transmission. Except for limited excerpts showing a court's reasoning, district court transcripts that have been filed electronically with the supreme court may not be included in an appendix filed electronically.
+> > d. An appendix may be filed electronically in portable document format (.pdf) or by facsimile transmission. Except for limited excerpts showing a court's reasoning, district court transcripts that have been filed electronically with the supreme court may not be included in an appendix filed electronically.
 
 > 2. Documents other than the appendix may be filed electronically with the supreme court clerk by facsimile only if e-mail submission is not possible. Documents filed by facsimile must be submitted to the supreme court clerk at 701-328-4480.
 
 C. Time of Filing.
 
-> 1. A document in compliance with the Rules of Appellate Procedure and submitted electronically to the supreme court clerk by 11:59 p.m. Bismarck time shall be considered filed on the date submitted.
+> 1. A document in compliance with the Rules of Appellate Procedure and this order and submitted electronically to the supreme court clerk by 11:59 p.m. Bismarck time shall be considered filed on the date submitted.
 
-> 2. Upon receiving a document filed electronically, the supreme court clerk will issue an e-mail confirmation that the document has been received.
+> 2. Upon receiving an electronic document, the supreme court clerk will issue an e-mail confirmation that the document has been received.
 
 > 3. A party filing a document electronically must pay any required filing fee.
 
@@ -62,17 +60,13 @@ D. Electronic Service
 
 > 4. If a recipient cannot accept electronic service of a document, service under another means specified by N.D.R.App.P. 25(c) is required.
 
-E. Effective Date. This Order is effective December 1, 2004, and remains in effect until further order of the Court.
+> 5. For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
 
-Dated at Bismarck, North Dakota, November 24, 2004.
+E. Effective Date. This Order is effective March 1, 2008, and remains in effect until further order of the Court.
 
-Gerald W. VandeWalle, Chief Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
-Carol Ronning Kapsner, Justice
+Dated at Bismarck, North Dakota, December 12, 2007.
 
-ATTEST: 
-Penny Miller, Clerk
+/s/ Penny Miller
+(Order of Adoption in Sup. Ct. No. 20070205)
 
-[Adopted effective March 1, 2003; amended effective August 1, 2003; further amended effective December 1, 2004.]
+[Adopted effective March 1, 2003; amended effective August 1, 2003; December 1, 2004; March 1, 2008.]
