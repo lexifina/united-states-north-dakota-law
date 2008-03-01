@@ -72,7 +72,7 @@
 
 > **(4) Motion for Extension of Time.** Upon a finding of excusable neglect or good cause, the district court may -- before or after the time has expired, with or without motion and notice -- extend the time to file a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
-> **(5) Jurisdiction.** The filing of a notice of appeal under this subdivision does not divest a district court of jurisdiction to correct a sentence under N. D. R. Crim. P. 35(a) , nor does the filing of a motion under Rule 35(a) affect the validity of a notice of appeal filed before entry of the order disposing of the motion.
+> **(5) Jurisdiction.** The filing of a notice of appeal under this subdivision does not divest a district court of jurisdiction to correct a sentence under N. D. R. Crim. P. 35(a) , nor does the filing of a motion under Rule 35(a) affect the validity of a notice of appeal filed before entry of the order disposing of the motion. The filing of a motion under N.D.R.Crim.P. 35(a) does not suspend the time for filing a notice of appeal from a judgment of conviction.
 
 > **(6) Entry Defined.** A judgment or order is entered for purposes of this subdivision when it is entered on the criminal docket.
 
