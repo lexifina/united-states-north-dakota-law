@@ -2,9 +2,9 @@
 
 **(a) Character Evidence Generally.** Evidence of a person's character or a trait of character is not admissible for the purpose of proving action in conformity therewith on a particular occasion, except:
 
-> (1) Character of Accused. Except as otherwise provided by statute, evidence of a pertinent trait of character offered by an accused, or by the prosecution to rebut the same;
+> (1) Character of Accused. Evidence of a pertinent trait of character offered by an accused, or by the prosecution to rebut the same, or if evidence of a trait of character of the alleged victim of the crime is offered by an accused and admitted under Rule 404(a)(2), evidence of the same trait of character of the accused offered by the prosecution;
 
-> (2) Character of Victim. Evidence of a pertinent trait of character of the victim of the crime offered by an accused, or by the prosecution to rebut the same, or evidence of a character trait of peacefulness of the victim offered by the prosecution in a homicide case to rebut evidence that the victim was the first aggressor;
+> (2) Character of Victim. Subject to the limitations imposed by Rule 412, evidence of a pertinent trait of character of the victim of the crime offered by an accused, or by the prosecution to rebut the same, or evidence of a character trait of peacefulness of the victim offered by the prosecution in a homicide case to rebut evidence that the victim was the first aggressor;
 
 > (3) Character of Witness. Evidence of the character of a witness, as provided in Rules 607, 608, and 609.
 
