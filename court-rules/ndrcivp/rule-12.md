@@ -6,7 +6,7 @@
 
 **(c) Motion for Judgment on the Pleadings.** After the pleadings are closed but within such time as not to delay the trial, any party may move for judgment on the pleadings. If, on a motion for judgment on the pleadings, matters outside the pleadings are presented to and not excluded by the court, the motion shall be treated as one for summary judgment and disposed of as provided in Rule 56, and all parties shall be given reasonable opportunity to present all material made pertinent to such a motion by Rule 56.
 
-**(d) Preliminary Hearings.** The defenses specifically enumerated (i)-(vii) in subdivision (b) of this rule, whether made in a pleading or by motion, and the motion for judgment mentioned in subdivision (c) of this rule shall be heard and determined before trial on application of any party, unless the court orders that the hearing and determination thereof be deferred until the trial.
+**(d) Preliminary Hearings.** The defenses specifically enumerated (i)-(vii) in subdivision (b) of this rule, whether made in a pleading or by motion, and the motion for judgment mentioned in subdivision (c) of this rule shall be heard and determined before trial on application of any party, unless the court orders that the hearing and determination be deferred until the trial.
 
 **(e) Motion for More Definite Statement.** If a pleading to which a responsive pleading is permitted is so vague or ambiguous that a party cannot reasonably be required to frame a responsive pleading, the party may move for a more definite statement before interposing a responsive pleading. The motion must point out the defects complained of and the details desired. If the motion is granted and the order of the court is not obeyed within 10 days after notice of the order or within such other time as the court may fix, the court may strike the pleading to which the motion was directed or make such order as it considers just.
 
@@ -16,12 +16,12 @@
 
 **(h) Waiver or Preservation of Certain Defenses.**
 
-> (1) A defense of lack of jurisdiction over the person, insufficiency of process, or insufficiency of service of process is waived (A) if omitted from a motion in the circumstances described in subdivision (g), or (B) if it is neither made by motion under this rule nor included in a responsive pleading or an amendment thereof permitted by Rule 15(a) to be made as a matter of course.
+> (1) A defense of lack of jurisdiction over the person, insufficiency of process, or insufficiency of service of process is waived (A) if omitted from a motion in the circumstances described in subdivision (g), or (B) if it is neither made by motion under this rule nor included in a responsive pleading or an amendment permitted by Rule 15(a) to be made as a matter of course.
 
 > (2) A defense of failure to state a claim upon which relief can be granted, a defense of failure to join a party indispensable under Rule 19, and an objection of failure to state a legal defense to a claim may be made in any pleading permitted or ordered under Rule 7(a), or by motion for judgment on the pleadings, or at the trial on the merits.
 
 > (3) Whenever it appears by suggestion of the parties or otherwise that the court lacks jurisdiction of the subject matter, the court shall dismiss the action.
 
-**(i) Offer of Fixed Damages.** Service. In an action arising on contract, the defendant may serve upon the plaintiff with the answer an offer in writing that if the defense fails the damages will be assessed at a specific sum, and if the plaintiff signifies acceptance thereof in writing with or before service of the note of issue and certificate of readiness and on the trial has a verdict, the damages must be assessed accordingly.
+**(i) Offer of Fixed Damages.** Service. In an action arising on contract, the defendant may serve upon the plaintiff with the answer an offer in writing that if the defense fails the damages will be assessed at a specific sum, and if the plaintiff signifies acceptance in writing and on the trial has a verdict, the damages must be assessed accordingly.
 
 **(j) Effect if Offer of Fixed Damages Rejected.** If the plaintiff does not accept an offer of fixed damages, the plaintiff must prove the plaintiff's damages as if it had not been made and is not permitted to introduce the offer in evidence. If the damages in the plaintiff's favor do not exceed the sum stated in the offer, the defendant may recover costs incurred in consequence of any necessary preparations or defense in respect to the question of damages.
