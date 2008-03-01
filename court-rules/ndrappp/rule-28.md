@@ -57,3 +57,5 @@
 **(j) Briefs In a Case Involving Multiple Parties.** Any number of parties may join in a single brief or adopt by reference any part of another's brief. Parties may similarly join in reply briefs.
 
 **(k) Citation of Supplemental Authorities.** If pertinent and significant authorities come to a party's attention after the party's brief has been filed -- or after oral argument but before decision -- a party may promptly advise the court by letter, with a copy to all other parties, setting forth the citations. The letter must state without argument the reasons for the supplemental citations, referring either to the page of the brief or to a point argued orally. Any response must be made promptly and must be similarly limited.
+
+**(l) Requirements.** All briefs under this rule must be concise, presented with accuracy, logically arranged with proper headings, and free from burdensome, irrelevant or immaterial matters.
