@@ -40,27 +40,29 @@
 
 > (6) the control and scheduling of discovery;
 
-> (7) the appropriateness and timing of disclosure of witnesses and documents, the need and schedule for filing and exchanging pretrial briefs, and the date or dates for further conferences and for trial;
+> (7) any issues relating to disclosure or discovery of electronically stored information, including the form or forms in which it should be produced;
 
-> (8) the advisability of a preliminary reference of issues to a master for findings to be used as evidence when the trial is to be by jury;
+> (8) the appropriateness and timing of disclosure of witnesses and documents, the need and schedule for filing and exchanging pretrial briefs, and the date or dates for further conferences and for trial;
 
-> (9) settlement and the use of special procedures to assist in resolving the dispute;
+> (9) the advisability of a preliminary reference of issues to a master for findings to be used as evidence when the trial is to be by jury;
 
-> (10) the form and substance of the pretrial order;
+> (10) settlement and the use of special procedures to assist in resolving the dispute;
 
-> (11) the disposition of pending motions;
+> (11) the form and substance of the pretrial order;
 
-> (12) the need for adopting special procedures for managing potentially difficult or protracted actions that may involve complex issues, multiple parties, difficult legal questions, or unusual proof problems;
+> (12) the disposition of pending motions;
 
-> (13) an order for a separate trial under Rule 42(b) with respect to a claim, counterclaim, cross-claim, or third-party claim, or with respect to any particular issue in the case;
+> (13) the need for adopting special procedures for managing potentially difficult or protracted actions that may involve complex issues, multiple parties, difficult legal questions, or unusual proof problems;
 
-> (14) an order directing a party or parties to present evidence early in the trial with respect to a manageable issue that could, on the evidence, be the basis for a judgment as a matter of law under Rule 50(a) or a judgment on partial findings under Rule 52(c);
+> (14) an order for a separate trial under Rule 42(b) with respect to a claim, counterclaim, cross-claim, or third-party claim, or with respect to any particular issue in the case;
 
-> (15) an order establishing a reasonable limit on the time allowed for presenting evidence;
+> (15) an order directing a party or parties to present evidence early in the trial with respect to a manageable issue that could, on the evidence, be the basis for a judgment as a matter of law under Rule 50(a) or a judgment on partial findings under Rule 52(c);
 
-> (16) the allocation of peremptory challenges; and
+> (16) an order establishing a reasonable limit on the time allowed for presenting evidence;
 
-> (17) such other matters as may facilitate the just, speedy, and inexpensive disposition of the action.
+> (17) the allocation of peremptory challenges; and
+
+> (18) such other matters as may facilitate the just, speedy, and inexpensive disposition of the action.
 
 At least one of the attorneys for each party participating in any conference before trial must have authority to enter into stipulations and to make admissions regarding all matters that the participants may reasonably anticipate may be discussed. If appropriate, the court may require that a party or its representative be present or reasonably available by telephone in order to consider possible settlement of the dispute.
 
