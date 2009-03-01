@@ -88,6 +88,8 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (2) A request for bulk distribution of information not publicly accessible can be made to the court for scholarly, journalistic, political, governmental, research, evaluation or statistical purposes where the identification of specific individuals is ancillary to the purpose of the inquiry. Prior to the release of information under this subsection the requestor must comply with the provisions of Section 6.
 
+> > (3) A court may allow a party to a bulk distribution agreement access to birth date, street address, and social security number information if the party certifies that it will use the data for legitimate purposes as permitted by law.
+
 > (d) Access to Compiled Information From Court Records.
 
 > > (1) Any member of the public may request compiled information that consists solely of information that is publicly accessible and that is not already in an existing report. The court may compile and provide the information if it determines, in its discretion, that providing the information meets criteria established by the court, that the resources are available to compile the information and that it is an appropriate use of public resources. The court may delegate to its staff or the clerk of court the authority to make the initial determination to provide compiled information.
@@ -138,7 +140,15 @@ The following information in a court record is not accessible to the public:
 
 > > (7) records of deferred impositions of sentences resulting in dismissal;
 
-> > (8) social security numbers, credit, debit, or electronic fund transfer card numbers, and any financial account numbers;
+> > (8) personal information:
+
+> > > -- except for the last four digits, social security numbers, taxpayer identification numbers, and financial account numbers,
+
+> > > -- except for the year, birth dates,
+
+> > > -- except for the initials, the name of an individual known to be a minor, and,
+
+> > > -- in criminal cases, the home street address of an individual;
 
 > > (9) judge and court personnel work material, including personal calendars, communications from law clerks, bench memoranda, notes, work in progress, draft documents and non-finalized documents.
 
@@ -183,10 +193,6 @@ The following information in a court record is not accessible to the public:
 > (a) If the court contracts with a vendor to provide information technology support to gather, store, or make accessible court records, the contract will require the vendor to comply with the intent and provisions of this rule. For purposes of this section, "vendor" includes a state, county or local governmental agency that provides information technology services to a court.
 
 > (b) By contract the vendor will be required to notify the court of any requests for compiled information or bulk distribution of information, including the vendor's requests for such information for its own use.
-
-Adopted on an emergency basis effective October 1, 1996. Amended and adopted effective November 12, 1997; March 1, 2001; July 1, 2006. Appendix amended effective August 1, 2001, to reflect the name change of State Bar Board to State Board of Law Examiners.
-
-SOURCE: Joint Procedure Committee Minutes of September 22-23, 2005, pages 6-16; April 28-29, 2005, pages 22-25; Court Technology Committee Minutes of June 18, 2004; March 19, 2004; September 12, 2003; Conference of Chief Justices/Conference of State Court Administrators: Guidelines for Public Access to Court Records.
 
 **APPENDIX**
 
