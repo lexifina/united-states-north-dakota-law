@@ -2,21 +2,21 @@
 
 **A.**All records maintained by the Board regarding applications for admission to practice law, all examination materials, and all proceedings by the Board shall be confidential except as provided by these rules. The following records shall be maintained as public records:
 
-1.the name and last address provided of each applicant;
+> 1.the name and last address provided of each applicant;
 
-2. pre-legal colleges attended by each applicant;
+> 2. pre-legal colleges attended by each applicant;
 
-3.law schools attended by each applicant;
+> 3.law schools attended by each applicant;
 
-4.whether applicant has ever been admitted to practice under rule for Limited Practice of Law by Law Students (Senior Practice Rule);
+> 4.whether an applicant is currently admitted to practice under rule for Limited Practice of Law by Law Students (Senior Practice Rule);
 
-5.names and addresses of persons who have passed the examination and have met all the requirements for admission to practice;
+> 5.names and addresses of persons who have passed the examination and have met all the requirements for admission to practice;
 
-6.whether an applicant has been admitted with conditions; and
+> 6.whether an applicant has been admitted with conditions; and
 
-7.statistical summaries as may be authorized by the Supreme Court.
+> 7.statistical summaries as may be authorized by the Supreme Court.
 
-**B.**Upon written request information may be exchanged with an authorized lawyer discipline agency and released to bar admission authorities in jurisdictions where an application for admission is pending.
+**B.**Upon written request information may be exchanged with an authorized attorney discipline agency and released to bar admission authorities in jurisdictions where an application for admission is pending.
 
 **C**.Application information may be released to agents authorized by the Board to investigate moral character.
 
@@ -24,4 +24,6 @@
 
 **E.** Upon an applicant's request for Supreme Court review of a negative recommendation for admission or licensure, the records pertaining to an applicant shall be public records.
 
-[Amended effective March 1,1999; August 1, 2001; June 16, 2004.]
+**F.** The Board is authorized to provide to the National Conference of Bar Examiners relevant bar passage data that does not include personally identifying information.
+
+[Amended effective March 1,1999; August 1, 2001; June 16, 2004; March 1, 2009.]
