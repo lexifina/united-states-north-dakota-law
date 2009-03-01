@@ -20,7 +20,29 @@
 
 > (3) If an action is begun by seizing property and no person is or need be named as a defendant, any service required before the filing of an answer, claim, or appearance must be made on the person who had custody or possession of the property when it was seized.
 
-**(b) Service--How made.** Whenever under these rules service is required or permitted to be made upon a party represented by an attorney, the service must be made upon the attorney unless service upon the party is ordered by the court. Service upon the attorney or upon a party must be made by delivering a copy to the attorney or party, or by facsimile transmission if available to the attorney or party, or by mailing or delivering via third-party commercial carrier a copy to the attorney or party at the attorney's or party's last known address or, if no address is known, upon order of the court by leaving it with the clerk of the court. Delivery of a copy within this rule means: handing it to the attorney or to the party; or, leaving it at the attorney's or party's office with a clerk or other individual in charge; or, if there is no one in charge, leaving it in a conspicuous place therein; or, if the office is closed or the party to be served has no office, leaving it at the party's dwelling or usual place of abode with some individual of suitable age and discretion then residing therein. Service by mail is complete upon mailing. Service via a third-party commercial carrier is complete upon deposit of the paper to be served with the commercial carrier.
+**(b) Service--How made.**
+
+> (1) Serving an Attorney. If a party is represented by an attorney, service under this rule must be made on the attorney unless the court orders service on the party. If an attorney is providing limited representation under Rule 11(e), service must be made on the party and on the attorney for matters within the scope of the limited representation.
+
+> (2) Service in General. A paper is served under this rule by:
+
+> > (A) handing it to the person;
+
+> > (B) leaving it:
+
+> > > (i) at the person's office with a clerk or other person in charge or, if no one is in charge, leaving it in a conspicuous place in the office; or,
+
+> > > (ii) if the person has no office or the office is closed, at the person's dwelling or usual place of abode with someone of suitable age and discretion who resides there;
+
+> > (C) mailing it to the person's last known address, in which event service is complete upon mailing;
+
+> > (D) sending it by a third-party commercial carrier to the person's last known address, in which event service is complete upon deposit of the paper to be served with the commercial carrier;
+
+> > (E) if no address is known, on order of the court by leaving it with the clerk of court;
+
+> > (F) sending it by electronic means if the person consented in writing, in which event service is complete on transmission, but is not effective if the serving party learns that it did not reach the person to be served; or
+
+> > (G) delivering it by any other means that the person consented to in writing.
 
 **(c) Service-Numerous Defendants.** In any action in which there are unusually large numbers of defendants, the court, upon motion or of its own initiative, may order that service of the pleadings of the defendants and replies thereto need not be made as between the defendants, and that any cross-claim, counterclaim, or matter constituting an avoidance or affirmative defense contained therein shall be deemed to be denied or avoided by all other parties and that the filing of any such pleading and service thereof upon the plaintiff constitutes due notice of it to the parties. A copy of every such order shall be served upon the parties in such manner and form as the court directs.
 
