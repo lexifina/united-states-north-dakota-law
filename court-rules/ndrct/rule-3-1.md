@@ -18,12 +18,4 @@
 
 **(i) Proof of Service Attached.** Proof of service must be securely attached to pleadings and documents submitted to the clerk for filing.
 
-**(j) Personal Information.**
-
-> (1) "Personal information" means a person's social security number, any credit, debit, or electronic fund transfer card numbers, and any other financial account numbers.
-
-> (2) Restrictions on Personal Information in Filings. Parties should refrain from including personal information in filings submitted to the court, except when required by law. When personal information is included in a filing or attachment, only the last four digits of the number may be used.
-
-> (3) Non-Redacted Filings. If a party is required to include non-redacted personal information in a document that is filed, the document must be marked clearly to reflect that it contains confidential information. The clerk must then retain the document in a restricted part of the case file. The party shall file a redacted copy of the document for public access.
-
-> (4) Responsibility for Redaction. The responsibility for redacting personal information and marking documents containing non-redacted personal information rests solely with counsel and the parties. Court personnel have no duty to review documents for compliance with this rule.
+**(j) Privacy Protection for Filings Made with Court.** Parties must follow privacy protection instructions in N.D.R.Ct. 3.4 when making filings with the court. The responsibility for making a redacted and unredacted filing rests solely with counsel and the parties. Court personnel have no duty to review documents for compliance with this rule N.D.R.Ct. 3.4.
