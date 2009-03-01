@@ -14,4 +14,4 @@
 
 > (2) If service is made by mail or third-party commercial carrier under Rule 4, the prescribed period begins running upon delivery.
 
-> (3) Service by facsimile transmission is not service by mail or third-party commercial carrier for purposes of this rule.
+> (3) For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
