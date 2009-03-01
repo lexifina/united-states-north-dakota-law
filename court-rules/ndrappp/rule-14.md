@@ -10,7 +10,7 @@
 
 > (4) the child and parents in a proceeding to terminate parental rights;
 
-> (5) a minor child in a divorce, child custody, or child support case;
+> (5) a minor child;
 
 > (6) a victim or alleged victim of a sexual offense.
 
