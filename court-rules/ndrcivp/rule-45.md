@@ -1,80 +1,124 @@
 # N.D.R.Civ.P. 45 — SUBPOENA
 
-**(a) Form; Issuance**
+**(a) In General.**
 
-> (1) Every subpoena must
+> (1) Form and Contents.
 
-> > (A) state the title of the action, the name of the court in which it is filed, and its civil action number; and
+> > (A) Requirements. Every subpoena must:
 
-> > (B) command each person to whom it is directed to attend and give testimony or to produce and permit inspection, copying, testing, or sampling of designated books, documents, electronically stored information, or tangible things in the possession, custody or control of that person, or upon order of the court for good cause shown, to permit inspection of premises, at a time and place therein specified. A copy of any court order must be attached to the subpoena.
+> > > (i) state the title of the action, the court in which it is pending, and its civil-action number;
 
-> A command to produce evidence or to permit inspection, copying, testing or sampling may be joined with a command to appear at a trial or hearing or at a deposition, or may be issued separately. A subpoena may specify the form or forms in which electronically stored information is to be produced.
+> > > (ii) command each person to whom it is directed to do the following at a specified time and place: attend and testify; produce designated documents, electronically stored information, or tangible things in that person's possession, custody or control; or permit the inspection of premises; and
 
-> (2) A subpoena must be issued by the clerk under the seal of the court or by an attorney for a party to the action or special proceeding. The subpoena must be issued in the name of the court for the county in which the action is filed. If issued by the clerk, it must be issued signed and sealed but otherwise blank, and the party requesting the subpoena shall complete it before service. If issued by an attorney for a party, the subpoena must be subscribed in the name of the attorney together with the attorney's office address and must identify the party for whom the attorney appears.
+> > > (iii) set out the text of the notice in Rule 45(f).
 
-> (3) A subpoena may be issued by the clerk, under seal of the court, to an attorney representing a party in a civil action pending in another state upon filing proof of service of notice under subdivision (b)(2), or to a party in a civil action pending in another state upon filing a letter of request from a foreign court. The subpoena must be issued in the name of the court for the county where the subpoena will be served. The subpoena may be used and discovery obtained within this state in the same manner and subject to the same conditions and limitations as if the action were pending within this state. Any dispute regarding the subpoena, or discovery demanded, needing judicial involvement must be submitted to the court for the county where the subpoena issued.
+> > (B) Command to Attend a Deposition; Notice of the Recording Method. A subpoena commanding attendance at a deposition must state the method for recording the testimony.
+
+> > (C) Combining or Separating a Command to Produce or Permit Inspection; Specifying the Form for Electronically Stored Information. A command to produce documents, electronically stored information, or tangible things or to permit the inspection of premises may be included in a subpoena commanding attendance at a deposition, hearing or trial or may be set out in a separate subpoena. A subpoena may specify the form or forms in which electronically stored information is to be produced.
+
+> > (D) Command to Produce; Included Obligations. A command in a subpoena to produce documents, electronically stored information, or tangible things requires the responding party to permit inspection, copying, testing, or sampling of the materials.
+
+> (2) Issued by Whom. The clerk shall issue a subpoena in the name of the court for the county in which the action is filed, signed and sealed but otherwise blank, to a party who requests it. That party shall complete it before service. An attorney for a party also may issue a subpoena, which must be signed by the attorney, include the attorney's office address and identify the party the attorney represents.
+
+> (3) Subpoena in Out-of-State Action.
+
+> > (A) In General. The clerk, may issue a subpoena under seal of the court to a party involved in a civil action pending in another state if:
+
+> > > (i) the party's attorney files proof of service of notice under Rule 45 (b)(2); or
+
+> > > (ii) the party files a letter of request from a foreign court.
+
+> > (B) Requirements. The subpoena must be issued in the name of the court for the county where the subpoena will be served. The subpoena may be used and discovery obtained within this state in the same manner and subject to the same conditions and limitations as if the action were pending within this state. Any dispute regarding the subpoena, or discovery demanded, needing judicial involvement must be submitted to the court for the county where the subpoena issued.
 
 **(b) Service; Notice.**
 
 > (1) Service of Subpoena.
 
-> > (A) Service of a subpoena upon a named person must be made by personal service under Rule 4(d). A subpoena may be served at any place within the state.
+> > (A) A subpoena to a named person must be served under Rule 4(d). A subpoena may be served at any place within the state.
 
-> > (B) If a person's attendance is commanded, fees for one day's attendance and mileage and travel expense allowed by law must be tendered to the person. A witness need not obey a subpoena if the witness fee and payment for mileage and travel expense are not tendered with the subpoena. The witness fee, mileage and travel expense are not required to be tendered, if the witness fee, mileage and travel expense are to be paid by the state or a political subdivision.
+> > (B) If the subpoena requires the person's attendance, fees for one day's attendance, mileage and travel expense allowed by law must be tendered. If fees, mileage and travel expense are not tendered with the subpoena, the person need not obey the subpoena. Fees, mileage and travel expense need not be tendered if they are to be paid by the state or a political subdivision.
 
 > (2) Service of Notices.
 
-> > (A) Service of a notice to take a deposition as provided in Rules 30(b) and 31(a) is a prerequisite for the issuance of a subpoena that commands a person to attend, give testimony and produce documents or things at a pretrial deposition.
+> 
 
-> > (B) If a deposition notice has not been served, service of a notice for production, inspection, copying, testing, or sampling as provided in this rule, is a prerequisite for the issuance of a subpoena that commands production, inspection, copying, testing, or sampling before trial. A description of the material to be produced, inspected or copied, or a description of the premises to be inspected, must be included in the notice or attached to the notice.
+> > (A) Notice of Deposition. If the subpoena commands a person to attend, give testimony and produce documents, electronically stored information or tangible things at a pretrial deposition, then before the subpoena is served, a notice to take a deposition must be served on each party.
 
-> > (C) Notice must be served on each party in the manner set by Rule 5(b). A copy of the notice and of the proof of service are sufficient authorization for the clerk to issue a subpoena for a pretrial deposition, pretrial production, pretrial inspection, pretrial copying, pretrial testing, or pretrial sampling. The attorney's signature on a subpoena issued by an attorney for a party constitutes certification that notice was served.
+> > (B) Notice of Demand for Production or Inspection. If a deposition notice has not been served, and if the subpoena commands the production of documents, electronically stored information, or tangible things or the inspection of premises before trial, then before it is served, a notice of demand for production or inspection must be served on each party.
 
-**(c) Protection of person subject to subpoenas:**
+> > (C) Notice Mandatory Before Service of Subpoena. The notice required by Rule 45(b)(2)(A) and (B) must be served on each party under Rule 5(b) before a subpoena for a pretrial deposition, for pretrial production of documents, electronically stored information, or tangible things or for the inspection of premises may be served.
 
-> (1) A party or an attorney responsible for the issuance and service of a subpoena shall take reasonable steps to avoid imposing undue burden or expense on a person subject to that subpoena. The court on behalf of which the subpoena was issued shall enforce this duty and impose upon the party or attorney in breach of this duty an appropriate sanction, which may include, but is not limited to, lost earnings and a reasonable attorney's fee.
+**(c) Protecting a Person Subject to a Subpoena.**
 
-> (2)
+> (1) Avoiding Undue Burden or Expense; Sanctions. A party or attorney responsible for issuing and serving a subpoena shall take reasonable steps to avoid imposing undue burden or expense on a person subject to the subpoena. The issuing court must enforce this duty and impose an appropriate sanction, which may include lost earnings and reasonable attorney's fees, on a party or attorney who fails to comply.
 
-> > (A) A person commanded to produce and permit inspection and copying of designated electronically stored materials, books, papers, documents or tangible things or inspection of premises need not appear in person at the place of production, inspection, copying, testing, or sampling unless commanded to appear for a deposition, hearing or trial.
+> (2) Command to Produce Materials or Permit Inspection.
 
-> > (B) Subject to paragraph (d)(2) of this rule, a person commanded to produce, permit inspection, copying, testing, or sampling before a trial or hearing may object in writing. The objection must be received by the party or attorney designated in the subpoena within ten days after receipt of the subpoena. If the time specified in the subpoena for compliance is less than ten days, any objection must be received at least 24 hours before the time specified for compliance. If objection is made, the party serving the subpoena is not entitled to production, inspection, copying, testing, or sampling except upon order of the court by which the subpoena was issued. If objection is made, the party serving the subpoena may, upon notice to the person commanded to produce, permit inspection, copying, testing, or sampling, move at any time for an order to compel production, inspection, copying, testing, or sampling. An order to compel production, inspection, copying, testing, or sampling must protect any person who is not a party or an officer of a party from significant expense resulting from production, inspection, copying, testing, or sampling.
+> > (A) Appearance Not Required. A person commanded to produce documents, electronically stored information, or tangible things, or to permit the inspection of premises need not appear in person at the place of production or inspection unless also commanded to appear for a deposition, hearing or trial.
 
-> (3) A resident of this state may be required by subpoena to attend a deposition only in the county where that person resides, is employed or transacts business in person, or at such other convenient place as prescribed by order of court. A nonresident of this state may be required by subpoena to attend a deposition in any county of this state. A resident or nonresident may be required to attend a hearing or trial any place within this state.
+> > (B) Objections. A person commanded to produce documents or tangible things or to permit inspection may serve on the party or attorney designated in the subpoena a written objection to inspecting, copying, testing or sampling any or all of the materials or to inspecting the premises or to producing electronically stored information in the form or forms requested. The objection must be received before the earlier of 24 hours before the time specified for compliance or ten days after the subpoena is served. If an objection is made, the following rules apply:
 
-> (4) On timely motion, the court by which a subpoena was issued shall quash or modify a subpoena that
+> > > (i) At any time, on notice to the commanded person, the serving party may move the issuing court for an order compelling production or inspection.
 
-> > (i) fails to allow reasonable time for compliance;
+> > > (ii) These acts may be required only as directed in the order, and the order must protect a person who is neither a party nor a party's officer from significant expense resulting from compliance.
 
-> > (ii) requires attendance beyond the requirements of paragraph (c)(3) of this rule;
+> (3) Location.
 
-> > (iii) subjects a person to undue burden; or
+> > (A) Resident Witness. A subpoena may require a resident of this state to attend a deposition only in the county where the person resides, is employed or transacts business in person, or at a convenient place ordered by the issuing court. A resident may be required to attend a hearing or trial any place within this state.
 
-> > (iv) requires disclosure of an unretained expert's opinion or information not describing specific events or occurrences in dispute and resulting from the expert's study made not at the request of any party.
+> > (B) Nonresident Witness. A subpoena may require a nonresident of this state who is served with a subpoena within this state to attend a deposition ,hearing or trial in any county of this state.
 
-**(d) Duties in Responding to Subpoena.**
+> (4) Quashing or Modifying a Subpoena.
 
-> (1)
+> > (A) When Required. On timely motion, the issuing court must quash or modify a subpoena that:
 
-> > (A) A person responding to a subpoena to produce documents shall produce them as they are kept in the usual course of business or shall organize and label them to correspond with the categories in the demand.
+> > > (i) fails to allow a reasonable time to comply;
 
-> > (B) If a subpoena does not specify the form or forms for producing electronically stored information, a person responding to a subpoena must produce the information in a form or forms in which the person ordinarily maintains it or in a form or forms that are reasonably usable.
+> > > (ii) requires attendance beyond the location requirements of Rule 45 (c)(3);
 
-> > (C) A person responding to a subpoena need not produce the same electronically stored information in more than one form.
+> > > (iii) requires disclosure of privileged or other protected matter, if no exception or waiver applies; or
 
-> > (D) A person responding to a subpoena need not provide discovery of electronically stored information from sources that the person identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or to quash, the person from whom discovery is sought must show that the information sought is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(2)(A). The court may specify conditions for discovery.
+> > > (iv) subjects a person to undue burden.
 
-> (2)
+> > (B) When Permitted. To protect a person subject to or affected by a subpoena, the issuing court may, on motion, quash or modify the subpoena if it requires:
 
-> > (A) When information subject to a subpoena is withheld on a claim that it is privileged or subject to protection as trial preparation materials, the claim must be made expressly and must be supported by a description of the nature of the documents, communications, or things not produced that is sufficient to enable the demanding party to contest the claim.
+> > > (i) disclosing a trade secret or other confidential research, development, or commercial information; or
 
-> > (B) If information is produced in response to a subpoena that is subject to a claim of privilege or of protection as trial-preparation material, the person making the claim may notify any party that received the information of the claim and the basis for it. After being notified, a receiving party must promptly return, sequester, or destroy the specified information and any copies it has and may not use or disclose the information until the claim is resolved. A receiving party may promptly present the information to the court under seal for a determination of the claim. If the receiving party disclosed the information before being notified, it must take reasonable steps to retrieve it. The person who produced the information must preserve the information until the claim is resolved.
+> > > (ii) disclosing an unretained expert's opinion or information that does not describe specific occurrences in dispute and results from the expert's study that was not requested by a party.
 
-**(e) Contempt.** Failure of any person without adequate excuse to obey a subpoena served upon that person may be a contempt of the court from which the subpoena issued. An adequate cause for failure to obey exists when a subpoena purports to require a nonparty to attend or produce at a place not within the limits provided by paragraph (c)(3).
+> > (C) Specifying Conditions as an Alternative. In the circumstances described in Rule 45 (c)(3)(B), the court may, instead of quashing or modifying a subpoena, order appearance or production under specified conditions if the serving party:
 
-**(f) Notice.** All subpoenas commanding pretrial or prehearing production, inspection, copying, testing, or sampling must contain the following notice:
+> > > (i) shows a substantial need for the testimony or material that cannot otherwise be met without undue hardship; and
 
-> "You may object to this subpoena by sending or delivering a written objection, stating your valid reason, to {Insert the name and address of the party, or attorney representing the party seeking production, inspection, copying, testing, or sampling}. Any objection must be received within ten days after you receive the subpoena. If the time specified in the subpoena for compliance is less than ten days, any objection must be received at least 24 hours before the time specified for compliance.
+> > > (ii) ensures that the subpoenaed person will be reasonably compensated.
+
+**(d) Duties in Responding to a Subpoena.**
+
+> (1) Producing Documents or Electronically Stored Information.
+
+> > (A) Documents. A person responding to a subpoena to produce documents shall produce them as they are kept in the ordinary course of business or shall organize and label them to correspond to the categories in the demand.
+
+> > (B) Form for Producing Electronically Stored Information. If a subpoena does not specify a form for producing electronically stored information, the person responding must produce it in a form or forms in which it is ordinarily maintained or in a reasonably usable form or forms.
+
+> > (C) Electronically Stored Information Produced in Only One Form. The person responding need not produce the same electronically stored information in more than one form.
+
+> > (D) Inaccessible Electronically Stored Information. The person responding need not provide discovery of electronically stored information from sources that the person identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or to quash, the person from whom discovery is sought must show that the information sought is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(2)(A). The court may specify conditions for discovery.
+
+> (2) Claiming Privilege or Protection.
+
+> > (A) Information Withheld. A person withholding subpoenaed information under a claim that it is privileged or subject to protection as trial preparation material must:
+
+> > > (i) expressly make the claim; and
+
+> > > (ii) describe the nature of the withheld documents, communications, or tangible things in a manner that, without revealing information itself privileged or protected, will enable the parties to assess the claim.
+
+> > (B) Information Produced. If information is produced in response to a subpoena that is subject to a claim of privilege or of protection as trial-preparation material, the person making the claim may notify any party that received the information of the claim and the basis for it. After being notified, a receiving party must promptly return, sequester, or destroy the specified information and any copies it has; must not use or disclose the information until the claim is resolved; must take reasonable steps to retrieve the information if the receiving party disclosed it before being notified; and may promptly present the information to the court under seal for a determination of the claim. The person who produced the information must preserve the information until the claim is resolved.
+
+**(e) Contempt.** The issuing court may hold in contempt a person who, having been served, fails without adequate excuse to obey the subpoena. A nonparty's failure to obey must be excused if the subpoena purports to require the nonparty to attend or produce at a place outside the limits of Rule 45(c)(3).
+
+**(f) Notice.** All subpoenas commanding pretrial or prehearing production of documents, electronically stored information, or tangible things or the inspection of premises must contain the following notice:
+
+> "You may object to this subpoena by sending or delivering a written objection, stating your valid reason, to [Insert the name and address of the party, or attorney representing the party seeking production of documents, electronically stored information, or tangible things or the inspection of premises]. Any objection must be received within ten days after you receive the subpoena. If the time specified in the subpoena for compliance is less than ten days, any objection must be received at least 24 hours before the time specified for compliance.
 
 > If you make a timely objection, you do not need to comply with this subpoena unless the court orders otherwise. You will be notified if the party serving the subpoena seeks a court order compelling compliance with this subpoena. You will then have the opportunity to contest enforcement.
 
