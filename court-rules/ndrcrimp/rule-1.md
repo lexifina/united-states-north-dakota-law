@@ -18,6 +18,4 @@
 
 > > (C) the collection of fines and penalties;
 
-> > (D) proceedings under the Uniform Juvenile Court Act, N.D.C.C. ch. 27-20; or
-
-> > (E) an action to determine paternity of a child born out of wedlock as provided by N.D.C.C. ch. 14-17.
+> > (D) proceedings under the Uniform Juvenile Court Act, N.D.C.C. ch. 27-20.
