@@ -4,7 +4,7 @@
 
 1.Any person who is a member of the bar of another state or the District of Columbia may apply for admission by motion if that person:
 
-a. meets the requirements of Rule 1;
+a. meets the requirements of Rules 1 and 2;
 
 b. has been a member of the bar of another state or the District of Columbia for at least five (5) years;
 
@@ -18,7 +18,7 @@ c. has for at least four (4) of the last five (5) years immediately preceding th
 
 (4) the performance of full-time legal work in a legal capacity.
 
-2. The application for admission by motion shall be filed with the Clerk of the Supreme Court.The application must be accompanied by:
+2. The application for admission by motion shall be filed with the Board. The application must be accompanied by:
 
 a. an affidavit identifying all other jurisdictions in which the applicant has applied foradmission and the final decision of the admitting authority in each jurisdiction;
 
@@ -36,17 +36,17 @@ g.verification of 45 hours of approved or approvable course work in Continuing L
 
 3. If the Board determines that the applicant's legal experience does not demonstrate sufficient competency in the practice of law, it shall require the applicant to take an attorney's examination. The Board shall set the date, time, place and content of each examination.
 
-**B.Eligibility by Test Score.**
+**B. Eligibility by Test Score.**
 
 1. An applicant may be eligible for admission by motion provided the applicant:
 
-a. meets the requirements of Rule 1;
+a. meets the requirements of Rules 1 and 2;
 
 b.has received a scaled score of 150 or above on the Multistate Bar Examination (MBE) taken as a part of and at the same time as the essay or other written bar examination given by another jurisdiction;
 
-c.has received a scaled score of 80 on the Multistate Professional Responsibility Examination (MPRE) given under the auspices of the National Conference of Bar Examiners;
+c. has received a scaled score of 85 on the Multistate Professional Responsibility Examination (MPRE) given under the auspices of the National Conference of Bar Examiners; and
 
-d.has been admitted to the bar of the jurisdiction in which the MBE examination was written.
+d. has been admitted to the bar of the jurisdiction in which the MBE examination was written.
 
 2.Proof of the MBE score and a completed application must be received at the offices of the Board within two years of the date of the examination in the jurisdiction of admission.
 
@@ -54,10 +54,4 @@ d.has been admitted to the bar of the jurisdiction in which the MBE examination 
 
 **D.**Taking into consideration each applicant's moral character, and the results of the attorney's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
 
-**E.**Upon the report of the Board recommending an applicant's admission, a written motion for admission may be considered by the Supreme Court. The motion must be:
-
-1.made by a member of the North Dakota bar; and
-
-2.filed with the Clerk of the Supreme Court.
-
-[Amended effective August 1, 2001.]
+[Amended effective August 1, 2001; March 1, 2009.]
