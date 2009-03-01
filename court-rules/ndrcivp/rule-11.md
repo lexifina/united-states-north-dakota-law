@@ -29,3 +29,11 @@
 > (3) Order. When imposing sanctions, the court shall describe the conduct determined to constitute a violation of this rule and explain the basis for the sanction imposed.
 
 **(d) Inapplicability to Discovery.** Subdivisions (a) through (c) of this rule do not apply to disclosures and discovery requests, responses, objections, and motions that are subject to the provisions of Rules 26 through 37.
+
+**(e) Limited Representation.**
+
+> (1) Notice. An attorney who assists an otherwise unrepresented party on a limited basis must serve a notice of limited representation on each party involved in the matter. The notice must state precisely the scope of the limited representation. An attorney who seeks to act beyond the stated scope of the limited representation must serve an amended notice of limited representation. The attorney must also serve a notice of termination of limited representation on each party involved in the matter.
+
+> (2) Filing. If the action is filed, the party who received assistance of an attorney on a limited basis must file the notice of limited representation with the court.
+
+> (3) Scope of Rule. The requirements of this rule apply to every pleading, written motion and other paper signed by an attorney acting within the scope of a limited representation.
