@@ -56,7 +56,9 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (2) Upon receiving a request for access to information, the clerk of court shall respond as promptly as practical. If a request cannot be granted promptly, or at all, an explanation must be given to the requestor as soon as possible. The requesting person has a right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requestor.
 
-> (c) Fees for Access. The court may charge a fee for access to court records in electronic form, for remote access, for bulk distribution or for compiled information. To the extent that public access to information is provided exclusively through a vendor, the court will ensure that any fee imposed by the vendor for the cost of providing access is reasonable.
+> (c) Access to Court Records Filed Before March 1, 2009. Court records filed before the adoption of N.D.R.Ct. 3.4 may contain protected information listed under N.D.R.Ct. 3.4(a). This rule does not require the review and redaction of protected information from a court record that was filed before the adoption of N.D.R.Ct. 3.4 on March 1, 2009.
+
+> (d) Fees for Access. The court may charge a fee for access to court records in electronic form, for remote access, for bulk distribution or for compiled information. To the extent that public access to information is provided exclusively through a vendor, the court will ensure that any fee imposed by the vendor for the cost of providing access is reasonable.
 
 **Section 4. Methods of Access to Court Records.**
 
@@ -78,9 +80,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (4) calendars or dockets of court proceedings, including the case number and caption, date and time of hearing, and location of hearing;
 
-> > (5) judgments, orders, or decrees in a case and liens affecting title to real property;
-
-> > (6) reports specifically developed for electronic transfer approved by the state court administrator and reports generated in the normal course of business, if the report does not contain information that is excluded from public access under Section 5 or 6.
+> > (5) reports specifically developed for electronic transfer approved by the state court administrator and reports generated in the normal course of business, if the report does not contain information that is excluded from public access under Section 5 or 6.
 
 > (c) Requests for Bulk Distribution of Court Records.
 
@@ -140,15 +140,13 @@ The following information in a court record is not accessible to the public:
 
 > > (7) records of deferred impositions of sentences resulting in dismissal;
 
-> > (8) personal information:
+> > (8) unless exempted from redaction by N.D.R.Ct. 3.4(c), protected information:
 
 > > > -- except for the last four digits, social security numbers, taxpayer identification numbers, and financial account numbers,
 
-> > > -- except for the year, birth dates,
+> > > -- except for the year, birth dates, and
 
-> > > -- except for the initials, the name of an individual known to be a minor, and,
-
-> > > -- in criminal cases, the home street address of an individual;
+> > > -- except for the initials, the name of an individual known to be a minor, unless the minor is a party, and there is no statute, regulation, or rule mandating nondisclosure;
 
 > > (9) judge and court personnel work material, including personal calendars, communications from law clerks, bench memoranda, notes, work in progress, draft documents and non-finalized documents.
 
@@ -164,7 +162,7 @@ The following information in a court record is not accessible to the public:
 
 > (a) Request to Prohibit Access.
 
-> > (1) A request to prohibit public access to information in a court record may be made by any party to a case, by the individual about whom information is present in the court record, or on the court's own motion on notice as provided in Section 6(c).
+> > (1) A request to the court to prohibit public access to information in a court record may be made by any party to a case, by the individual about whom information is present in the court record, or on the court's own motion on notice as provided in Section 6(c).
 
 > > (2) The court must decide whether there are sufficient grounds to overcome the presumption of openness of court records and prohibit access according to applicable constitutional, statutory and case law.
 
@@ -176,7 +174,7 @@ The following information in a court record is not accessible to the public:
 
 > (b) Request to Obtain Access.
 
-> > (1) A request to obtain access to information in a court record to which access is prohibited under Section 4(a), 5 or 6(a) may be made by any member of the public or on the court's own motion on notice as provided in Section 6(b).
+> > (1) A request to obtain access to information in a court record to which access is prohibited under Section 4(a), 5 or 6(a) may be made to the court by any member of the public or on the court's own motion on notice as provided in Section 6(c).
 
 > > (2) In deciding whether to allow access, the court must consider whether there are sufficient grounds to overcome the presumption of openness of court records and continue to prohibit access under applicable constitutional, statutory and case law. In deciding this the court must consider the standards outlined in Section 6(a).
 
@@ -193,65 +191,3 @@ The following information in a court record is not accessible to the public:
 > (a) If the court contracts with a vendor to provide information technology support to gather, store, or make accessible court records, the contract will require the vendor to comply with the intent and provisions of this rule. For purposes of this section, "vendor" includes a state, county or local governmental agency that provides information technology services to a court.
 
 > (b) By contract the vendor will be required to notify the court of any requests for compiled information or bulk distribution of information, including the vendor's requests for such information for its own use.
-
-**APPENDIX**
-
-Statutes, court rules and policies, and federal regulations making certain records confidential, in whole or in part, include:
-
-**ND Century Code**
-
-12.1-32-07.2(2) Records and papers concerning deferred imposition of sentence when guilty plea is withdrawn or guilty verdict set aside
-
-12.1-32-09(3) Notice specifying defendant as a dangerous special offender for sentencing purposes
-
-12.1-35-03 Information identifying a child victim of a crime
-
-14-02.1-03.1(3), (4), (11) Records involving judicial authorization for abortion for unmarried minor
-
-14-09.1-06 Mediation proceedings concerning contested child support, custody, or visitation
-
-14-15-16(4) Adoption proceedings
-
-14-20-54 Paternity proceedings
-
-23-07.6-11 Confinement proceedings for those with communicable diseases
-
-23-02.1-27 Certain information in birth and death certificates
-
-25-03.1-43 Mental health commitments
-
-25-03.3-03 Commitment proceedings for sexually dangerous individuals
-
-27-20-51 Juvenile court records
-
-27-09.1-12(4) Jury selection records
-
-29-10.1-30, -31 Grand jury proceedings
-
-30.1-11-01 Wills deposited for safekeeping
-
-37-01-34 Recorded military discharge papers
-
-50-06-05.1(15) Social-psychological evaluations and predisposition reports provided by department of human services
-
-**Court Rules and Policies**
-
-N.D.R,Civ.P. 26(c) Protective orders
-
-N.D.R.Crim.P. 32(c) Presentence investigation reports
-
-N.D.R.Crim.P. 32.1 Deferred imposition of sentence records
-
-N.D.R.Crim.P. 44(b) Ex parte application for financial assistance
-
-Administrative Rule 40 Audiotapes of closed or confidential proceedings
-
-Administrative Policy 215 Access to computer-based data
-
-Administrative Policy 402 Access to Juvenile Court Records
-
-**Federal Regulations**
-
-22 C.F.R. Section 51.33 Passport records
-
-Boards and commissions governed by rules adopted by the Supreme Court include: Commission for Continuing Legal Education; Disciplinary Board; Judicial Conduct Commission, State Board of Law Examiners.
