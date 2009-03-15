@@ -40,7 +40,11 @@ The redaction requirement does not apply to the following:
 
 **(e) Option for Additional Unredacted Filing Under Seal.** A person making a redacted filing may also file an unredacted copy under seal. The court must retain the unredacted copy as part of the record.
 
-**(f) Option for Filing a Reference List.** A filing that contains redacted information may be filed together with a reference list that identifies each item of redacted information and specifies an appropriate identifier that uniquely corresponds to each item listed. The list must be filed under seal and may be amended as of right. Any reference in the case to a listed identifier will be construed to refer to the corresponding item of information.
+**(f) Option for Filing a Reference List.**
+
+> (1) In General. A filing that contains redacted information may be filed together with a reference list that identifies each item of redacted information and specifies an appropriate identifier that uniquely corresponds to each item listed. The list must be filed under seal and may be amended as of right. Any reference in the case to a listed identifier will be construed to refer to the corresponding item of information.
+
+> (2) Defendant Information. In a criminal case, the prosecutor must file a reference list that includes the defendant's social security number, birth date and street address.
 
 **(g) Non-conforming Documents.**
 
