@@ -14,7 +14,7 @@ All actions relating to classified judicial system employees including, but not 
 
 A.*Initiated by the Personnel Policy Board.*
 
-> (1) The Personnel Policy Board may recommend to the Supreme Court a new policy or an amendment to an existing policy. Before forwarding the recommendation, the board shall elicit comment by notifying the judges and personnel of the judicial system by sending copies of the recommendation to each judicial district on the District Court level and each department head on the Supreme Court level at least 45 days prior to forwarding the recommendation.
+> (1) The Personnel Policy Board may recommend to the Supreme Court a new policy or an amendment to an existing policy. Before forwarding the recommendation, the board shall elicit comment by notifying the judges and personnel of the judicial system by sending copies of the recommendation to each judicial district on the District Court level and each department head on the Supreme Court level at least 15 days prior to forwarding the recommendation.
 
 > (2) Following the comment period, the board may submit its recommendation to the Supreme Court. When submitting a proposal to the Supreme Court, the chairperson of the board may request a personal appearance to present the proposal.
 
@@ -43,4 +43,4 @@ Mary Muehlen Maring, Justice
 ATTEST:
 Penny Miller, Clerk
 
-[Adopted effective July 1, 1991; Amended effective January 1, 1999.]
+[Adopted effective July 1, 1991; Amended effective January 1, 1999; Amended effective June 1, 2009.]
