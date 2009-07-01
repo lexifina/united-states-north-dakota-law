@@ -20,7 +20,7 @@ The Lawyer Trust Account Committee philosophy recognizes that North Dakota IOLTA
 
 The Committee recognizes that the procedures and relative priorities for the grant program may change in the future as the Committee gains experience, as revenues grow, and as needs and resources change.
 
-The Committee intends, after operating costs, to reserve up to 10% of IOLTA funds received for a reserve for contingencies. This reserve fund is not expected to exceed one year's anticipated income.
+The Committee intends, after operating costs, to reserve up to 10% of IOLTA funds received for a reserve for contingencies. This reserve fund may not exceed three years' anticipated income. The amount of the reserve fund is to be set by the Committee, with the approval of the Board of Directors of the North Dakota Bar Foundation.
 
 **Section 2. Grant Criteria.**
 
@@ -91,7 +91,7 @@ Each grant applicant must comply with the following:
 
 **Section 4. Grant Funds and Deadlines.**
 
-The Committee intends to make available up to 90% of its total funds, after operating costs, in any one grant year. The Committee contemplates funding to be on a calendar year basis. All grant applications must be submitted to the Committee by October 15 of each year for grants effective on January 1 of the year following.
+The Committee contemplates funding to be on a calendar year basis. All grant applications must be submitted to the Committee by September 15 of each year for grants effective on January 1 of the year following.
 
 **Section 5. Rejection of Grant Applications.**
 
@@ -115,7 +115,7 @@ In-State 1-800-472-2685
 
 **Section 8. Copies of Applications, Signature.**
 
-Six (6) copies of a grant application will be required. These copies should be signed by an official who has authority to bind the organization to the proposed obligations. Applications must state that they are valid for a minimum period of sixty (60) days from the day of submission.
+Grant applications may be submitted electronically, and must be authenticated. These copies should be signed by an official who has authority to bind the organization to the proposed obligations. Applications must state that they are valid for a minimum period of sixty (60) days from the day of submission.
 
 **Section 9. Prime Grantee Responsibility.**
 
@@ -127,7 +127,7 @@ The Committee, or any of its duly authorized representatives, shall have access 
 
 **Section 11. Contract Terms.**
 
-The grant application must state when the grantee will start the project, which should be within sixty (60) days of the award. If during the performance of the project the grantee deviates from the grant, the grant may, at the discretion of the Committee, be terminated at any time and unexpended grant funds must be returned to the Committee. If a dispute arises in the performance of the grant which cannot be settled between the parties, the dispute shall be submitted to arbitration pursuant to Chapter 32-29.2 of the North Dakota Century Code.
+The grant application must state when the grantee will start the project, which should be within sixty (60) days of effective date of the award. If during the performance of the project the grantee deviates from the grant, the grant may, at the discretion of the Committee, be terminated at any time and unexpended grant funds must be returned to the Committee. If a dispute arises in the performance of the grant which cannot be settled between the parties, the dispute shall be submitted to arbitration pursuant to Chapter 32-29.3 of the North Dakota Century Code.
 
 **Section 12. Project Completion Date.**
 
@@ -137,16 +137,6 @@ The completion date of the project must be specified in the application. If the 
 
 Applicants who submit proposals in the initial funding cycle will not be precluded from applying in later funding cycles if need exceeds the amount of the initial award.
 
-Dated this 25th day of May, 1988.
+Dated this June 3, 2009.
 
-Ralph J. Erickstad, Chief Justice
-Gerald W. VandeWalle, Justice
-H.F. Gierke III, Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
-
-ATTEST:
-Penny Barry
-Deputy Clerk
-
-[Adopted May 25, 1988.]
+[Adopted May 25, 1988; amended effective July 1, 2009.]
