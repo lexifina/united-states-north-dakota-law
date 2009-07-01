@@ -6,7 +6,7 @@ To aid in the comparative evaluation of proposals, all grant applications must b
 
 (a) Complete summary form
 
-(b) A written narrative proposal on 81/2 11 inch paper, not to exceed ten double-spaced typewritten pages, which sets forth:
+(b) A written narrative proposal, not to exceed the equivalent of ten double-spaced typewritten pages, which sets forth:
 
 > (1) A description of the objective(s) of the project/organization for which funds are requested;
 
@@ -63,14 +63,6 @@ Bismarck, ND 58502-2136
 
 (c) Grant awards will be announced by the Committee.
 
-Dated this 25th day of May, 1988.
+Dated this June 3, 2009.
 
-Ralph J. Erickstad, Chief Justice
-Gerald W. VandeWalle, Justice
-H.F. Gierke III, Justice
-Herbert L. Mescke, Justice
-Beryl J. Levine, Justice
-
-ATTEST:
-Penny Barry
-Deputy Clerk
+[Adopted May 25, 1988; amended effective July 1, 2009].
