@@ -56,7 +56,7 @@ The clerk of the Supreme Court shall provide clerk of court services to the Cour
 
 > (1) Appeals of mental-health commitment proceedings pursuant to Section 25-03.1-29 NDCC and Rule 2.1 NDRAppP;
 
-> (2) Appeals of decrees or modifications thereof in divorce and separation proceedings involving property distribution, child support, spousal support, and child custody;
+> (2) Appeals of decrees or modifications thereof in divorce and separation proceedings involving property distribution, child support, spousal support, and parenting rights and responsibilities;
 
 > (3) Appeals of misdemeanor convictions;
 
@@ -126,20 +126,10 @@ The opinion may be published only if one of the three judges participating in th
 
 **Section 15. Effective Date.**
 
-The effective date of this Rule is September 1, 1987; amended effective January 1, 1995.
+The effective date of this Rule is August 1, 2009.
 
-Dated at Bismarck, North Dakota, this 16th day of November, 1995.
-
-Gerald W. VandeWalle, Chief Justice
-Herbert L. Meschke, Justice
-Beryl J. Levine, Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-
-ATTEST:
-Penny Miller, Clerk
-North Dakota Supreme Court
+Dated at Bismarck, North Dakota, June 3, 2009.
 
 SOURCE: North Dakota Constitution, Article VI, and 1987 Session Laws, Chapter 374.
 
-[Adopted effective September 1, 1987; amended effective January 1, 1995, Supreme Court No. 940197.]
+[Adopted effective September 1, 1987; amended effective January 1, 1995, Supreme Court No. 940197; amended effective August 1, 2009.]
