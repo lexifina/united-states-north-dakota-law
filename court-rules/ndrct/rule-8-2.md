@@ -10,7 +10,7 @@
 
 > (2) No ex parte interim order may be issued unless the movant executes an affidavit setting forth specific facts justifying the issuance of the order. A restraining and eviction order may not be issued ex parte unless the movant also appears personally and good cause is shown for issuance of the order.
 
-> (3) The provisions which may be included in an ex parte interim order are temporary custody, support and other appropriate expenses, use of real or personal property, restraining and eviction.
+> (3) The provisions which may be included in an ex parte interim order are temporary parental rights and responsibilities, support and other appropriate expenses, use of real or personal property, restraining and eviction.
 
 > (4) If there has been an appearance in the action by the adverse party, or if the attorney for the moving party has knowledge that the adverse party is represented by an attorney, the attorney for the moving party shall notify the court. After receiving notice of the appearance or representation, the court shall attempt to hold an emergency hearing, either in person or by telephonic conference, at which both parties may be heard, before issuing any order. The issuance of an order following an emergency hearing will in no manner affect a party's right to a further hearing on the merits of the order as provided in Rule 8.2(a)(5).
 
@@ -28,7 +28,7 @@
 
 > (1) Support. An interim order may provide for payment of support and other appropriate expenses. In the event support is ordered, a current mailing address must be listed for both parties.
 
-> (2) Custody--Visitation. An interim order providing for temporary custody of minor children may be granted, in which case the order must provide for reasonable visitation rights, unless the evidence establishes that visitation should be restricted to certain times and places or prohibited.
+> (2) Parental Rights and Responsibilities. An interim order providing for temporary parental rights and responsibilities and a parenting schedule of minor children may be granted, in which case the order must provide for reasonable parenting time, unless the evidence establishes that parenting time should be restricted to certain times and places or prohibited.
 
 > (3) Attorney's Fees and Costs. An interim order may provide for payment of attorney's fees and costs if evidence establishes that a party has insufficient personal income or funds with which to pay attorney's fees and costs.
 
