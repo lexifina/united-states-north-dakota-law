@@ -18,7 +18,7 @@
 
 > (2) The court shall hold the initial hearing with both parties present. No interim order may issue except upon notice and hearing unless the court specifically finds exceptional circumstances as set forth in Rule 8.2, NDROC. No ex parte interim order may be issued unless the movant executes an affidavit setting forth specific facts justifying the issuance of the order. A restraining and eviction order may not be issued ex parte unless the movant also appears personally and good cause is shown for issuance of the order.
 
-> The provisions which may be included in an ex parte interim order are temporary custody, support and other appropriate expenses, use of real or personal property, restraining and eviction.
+> The provisions which may be included in an ex parte interim order are temporary parental rights and responsibilities, parenting time, support and other appropriate expenses, use of real or personal property, restraining and eviction.
 
 > A hearing must be scheduled within 14 days of the issuance of the interim order. The party obtaining the ex parte interim order must secure a hearing date and serve the interim order and the order for appearance on the adverse party.
 
