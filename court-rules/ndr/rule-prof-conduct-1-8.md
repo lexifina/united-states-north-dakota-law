@@ -54,6 +54,8 @@
 
 > > (ii) any court from which appeals may be brought to the court in which the judge holds appointment.
 
+**(l)** Neither a lawyer serving as a fiduciary of an estate, trust, or conservatorship nor the lawyer's firm may serve as legal counsel for the fiduciary. This paragraph does not apply to United States Bankruptcy Court proceedings or to matters in which the decedent, trustor, beneficiary, or protected person is a spouse, child, grandchild, parent, grandparent, or sibling of the lawyer.
+
 **Comment**
 
 Client Consent and Advice to Seek Independent Counsel
@@ -122,4 +124,8 @@ Client Consent and Advice to Seek Independent Counsel
 
 [21] Part-time prosecutors or part-time judges permitted by law to practice in addition to the part-time service must not engage in matters that compromise their public functions. This rule identifies the circumstances in which the public function would be compromised. No compromise of the public function exists when a part-time municipal prosecutor or judge defends persons charged with crime to be tried in another court, or when a part-time state's attorney defends a person charged with a crime to be tried in another county. Persons associated in the practice of law with a part-time prosecutor or judge may not, of course, take on a representation denied to the part-time official by this Rule. See Rule 1.10. Other considerations may prohibit a part-time judge or prosecutor, or another lawyer associated with the part-time official in practice, from accepting or combining representations not specifically prohibited by this Rule. For instance, even though a matter will be defended in a court other than the one which the part-time official serves, that matter may not be undertaken if it involves parties or issues with which the part-time official had any involvement as a judge or prosecutor.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 09/13/84, 10/19/84, 12/14/84, 02/08/85, 03/11/85, 04/26/85, 08/23/85, 09/20/85, 01/10/86, 01/31/86 and 03/15/86; Minutes of the Joint Committee on Attorney Standards on 02/28/03, 09/25/03, 11/14/03, 04/16/04, 08/06/04, 11/19/04, 06/14/05, 09/09/05.
+**Lawyer as Fiduciary - Prohibition on Serving as Counsel**
+
+[22] Paragraph (l) addresses situations in which a lawyer may be asked to serve as both a fiduciary for an estate, trust, or conservatorship and as legal counsel for the requesting party. Situations in which a lawyer serves in both capacities represent a conflict of interest and present, whether by design or default, opportunities for overreaching, misappropriation, or other exploitation of the dual capacity relationship. The relationship of trust and confidence between lawyer and client and with respect to the lawyer as fiduciary generally requires that a lawyer not serve in both capacities. The prohibition in paragraph (l) would not apply to those situations in which there is a familial relationship between the lawyer and the decedent, trustor, beneficiary, or protected person or in United States Bankruptcy Court proceedings.
+
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 09/13/84, 10/19/84, 12/14/84, 02/08/85, 03/11/85, 04/26/85, 08/23/85, 09/20/85, 01/10/86, 01/31/86 and 03/15/86; Minutes of the Joint Committee on Attorney Standards on 02/28/03, 09/25/03, 11/14/03, 04/16/04, 08/06/04, 11/19/04, 06/14/05, 09/09/05, 06/10/08, 09/19/08, 11/07/08, 12/01/08.
