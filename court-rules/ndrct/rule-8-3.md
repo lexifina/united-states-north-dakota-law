@@ -14,13 +14,15 @@
 
 > (5) A specific date for filing the property and debt listing;
 
-> (6) Specific dates for completion of custody/visitation evaluation;
+> (6) Specific dates for completion of parenting evaluation;
 
 > (7) A specific date by which the parties will be prepared for the pretrial conference;
 
-> (8) A specific date by which the parties will be prepared for the trial; and
+> (8) A specific date by which the parties will be prepared for the trial;
 
-> (9) A specific date for identification of witnesses and documents.
+> (9) A specific date for identification of witnesses and documents; and
+
+> (10) A specific date by which the parties will submit the parenting plans.
 
 **(c) Pretrial Conferences.**
 
