@@ -1,6 +1,6 @@
 # N.D.R.Ct. 8.7 — GUARDIAN AD LITEM
 
-**(a) Qualification.** To qualify as a guardian ad litem under N.D.C.C. � 14-09-06.4, a person must be an attorney licensed in the state of North Dakota.
+**(a) Qualification.** To qualify as a guardian ad litem under N.D.C.C. § 14-09-06.4, a person must be an attorney licensed in the state of North Dakota.
 
 **(b) Training Requirements.** To be eligible for appointment as a guardian ad litem, an attorney must have completed 18 hours of guardian ad litem training. To remain eligible to be appointed as guardian ad litem, an individual shall complete an additional 18 hours of guardian ad litem-related training every 3 years.
 
@@ -18,7 +18,7 @@
 
 > (6) whether there is an allegation the child is in an unstable environment;
 
-> (7) whether there has been repeated post-decree litigation involving custody or visitation issues;
+> (7) whether there has been repeated post-decree litigation involving parental rights and responsibility issues;
 
 > (8) whether the interests of the child and either or both parents are in substantial conflict;
 
@@ -28,13 +28,13 @@
 
 **(d) Responsibilities of Guardian ad Litem.**
 
-> (1) A guardian ad litem shall advocate the best interests of the child as to legal custody, physical placement, visitation, and support. A guardian ad litem shall function independently, in the same manner as an attorney for a party to the action, and, consistent with the Rules of Professional Conduct, shall consider, but not be bound by, the wishes of the child or others as to the best interests of the child.
+> (1) A guardian ad litem shall advocate the best interests of the child as to parental rights and responsibility and support. A guardian ad litem shall function independently, in the same manner as an attorney for a party to the action, and, consistent with the Rules of Professional Conduct, shall consider, but not be bound by, the wishes of the child or others as to the best interests of the child.
 
 > (2) After appointment, a guardian ad litem shall:
 
-> > (A) work with a custody investigator, if appointed, to coordinate investigation activities and avoid duplicating services;
+> > (A) work with a parenting investigator, if appointed, to coordinate investigation activities and avoid duplicating services;
 
-> > (B) interview and observe the child to ascertain the facts relevant to custody, the child's wishes, the need for independent evaluation, and the need for and appropriateness of interim judicial relief;
+> > (B) interview and observe the child to ascertain the facts relevant to parental rights and responsibilities, the child's wishes, the need for independent evaluation, and the need for and appropriateness of interim judicial relief;
 
 > > (C) advise the child and the child's parents of the role and responsibilities of the guardian ad litem;
 
@@ -42,11 +42,11 @@
 
 > > (E) participate in meetings impacting the life of the child, including permanency planning meetings and other activities as may be directed by the court.
 
-> (3) A guardian ad litem may apply for a court order to protect the child, to obtain temporary relief, to determine custody, or to determine visitation.
+> (3) A guardian ad litem may apply for a court order to protect the child, to obtain temporary relief, to determine parenting rights and responsibilities.
 
 > (4) A guardian ad litem shall participate whenever any party requests an interim court order which may affect the child.
 
-> (5) A guardian ad litem may request an independent court-ordered evaluation or study, including a custody investigation.
+> (5) A guardian ad litem may request an independent court-ordered evaluation or study, including a parenting investigation.
 
 > (6) A guardian ad litem shall participate in all pretrial procedures and negotiations and endeavor to resolve the case without the need for a trial.
 
