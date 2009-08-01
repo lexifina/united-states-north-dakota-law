@@ -82,7 +82,7 @@
 
 > > (D) The plaintiff has acquired a lien upon property or credits of the defendant within this state by attachment, garnishment, or other judicial processes and the property or credit is the subject matter of the litigation or the underlying claim for relief relates to the property or credits;
 
-> > (E) The action is for divorce, separation from bed and board, or annulment of a marriage of a resident of this state or to determine custody of an individual subject to the court's jurisdiction; or
+> > (E) The action is for divorce, separation from bed and board, or annulment of a marriage of a resident of this state or to determine parenting rights and responsibilities of an individual subject to the court's jurisdiction; or
 
 > > (F) The action is to award, partition, condemn, or escheat real or personal property in this state.
 
