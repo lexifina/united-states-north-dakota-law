@@ -34,7 +34,7 @@ C. Scope of Practice. A person licensed to practice as a foreign legal consultan
 
 > > (b) any instrument relating to the administration of a decedent's estate in the United States of America;
 
-> 4. prepare any instrument in respect of the marital or parental relations, rights or duties of a resident of the United States of America, or the custody or care of the children of the resident;
+> 4. prepare any instrument in respect of the marital or parental relations, rights or duties of a resident of the United States of America, or the parental rights and responsibilities or care of the children of the resident;
 
 > 5. render professional legal advice on the law of this State or of the United States of America (whether rendered incident to the preparation of legal instruments or otherwise) except on the basis of advice from a person duly qualified and entitled (other than by virtue of having been licensed under this Rule) to render professional legal advice in this State; or
 
