@@ -20,6 +20,8 @@ Judgeship No. 7, with chambers at Stanley, the Honorable Richard L. Hagar or suc
 
 Judgeship No. 8, with chambers at Minot, the Honorable William W. McLees or successor.
 
+Judgeship No. 9, with chambers at Minot, created by the 61st Legislative Assembly, 2009 N.D. Sess. Laws, ch. 261, the Honorable Todd L. Cresap or successor.
+
 2. *Northeast Judicial District.*
 
 Judgeship No. 1, with chambers at Devils Lake, the Honorable Lee A. Christofferson or successor.
@@ -50,7 +52,7 @@ Judgeship No. 5, with chambers at Grand Forks, the Honorable Debbie Gordon Kleve
 
 4. *East Central Judicial District.*
 
-Judgeship No. 1, with chambers at Fargo, the Honorable Cynthia A. Rothe-Seeger or successor.
+Judgeship No. 1, with chambers at Fargo, the Honorable Wickham Corwin or successor.
 
 Judgeship No. 2, with chambers at Fargo, the Honorable Douglas R. Herman or successor.
 
@@ -86,6 +88,8 @@ Judgeship No. 8, with chambers at Wahpeton, the Honorable Richard W. Grosz or su
 
 Judgeship No. 9, with chambers at Jamestown, the Honorable John E. Greenwood or successor.
 
+Judgeship No. 10, with chambers at Jamestown, created by the 61st Legislative Assembly, 2009 N.D. Sess. Laws, ch. 261, the Honorable Thomas E. Merrick or successor.
+
 6. *South Central Judicial District.*
 
 Judgeship No. 1, with chambers at Bismarck, the Honorable David E. Reich or successor.
@@ -112,7 +116,7 @@ Judgeship No. 1, with chambers at Dickinson, the Honorable Zane Anderson or succ
 
 Judgeship No. 2, with chambers at Hettinger, transferred to the South Central Judicial District, effective May 1, 1995, under Section 27-05-02.1, N.D.C.C.
 
-Judgeship No. 3, with chambers at Dickinson, the Honorable Allan L. Schmalenberger or successor.
+Judgeship No. 3, with chambers at Dickinson, the Honorable Harlan Patrick Weir or successor.
 
 Judgeship No. 4, with chambers at Dickinson, the Honorable William A. Herauf or successor.
 
@@ -120,6 +124,6 @@ Judgeship No. 5, with chambers at Bowman, was abolished effective December 31, 2
 
 B. It is the intent of the Supreme Court that the residents of the various counties within a judicial district receive judicial services as provided by law in their own county.
 
-Dated at Bismarck, North Dakota, November 21, 2006.
+Dated at Bismarck, North Dakota, January 27, 2010.
 
-SOURCE: AR 7­1979 effective July 1, 1979; AR 7­1980 effective May 16, 1980; AR 7­1981 effective July 1, 1981; AR 7­1981 effective Sept. 3, 1981; AR 7 amended Nov. 8, 1985; Sec. 27­05­08(2) N.D.C.C..; S.L.1979, Ch. 76, Sec. 4; S.L.1981, Ch. 36, Sec. 3; AR 7­1987 amended Nov. 12, 1987; AR 7­1989 amended Feb. 20, 1989; AR 7 amended January 31, 1990; Sec. 27­05­00.1(3), N.D.C.C.; S.L.1991, Ch. 326, Sec. 1(3); AR 7 amended October 6, 1993; amended November 16, 1994, effective January 1, 1995; amended effective March 16, 1995 and May 1, 1995; amended effective January 10, 1996; amended April 1, 1998; amended effective January 1, 2001; amended effective December 14, 2001: amended effective July 2, 2003; amended effective January 1, 2007.
+SOURCE: AR 7­1979 effective July 1, 1979; AR 7­1980 effective May 16, 1980; AR 7­1981 effective July 1, 1981; AR 7­1981 effective Sept. 3, 1981; AR 7 amended Nov. 8, 1985; Sec. 27­05­08(2) N.D.C.C..; S.L.1979, Ch. 76, Sec. 4; S.L.1981, Ch. 36, Sec. 3; AR 7­1987 amended Nov. 12, 1987; AR 7­1989 amended Feb. 20, 1989; AR 7 amended January 31, 1990; Sec. 27­05­00.1(3), N.D.C.C.; S.L.1991, Ch. 326, Sec. 1(3); AR 7 amended October 6, 1993; amended November 16, 1994, effective January 1, 1995; amended effective March 16, 1995 and May 1, 1995; amended effective January 10, 1996; amended April 1, 1998; amended effective January 1, 2001; amended effective December 14, 2001: amended effective July 2, 2003; amended effective January 1, 2007; amended effective January 27, 2010.
