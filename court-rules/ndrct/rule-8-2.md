@@ -16,11 +16,11 @@
 
 > (5) An interim order issued ex parte must provide specifically:
 
-> > (A) That the party to whom the order is directed, upon written motion may have a hearing upon the necessity for the issuance of the order or the amounts to be paid; and
+> > (A) That a hearing upon the necessity for the issuance of the order or the amounts to be paid be held within 30 days of the issuance of the ex parte interim order, unless an earlier hearing is required under N.D.C.C. ch. 14-07.1, or an application for change of venue is pending. If the ex parte order contains provisions delineated in N.D.C.C. ch. 14-07.1, the hearing must be scheduled in a timely manner to conform with the chapter.
 
-> > (B) That unless the motion is served and filed in the office of the clerk of district court within 10 days after service of the interim order, the order becomes final and is nonappealable, pending a final determination of the issues raised by the pleadings or until further order of the court in the event of a material change of circumstances.
+> > (B) That the party obtaining the interim order must secure a hearing date and personally serve the interim order and a notice of hearing on the opposing party.
 
-> > (C) That any hearing on the order must be held within 30 days from the date the motion is filed, unless an earlier hearing is required under N.D.C.C. ch. 14-07.1, or an application for change of venue is pending. If the ex parte order contains provisions delineated in N.D.C.C. ch. 14-07.1, the hearing must be scheduled in a timely manner to conform with the chapter.
+> > (C) That the hearing on the ex parte interim order may be waived if the party not obtaining the interim order files a written waiver with the court no later than two days before the hearing date. The written waiver must be served on the party obtaining the ex parte interim order.
 
 > (6) The ex parte interim order remains in effect until it is amended following a court hearing.
 
