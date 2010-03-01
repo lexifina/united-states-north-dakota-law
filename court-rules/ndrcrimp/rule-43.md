@@ -1,14 +1,22 @@
 # N.D.R.Crim.P. 43 — DEFENDANT'S PRESENCE
 
-**(a) When Required.** Unless this rule provides otherwise, the defendant must be present at:
+**(a) When Required.**
 
-> (1) the initial appearance, the arraignment, and the plea;
+> (1) In General. Unless this rule provides otherwise, the defendant must be present at:
 
-> (2) every trial stage, including jury impanelment and the return of the verdict; and
+> > (A) the initial appearance, the arraignment, and the plea;
 
-> (3) sentencing.
+> > (B) every trial stage, including jury impanelment and the return of the verdict; and
 
-> Presence by interactive television is presence for the purposes of this rule.
+> > (C) sentencing.
+
+> (2) Interactive Television. Presence by interactive television is presence for the purposes of this rule.
+
+> (3) Jury Question.
+
+> > (A) In General. If, after beginning deliberations, the members of the jury request information on a point of law or request to have testimony read or played back to them, they must be brought into the courtroom. The court's response must be provided in the presence of counsel and the defendant.
+
+> > (B) Agreed Manner of Response. In the alternative, after consultation with counsel in the presence of the defendant, the court may respond to a jury's question or request for testimony in a manner other than in open court if agreed to by counsel and the defendant.
 
 **(b) When Not Required.** A defendant need not be present under any of the following circumstances:
 
