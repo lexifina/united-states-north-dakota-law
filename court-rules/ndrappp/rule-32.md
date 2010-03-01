@@ -40,11 +40,17 @@
 
 > > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a principal brief may not exceed 40 pages, and a reply brief may not exceed ten pages, excluding the table of contents, the table of citations, and any addendum.
 
+> > **(C) Word and Page Limit for N.D.R.Civ.P. 54(b) Certification.** If proportionately spaced typeface is used, an argument on the appropriateness of N.D.R.Civ.P. 54(b) certification may not exceed 1,250 words. If monospaced typeface is used, an argument may not exceed five pages. Word and page limits for Rule 54(b) certification are in addition to the limits set forth in (7)(A) and (7)(B).
+
 **(b) Form of an Appendix.** An appendix must comply with paragraphs (a) (1) , (2) , (3) , and (4) , with the following exceptions:
 
 > (1) the cover of a separately bound appendix must be white;
 
-> (2) an appendix may include a legible photocopy of any document found in the record of a printed judicial or agency decision; (3) pages in the appendix must be consecutively numbered; (4) an appendix may be prepared with double sided pages.
+> (2) an appendix may include a legible photocopy of any document found in the record of a printed judicial or agency decision;
+
+> (3) pages in the appendix must be consecutively numbered;
+
+> (4) an appendix may be prepared with double sided pages.
 
 The appendix must be 8 ½ by 11 inches in size. Documents of a size other than 8 ½ by 11 inches may be included in the appendix but must be folded or placed in a file or folder within the 8 ½ by 11 inch appendix.
 
