@@ -64,8 +64,28 @@
 
 > (6) Time of Plea Agreement Procedure. Except for good cause shown, notification to the court of the existence of a plea agreement must be given at the arraignment or at such other time, prior to trial, as may be fixed by the court.
 
-**(d) Admissibility or Inadmissibility of a Plea, Plea Discussions, and Related Statements.** The admissibility or inadmissibility of a plea, a plea discussion, and any related statement is governed by N.D.R.Ev. 410.
+**(d) Withdrawing a Guilty Plea.**
 
-**(e) Recording the Proceedings.** A verbatim record of the proceedings at which the defendant enters a plea must be made. If there is a plea of guilty, the record must include the court's inquiries and advice to the defendant required under Rule 11(b) and (c).
+> (1) In general. A defendant may withdraw a plea of guilty:
 
-**(f) Defendant's Presence at Plea Proceeding.** A plea of guilty may be made only by the defendant, in open court, unless the defendant is a corporation, in which case it may be made by counsel; or in a non-felony case, the defendant may petition to enter a plea of guilty as provided in Rule 43(b).
+> 
+
+> > (A) before the court accepts the plea, for any reason or no reason; or
+
+> > (B) after the court accepts the plea, but before it imposes sentence if:
+
+> > 
+
+> > > (i) the court rejects a plea agreement under Rule 11(c)(5); or
+
+> > > (ii) the defendant can show a fair and just reason for the withdrawal.
+
+> (2) Finality of a Guilty Plea. Unless the defendant proves that withdrawal is necessary to correct a manifest injustice, the defendant may not withdraw a plea of guilty after the court has imposed sentence.
+
+> (3) Prosecution Reliance on Plea. If the prosecution has been substantially prejudiced by reliance on the defendant's plea, the court may deny a plea withdrawal request.
+
+**(e) Admissibility or Inadmissibility of a Plea, Plea Discussions, and Related Statements.** The admissibility or inadmissibility of a plea, a plea discussion, and any related statement is governed by N.D.R.Ev. 410.
+
+**(f) Recording the Proceedings.** A verbatim record of the proceedings at which the defendant enters a plea must be made. If there is a plea of guilty, the record must include the court's inquiries and advice to the defendant required under Rule 11(b) and (c).
+
+**(g) Defendant's Presence at Plea Proceeding.** A plea of guilty may be made only by the defendant, in open court, unless the defendant is a corporation, in which case it may be made by counsel; or in a non-felony case, the defendant may petition to enter a plea of guilty as provided in Rule 43(b).
