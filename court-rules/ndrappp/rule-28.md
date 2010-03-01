@@ -20,7 +20,9 @@
 
 > > (A) appellant's contentions and the reasons for them, with citations to the authorities and parts of the record on which the appellant relies; and
 
-> > (B) for each issue, a concise statement of the applicable standard of review (which may appear in the discussion of the issue or under a separate heading placed before the discussion of the issues) ;
+> > (B) for each issue, a concise statement of the applicable standard of review (which may appear in the discussion of the issue or under a separate heading placed before the discussion of the issues); and
+
+> > (C) if the appeal is from a judgment ordered under N.D.R.Civ.P. 54(b), whether the certification was appropriate.
 
 > (8) a short conclusion stating the precise relief sought.
 
