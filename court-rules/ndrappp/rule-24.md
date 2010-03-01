@@ -1,5 +1,15 @@
 # N.D.R.App.P. 24 — SUPPLEMENTAL STATEMENT OF INDIGENT PARTY
 
-Note: Fed.R.App.P. 24 relates to proceedings in forma pauperis.
+**(a) In General.**
 
-See N.D.C.C. § 29-07-01. 1 in light of Argersinger v. Hamlin, 407 U. S. 25, 92 S. Ct. 2006, 32 L. Ed. 2d 530 (1972).
+> (1) Statement Permitted. In a criminal case in which counsel representing an indigent defendant has submitted a brief, the indigent defendant may file a statement of additional grounds for review to identify and discuss matters that the indigent defendant believes were not adequately addressed in the brief filed by counsel.
+
+> (2) Length and Legibility The statement may not exceed 20 pages and may be handwritten so long as it is legible.
+
+> (3) Identification of Errors. The court will not consider an indigent defendant's statement of additional grounds for review if it does not inform the court of the nature and occurrence of alleged errors. Reference to the record and citation to authority is required.
+
+**(b) Filing; Response.**
+
+> (1) Time for Filing. The statement of additional grounds for review must be filed within 30 days after service on the indigent appellant of the brief prepared by indigent appellant's counsel. The indigent defendant must serve all parties with the statement of additional grounds for review.
+
+> (2) Additional Briefing; Oral Argument by Indigent Defendant. The court may, in the exercise of its discretion, allow additional briefing to address issues raised in the indigent defendant's statement. Participation in oral argument by the indigent defendant is permitted only by order of the court on its own motion in exceptional cases.
