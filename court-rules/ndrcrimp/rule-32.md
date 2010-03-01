@@ -3,18 +3,14 @@
 **(a) Sentence.**
 
 > (1) Time of Sentencing. The court must impose sentence or other authorized disposition without unnecessary delay. Until disposition, the court may continue or alter bail or require the defendant to be held without bail.
+(2) Presentence Requirements. Before imposing sentence, the court must:
 
-> (2) Presentence Requirements. Before imposing sentence, the court must:
+(A) determine whether the defendant and the defendant's counsel had an opportunity to read and discuss the presentence investigation report, if made available under Rule 32(c)(4)(B), or a summary made available under Rule 32(c)(4)(D);
+(B) give counsel an opportunity to speak on behalf of the defendant; and
+(C) determine whether the defendant wishes to make a statement on the defendant's own behalf or wishes to present information in mitigation of punishment or information that would require the court to withhold judgment and sentence.
+The court must give the prosecution an opportunity to be heard on any matter material to the imposition of sentence.
 
-> > (A) determine whether the defendant and the defendant's counsel had an opportunity to read and discuss the presentence investigation report, if made available under Rule 32(c)(4)(B), or a summary made available under Rule 32(c)(4)(D);
-
-> > (B) give counsel an opportunity to speak on behalf of the defendant; and
-
-> > (C) determine whether the defendant wishes to make a statement on the defendant's own behalf or wishes to present information in mitigation of punishment or information that would require the court to withhold judgment and sentence.
-
-> > The court must give the prosecution an opportunity to be heard on any matter material to the imposition of sentence.
-
-> (3) Notification of Right to Appeal. After imposing sentence in a case that has gone to trial, the court must advise the defendant of the defendant's right to appeal and of the right of a person who is unable to pay the costs of an appeal to apply for appointment of counsel for purposes of appeal. The court is under no duty to advise the defendant of any right of appeal when sentence is imposed following a plea of guilty.
+(3) Notification of Right to Appeal. After imposing sentence in a case that has gone to trial, the court must advise the defendant of the defendant's right to appeal and of the right of a person who is unable to pay the costs of an appeal to apply for appointment of counsel for purposes of appeal. The court is under no duty to advise the defendant of any right of appeal when sentence is imposed following a plea of guilty.
 
 **(b) Judgment.** A judgment of conviction must include the plea, the verdict, and the sentence imposed. If the defendant is found not guilty or for any reason is entitled to be discharged, the court must enter judgment accordingly. The judge shall sign and the clerk shall enter the judgment.
 
@@ -68,13 +64,7 @@
 
 > > > A written record of the court's findings and determinations must be appended to and accompany any copy of the presentence report later made available to the parole board or the pardon clerk.
 
-**(d) Plea withdrawal.**
-
-> (1) In General. The court must allow the defendant to withdraw a plea of guilty whenever the defendant, on a timely motion for withdrawal, proves withdrawal is necessary to correct a manifest injustice.
-
-> (2) Timeliness. A motion for withdrawal is timely if made with due diligence, considering the nature of the allegations, and is not necessarily barred because made subsequent to judgment or sentence.
-
-> (3) Court's Discretion. If the defendant does not show that withdrawal is necessary to correct a manifest injustice, the defendant may not withdraw a plea of guilty as a matter of right once the court has accepted the plea. Before sentence, the court in its discretion may allow the defendant to withdraw a plea for any fair and just reason unless the prosecution has been substantially prejudiced by reliance on the defendant's plea.
+**(d) [Transferred]**
 
 **(e) Probation.** After conviction of an offense, the defendant may be placed on probation as provided by law.
 
