@@ -16,6 +16,6 @@
 
 > (7) in any other case where an appellant has been declared indigent by order of any state court for the purpose of any action relating to the appeal;and
 
-> (8) by order of the supreme court.
+> (8) by order of the supreme court upon consideration of a Petition To Waive Filing Fee Upon Showing Of Indigency (in the form shown in appendix A).
 
 **(b) Dismissal for Failure of Appellant to Pay Docket Fee.** If the appellant fails to pay the docket fee as required, the appellee may file a motion in the supreme court to dismiss the appeal. The motion, accompanied by proof of service, must be supported by a certified copy of the judgment or order from which the appeal was taken, and a certified copy of the notice of appeal with the date of filing. The appellant may respond within 10 days after service of the motion.
