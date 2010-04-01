@@ -1,0 +1,6 @@
+# Chapter 45-04-13 - 45-04-13
+
+CHAPTER 45-04-13
+VIATICAL SETTLEMENT ADVERTISING
+[Repealed effective April 1, 2010]
+1
