@@ -1,0 +1,6 @@
+# Chapter 99-01.3-13 - 99-01.3-13
+
+CHAPTER 99-01.3-13
+BINGO CARD DISPENSING DEVICES
+[Repealed effective July 1, 2010]
+1
