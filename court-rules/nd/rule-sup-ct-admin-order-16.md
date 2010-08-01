@@ -2,7 +2,7 @@
 
 **A. Electronic Filing.**
 
-> 1. Documents may be filed electronically in the district courts.
+> 1. Documents may be filed electronically in the district courts. Where the Odessey� electronic filing is available the Addendum to Administrative Order 16 controls.
 
 > 2. A document filed electronically has the same legal effect as a paper document.
 
@@ -32,6 +32,12 @@
 
 > 4. For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
 
-**E. Effective Date.** This Order is effective March 1, 2006, and remains in effect until further order of the Court. This Order was revised, effective March 1, 2008; March 1, 2009.
+**E. Effective Date.** This Order is effective March 1, 2006, and remains in effect until further order of the Court. This Order was revised, effective March 1, 2008; March 1, 2009; August 1, 2010.
 
-[Adopted effective March 1, 2006. This Order was amended, effective March 1, 2008; March 1, 2009.]
+Dated at Bismarck, North Dakota, July 14, 2010.
+
+Penny Miller
+
+(Order of Adoption in Sup. Ct. No. 20100223)
+
+[Adopted effective March 1, 2006. This Order was amended, effective March 1, 2008; March 1, 2009; August 1, 2010.]
