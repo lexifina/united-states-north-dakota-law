@@ -42,16 +42,16 @@ g.verification of 45 hours of approved or approvable course work in Continuing L
 
 a. meets the requirements of Rules 1 and 2;
 
-b.has received a scaled score of 150 or above on the Multistate Bar Examination (MBE) taken as a part of and at the same time as the essay or other written bar examination given by another jurisdiction;
+b. has received a scaled score of 85 or above on the Multistate Professional Responsibility Examination (MPRE) within five years of filing an application;
 
-c. has received a scaled score of 85 on the Multistate Professional Responsibility Examination (MPRE) given under the auspices of the National Conference of Bar Examiners; and
+c. has received a scaled score of 260 or above on the Uniform Bar Examination (UBE) given in another jurisdiction, or a scaled score of 150 or above on the Multistate Bar Examination (MBE) taken as a part of and at the same time as the essay or other written bar examination given by another jurisdiction that does not use the UBE, or that did not use the UBE on the date of the applicant's examination; and
 
 d. has been admitted to the bar of the jurisdiction in which the MBE examination was written.
 
-2.Proof of the MBE score and a completed application must be received at the offices of the Board within two years of the date of the examination in the jurisdiction of admission.
+2.Proof of the UBE or MBE score and a completed application must be received at the offices of the Board within two years of the date of the examination in the jurisdiction of admission.
 
 **C**.The application for admission by motion must be referred to the Board which shallinvestigate the same and its sufficiency, including the moral character of the applicant.
 
 **D.**Taking into consideration each applicant's moral character, and the results of the attorney's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
 
-[Amended effective August 1, 2001; March 1, 2009.]
+[Amended effective August 1, 2001; March 1, 2009; September 1, 2010.]
