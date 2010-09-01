@@ -8,7 +8,7 @@ At any stage of the application proceedings, the State Board of Law Examiners ma
 
 > 1.If the Board makes a recommendation for conditional admission or licensure, a negative recommendation for admission to the bar or a negative decision on licensure for any reason, it shall so notify the applicant by certified mail directed to the applicant at the mailing address appearing on the applicant's application. The notice must specify the grounds for the recommendation or decision by the Board.
 
-> If a negative recommendation or decision is based on the grounds that the applicant has failed to pass a portion of the examination or the attorney's examination, upon written request, and payment of a reasonable copying fee the applicant shall be provided copies of the appropriate point sheet or model analyses, prepared by or under the supervision of the National Conference of Bar Examiners, for that part of the applicant's examination. Any inspection and copying of the examination prepared and scored by or under the supervision of the National Conference of Bar Examiners will be as permitted by the guidelines and limitations prescribed by the National Conference of Bar Examiners or its designee.
+> If a negative recommendation or decision is based on the grounds that the applicant has failed to pass the bar examination or the attorney's examination, upon written request, and payment of a reasonable copying fee the applicant shall be provided copies of the appropriate point sheet or model analyses, prepared by or under the supervision of the National Conference of Bar Examiners, for that part of the applicant's examination. Any inspection and copying of the examination prepared and scored by or under the supervision of the National Conference of Bar Examiners will be as permitted by the guidelines and limitations prescribed by the National Conference of Bar Examiners or its designee.
 
 > > a. If the Board provides for an independent duplicate grading procedure under the pass/fail policy, the Board will not regrade any exam; however, the Board may reconsider a score if there is an obvious flaw in the question or analysis or the overall administration of the examination was faulty.
 
@@ -32,4 +32,4 @@ At any stage of the application proceedings, the State Board of Law Examiners ma
 
 > 4.The applicant has a burden of proof by a preponderance of the evidence.
 
-[Amended effective August 9, 1999; March 1,1999; August 1, 2001; June 16, 2004; March 1, 2009.]
+[Amended effective August 9, 1999; March 1,1999; August 1, 2001; June 16, 2004; March 1, 2009; September 1, 2010.]
