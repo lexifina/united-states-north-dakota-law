@@ -1,5 +1,11 @@
 # N.D.R.Civ.P. 42 — CONSOLIDATION; SEPARATE TRIALS
 
-**(a) Consolidation.** When actions involving a common question of law or fact are pending before the court, it may order a joint hearing or trial of any or all the matters in issue in the actions; it may order all the actions consolidated; and it may make such orders concerning proceedings therein as may tend to avoid unnecessary costs or delay.
+**(a) Consolidation.** If actions before the court involve a common question of law or fact, the court may:
 
-**(b) Separate Trials.** The court in furtherance of convenience or to avoid prejudice may order a separate trial of any claim, cross-claim, counterclaim, or third-party claim, or of any separate issue or of any number of claims, cross-claims, counterclaims, third-party claims, or issues, and may direct a final judgment in accordance with the provisions of Rule 54(b).
+> (1) join for hearing or trial any or all matters at issue in the actions;
+
+> (2) consolidate the actions; or
+
+> (3) issue any other orders to avoid unnecessary cost or delay.
+
+**(b) Separate Trials.** For convenience or to avoid prejudice, the court may order a separate trial of one or more separate issues, claims, crossclaims, counterclaims, or third-party claims. When ordering a separate trial, the court must preserve any right to a jury trial.
