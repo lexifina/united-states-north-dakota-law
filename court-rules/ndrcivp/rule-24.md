@@ -1,7 +1,29 @@
 # N.D.R.Civ.P. 24 — INTERVENTION
 
-**(a) Intervention of Right.** Upon timely application anyone must be permitted to intervene in an action if: (i) a statute confers an unconditional right to intervene; or (ii) the applicant claims an interest relating to the property or transaction that is the subject of the action and the applicant is so situated that the disposition of the action may as a practical matter impair or impede the applicant's ability to protect that interest, unless the applicant's interest is adequately represented by existing parties.
+**(a) Intervention of Right.** On timely motion, the court must permit anyone to intervene who:
 
-**(b) Permissive Intervention.** Upon timely application anyone may be permitted to intervene in an action: (1) when a statute confers a conditional right to intervene; or (2) when an applicant's claim or defense and the main action have a question of law or fact in common. When a party to an action relies for ground of claim or defense upon any statute or executive order administered by a federal or state governmental officer or agency or upon any regulation, order, requirement or agreement issued or made pursuant to the statute or executive order, the officer or agency upon timely application may be permitted to intervene in the action. In exercising its discretion the court shall consider whether the intervention will unduly delay or prejudice the adjudication of the rights of the original parties.
+> (1) is given an unconditional right to intervene by a statute; or
 
-**(c) Procedure.** A person desiring to intervene shall serve a motion to intervene upon the parties as provided in Rule 5. The motion shall state the grounds therefor and shall be accompanied by a pleading setting forth the claim or defense for which intervention is sought. The same Procedure shall be followed when a statute gives a right to intervene. When the constitutionality of an act of the legislative assembly affecting the public interest is drawn in question in any action to which neither the state nor any agency or officer thereof is a party, the parties raising the constitutional issue shall notify the attorney general of the state. The attorney general may intervene as provided in this rule on behalf of the state.
+> (2) claims an interest relating to the property or transaction that is the subject of the action, and is so situated that disposing of the action may as a practical matter impair or impede the movant's ability to protect its interest, unless existing parties adequately represent that interest.
+
+**(b) Permissive Intervention.**
+
+> (1) In General. On timely motion, the court may permit anyone to intervene who:
+
+> > (A) is given a conditional right to intervene by a statute; or
+
+> > (B) has a claim or defense that shares with the main action a common question of law or fact.
+
+> (2) By a Government Office or Agency. On timely motion, the court may permit a federal or state governmental officer or agency to intervene if a party's claim or defense is based on:
+
+> > (A) a statute or executive order administered by the officer or agency; or
+
+> > (B) any regulation, order, requirement or agreement issued or made under the statute or executive order.
+
+> (3) Delay or Prejudice. In exercising its discretion, the court must consider whether the intervention will unduly delay or prejudice the adjudication of the original parties' rights.
+
+**(c) Notice and Pleading Required.**
+
+> (1) Procedure. A motion to intervene must be served on the parties as provided in Rule 5. The motion must state the grounds for intervention and be accompanied by a pleading that sets out the claim or defense for which intervention is sought. The same procedure must be followed when a statute gives a right to intervene.
+
+> (2) Constitutional Question. A party questioning the constitutionality of a legislative act affecting the public interest in an action in which neither the state nor any agency or officer is a party must notify the attorney general. On timely motion, the court must permit the attorney general to intervene on behalf of the state.
