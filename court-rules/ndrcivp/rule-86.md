@@ -1,5 +1,13 @@
 # N.D.R.Civ.P. 86 — EFFECTIVE DATE STATUTES SUPERSEDED
 
-**(a) Effective Date and Application in Pending Proceedings.** These rules will take effect on July 1, 1957. They govern all proceedings and actions brought after they take effect, and also all further proceedings in actions then pending, except to the extent that in the opinion of the court their application in a particular action pending when the rules take effect would not be feasible, or would work injustice, in which event the procedure existing at the time the action was brought applies.
+**(a) Effective Date and Application in Pending Proceedings.** These rules and any amendments take effect on the date ordered by the Supreme Court. They govern:
 
-**(b) Statutes Superseded.** Upon the taking effect of these rules all statutes and parts of statutes in conflict herewith and the statutes listed in Table B are suspended in respect of practice and procedure in the district courts.
+> (1) proceedings in an action commenced after their effective date; and
+
+> (2) proceedings after that date in an action then pending unless:
+
+> > (A) the Supreme Court orders otherwise; or
+
+> > (B) the district court determines that applying them in a particular action would be infeasible or work an injustice.
+
+**(b) Statutes Superseded.** On the effective date of these rules and any amendments to these rules, all statutes and rules, or portions of statutes or rules, in conflict with these rules or any amendments to these rules are superseded. If a statute is superseded by a rule, it will be listed in the rule's explanatory note and in Table B.
