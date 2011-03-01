@@ -2,29 +2,33 @@
 
 **(a) Ex Parte Interim Order.**
 
-> (1) No interim order may issue except upon notice and hearing unless the court specifically finds exceptional circumstances. Exceptional circumstances include:
+> (1) No interim order may be issued except on notice and hearing unless the court specifically finds exceptional circumstances. Exceptional circumstances include:
 
-> > (A) Threat of imminent danger to any party or minor child of the party; or
+> > (A) threat of imminent danger to any party or minor child of the party; or
 
-> > (B) Circumstances indicating that an ex parte order is necessary to protect the parties, any minor children of the parties, or the marital estate.
+> > (B) circumstances indicating that an ex parte interim order is necessary to protect the parties, any minor children of the parties, or the marital estate.
 
-> (2) No ex parte interim order may be issued unless the movant executes an affidavit setting forth specific facts justifying the issuance of the order. A restraining and eviction order may not be issued ex parte unless the movant also appears personally and good cause is shown for issuance of the order.
+> (2) No ex parte interim order may be issued unless the moving party executes an affidavit setting forth specific facts justifying the issuance of the order. A restraining and eviction order may not be issued ex parte unless the moving party also appears personally and good cause is shown for issuance of the order.
 
-> (3) The provisions which may be included in an ex parte interim order are temporary parental rights and responsibilities, support and other appropriate expenses, use of real or personal property, restraining and eviction.
+> (3) An ex parte interim order may include provisions relating to temporary parental rights and responsibilities, support and other appropriate expenses, use of real or personal property, restraining and eviction.
 
-> (4) If there has been an appearance in the action by the adverse party, or if the attorney for the moving party has knowledge that the adverse party is represented by an attorney, the attorney for the moving party shall notify the court. After receiving notice of the appearance or representation, the court shall attempt to hold an emergency hearing, either in person or by telephonic conference, at which both parties may be heard, before issuing any order. The issuance of an order following an emergency hearing will in no manner affect a party's right to a further hearing on the merits of the order as provided in Rule 8.2(a)(5).
+> (4) If there has been an appearance in the action by the opposing party, or if the attorney for the moving party has knowledge that the opposing party is represented by an attorney, the attorney for the moving party must notify the court. After receiving notice of the appearance or representation, the court must attempt to hold an emergency hearing, either in person or by telephonic conference, at which both parties may be heard, before issuing any order. The issuance of an order following an emergency hearing will in no manner affect a party's right to a further hearing on the merits of the order as provided in Rule 8.2(a)(5).
 
-> (5) An interim order issued ex parte must provide specifically:
+> (5) An ex parte interim order must specifically provide:
 
-> > (A) That a hearing upon the necessity for the issuance of the order or the amounts to be paid be held within 30 days of the issuance of the ex parte interim order, unless an earlier hearing is required under N.D.C.C. ch. 14-07.1, or an application for change of venue is pending. If the ex parte order contains provisions delineated in N.D.C.C. ch. 14-07.1, the hearing must be scheduled in a timely manner to conform with the chapter.
+> > (A) that a hearing upon the necessity for the issuance of the order or the amounts to be paid be held within 30 days of the issuance of the ex parte interim order, unless an earlier hearing is required under N.D.C.C. ch. 14-07.1, or an application for change of venue is pending. If the ex parte interim order contains provisions delineated in N.D.C.C. ch. 14-07.1, the hearing must be scheduled in a timely manner under the chapter;
 
-> > (B) That the party obtaining the interim order must secure a hearing date and personally serve the interim order and a notice of hearing on the opposing party.
+> > (B) that the party obtaining the ex parte interim order must secure a hearing date and personally serve the ex parte interim order and a notice of hearing on the opposing party; and
 
-> > (C) That the hearing on the ex parte interim order may be waived if the party not obtaining the interim order files a written waiver with the court no later than two days before the hearing date. The written waiver must be served on the party obtaining the ex parte interim order.
+> > (C) that the hearing on the ex parte interim order may be waived if the opposing party files a written waiver with the court no later than two days before the hearing date. The written waiver must be served on the moving party.
 
 > (6) The ex parte interim order remains in effect until it is amended following a court hearing.
 
-**(b) Interim Orders Upon Motion and Hearing.**
+> (7) An ex parte interim order modifying parenting time may be issued postjudgment.
+
+> (8) No ex parte interim order modifying primary residential responsibility may be issued postjudgment.
+
+**(b) Interim Orders on Motion and Hearing.**
 
 > (1) Support. An interim order may provide for payment of support and other appropriate expenses. In the event support is ordered, a current mailing address must be listed for both parties.
 
@@ -42,10 +46,16 @@
 
 **(e) Submission of Evidence.**
 
-> (1) Financial Statement. In any proceedings under this rule, each party shall file an itemized financial statement prepared as illustrated in appendix B.
+> (1) Financial Statement. In any proceedings under this rule, each party must file an itemized financial statement prepared as illustrated in appendix B.
 
-> (2) Affidavit. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by affidavit. Evidence presented by affidavit may not be considered unless, at the time of the evidentiary hearing, the party offering the affidavit makes the affiant available for cross examination.
+> (2) Affidavit. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by affidavit. Evidence presented by affidavit may not be considered unless the party offering the affidavit makes the affiant available for cross-examination. A party wishing to exercise his or her right to cross-examine any affiant must notify the party proffering the affidavit testimony at least 24 hours before the start of the hearing or may be considered to have waived the right to cross examination.
 
-> (3) Time for Service and Filing. The affidavits and itemized financial statement of the moving party must be served and filed no later than ten days prior to the commencement of the hearing. Respondent's affidavits and itemized financial statement must be served and filed no later than three days prior to the commencement of the hearing.
+> (3) Time for Service and Filing.
 
-> (4) Order of Proceeding. The party initially seeking interim relief shall proceed first at the hearing.
+> > (A) Moving Party. The affidavits and itemized financial statement of the moving party must be served and filed no later than 21 days prior to the hearing.
+
+> > (B) Responding to Initial Motion. If the respondent does not raise any new issues, the respondent's affidavits and itemized financial statement must be served and filed no later than seven days prior to the hearing.
+
+> > (C) Respondent Raising New Issues. If the respondent raises new issues other than those raised in the initial motion, the respondent's affidavits and itemized financial statement must be served and filed no later than 14 days prior to the hearing. If the moving party responds to new issues raised by the respondent, any affidavits must be served and filed no later than seven days prior to the hearing. A new issue means any issue listed in subdivision (b) not raised by the moving party.
+
+> (4) Order of Proceeding. The party initially seeking interim relief must proceed first at the hearing.
