@@ -14,23 +14,23 @@ This order governs mediation in parental rights and responsibilities disputes in
 
 > (B) The Supreme Court will fund the Program mediation orientation and mediation sessions as provided in this order.
 
-> (C) The Program administrator shall manage and oversee the Program as directed by the Chief Justice and the State Court Administrator.
+> (C) The Program administrator will manage and oversee the Program as directed by the Chief Justice and the State Court Administrator.
 
 > (D) Mediators will be selected for the Program roster by the Program Administrator.
 
-> (E) The protocol referenced in this order shall be developed by the Program Administrator and filed with the Clerk of the Supreme Court.
+> (E) The protocol referenced in this order will be developed by the Program Administrator and filed with the Clerk of the Supreme Court.
 
 > (F) Counsel for represented parties may participate in mediation proceedings.
 
 **SECTION 4. DEFINITION**
 
-"Mediation" is a process in which a non-judicial neutral mediator facilitates communication between parties to assist the parties in reaching voluntary decisions related to their dispute. A case evaluation or settlement conference under N.D.R.Civ.P. 16 is not "mediation" under this order.
+"Mediation" is a process in which a nonjudicial neutral mediator facilitates communication between parties to assist the parties in reaching voluntary decisions related to their dispute. A case evaluation or settlement conference under N.D.R.Civ.P. 16 is not "mediation" under this order.
 
 **SECTION 5. QUALIFYING CASES**
 
-> (A) Except as provided in Section 5 (B), within 10 days of filing, any proceeding for a divorce, separation, paternity, or guardianship in which parental rights and responsibilities or relocation is an issue, must be referred by the clerk to the Program Administrator.
+> (A) Except as provided in Section 5 (B), within 14 days of filing, any proceeding for a divorce, separation, paternity, or guardianship in which parental rights and responsibilities or relocation is an issue, must be referred by the clerk to the Program Administrator.
 
-> (B) If the court decides that a prima facie case under N.D.C.C. 14-09-06.6 has been established and that mediation may be useful to the parties and the children, a post-judgment motion for parental rights and responsibilities modification may be referred by the clerk to the Program Administrator.
+> (B) If the court decides that a prima facie case under N.D.C.C. � 14-09-06.6 has been established and that mediation may be useful to the parties and the children, a post-judgment motion for parental rights and responsibilities modification may be referred by the clerk to the Program Administrator.
 
 **SECTION 6. EXCLUDED CASES**
 
@@ -38,7 +38,7 @@ This order governs mediation in parental rights and responsibilities disputes in
 
 > > (1) if the parties started mediating prior to commencement of the Program;
 
-> > (2) if the parental rights and responsibilities issues are stipulated by the parties at the time of filing;
+> > (2) if the parental rights and responsibilities issues are stipulated by the parties at the time of filing; or
 
 > > (3) if a current domestic violence protection order or other order for protection between the parties exists.
 
@@ -50,7 +50,7 @@ This order governs mediation in parental rights and responsibilities disputes in
 
 > > (3) the victim of domestic violence is provided the opportunity for separate meetings with the mediator during the mediation, and to mediate using separate rooms if they choose;
 
-> > (4) mediation takes place in a courthouse or other building where security measures are in place; and
+> > (4) mediation takes place in a courthouse or other building where security measures are in place; or
 
 > > (5) the victim has an advocate or support person of his or her choice in the mediation.
 
@@ -60,13 +60,13 @@ In addition to the clerk referrals, a district judge or referee assigned to a pa
 
 **SECTION 8. MEDIATION PROCEDURE**
 
-> (A) When the clerk refers a case, the Program Administrator shall assign a mediator and prepare an order and schedule for mediation for approval by the assigned judge.
+> (A) When the clerk refers a case, the Program Administrator must assign a mediator and prepare an order and schedule for mediation for approval by the assigned judge.
 
-> (B) The Program Administrator shall send the approved order to the parties, their attorneys, and the mediator.
+> (B) The Program Administrator must send the approved order to the parties, their attorneys, and the mediator.
 
 > (C) The order must set time limits for the mediation as follows:
 
-> > (1) the parties must contact the mediator and attend a pre-mediation orientation separately within 20 days of the date of the order;
+> > (1) the parties must contact the mediator and attend a pre-mediation orientation separately within 21 days of the date of the order; and
 
 > > (2) the mediation sessions must be completed within 90 days of the date of the order.
 
@@ -78,7 +78,7 @@ In addition to the clerk referrals, a district judge or referee assigned to a pa
 
 > (A) All parties in parental rights and responsibilities disputes must receive a mediation orientation session. The assigned mediator must provide the orientation sessions to the parties separately in a way that best meets the needs of the parties.
 
-> (B) At the orientation session, the mediator shall inform the parties:
+> (B) At the orientation session, the mediator must inform the parties:
 
 > > (1) what mediation is and is not;
 
@@ -94,13 +94,13 @@ In addition to the clerk referrals, a district judge or referee assigned to a pa
 
 > > (7) how fee payment works;
 
-> > (8) the time line for mediation;
+> > (8) the time line for mediation; and
 
 > > (9) any other relevant information or requirements.
 
 **SECTION 10. SELECTION OF MEDIATORS**
 
-> (A) Family Mediation Program mediators must meet the criteria set forth in the Pilot Program protocol. Mediators may apply to be placed on the roster of family mediators under Rule 8.9. Mediators must follow Rule 8.9's policies and procedures and they must carry malpractice insurance that covers their mediation practice.
+> (A) Family Mediation Program mediators must meet the criteria set forth in the Pilot Program protocol. Mediators may apply to be placed on the roster of family mediators under Rule 8.9. Mediators must follow the policies and procedures under Rule 8.9 and they must carry malpractice insurance that covers their mediation practice.
 
 > (B) Mediators may be assigned cases by the Program Administrator and must manage cases assigned to them from orientation and screening through conclusion of mediation.
 
@@ -116,15 +116,15 @@ Mediators may not discuss or reveal the details of any mediation proceeding or a
 
 > (A) If a case is referred to the Program Administrator, a pre-mediation orientation and screening with a mediator, and at least one mediation session must be provided.
 
-> (B) The mediator shall be compensated at a rate established by the Supreme Court.
+> (B) The mediator will be compensated at a rate established by the Supreme Court.
 
-> (C) The parties must be allowed up to 6 hours of mediator services without charge. The parties may purchase additional mediation sessions at a rate established by the Supreme Court.
+> (C) The parties must be allowed up to six hours of mediator services without charge. The parties may purchase additional mediation sessions at a rate established by the Supreme Court.
 
 > (D) Parties may request additional mediation sessions and may apply for a fee waiver or sliding scale fee as established by the protocol. If, based on economic factors, the parties qualify for a fee reduction, and additional sessions are approved, the Supreme Court will pay the mediator any difference between the established fee rate and the parties' reduced or waived fee.
 
 **SECTION 13. PILOT PROJECT EVALUATION**
 
-All mediators and parties shall cooperate with the research and evaluation protocol to help measure the impact and success of the Program. This may include providing written comments, participating in a personal interview, and allowing occasional observation during mediation if the parties approve, as provided in the protocol.
+All mediators and parties must cooperate with the research and evaluation protocol to help measure the impact and success of the Program. This may include providing written comments, participating in a personal interview, and allowing occasional observation during mediation if the parties approve, as provided in the protocol.
 
 **SECTION 14. CONCLUDING MEDIATION**
 
@@ -136,10 +136,10 @@ All mediators and parties shall cooperate with the research and evaluation proto
 
 > (B) If the parties reach agreement, the mediator and parties will prepare a written summary for the parties to sign noting all agreements made and using the parties' own words. A copy of the signed summary must be given to each party.
 
-> (C) The parties have five business days from signing to reconsider the decisions made in mediation. If neither party sends a written request to reconsider to the mediator within five business days, the mediator shall send a copy of the written summary to the parties and their attorneys, and file the mediation closing form with the clerk of court with a copy to the judge presiding over the case.
+> (C) The parties have seven days from receiving the summary to reconsider the decisions made in mediation. If neither party sends a written request to reconsider to the mediator within seven days, the mediator must send a final copy of the written summary to the parties and their attorneys, and file the mediation closing form with the clerk of court with a copy to the judge presiding over the case.
 
-> (D) At the close of the case the mediator and the parties must complete the required evaluation forms. The mediator shall submit the forms to the Program Administrator along with a copy of the closing form, mediator's log and the mediator's invoice. The mediator is responsible for collecting fees from the parties if for additional mediation sessions not paid by the court.
+> (D) At the close of the case the mediator and the parties must complete the required evaluation forms. The mediator must submit the forms to the Program Administrator along with a copy of the closing form, mediator's log and the mediator's invoice. The mediator is responsible for collecting fees from the parties if for additional mediation sessions not paid by the court.
 
 **SECTION 15. EFFECTIVE DATE**
 
-This order is amended effective September 1, 2010, and remains in effect until further order of the Court.
+This order is amended effective March 1, 2011, and remains in effect until further order of the Court.
