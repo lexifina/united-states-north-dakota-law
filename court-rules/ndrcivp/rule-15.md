@@ -1,11 +1,37 @@
 # N.D.R.Civ.P. 15 — AMENDED AND SUPPLEMENTAL PLEADINGS
 
-**(a) Amendments.** A party's pleading may be amended once as a matter of course at any time before a responsive pleading is served or, if the pleading is one to which no responsive pleading is permitted and the action has not been placed upon the trial calendar, the party may so amend it at any time within 20 days after it is served. Otherwise a party's pleading may be amended only by leave of court or by written consent of the adverse party; and leave shall be freely given when justice so requires. A party shall plead in response to an amended pleading within the time remaining for response to the original pleading or within 10 days after service of the amended pleading, whichever period may be the longer, unless the court otherwise orders.
+**(a) Amendments Before Trial.**
 
-**(b) Amendments to Conform to the Evidence.** If issues not raised by the pleadings are tried by express or implied consent of the parties, they shall be treated in all respects as if they had been raised in the pleadings. Such amendment of the pleadings as may be necessary to cause them to conform to the evidence and to raise these issues may be made upon motion of any party at any time, even after judgment; but failure so to amend does not affect the result of the trial of those issues. If evidence is objected to at the trial on the ground that it is not within the issues made by the pleadings, the court may allow the pleadings to be amended and shall do so freely when the presentation of the merits of the action will be subserved thereby and the objecting party fails to satisfy the court that the admission of that evidence would be prejudicial in maintaining the party's action or defense upon the merits. The court may grant a continuance to enable the objecting party to meet that evidence.
+> (1) Amending as a Matter of Course. A party may amend its pleading once as a matter of course:
 
-**(c) Relation Back of Amendments.** Whenever the claim or defense asserted in an amended pleading has arisen out of the conduct, transaction, or occurrence set forth or attempted to be set forth in the original pleading, the amendment relates back to the date of the original pleading. An amendment changing the party against whom a claim is asserted relates back if the foregoing provision is satisfied and, within the period provided by law for commencing the action against the party to be brought in by amendment, that party (i) has received such notice of the institution of the action that the party will not be prejudiced in maintaining a defense on the merits, and (ii) knew or should have known that, but for a mistake concerning the identity of the proper party, the action would have been brought against the party.
+> > (A) before being served with a responsive pleading; or,
 
-The delivery or mailing of process to the Attorney General of North Dakota, or an agency or officer who would have been a proper defendant if named, satisfies the requirement of clauses (i) and (ii) with respect to the State of North Dakota or any agency or officer thereof to be brought into the action as a defendant.
+> > (B) within 21 days after serving the pleading if a responsive pleading is not allowed and the action is not yet on the trial calendar.
 
-**(d) Supplemental Pleadings.** Upon motion of a party, the court, upon reasonable notice and upon such terms as are just, may permit the party to serve a supplemental pleading setting forth transactions or occurrences or events that have happened since the date of the pleading sought to be supplemented. Permission may be granted even though the original pleading is defective in its statement of a claim for relief or defense. If the court considers it advisable that the adverse party plead thereto, it shall so order, specifying the time therefor.
+> (2) Other Amendments. Except as allowed by Rule 15(a)(1), a party may amend its pleading only with the opposing party's written consent or the court's leave. Leave shall be freely given when justice so requires.
+
+> (3) Time to Respond. Unless the court orders otherwise, any required response to an amended pleading must be made within the time remaining to respond to the original pleading or within 14 days after service of the amended pleading, whichever is later.
+
+**(b) Amendments During and After Trial.**
+
+> (1) During Trial. If, at trial, a party objects that evidence is not within the issues raised in the pleadings, the court may permit the pleadings to be amended. The court should freely permit an amendment when doing so will aid in presenting the merits and the objecting party fails to satisfy the court that the evidence would prejudice that party's action or defense on the merits. The court may grant a continuance to enable the objecting party to meet the evidence.
+
+> (2) After Trial. When an issue not raised by the pleadings is tried by the parties' express or implied consent, it must be treated in all respects as if raised in the pleadings. A party may move—at any time, even after judgment—to amend the pleadings to conform them to the evidence and to raise an unpleaded issue. Failure to amend does not affect the result of the trial of that issue.
+
+**(c) Relation Back of Amendments.**
+
+> (1) When an Amendment May Relate Back. An amendment to a pleading relates back to the date of the original pleading when:
+
+> > (A) the law that provides the applicable statute of limitations allows relation back;
+
+> > (B) the amendment asserts a claim or defense that arose out of the conduct, transaction, or occurrence set out—or attempted to be set out—in the original pleading; or
+
+> > (C) the amendment changes the party or the naming of the party against whom a claim is asserted, if Rule 15 (c)(1)(B) is satisfied and if, within the period provided by law for commencing the action against the party to be brought in by the amendment, the party:
+
+> > > (i) received such notice of the action that it will not be prejudiced in defending on the merits; and
+
+> > > (ii) knew or should have known that the action would have been brought against it, but for a mistake concerning the proper party's identity.
+
+> (2) Notice to the State. When the State of North Dakota or a state officer or agency is added as a defendant by amendment, the notice requirements of Rule 15 (c)(1)(C)(i) and (ii) are satisfied if, during the stated period, process was delivered or mailed to the Attorney General of North Dakota or to the officer or agency.
+
+**(d) Supplemental Pleadings.** On motion and reasonable notice, the court may, on just terms, permit a party to serve a supplemental pleading setting forth any transaction, occurrence or event that happened after the date of the pleading to be supplemented. The court may permit supplementation even though the original pleading is defective in stating a claim or defense. The court may order that the opposing party plead to the supplemental pleading within a specified time.
