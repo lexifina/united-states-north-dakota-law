@@ -20,13 +20,13 @@
 
 > > > (v) for a new trial under Rule 59; or
 
-> > > (vi) for relief under Rule 60 if the motion is served and filed no later than 15 days after notice of entry of judgment;
+> > > (vi) for relief under Rule 60 if the motion is served and filed no later than 28 days after notice of entry of judgment;
 
 > > (B)
 
 > > > (i) If a party files with the clerk of district court any motion listed in subparagraph (a) (3) (A) after a notice of appeal is filed, the party filing the motion must notify the supreme court clerk in writing, and the court may remand the case to the district court for disposition of the motion.
 
-> > > (ii) A party intending to challenge an order disposing of any motion listed in subparagraph (a) (3) (A) , or a judgment altered or amended upon such a motion, must file a notice of appeal, or an amended notice of appeal, in compliance with Rule 3(c) , within the time prescribed by this rule measured from the service of notice of the entry of the order disposing of the last such remaining motion.
+> > > (ii) A party intending to challenge an order disposing of any motion listed in subparagraph (a) (3) (A) , or a judgment's alteration or amendment upon such a motion, must file a notice of appeal, or an amended notice of appeal, in compliance with Rule 3(c) , within the time prescribed by this rule measured from the service of notice of the entry of the order disposing of the last such remaining motion.
 
 > > > (iii) No additional fee is required to file an amended notice.
 
