@@ -12,7 +12,7 @@ The court must give the prosecution an opportunity to be heard on any matter mat
 
 (3) Notification of Right to Appeal. After imposing sentence in a case that has gone to trial, the court must advise the defendant of the defendant's right to appeal and of the right of a person who is unable to pay the costs of an appeal to apply for appointment of counsel for purposes of appeal. The court is under no duty to advise the defendant of any right of appeal when sentence is imposed following a plea of guilty.
 
-**(b) Judgment.** A judgment of conviction must include the plea, the verdict, and the sentence imposed. If the defendant is found not guilty or for any reason is entitled to be discharged, the court must enter judgment accordingly. The judge shall sign and the clerk shall enter the judgment.
+**(b) Judgment.** A judgment of conviction must include the plea, the verdict, and the sentence imposed. If the defendant is found not guilty or for any reason is entitled to be discharged, the court must enter judgment accordingly. The judge must sign and the clerk must enter the judgment.
 
 **(c) Presentence Investigation.**
 
@@ -48,7 +48,7 @@ The court must give the prosecution an opportunity to be heard on any matter mat
 
 > > (A) Confidentiality. The presentence report and any addendum are confidential. Neither the public nor the parties may read or copy the presentence report or any addendum, unless the court, in its discretion, gives permission.
 
-> > (B) Disclosure to Defendant. If the court allows the defendant to examine any part of the presentence report or any addendum, this disclosure must be made at least ten days before sentence is imposed, unless the defendant waives the ten-day requirement. The court must provide the defendant and the defendant's counsel a copy of the disclosed material and give them an opportunity to comment. The court may allow the defendant and the defendant's counsel to introduce testimony or other information relating to any alleged factual inaccuracy in the disclosed material. Any material disclosed to the defendant and the defendant's counsel must also be disclosed to the prosecuting attorney.
+> > (B) Disclosure to Defendant. If the court allows the defendant to examine any part of the presentence report or any addendum, this disclosure must be made at least 14 days before sentence is imposed, unless the defendant waives the 14-day requirement. The court must provide the defendant and the defendant's counsel a copy of the disclosed material and give them an opportunity to comment. The court may allow the defendant and the defendant's counsel to introduce testimony or other information relating to any alleged factual inaccuracy in the disclosed material. Any material disclosed to the defendant and the defendant's counsel must also be disclosed to the prosecuting attorney.
 
 > > (C) Disclosure to Attorney General. The court may disclose the presentence report and any addendum to the Attorney General or the Attorney General's designee only for purposes of the individual risk assessment required by N.D.C.C. § 12.1-32-15 (12) and (13). A presentence report and addendum disclosed to the Attorney General or the Attorney General's designee must remain confidential and may not be read or copied by anyone else except as allowed by Rule 32(c) or federal law.
 
@@ -68,7 +68,7 @@ The court must give the prosecution an opportunity to be heard on any matter mat
 
 **(e) Probation.** After conviction of an offense, the defendant may be placed on probation as provided by law.
 
-**(f) Revocation of Probation Where Court Retains Jurisdiction Under Law.**
+**(f) Revocation of Probation When Court Retains Jurisdiction Under Law.**
 
 > (1) Taking into Custody. If there is probable cause to believe a probationer has violated a condition of probation, the court that originally placed the probationer on probation may conduct a hearing on the alleged violation. Any state parole and probation officer or any peace officer directed by a state parole and probation officer or directed by an order of the court having jurisdiction may take the probationer into custody and bring the probationer before the court. Costs incurred in bringing the probationer before the court must be borne by the county in which the probation was granted. The probationer may be admitted to bail pending the hearing.
 
