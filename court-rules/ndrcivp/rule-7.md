@@ -1,15 +1,31 @@
 # N.D.R.Civ.P. 7 — PLEADINGS ALLOWED—FORM OF MOTIONS
 
-**(a) Pleadings.** There shall be a complaint and an answer; a reply to a counterclaim denominated as such; an answer to a cross-claim, if the answer contains a cross-claim; a third-party complaint, if a person who was not an original party is summoned under Rule 14; and a third-party answer, if a third-party complaint is served. No other pleading shall be allowed, except that the court May order a reply to an answer or a third-party answer.
+**(a) Pleadings.** Only these pleadings are allowed:
+
+> (1) a complaint:
+
+> (2) an answer to a complaint;
+
+> (3) an answer to a counterclaim designated as a counterclaim;
+
+> (4) an answer to a crossclaim;
+
+> (5) a third-party complaint;
+
+> (6) an answer to a third-party; and
+
+> (7) if the court orders one, a reply to an answer or a third-party answer.
 
 **(b) Motions and Other Papers.**
 
-> (1) An application to the court for an order shall be by motion which, unless made during a hearing or trial, shall be made in writing, shall state with particularity the grounds therefore, and shall set forth the relief or order sought. The requirement of writing is fulfilled if the motion is stated in a written notice of the hearing of the motion.
+> (1) In General. A request for a court order must be made by motion. The motion must:
 
-> (2) The rules applicable to captions and other matters of form of pleadings apply to all motions and other papers provided for by these rules.
+> > (A) be in writing, unless made during a hearing or trial;
 
-> (3) All motions must be signed in accordance with Rule 11.
+> > (B) state with particularity the grounds for seeking the order,
 
-> (4) A motion to vacate or modify a provisional remedy shall have preference over all other motions.
+> > (C) state the relief sought.
 
-**(c) Demurrers, Pleas, Etc., Abolished.** Demurrers, pleas, and exceptions for insufficiency of a pleading shall not be used.
+> > The writing requirement is fulfilled if the motion is stated in a written notice of the hearing of the motion.
+
+> (2) Form. The rules governing captions and other matters of form in pleadings apply to motions and other papers.
