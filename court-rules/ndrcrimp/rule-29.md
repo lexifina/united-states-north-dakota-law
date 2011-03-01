@@ -2,11 +2,11 @@
 
 **(a) Before Submission to the Jury.** After the prosecution closes its evidence or after the close of all the evidence, the court on the defendant's motion must enter a judgment of acquittal of any offense for which the evidence is insufficient to sustain a conviction. The court may on its own consider whether the evidence is insufficient to sustain a conviction. If the court denies a motion for a judgment of acquittal at the close of the prosecution's evidence, the defendant may offer evidence without having reserved the right to do so.
 
-**(b) Reserving Decision.** The court may reserve decision on the motion, proceed with the trial (where the motion is made before the close of all the evidence), submit the case to the jury, and decide the motion either before the jury returns a verdict or after it returns a verdict of guilty or is discharged without having returned a verdict. If the court reserves decision, it must decide the motion on the basis of the evidence at the time the ruling was reserved.
+**(b) Reserving Decision.** The court may reserve decision on the motion, proceed with the trial (when the motion is made before the close of all the evidence), submit the case to the jury, and decide the motion either before the jury returns a verdict or after it returns a verdict of guilty or is discharged without having returned a verdict. If the court reserves decision, it must decide the motion on the basis of the evidence at the time the ruling was reserved.
 
 **(c) After Jury Verdict or Discharge.**
 
-> (1) Time for a Motion. A defendant may move for a judgment of acquittal, or renew such a motion, within ten days after a guilty verdict or after the court discharges the jury, whichever is later.
+> (1) Time for a Motion. A defendant may move for a judgment of acquittal, or renew such a motion, within 14 days after a guilty verdict or after the court discharges the jury, whichever is later.
 
 > (2) Ruling on the Motion. If the jury has returned a guilty verdict, the court may set aside the verdict and enter an acquittal. If the jury has failed to return a verdict, the court may enter a judgment of acquittal.
 
