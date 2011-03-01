@@ -1,27 +1,77 @@
 # N.D.R.Civ.P. 12 — DEFENSES AND OBJECTIONS; WHEN AND HOW; MOTION FOR JUDGMENT ON PLEADINGS; CONSOLIDATION AND WAIVING DEFENSES; PRETRIAL HEARING
 
-**(a) When Presented.** A defendant who is served with a summons shall serve an answer thereto within 20 days after service of the summons, unless the court directs otherwise when service of process is made pursuant to Rule 4(m). A party who is served with a cross-claim shall serve an answer thereto within 20 days after service of the cross-claim. The plaintiff shall serve a reply to a counterclaim in the answer within 20 days after service of the answer or, if a reply is ordered by the court, within 20 days after service of the order, unless the order otherwise directs. The service of a motion permitted under this rule alters those periods of time as follows, unless a different time is fixed by order of the court: (i) if the court denies the motion or postpones its disposition until the trial on the merits, the responsive pleading must be served within 10 days after notice of the court's action; (ii) if the court grants a motion for a more definite statement, the responsive pleading must be served within 10 days after the service of the more definite statement.
+**(a) Time to serve a responsive pleading.**
 
-**(b) How Presented.** Every defense, in law or fact, to a claim for relief in any pleading, whether a claim, counterclaim, cross-claim, or third-party claim, must be asserted in the responsive pleading thereto if one is required, but the following defenses at the option of the pleader may be made by motion: (i) lack of jurisdiction over the subject matter, (ii) lack of jurisdiction over the person, (iii) improper venue, (iv) insufficiency of process, (v) insufficiency of service of process, (vi) failure to state a claim upon which relief can be granted, (vii) failure to join a party under Rule 19. A motion making any of these defenses must be made before pleading if a further pleading is permitted. No defense or objection is waived by being joined with one or more other defenses or objections in a responsive pleading or motion. If a pleading sets forth a claim for relief to which the adverse party is not required to serve a responsive pleading, the adverse party may assert at the trial any defense in law or fact to that claim for relief. If, on a motion asserting defense numbered (vi), to dismiss for failure of the pleading to state a claim upon which relief can be granted, matters outside the pleading are presented to and not excluded by the court, the motion must be treated as one for summary judgment and disposed of as provided in Rule 56, and all parties must be given reasonable opportunity to present all material made pertinent to the motion by Rule 56.
+> (1) In General. Unless another time is specified by this rule or a statute, the time for serving a responsive pleading is:
 
-**(c) Motion for Judgment on the Pleadings.** After the pleadings are closed but within such time as not to delay the trial, any party may move for judgment on the pleadings. If, on a motion for judgment on the pleadings, matters outside the pleadings are presented to and not excluded by the court, the motion shall be treated as one for summary judgment and disposed of as provided in Rule 56, and all parties shall be given reasonable opportunity to present all material made pertinent to such a motion by Rule 56.
+> > (A) a defendant must serve an answer within 21 days after being served with the summons and complaint;
 
-**(d) Preliminary Hearings.** The defenses specifically enumerated (i)-(vii) in subdivision (b) of this rule, whether made in a pleading or by motion, and the motion for judgment mentioned in subdivision (c) of this rule shall be heard and determined before trial on application of any party, unless the court orders that the hearing and determination be deferred until the trial.
+> > (B) a party must serve an answer to a counterclaim or crossclaim within 21 days after being served with the pleading that states the counterclaim or crossclaim;
 
-**(e) Motion for More Definite Statement.** If a pleading to which a responsive pleading is permitted is so vague or ambiguous that a party cannot reasonably be required to frame a responsive pleading, the party may move for a more definite statement before interposing a responsive pleading. The motion must point out the defects complained of and the details desired. If the motion is granted and the order of the court is not obeyed within 10 days after notice of the order or within such other time as the court may fix, the court may strike the pleading to which the motion was directed or make such order as it considers just.
+> > (C) a party must serve a reply to an answer within 21 days after being served with an order to reply, unless the order specifies a different time.
 
-**(f) Motion to Strike.** Upon motion made by a party before responding to a pleading or, if no responsive pleading is permitted by these rules, upon motion made by a party within 20 days after the service of the pleading upon the party or upon the court's own initiative at any time, the court may order stricken from any pleading any insufficient defense or any redundant, immaterial, impertinent, or scandalous matter.
+> (2) Effect of a Motion. Unless the court sets a different time, serving a motion under this rule alters these periods as follows:
 
-**(g) Consolidation of Defenses in Motion.** A party who makes a motion under this rule may join with it any other motions herein provided for and then available to the party. If a party makes a motion under this rule but omits therefrom any defense or objection then available to the party which this rule permits to be raised by motion, the party may not thereafter make a motion based on the defense or objection so omitted, except a motion as provided in subdivision (h)(2) hereof on any of the grounds there stated.
+> > (A) if the court denies the motion or postpones its disposition until trial, the responsive pleading must be served within 14 days after notice of the court's action;
 
-**(h) Waiver or Preservation of Certain Defenses.**
+> > (B) if the court grants a motion for a more definite statement, the responsive pleading must be served within 14 days after the more definite statement is served.
 
-> (1) A defense of lack of jurisdiction over the person, insufficiency of process, or insufficiency of service of process is waived (A) if omitted from a motion in the circumstances described in subdivision (g), or (B) if it is neither made by motion under this rule nor included in a responsive pleading or an amendment permitted by Rule 15(a) to be made as a matter of course.
+**(b) How to Present Defenses.** Every defense to a claim for relief in any pleading must be asserted in the responsive pleading if one is required. But a party may assert the following defenses by motion:
 
-> (2) A defense of failure to state a claim upon which relief can be granted, a defense of failure to join a party indispensable under Rule 19, and an objection of failure to state a legal defense to a claim may be made in any pleading permitted or ordered under Rule 7(a), or by motion for judgment on the pleadings, or at the trial on the merits.
+> (1) lack of subject-matter jurisdiction;
 
-> (3) Whenever it appears by suggestion of the parties or otherwise that the court lacks jurisdiction of the subject matter, the court shall dismiss the action.
+> (2) lack of personal jurisdiction;
 
-**(i) Offer of Fixed Damages.** Service. In an action arising on contract, the defendant may serve upon the plaintiff with the answer an offer in writing that if the defense fails the damages will be assessed at a specific sum, and if the plaintiff signifies acceptance in writing and on the trial has a verdict, the damages must be assessed accordingly.
+> (3) improper venue;
 
-**(j) Effect if Offer of Fixed Damages Rejected.** If the plaintiff does not accept an offer of fixed damages, the plaintiff must prove the plaintiff's damages as if it had not been made and is not permitted to introduce the offer in evidence. If the damages in the plaintiff's favor do not exceed the sum stated in the offer, the defendant may recover costs incurred in consequence of any necessary preparations or defense in respect to the question of damages.
+> (4) insufficient process;
+
+> (5) insufficient service of process;
+
+> (6) failure to state a claim upon which relief can be granted; and
+
+> (7) failure to join a party under Rule 19.
+
+If a pleading sets out a claim for relief that does not require a responsive pleading, an opposing party may assert at trial any defense to that claim. No defense or objection is waived by joining it with one or more other defenses or objections in a responsive pleading or in a motion.
+
+**(c) Motion for Judgment on the Pleadings.** After the pleadings are closed—but early enough not to delay the trial—a party may move for judgment on the pleadings.
+
+**(d) Result of Presenting Matters Outside the Pleadings.** If, on a motion under Rule 12(b)(6) or 12(c), matters outside the pleadings are presented to and not excluded by the court, the motion must be treated as one for summary judgment under Rule 56. All parties must be given a reasonable opportunity to present all the material that is pertinent to the motion.
+
+**(e) Motion for a More Definite Statement.** A party may move for a more definite statement of a pleading to which a responsive pleading is allowed, but which is so vague or ambiguous that the party cannot reasonably prepare a response. The motion must be made before filing a responsive pleading and must point out the defects complained of and the details desired. If the court orders a more definite statement and the order is not obeyed within 14 days after notice of the order or within the time the court sets, the court may strike the pleading or issue any other order that it considers appropriate.
+
+**(f) Motion to Strike.** The court may strike from a pleading an insufficient defense or any redundant, immaterial, impertinent, or scandalous matter. The court may act:
+
+> (1) on its own; or
+
+> (2) on motion made by a party either before responding to the pleading or, if a response is not allowed, within 21 days after being served with the pleading.
+
+**(g) Consolidation of Defenses in a Motion.**
+
+> (1) Consolidating Defenses. A motion under this rule may be joined with any other allowed by this rule.
+
+> (2) Limitation on Further Motions. Except as provided in Rule 12(h)(2) or (3), a moving party under this rule must not make another motion under this rule raising a defense or objection that was available to the party but omitted from its earlier motion.
+
+**(h) Waiving and Preserving Certain Defenses.**
+
+> (1) When Some Are Waived. A party waives any defense listed in Rule 12(b)(2)-(5) by:
+
+> > (A) omitting it from a motion in the circumstances described in Rule 12(g)(2); or
+
+> > (B) failing to either:
+
+> > > (i) make it by motion under this rule; or
+
+> > > (ii) include it in a responsive pleading or in an amendment allowed by Rule 15(a) as a matter of course.
+
+> (2) When to Raise Others. Failure to state a claim upon which relief can be granted, to join a person required by Rule 19(b), or to state a legal defense to a claim may be raised:
+
+> > (A) in any pleading allowed or ordered under Rule 7(a);
+
+> > (B) by a motion under Rule 12(c); or
+
+> > (C) at trial.
+
+> (3) Lack of Subject-Matter Jurisdiction. If the court determines at any time that it lacks subject-matter jurisdiction, the court must dismiss the action.
+
+**(i) Hearing Before Trial.** If a party so moves, any defense listed in Rule 12(b)(1)-(7)—whether made in a pleading or by motion—and a motion under Rule 12(c) must be decided before trial unless the court orders a deferral until trial.
