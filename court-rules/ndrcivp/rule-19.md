@@ -1,9 +1,41 @@
 # N.D.R.Civ.P. 19 — REQUIRED JOINDER OF PARTIES
 
-**(a) Persons to Be Joined if Feasible**. A person who is subject to service of process and whose joinder will not deprive the court of jurisdiction over the subject matter of the action must be joined as a party in the action if (1) in the person's absence complete relief cannot be accorded among those already parties, or (2) the person claims an interest relating to the subject of the action and is so situated that the disposition of the action in the person's absence may (i) as a practical matter impair or impede the person's ability to protect that interest or (ii) leave any of the persons already parties subject to a substantial risk of incurring double, multiple, or otherwise inconsistent obligations by reason of the claimed interest. If the person has not been so joined, the court shall order that the person be made a party. If the person should join as a plaintiff but refuses to do so, the person may be made a defendant, or, in a proper case, an involuntary plaintiff. If the joined party objects to venue and the joinder would render the venue of the action improper, that party must be dismissed from the action.
+**(a) Persons Required to Be Joined if Feasible**.
 
-**(b) Determination by Court Whenever Joinder Not Feasible.** If a person as described in subdivision (a)(1) or (a)(2) hereof cannot be made a party, the court shall determine whether in equity and good conscience the action should proceed among the parties before it, or should be dismissed, the absent person being thus regarded as indispensable. The factors to be considered by the court include: first, to what extent a judgment rendered in the person's absence might be prejudicial to the absent person or those already parties; second, the extent to which, by protective provisions in the judgment, by the shaping of relief, or other measures, the prejudice can be lessened or avoided; third, whether a judgment rendered in the person's absence will be adequate; fourth, whether the plaintiff will have an adequate remedy if the action is dismissed for nonjoinder.
+> (1) Required Party. A person who is subject to service of process and whose joinder will not deprive the court of subject-matter jurisdiction must be joined as a party if:
 
-**(c) Pleading Reasons for Nonjoinder.** A pleading asserting a claim for relief shall state the names, if known to the pleader, of any persons as described in subdivision (a)(1) or (a)(2) hereof who are not joined, and the reasons why they are not joined.
+> > (A) in that person's absence, the court cannot accord complete relief among existing parties; or
 
-**(d) Exceptions of Class Actions.** This rule is subject to the provisions of Rule 23.
+> > (B) that person claims an interest relating to the subject of the action and is so situated that disposing of the action in the person's absence may:
+
+> > > (i) as a practical matter impair or impede the person's ability to protect the interest; or
+
+> > > (ii) leave an existing party subject to a substantial risk of incurring double, multiple, or otherwise inconsistent obligations because of the interest.
+
+> (2) Joinder by Court Order. If a person has not been joined as required, the court must order that the person be made a party. A person who refuses to join as a plaintiff may be made either a defendant or, in a proper case, an involuntary plaintiff.
+
+> (3) Venue. If a joined party objects to venue and the joinder would make venue improper, the court must dismiss that party.
+
+**(b) When Joinder is not Feasible.** If a person who is required to be joined if feasible cannot be joined, the court must determine whether, in equity and good conscience, the action should proceed among the existing parties, or should be dismissed. The factors for the court to consider include:
+
+> (1) the extent to which a judgment rendered in the person's absence might prejudice that person or the existing parties;
+
+> (2) the extent to which any prejudice could be lessened or avoided by:
+
+> > (A) protective provisions in the judgment;
+
+> > (B) shaping of the relief; or
+
+> > (C) other measures;
+
+> (3) whether a judgment rendered in the person's absence would be adequate; and
+
+> (4) whether the plaintiff would have an adequate remedy if the action were dismissed for non-joinder.
+
+**(c) Pleading the Reasons for Non-Joinder.** When asserting a claim for relief, a party must state:
+
+> (1) the name, if known, of any person who is required to be joined if feasible but is not joined; and
+
+> (2) the reasons for not joining that person.
+
+**(d) Exception for Class Actions.** This rule is subject to Rule 23.
