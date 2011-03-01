@@ -1,11 +1,15 @@
 # N.D.R.Civ.P. 38 — RIGHT TO A JURY TRIAL; DEMAND
 
-**(a) Right Preserved.** The right of trial by jury as declared by the Constitution of the United States or by the Constitution of the State of North Dakota or as given by a statute of the United States or of the State of North Dakota shall be preserved to the parties inviolate.
+**(a) Right Preserved.** The right of trial by jury as declared by the Constitution of the United States or by the Constitution of the State of North Dakota—or as provided by a statute of the United States or of the State of North Dakota—is preserved to the parties inviolate.
 
-**(b) Demand.** Any party may demand a trial by jury of any issue triable of right by jury by (1) serving upon the other parties a demand therefor in writing at any time after the commencement of the action and not later than 10 days after the service of the last pleading directed to such issue, and (2) filing the demand as required by Rule 5(d). Such demand may be indorsed upon a pleading of the party.
+**(b) Demand.** On any issue triable of right by a jury, a party may demand a jury trial by:
 
-**(c) Size of Jury.** If trial by jury is demanded, the jury shall consist of six qualified jurors unless a jury of nine is specifically demanded within the time required by these rules for demanding trial by jury.
+> (1) serving the other parties with a written demand—which may be included in a pleading—no later than 14 days after the last pleading directed to the issue is served; and
 
-**(d) Demand--Specifications of Issue.** In the demand a party may specify the issues the party wishes so tried; otherwise the party is deemed to have demanded trial by jury of all the issues so triable. If a party has demanded trial by jury for only some of the issues, any other party within 10 days after service of the demand or such lesser time as the court may order, may serve a demand for trial by jury of any other or all of the issues of fact in the action.
+> (2) filing the demand in accordance with Rule [5(d)](rule-5.md).
 
-**(e) Waiver.** The failure of a party to serve and file a demand as required by this rule constitutes a waiver by the party of trial by jury. A waiver of trial by jury is not revoked by an amendment of a pleading asserting only a claim or defense arising out of the conduct, transaction, or occurrence set forth or attempted to be set forth in the original pleading. A demand for trial by jury made as herein provided may not be withdrawn without the consent of the parties.
+**(c) Size of Jury.** If trial by jury is demanded, the jury must consist of six qualified jurors unless a jury of nine is specifically demanded within the time required for making a jury trial demand under Rule 38(b).
+
+**(d) Specifying Issues.** In its demand, a party may specify the issues that it wishes to have tried by a jury; otherwise, it is considered to have demanded a jury trial on all the issues so triable. If the party has demanded a jury trial on only some issues, any other party may, within 14 days after being served with the demand or within a shorter time ordered by the court, serve a demand for a jury trial on any other or all factual issues triable by a jury.
+
+**(e) Waiver; Withdrawal.** A party waives a jury trial unless its demand is properly served and filed. A party may not revoke a waiver of a jury trial by amending a pleading that asserts only a claim or defense arising out of the conduct, transaction, or occurrence described in the original pleading. A proper demand may be withdrawn only if the parties consent.
