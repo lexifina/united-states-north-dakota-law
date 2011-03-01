@@ -1,5 +1,35 @@
 # N.D.R.Civ.P. 60 — RELIEF FROM A JUDGMENT OR ORDER
 
-**(a) Clerical Mistakes.** Clerical mistakes in judgments, orders or other parts of the records and errors therein arising from oversights or omission may be corrected by the court: (1) at any time on its own initiative; or (2) on the motion of any party. During the pendency of an appeal, such mistakes may be so corrected before the appeal is docketed in the Supreme Court, and thereafter while the appeal is pending may be so corrected with leave of the supreme court.
+**(a) Corrections Based on Clerical Mistakes; Oversights and Omissions.** The court may correct a clerical mistake or a mistake arising from oversight or omission whenever one is found in a judgment, order, or other part of the record. The court may do so on motion or on its own, with notice. But after an appeal has been docketed in the Supreme Court and while it is pending, such a mistake may be corrected only with the Supreme Court's leave.
 
-**(b) Mistakes-Inadvertence-Excusable Neglect-Newly Discovered Evidence-Fraud-Etc.** On motion and upon such terms as are just, the court may relieve a party or a party's legal representative from a final judgment or order in any action or proceeding for the following reasons: (i) mistake, inadvertence, surprise, or excusable neglect; (ii) newly discovered evidence which by due diligence could not have been discovered in time to move for a new trial under Rule 59(b); (iii) fraud (whether denominated intrinsic or extrinsic), misrepresentation, or other misconduct of an adverse party; (iv) the judgment is void; (v) the judgment has been satisfied, released, or discharged, or a previous judgment upon which it is based has been reversed or otherwise vacated, or it is no longer equitable that the judgment should have prospective application; or (vi) any other reason justifying relief from the operation of the judgment. The motion must be made within a reasonable time, and for reasons (i), (ii), and (iii) not more than one year after notice that the judgment or order was entered in the action or proceeding if the opposing party appeared, but not more than one year after a judgment by default has been entered. A motion under this subdivision (b) does not affect the finality of a judgment or suspend its operation. Leave to make the motion need not be obtained from any appellate court except while an appeal from the judgment is actually pending before that court. This rule does not limit the power of a court to entertain an independent action to relieve a party from a judgment, order, or proceeding, or to grant relief to a defendant not actually personally notified as provided in Rule 4(e)(7), or to set aside a judgment for fraud upon the court. Writs of coram nobis, coram vobis, audita querela, and bills of review and bills in the nature of a bill of review, are abolished, and the procedure for obtaining any relief from a judgment must be by motion as prescribed in these rules or by an independent action.
+**(b) Grounds for Relief from a Final Judgment or Order.** On motion and just terms, the court may relieve a party or its legal representative from a final judgment, order, or proceeding for the following reasons:
+
+> (1) mistake, inadvertence, surprise, or excusable neglect;
+
+> (2) newly discovered evidence that, with reasonable diligence, could not have been discovered in time to move for a new trial under Rule 59(b);
+
+> (3) fraud (whether previously called intrinsic or extrinsic), misrepresentation, or misconduct by an opposing party;
+
+> (4) the judgment is void;
+
+> (5) the judgment has been satisfied, released, or discharged; it is based on an earlier judgment that has been reversed or vacated; or applying it prospectively is no longer equitable; or
+
+> (6) any other reason that justifies relief.
+
+**(c) Timing and Effect of the Motion.**
+
+> (1) Timing. A motion under Rule 60(b) must be made within a reasonable time, and for reasons (1), (2), and (3) no more than a year after notice of entry of the judgment or order in the action or proceeding if the opposing party appeared, but not more than one year after a default judgment has been entered.
+
+> (2) Effect on Finality. The motion does not affect the judgment's finality or suspend its operation.
+
+> (3) Leave to make the motion need not be obtained from an appellate court unless an appeal from the judgment is actually pending before that court.
+
+**(d) Other Powers to Grant Relief. This rule does not limit a court's power to:**
+
+> (1) entertain an independent action to relieve a party from a judgment, order, or proceeding;
+
+> (2) grant relief under Rule 4(e)(7) to a defendant who was not personally notified of the action; or
+
+> (3) set aside a judgment for fraud on the court.
+
+**(e) Bills and Writs Abolished.** The following are abolished: bills of review, bills in the nature of bills of review, and writs of coram nobis, coram vobis, and audita querela.
