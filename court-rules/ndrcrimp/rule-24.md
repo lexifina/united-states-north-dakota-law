@@ -2,25 +2,25 @@
 
 **(a) Examination of Jurors.**
 
-> (1) Venire. The court may call for examination an initial venire of prospective jurors equal to the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties. If, after the parties have exercised their challenges, the venire size is larger than required by Rule 23, the excess jurors must be excused in the inverse order in which they were called.
+> (1) Prospective Jurors. When a 12-person jury is to be impaneled, the court must call for examination not more than the number of prospective jurors that equals the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties, unless otherwise stipulated by the parties and approved by the court. When a six-person jury is to be impaneled, the court may call for examination a number of prospective jurors equal to the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties. If, after the parties have exercised their challenges, there are more jurors than required by Rule 23, the excess jurors must be excused in the inverse order in which they were called.
 
 > (2) Examination. The court must permit the defendant or the defendant's attorney and the prosecuting attorney to participate in the examination of prospective jurors. The court may allow individual examination of prospective jurors in chambers.
 
 **(b) Challenges.**
 
-> (1) Peremptory Challenges. Each side is entitled to:
+> (1) Challenges for Cause.
 
-> > (A) four peremptory challenges when a six person jury is to be impaneled; and
+> > (A) By the Court. If the court, after examination of any prospective juror, finds grounds for challenge for cause, the court must excuse that prospective juror.
 
-> > (B) six peremptory challenges when a twelve person jury is to be impaneled, except when the offense charged is a AA felony, each side is entitled to ten peremptory challenges.
+> > (B) By a Party. If the court does not excuse a prospective juror for cause, any party may make a challenge for cause. A challenge to a prospective juror must be made before the juror is sworn to try the case, unless the court permits it to be made after the prospective juror is sworn but before jeopardy has attached.
 
-> > If there is more than one defendant, the court may allow the defendants additional peremptory challenges and permit them to be exercised separately or jointly.
+> (2) Peremptory Challenges. Each side is entitled to:
 
-> (2) Challenges for Cause.
+> > (A) 4 peremptory challenges when a 6-person jury is to be impaneled; and
 
-> > (A) By the Court. If the court, after examination of any juror, finds grounds for challenge for cause, the court must excuse that juror.
+> > (B) 6 peremptory challenges when a 12-person jury is to be impaneled, except when the offense charged is a AA felony, each side is entitled to 10 peremptory challenges.
 
-> > (B) By a Party. If the court does not excuse a juror for cause, any party may make a challenge for cause. A challenge to a juror must be made before the juror is sworn to try the case, unless the court permits it to be made after the juror is sworn but before jeopardy has attached.
+> If there is more than one defendant, the court may allow the defendants additional peremptory challenges and permit them to be exercised separately or jointly.
 
 **(c) Alternate Jurors.**
 
@@ -32,7 +32,7 @@
 
 > > (B) Alternate jurors replace jurors in the same sequence in which the alternates were selected. An alternate juror who replaces a juror has the same authority as the other jurors.
 
-> (3) Release of Alternate Jurors. An alternate juror who does not replace a juror must be discharged after the jury retires to consider its verdict.
+> (3) Release of Alternate Jurors. An alternate juror who does not replace a juror must be discharged after the jury retires to consider its verdict, unless the parties otherwise agree.
 
 > (4) Peremptory Challenges. Each side is entitled to the number of additional peremptory challenges to prospective alternate jurors specified below. These additional challenges may be used only to remove alternate jurors.
 
