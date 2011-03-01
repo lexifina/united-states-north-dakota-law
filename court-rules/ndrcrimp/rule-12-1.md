@@ -14,7 +14,7 @@
 
 > > (B) each prosecution rebuttal witness to the defendant's alibi defense.
 
-> (2) Time to Disclose. Unless the court directs otherwise, the prosecuting attorney must give its Rule 12.1(b)(1) disclosure within 10 days after the defendant serves notice of an intended alibi defense under Rule 12.1(a), but no later than 10 days before trial.
+> (2) Time to Disclose. Unless the court directs otherwise, the prosecuting attorney must give its Rule 12.1(b)(1) disclosure within 14 days after the defendant serves notice of an intended alibi defense under Rule 12.1(a), but no later than 14 days before trial.
 
 > **(c) Continuing Duty to Disclose.** Both the defendant and the prosecuting attorney must promptly disclose in writing to the other party the name, address, and telephone number, if any, of each additional witness if:
 
@@ -22,7 +22,7 @@
 
 > > (2) the witness should have been disclosed under Rule 12.1(a) or (b) if the disclosing party had known of the witness earlier.
 
-> **(d) Exceptions.** For good cause, the court may grant an exception to any requirement of Rule 12.1(a) - (c)
+> **(d) Exceptions.** For good cause, the court may grant an exception to any requirement of Rule 12.1(a) - (c).
 
 > **(e) Failure to Comply.** If a party fails to comply with this rule, the court may exclude the testimony of any undisclosed witness regarding the defendant's alibi. This rule does not limit the defendant's right to testify.
 
