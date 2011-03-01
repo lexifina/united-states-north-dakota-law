@@ -1,20 +1,42 @@
 # N.D.R.Crim.P. 45 — COMPUTING AND EXTENDING TIME
 
-**(a) Computing Time.** The following rules apply in computing any period of time specified in these rules, any local rule, or any court order:
+**(a) Computing Time.** The following rules apply in computing any time period specified in these rules, in any local rule or court order, or in any statute that does not specify a method of computing time:
 
-> (1) Day of the Event Excluded. Exclude the day of the act, or event, or default that begins the period.
+> (1) Period Stated in Days or a Longer Unit. When the period is stated in days or a longer unit of time:
 
-> (2) Exclusion from Brief Periods. Exclude intermediate Saturdays, Sundays and legal holidays when the period is less than 11 days.
+> > (A) exclude the day of the event that triggers the period;
 
-> (3) Last Day. Include the last day of the period unless it is a Saturday, Sunday, legal holiday, or day on which weather or other conditions make the clerk's office inaccessible. When the last day is excluded, the period runs until the end of the next day that is not a Saturday, Sunday, legal holiday or day when the clerk's office is inaccessible.
+> > (B) count every day, including intermediate Saturdays, Sundays and legal holidays; and
 
-> (4) Facsimile Service. Service by facsimile transmission must be completed by 5:00 p.m., receiver's time, on a weekday that is not a legal holiday, or service is considered made on the following weekday that is not a legal holiday.
+> > (C) include the last day of the period, but if the last day is a Saturday, Sunday, or legal holiday the period continues to run until the end of the next day that is not a Saturday, Sunday, or legal holiday.
 
-> (5) "Legal Holiday" Defined. As used in this rule, "legal holiday" means:
+> (2) Period Stated in Hours. When the period is stated in hours:
+
+> > (A) begin counting immediately on the occurrence of the event that triggers the period;
+
+> > (B) count every hour, including hours during intermediate Saturdays, Sundays, and legal holidays; and
+
+> > (C) if the period would end on a Saturday, Sunday, or legal holiday, the period continues to run until the same time on the next day that is not a Saturday, Sunday, or legal holiday.
+
+> (3) Inaccessibility of the Clerk's Office. Unless the court orders otherwise, if the clerk's office is inaccessible:
+
+> > (A) on the last day for filing under Rule 45(a)(1), then the time for filing is extended to the first accessible day that is not a Saturday, Sunday, or legal holiday; or
+
+> > (B) during the last hour for filing under Rule 45(a)(2), then the time for filing is extended to the same time on the first accessible day that is not a Saturday, Sunday, or legal holiday.
+
+> (4) "Last Day" Defined. Unless a different time is set by a statute, local rule, or court order, the last day ends:
+
+> > (A) for electronic filing, at midnight in the court's time zone; and
+
+> > (B) for filing by other means, when the clerk's office is scheduled to close.
+
+> (5) "Next Day" Defined. The "next day" is determined by continuing to count forward when the period is measured after an event and backward when measured before an event.
+
+> (6) "Legal Holiday" Defined. As used in this rule, "legal holiday" means:
 
 > > (A) a specific day set aside as a holiday under N.D.C.C. § 1-03-01; or
 
-> > (B) any other day declared a public holiday by the President of the United States or the governor of this state.
+> > (B) any day declared a public holiday by the President of the United States or the Governor of North Dakota.
 
 **(b) Extending Time.**
 
@@ -26,4 +48,4 @@
 
 > (2) Exceptions. The court may not extend the time for taking any action under Rules 35 and 37, except as stated in those rules.
 
-**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party must or may act within a prescribed period after service and service is made by mail or third-party commercial carrier, three days are added after the prescribed period would otherwise expire under Rule 45(a). Service by facsimile transmission is not service by mail or third-party commercial carrier.
+**(c) Additional Time After Service Made Electronically, by Mail or Commercial Carrier.** Whenever a party must or may act within a prescribed period after service and service is made electronically, by mail or by third-party commercial carrier, three days are added after the prescribed period would otherwise expire under Rule 45(a). For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
