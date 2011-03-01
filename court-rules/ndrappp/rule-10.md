@@ -14,11 +14,11 @@
 
 > > (A) two copies of the transcript must be ordered for the supreme court;
 
-> > (B) one copy of the transcript must be ordered for each unrepresented party and each party separately represented;
+> > (B) one copy of the transcript must be ordered for each self-represented party and each party separately represented;
 
 > > (C) a complete transcript must be ordered, unless a stipulation is obtained from all affected parties specifying the portions that are not required for the purposes of the appeal;
 
-> > (D) a transcript of any record of jury voir dire is not required, unless specifically requested by a party;
+> > (D) a transcript of any record of jury voir dire is not required, unless specifically requested by a party; and
 
 > > (E) the order for a transcript, and a copy of the stipulation of excluded portions, if applicable, must be filed with the clerk of district court with the notice of appeal.
 
@@ -34,7 +34,7 @@
 
 > **(3) Unreasonable Refusal to Stipulate.** If a party affected by the appeal unreasonably refuses to stipulate to exclude from the transcript portions of the record not necessary to the resolution of the issues raised by the appellant, the party proposing the stipulation may apply to the district court for an order requiring the refusing party to pay for the unnecessary portions of the transcript and reasonable attorney's fees for making the application.
 
-> **(4) Clerk of District Court to Transmit Order.** Within 3 days after an order for transcript is filed, the clerk must transmit the order to the person designated by the district court to prepare the transcript.
+> **(4) Clerk of District Court to Transmit Order.** Within seven days after an order for transcript is filed, the clerk must transmit the order to the person designated by the district court to prepare the transcript.
 
 **(c) Preparation of Transcript.**
 
@@ -48,16 +48,16 @@
 
 > > > (ii) proof of service of the transcript must be filed with the supreme court clerk;
 
-> > > (iii) two copies of the transcript must be filed with the supreme court clerk;
+> > > (iii) two copies of the transcript must be filed with the supreme court clerk; and
 
 > > > (iv) an electronic copy of the transcript must be filed with, or the transcript must be electronically transmitted to, the supreme court clerk. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
 
 > > (B) In an appeal of the determination of an administrative agency, the agency must file an electronic copy of the transcript or electronically transmit the transcript to the supreme court clerk unless the agency certifies the transcript was not prepared on a computer or word processor.
 
 > **(3) Financial Arrangements.** The appellant or a party obligated under paragraph (b) (3) to pay transcription costs must provide advance payment for the estimated cost of preparing the transcript, provided:
-the person preparing the transcript serves a written estimate of the cost and a demand for payment on the appellant within 10 days after receipt of the order for transcript; or
-the person preparing the transcript serves a written estimate of the cost and a demand for payment on a party obligated by court order to pay transcription costs within 10 days after receipt of the order.
-If the person preparing the transcript fails to serve a timely written estimate and a timely demand for payment, the right to demand advance payment is waived. Advance payment is not required if transcription costs are to be paid by the state or an agency or subdivision of the state. If the appellant or obligated party fails to make the advance payment within 10 days after service of the demand, the person preparing the transcript may suspend preparation of the transcript until paid.
+the person preparing the transcript serves a written estimate of the cost and a demand for payment on the appellant within 14 days after receipt of the order for transcript; or
+the person preparing the transcript serves a written estimate of the cost and a demand for payment on a party obligated by court order to pay transcription costs within 14 days after receipt of the order.
+If the person preparing the transcript fails to serve a timely written estimate and a timely demand for payment, the right to demand advance payment is waived. Advance payment is not required if transcription costs are to be paid by the state or an agency or subdivision of the state. If the appellant or obligated party fails to make the advance payment within 14 days after service of the demand, the person preparing the transcript may suspend preparation of the transcript until paid.
 
 **(d) Extension of Time.**
 
@@ -71,7 +71,7 @@ If the person preparing the transcript fails to serve a timely written estimate 
 
 - the accuracy of the transcript must be certified by the person preparing thetranscript.
 
-**(f) Statement of Evidence When Proceedings Not Recorded or When Transcript Unavailable.** If a transcript of a hearing or trial is unavailable, the appellant may prepare a statement of the evidence or proceedings from the best available means, including the appellant's recollection. The statement must be served on the appellee, who may serve objections or proposed amendmentswithin 10 days after being served. The statement and any objections or proposed amendments must then be submitted to the district court for settlement and approval. As settled and approved, the statement must be filed with the supreme court clerk by the appellant within 60 days after the notice of appeal is filed.
+**(f) Statement of Evidence When Proceedings Not Recorded or When Transcript Unavailable.** If a transcript of a hearing or trial is unavailable, the appellant may prepare a statement of the evidence or proceedings from the best available means, including the appellant's recollection. The statement must be served on the appellee, who may serve objections or proposed amendmentswithin 14 days after being served. The statement and any objections or proposed amendments must then be submitted to the district court for settlement and approval. As settled and approved, the statement must be filed with the supreme court clerk by the appellant within 60 days after the notice of appeal is filed.
 
 **(g) Agreed Statement as Record on Appeal.** In place of the record on appeal as defined in subdivision (a) , the parties may prepare, sign, and submit to the district court  a statement of the case showing how the issues presented by the appeal arose and were decided in the district court. The statement must set forth only those facts averred and proved or sought to be proved that are essential to the supreme court's resolution of the issues. If the statement is truthful, it, -- together with any additions that the district court may consider necessary to a full presentation of the issues on appeal -- must be approved by the district court and must then be certified to the supreme court as the record on appeal. The clerk of district court must then send the statement to the supreme court within the time provided by Rule 11.
 
