@@ -24,7 +24,7 @@
 
 > > **(B)** by mail;
 
-> > **(C)** by third-party commercial carrier for delivery within three calendar days; or
+> > **(C)** by third-party commercial carrier for delivery within three days; or
 
 > > **(D)** by electronic means.
 
