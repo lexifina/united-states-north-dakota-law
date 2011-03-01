@@ -1,15 +1,35 @@
 # N.D.R.Civ.P. 27 — DEPOSITIONS BEFORE ACTION OR PENDING APPEAL
 
-**(a) Before Action.**
+**(a) Before an Action is Filed.**
 
-> (1) Petition. A person who desires to perpetuate testimony regarding any matter may file a verified petition in the district court of the county of the residence of any expected adverse party. The petition must be entitled in the name of the petitioner and show: (i) that the petitioner expects to be a party to an action but is presently unable to bring it or cause it to be brought, (ii) the subject matter of the expected action and the petitioner's interest therein, (iii) the facts the petitioner desires to establish by the proposed testimony and the reasons for desiring to perpetuate it, (iv) the names or a description of the persons the petitioner expects will be adverse parties and their addresses so far as known, and (v) the names and addresses of the persons to be examined and the substance of the testimony the petitioner expects to elicit from each, and shall ask for an order authorizing the petitioner to take the depositions of the persons to be examined named in the petition, for the purpose of perpetuating their testimony.
+> (1) Petition. A person who wants to perpetuate testimony about any matter may file a verified petition in the district court of the county where any expected opposing party resides. The petition must ask for an order authorizing the petitioner to depose the named persons in order to perpetuate their testimony. The petition must be titled in the petitioner's name and must show:
 
-> (2) Notice and Service. At least 20 days before the hearing date, the petitioner must serve each expected adverse party with a copy of the petition and a notice stating the time and place of the hearing. The notice may be served either inside or outside the state in the manner provided in N.D.R.Civ.P. 4. If that service cannot be made with due diligence on an expected adverse party, the court may order service by publication or otherwise. The court must appoint an attorney to represent persons not served in the manner provided in N.D.R.Civ.P. 4 and to cross-examine the deponent if an unserved person is not otherwise represented. N.D.R.Civ.P. 17(b) applies if any expected adverse party is a minor or is incompetent.
+> > (A) that the petitioner expects to be a party to an action but cannot presently bring it or cause it to be brought;
 
-> (3) Order and Examination. If the court is satisfied that the perpetuation of the testimony may prevent a failure or delay of justice, it shall make an order designating or describing the persons whose depositions may be taken and specifying the subject matter of the examination and whether the depositions shall be taken upon oral examination or written interrogatories. The depositions may then be taken in accordance with these rules; and the court may make orders of the character provided for by Rules 34 and 35. For the purpose of applying these rules to depositions for perpetuating testimony, each reference therein to the court in which the action is pending shall be deemed to refer to the court in which the petition for such deposition was filed.
+> > (B) the subject matter of the expected action and the petitioner's interest;
 
-> (4) Use of Deposition. If a deposition to perpetuate testimony is taken under these rules or if, although not so taken, it would be admissible in evidence in the courts of the United States or of the state in which it is taken, it may be used in any action involving the same subject matter subsequently brought in a district court of this state, in accordance with the provisions of Rule 32(a).
+> > (C) the facts that the petitioner wants to establish by the proposed testimony and the reasons to perpetuate it;
 
-**(b) Pending Appeal.** If an appeal has been taken from a judgment of a district court or before the taking of an appeal if the time therefor has not expired, the district court in which the judgment was rendered may allow the taking of the depositions of witnesses to perpetuate their testimony for use in the event of further proceedings in the district court. In that case, the party who desires to perpetuate testimony may make a motion in the district court for leave to take the depositions, upon the same notice and service thereof as if the action was pending in the district court. The motion must show (i) the names and addresses of persons to be examined and the substance of the testimony the party expects to elicit from each, and (ii) the reasons for perpetuating their testimony. If the court finds that the perpetuation of the testimony is proper to avoid a failure or delay of justice, it may make an order allowing the depositions to be taken and may make orders of the character provided for by Rules 34 and 35. Thereupon, the depositions may be taken and used in the same manner and under the same conditions as are prescribed in these rules for depositions taken in actions pending in the district court.
+> > (D) the names or a description of the persons whom the petitioner expects to be opposing parties and their addresses, so far as known; and
 
-**(c) Perpetuation by Action.** This rule does not limit the power of a court to entertain an action to perpetuate testimony.
+> > (E) the name, address, and expected substance of the testimony of each deponent.
+
+> (2) Notice and Service. At least 21 days before the hearing date, the petitioner must serve each expected opposing party with a copy of the petition and a notice stating the time and place of the hearing. The notice may be served either inside or outside the state in the manner provided in Rule 4. If that service cannot be made with reasonable diligence on an expected opposing party, the court may order service by publication or otherwise. The court must appoint an attorney to represent persons not served in the manner provided in Rule 4 and to cross-examine the deponent if an unserved person is not otherwise represented. If any expected opposing party is a minor or is incompetent, Rule 17(b) applies.
+
+> (3) Order and Examination. If satisfied that perpetuating the testimony may prevent a failure or delay of justice, the court must issue an order that designates or describes the persons whose depositions may be taken, specifies the subject matter of the examinations, and states whether the depositions must be taken orally or by written interrogatories. The depositions may then be taken under these rules, and the court may issue orders like those authorized by Rules 34 and 35. A reference in these rules to the court where an action is pending means, for purposes of this rule, the court where the petition for the deposition was filed.
+
+> (4) Using the Deposition. A deposition to perpetuate testimony may be used under Rule 32(a) in any later-filed action involving the same subject matter if the deposition either was taken under these rules or, although not so taken, would be admissible in evidence in the courts of the United States or of the state in which it is taken.
+
+**(b) Pending Appeal.**
+
+> (1) In General. The court where the judgment has been rendered may, if an appeal has been taken or may still be taken, permit a party to depose witnesses to perpetuate their testimony for use in the event of further proceedings in that court.
+
+> (2) The party who wants to perpetuate testimony may move for leave to take the depositions, on the same notice and service as if the action were pending in the court. The motion must show:
+
+> > (A) the name, address, and expected substance of the testimony of each deponent; and
+
+> > (B) the reasons for perpetuating the testimony.
+
+> (3) Court Order. If the court finds that perpetuating the testimony prevents a failure or delay of justice, the court may permit the depositions to be taken and may issue orders like those authorized by Rules 34 and 35. The depositions may be taken and used as any other deposition taken in a pending action.
+
+**(c) Perpetuation by an Action.** This rule does not limit a court's power to entertain an action to perpetuate testimony.
