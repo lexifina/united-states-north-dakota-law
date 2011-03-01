@@ -1,3 +1,3 @@
 # N.D.R.Civ.P. 46 — OBJECTING TO A RULING OR ORDER
 
-Formal exceptions to rulings or orders of the court are unnecessary; but for all purposes for which an exception has heretofore been necessary it is sufficient that a party, at the time the ruling or order of the court is made or sought, makes known to the court the action which the party desires the court to take or the party's objection to the action of the court and the grounds therefor; and, if a party has no opportunity to object to a ruling or order at the time it is made, the absence of an objection does not thereafter prejudice the party.
+A formal exception to a ruling or order is unnecessary. When the ruling or order is requested or made, a party need only state the action that it wants the court to take or objects to, along with the grounds for the request or objection. Failing to object does not prejudice a party who had no opportunity to do so when the ruling or order was made.
