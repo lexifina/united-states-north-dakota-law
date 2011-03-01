@@ -1,8 +1,8 @@
 # N.D.R.Civ.P. 16 — PRETRIAL CONFERENCES; SCHEDULING; MANAGEMENT
 
-**(a) Pretrial Conferences; Objectives.** The court in its discretion may, and upon the occurrence of any of the triggering events specified in subdivision (b) must, direct the attorneys for the parties and any unrepresented parties to appear before it in person, telephonically, or by other electronic means, for a conference or conferences in advance of trial for such purposes as:
+**(a) Purposes of a Pretrial Conference.** In any action, the court may, and when any of the triggering events specified in Rule 16(b) occur must, order the attorneys and any self-represented parties to appear in person, telephonically, or by other electronic means, for one or more protrial conferences for such purposes as:
 
-> (1) expediting the disposition of the action;
+> (1) expediting disposition of the action;
 
 > (2) establishing early and continuing control so that the case will not be protracted because of lack of management;
 
@@ -10,66 +10,76 @@
 
 > (4) improving the quality of the trial through more thorough preparation;
 
-> (5) facilitating the settlement of the case; and
+> (5) facilitating settlement; and
 
-> (6) discussing the desirability of using an alternative dispute resolution process.
+> (6) discussing the desirability of using alternative dispute resolution.
 
-**(b) Scheduling and Planning; Triggering Events.** The court must conduct a conference and enter an order to schedule and manage the case under the following circumstances:
+**(b) Scheduling; Triggering Events.**
 
-> (1) if more than six months have passed since filing of the summons and complaint or answer without final disposition of the case or filing of a dispositive motion;
+> (1) Triggering Events. The court must conduct a pretrial conference for the purpose of entering a scheduling order if:
 
-> (2) if the summons and complaint or answer was served more than six months before filing and ninety days have passed since filing without final disposition of the case or filing of a dispositive motion;
+> > (A) more than six months have passed since filing of the summons and complaint or answer without final disposition of the case or filing of a dispositive motion;
 
-> (3) if a Rule 40 (e) notice has been issued and any response to the notice contained a request that the case be left open; or
+> > (B) a Rule 40 (e) notice has been issued and any response to the notice contained a request that the case be left open; or
 
-> (4) if any party makes a written request for a scheduling and planning conference.
+> > (C) any party makes a written request for a pretrial conference to enter a scheduling order.
 
-**(c) When Conference Held.** The scheduling and planning conference must be held within 60 days of the triggering event.
+> (2) When Conference Held. The pretrial conference must be held within 60 days of the triggering event.
 
-**(d) Subjects for Consideration at Pretrial Conferences.** At any conference under this rule consideration may be given, and the court may take appropriate action, with respect to the following:
+**(c) Attendance and Matters for Consideration at a Pretrial Conference.**
 
-> (1) the formulation and simplification of the issues, including the elimination of frivolous claims or defenses;
+> (1) Attendance. A represented party must authorize at least one of its attorneys to make stipulations and admissions about all matters that can reasonably be anticipated for discussion at a pretrial conference. If appropriate, the court may require that a party or its representative be present or reasonably available by telephone or other means to consider possible settlement.
 
-> (2) the necessity or desirability and the time for joinder of other parties and of amendments to the pleadings;
+> (2) Matters for Consideration. At any pretrial conference, the court may consider and take appropriate actionon the following matters:
 
-> (3) the possibility of obtaining admissions of fact and of documents which will avoid unnecessary proof, stipulations regarding the authenticity of documents, and advance rulings from the court on the admissibility of evidence;
+> > (A) formulating and simplifying the issues, and eliminating claims or defenses;
 
-> (4) the avoidance of unnecessary proof and of cumulative evidence, and limitations or restrictions on the use of testimony under Rule 702 of the North Dakota Rules of Evidence;
+> > (B) joining other parties and amending the pleadings, if necessary or desirable;
 
-> (5) the appropriateness and timing of motions for summary adjudication under Rule 56 and any other motions;
+> > (C) obtaining admissions and stipulations about facts and documents to avoid unnecessary proof, and ruling in advance on the admissibility of evidence;
 
-> (6) the control and scheduling of discovery;
+> > (D) avoiding unnecessary proof and cumulative evidence, and determining limitations or restrictions on the use of testimony under N.D.R.Ev. 702;
 
-> (7) any issues relating to disclosure or discovery of electronically stored information, including the form or forms in which it should be produced;
+> > (E) determining the appropriateness and timing of summary adjudication under Rule 56 and other motions;
 
-> (8) the appropriateness and timing of disclosure of witnesses and documents, the need and schedule for filing and exchanging pretrial briefs, and the date or dates for further conferences and for trial;
+> > (F) controlling and scheduling discovery;
 
-> (9) the advisability of a preliminary reference of issues to a master for findings to be used as evidence when the trial is to be by jury;
+> > (G) resolving issues relating to disclosure or discovery of electronically stored information, including the form or forms in which it should be produced;
 
-> (10) settlement and the use of special procedures to assist in resolving the dispute;
+> > (H) scheduling the identification of witnesses and documents, scheduling the filing and exchange of any pretrial briefs, and setting dates for further conferences and for trial;
 
-> (11) the form and substance of the pretrial order;
+> > (I) referring issues to a master;
 
-> (12) the disposition of pending motions;
+> > (J) settling the case and using special procedures to assist in resolving the dispute;
 
-> (13) the need for adopting special procedures for managing potentially difficult or protracted actions that may involve complex issues, multiple parties, difficult legal questions, or unusual proof problems;
+> > (K) determining the form and content of the pretrial order;
 
-> (14) an order for a separate trial under Rule 42(b) with respect to a claim, counterclaim, cross-claim, or third-party claim, or with respect to any particular issue in the case;
+> > (L) disposing of pending motions;
 
-> (15) an order directing a party or parties to present evidence early in the trial with respect to a manageable issue that could, on the evidence, be the basis for a judgment as a matter of law under Rule 50(a) or a judgment on partial findings under Rule 52(c);
+> > (M) adopting special procedures for managing potentially difficult or protracted actions that may involve complex issues, multiple parties, difficult legal questions, or unusual proof problems;
 
-> (16) an order establishing a reasonable limit on the time allowed for presenting evidence;
+> > (N) ordering a separate trial under Rule 42(b) of a claim, counterclaim, crossclaim, third-party claim, or particular issue;
 
-> (17) the allocation of peremptory challenges; and
+> > (O) ordering the presentation of evidence early in the trial on a manageable issue that could, on the evidence, be the basis for a judgment as a matter of law under Rule 50(a) or a judgment on partial findings under Rule 52(c);
 
-> (18) such other matters as may facilitate the just, speedy, and inexpensive disposition of the action.
+> > (P) establishing a reasonable limit on the time allowed to present evidence;
 
-At least one of the attorneys for each party participating in any conference before trial must have authority to enter into stipulations and to make admissions regarding all matters that the participants may reasonably anticipate may be discussed. If appropriate, the court may require that a party or its representative be present or reasonably available by telephone in order to consider possible settlement of the dispute.
+> > (Q) allocating peremptory challenges; and
 
-**(e) Modification.** A scheduling order issued under this rule may be modified by leave of court or as permitted by Rule 29.
+> > (R) facilitating in other ways the just, speedy, and inexpensive disposition of the action.
 
-**(f) Final Pretrial Conference.** Any final pretrial conference must be held as close to the time of trial as reasonable under the circumstances. The participants at any such conference shall formulate a plan for trial, including a program for facilitating the admission of evidence. The conference must be attended by at least one of the attorneys who will conduct the trial for each of the parties and by any unrepresented parties.
+> **(d) Pretrial Orders.** After any conference under this rule, the court must issue an order reciting the action taken. This order controls the course of the action unless the court modifies it.
 
-**(g) Pretrial Orders.** After any conference held under this rule, an order must be entered reciting the action taken. This order controls the subsequent course of the action unless modified by a subsequent order. The order following a final pretrial conference may be modified only to prevent manifest injustice.
+> **(e) Final Pretrial Conference.** The court may hold a final pretrial conference to formulate a trial plan, including a plan to facilitate the admission of evidence. The conference must be held as close to the time of trial as is reasonable, and must be attended by at least one attorney who will conduct the trial for each party and by any self-represented party. The court may modify the order issued after a final pretrial conference only to prevent manifest injustice.
 
-**(h) Sanctions.** If (i) a party or party's attorney fails to obey a pretrial order, (ii) no appearance is made on behalf of a party at a pretrial conference, (iii) a party or party's attorney is substantially unprepared to participate in the conference, or (iv) a party or party's attorney fails to participate in good faith, the court, upon motion of a party or its own motion, may make such orders with regard thereto as are just, and among others any of the orders provided in Rule 37(b)(2)(B), (C), (D). In lieu of or in addition to any other sanction, the judge shall require the party or the attorney representing the party or both to pay the reasonable expense incurred because of any noncompliance with this rule, including attorney's fees, unless the judge finds that the noncompliance was substantially justified or that other circumstances make an award of expenses unjust.
+> **(f) Sanctions.**
+
+> > (1) In General. On motion or on its own, the court may issue any just orders, including those authorized by Rule 37, if a party or its attorney:
+
+> > > (A) fails to appear at a pretrial conference;
+
+> > > (B) is substantially unprepared to participate, or does not participate in good faith, in the conference; or
+
+> > > (C) fails to obey a scheduling or other pretrial order.
+
+> > (2) Imposing Fees and Costs. Instead of or in addition to any other sanction, the judge must order the party, its attorney, or both to pay the reasonable expenses, including attorney fees, incurred because of any noncompliance with this rule, unless the noncompliance was substantially justified or that other circumstances make an award of expenses unjust.
