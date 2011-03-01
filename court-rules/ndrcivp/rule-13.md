@@ -1,27 +1,35 @@
 # N.D.R.Civ.P. 13 — COUNTERCLAIM AND CROSSCLAIM
 
-**(a) Compulsory Counterclaims.** A pleading must state as a counterclaim any claim the pleader has against any opposing party when the pleading is served, if it arises out of the transaction or occurrence that is the subject matter of the opposing party's claim and does not require for its adjudication the presence of third parties of whom the court cannot acquire jurisdiction. But the pleader need not state the claim if
+**(a) Compulsory Counterclaim.**
 
-> (1) at the time the action was commenced, the claim was the subject of another pending action, or
+> (1) In General. A pleading must state as a counterclaim any claim that—at the time of its service—the pleader has against any opposing party, if the claim:
 
-> (2) the opposing party brought suit upon the claim by attachment or other process by which the court did not acquire jurisdiction to render a personal judgment on the claim, and the pleader is not stating a counterclaim under this rule.
+> > (A) arises out of the transaction or occurrence that is the subject matter of the opposing party's claim; and
 
-**(b) Permissive Counterclaims.** A pleading may state as a counterclaim any claim against an opposing party not arising out of the transaction or occurrence that is the subject matter of the opposing party's claim.
+> > (B) does not require adding another party over whom the court cannot acquire jurisdiction.
 
-**(c) Counterclaim Exceeding or Less Than Opposing Claim.**
+> (2) Exceptions. The pleader need not state the claim if:
 
-> (1) A counterclaim may or may not diminish or defeat the recovery sought by the opposing party. It may claim relief exceeding in amount or different in kind from that sought in the pleading of the opposing party.
+> > (A) when the action was commenced, the claim was the subject of another pending action; or
 
-> (2) In an action upon contract for the recovery of money only, when the defendant by his answer shall not deny the plaintiff's claim but shall set up a counterclaim amounting to less than the plaintiff's claim, the plaintiff may have judgment as upon default for the excess of his claim over such counterclaim. In such case, the plaintiff shall file with the clerk of the court a statement admitting such counterclaim, which statement shall become a part of the judgment roll.
+> > (B) the opposing party sued on its claim by attachment or other process by which the court did not acquire personal jurisdiction over the pleader on that claim, and the pleader does not assert any counterclaim under this rule.
 
-**(d) Counterclaim Against the State.** These rules shall not be construed to enlarge beyond the limits now fixed by law the right to assert counterclaims or to claim credits against the State of North Dakota or an officer or agency thereof.
+**(b) Permissive Counterclaim.** A pleading may state as a counterclaim any claim against an opposing party.
 
-**(e) Counterclaim Maturing or Acquired After Pleading.** With permission of the court, a party who has served a pleading may present as a counterclaim by supplemental pleading a claim that either matured or was acquired after the pleading was served.
+**(c) Relief Sought in a Counterclaim.**
 
-**(f) Omitted Counterclaim.** By leave of court, a pleader who fails to set up a counterclaim through oversight, inadvertence, or excusable neglect, or when justice requires, may set up the counterclaim by amendment.
+> (1) In General. A counterclaim need not diminish or defeat the recovery sought by the opposing party. It may request relief that exceeds in amount differs in kind from the relief sought by the opposing party.
 
-**(g) Cross-Claim Against Co-Party.** A pleading may state as a cross-claim any claim by one party against a co-party arising out of the transaction or occurrence that is the subject matter either of the original action or of a counterclaim therein or relating to any property that is the subject matter of the original action. Such cross-claim may include a claim that the party against whom it is asserted is or may be liable to the cross-claimant for all or part of a claim asserted in the action against the cross-claimant.
+> (2) Contract Action. In a contract action for the recovery of money only, when the defendant's answer does not deny the plaintiff's claim but asserts a counterclaim for an amount less than the plaintiff's claim, the plaintiff may have default judgment for the money claimed that exceeds the counterclaim amount.
 
-**(h) Joinder of Additional Parties.** Persons other than those made parties to the original action may be made parties to a counterclaim or cross-claim in accordance with the provisions of Rules 19 and 20.
+**(d) Counterclaim Against the State.** These rules do not expand the right to assert a counterclaim—or to claim a credit—against the State of North Dakota or a state officer or agency.
 
-**(i) Separate Trials-Separate Judgment.** If the court orders separate trials as provided in Rule 42(b), judgment on a counterclaim or cross-claim may be rendered in accordance with the terms of Rule 54(b) when the court has jurisdiction so to do, even if the claims of the opposing party have been dismissed or otherwise disposed of.
+**(e) Counterclaim Maturing or Acquired After Pleading.** The court may permit a party to file a supplemental pleading asserting a counterclaim that matured or was acquired by the party after serving an earlier pleading.
+
+**(f) [Deleted]**
+
+**(g) Crossclaim Against a Coparty.** A pleading may state as a crossclaim any claim by one party against a coparty if the claim arises out of the transaction or occurrence that is the subject matter of the original action or of a counterclaim, or if the claim relates to any property that is the subject matter of the original action. The crossclaim may include a claim that the coparty is or may be liable to the crossclaimant for all or part of a claim asserted in the action against the crossclaimant.
+
+**(h) Joining Additional Parties.** Rules 19 and 20 govern the addition of a person as a party to a counterclaim or crossclaim.
+
+**(i) Separate Trials; Separate Judgments.** If the court orders separate trials under Rule 42(b), it may enter judgment on a counterclaim or crossclaim under Rule 54(b) when it has jurisdiction to do, even if the opposing party's claims have been dismissed or otherwise resolved.
