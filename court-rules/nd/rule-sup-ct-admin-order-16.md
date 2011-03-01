@@ -2,7 +2,7 @@
 
 **A. Electronic Filing.**
 
-> 1. Documents may be filed electronically in the district courts. Where the Odessey� electronic filing is available the Addendum to Administrative Order 16 controls.
+> 1. Documents may be filed electronically in the district courts. Where the Odyssey� electronic filing is available the Addendum to Administrative Order 16 controls.
 
 > 2. A document filed electronically has the same legal effect as a paper document.
 
@@ -20,7 +20,7 @@
 
 > 2. Upon receiving a document filed by e-mail, the district court clerk will issue an e-mail confirmation that the document has been received.
 
-> 3. A party filing a document electronically must pay any required filing fee within five days. If fees are not paid within five days of submission, the document will be returned by the district court clerk and the party will be required to refile the document.
+> 3. A party filing a document electronically must pay any required filing fee within seven days. If fees are not paid within seven days of submission, the document will be returned by the district court clerk and the party will be required to refile the document.
 
 **D. Electronic Service.**
 
@@ -32,12 +32,12 @@
 
 > 4. For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
 
-**E. Effective Date.** This Order is effective March 1, 2006, and remains in effect until further order of the Court. This Order was revised, effective March 1, 2008; March 1, 2009; August 1, 2010.
+**E. Effective Date.** This Order is effective March 1, 2006, and remains in effect until further order of the Court.
 
-Dated at Bismarck, North Dakota, July 14, 2010.
+EXPLANATORY NOTE
 
-Penny Miller
+Adopted effective March 1, 2006. This Order was amended, effective March 1, 2008; March 1, 2009; August 1, 2010; March 1, 2011.
 
-(Order of Adoption in Sup. Ct. No. 20100223)
+Section C3 was amended, effective March 1, 2011, to increase the time to pay the filing fee from five to seven days after submission.
 
-[Adopted effective March 1, 2006. This Order was amended, effective March 1, 2008; March 1, 2009; August 1, 2010.]
+Sources: Joint Procedure Committee Minutes of April 29-30, 2010, page 21.
