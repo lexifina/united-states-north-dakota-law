@@ -18,7 +18,9 @@
 
 > (2) If a Party Fails to Appear. No service is required on a party who is in default for failing to appear. But a pleading that asserts a new claim for relief against such a party must be served on that party under Rule 4.
 
-> (3) If an action is begun by seizing property and no person is or need be named as a defendant, any service required before the filing of an answer, claim, or appearance must be made on the person who had custody or possession of the property when it was seized.
+> (3) Seizing Property. If an action is begun by seizing property and no person is or need be named as a defendant, any service required before the filing of an answer, claim, or appearance must be made on the person who had custody or possession of the property when it was seized.
+
+> 
 
 **(b) Service--How made.**
 
@@ -44,18 +46,64 @@
 
 > > (G) delivering it by any other means that the person consented to in writing.
 
-**(c) Service-Numerous Defendants.** In any action in which there are unusually large numbers of defendants, the court, upon motion or of its own initiative, may order that service of the pleadings of the defendants and replies thereto need not be made as between the defendants, and that any cross-claim, counterclaim, or matter constituting an avoidance or affirmative defense contained therein shall be deemed to be denied or avoided by all other parties and that the filing of any such pleading and service thereof upon the plaintiff constitutes due notice of it to the parties. A copy of every such order shall be served upon the parties in such manner and form as the court directs.
+**(c) Serving Numerous Defendants.**
+
+> (1) In General. If an action involves an unusually large number of defendants, the court may, on motion or on its own, order that:
+
+> > (A) defendants' pleadings and replies to them need not be served on other defendants;
+
+> > (B) any crossclaim, counterclaim, avoidance, or affirmative defense in those pleadings and replies to them will be treated as denied or avoided by all other parties; and
+
+> > (C) filing any such pleading and serving it on the plaintiff constitutes notice of the pleading to all parties.
+
+> (2) Notifying Parties. A copy of every such order must be served on the parties as the court directs.
 
 **(d) Filing.**
 
-> (1) The summons and complaint, or other initiating pleading, must be filed before a subpoena may be issued. The plaintiff shall serve notice of filing the complaint or initiating pleading upon the defendant or respondent. Within a reasonable time after service of the notice of filing the complaint or initiating pleading, the defendant or respondent shall file the answer and notify the plaintiff of the filing. Unless otherwise provided by statute, these rules or by order of the court, all pleadings, affidavits, bonds and other papers in an action must be filed with the clerk. A party may not file discovery materials with the clerk unless the materials are to be submitted to the court for disposition of a pending motion, the court orders them to be filed, or a party certifies that the filing is necessary for safekeeping of the papers or exhibits pending completion of the case. A party certifying that safekeeping is necessary shall state the reasons necessary for safekeeping. The clerk shall return all filed depositions, interrogatories, requests for admission, requests for interrogatories, requests for production of documents, and answers and responses thereto, to the filing party upon final disposition of an appeal or, if no appeal is filed, upon expiration of the time for appeal. If the filing party does not claim a filed document within sixty (60) days after being notified to do so, the clerk may dispose of the document as the court by order may direct. The clerk shall take a receipt for all documents returned.
+> (1) In General. Unless a statute, these rules, or court order provides otherwise, all papers in an action must be filed with the clerk.
 
-> (2) All affidavits, notices and other papers designed to be used upon the hearing of a motion or order to show cause shall be filed at least 24 hours before the hearing unless otherwise directed by the court.
+> (2) Initiating Pleading.
 
-> (3) If a party fails to comply with this subdivision, the court, on motion of any party or its own motion, may order the papers to be filed forthwith and if the order is not obeyed, the court may order them to be regarded as stricken and their service to be of no effect.
+> > (A) The summons and complaint, or other initiating pleading, must be filed before a subpoena may be issued.
 
-> (4) The clerk must not accept for filing any document that adds a party to an action or proceeding without an order of the court or unless under Rule 13 or Rule 14. The clerk shall endorse on the document a notation that the document is rejected for filing under this rule and return the document to the person who tendered it for filing.
+> > (B) The plaintiff must serve notice of filing the complaint or initiating pleading on the defendant or respondent.
 
-**(e) Removal of Pleadings for Service.** Upon the request of a party filing the same, any original pleading or paper in any civil action or proceeding, which by law is required to be filed in the office of the clerk of court in which such action or proceeding is pending, may be removed from the files for the purpose of serving the same either within or without the state but shall be returned thereto without delay.
+> > (C) Within a reasonable time after service of the notice of filing the complaint or initiating pleading, the defendant or respondent must file the answer and notify the plaintiff of the filing.
 
-**(f) Proof of Service.**Proof of service under this rule may be made as provided in Rule 4 or by the certificate of an attorney or court personnel showing that service has been made under subdivision (b).
+> (3) Discovery Materials. A party must not file discovery materials with the clerk unless:
+
+> > (A) the materials are being submitted to the court for disposition of a pending motion;
+
+> > (B) the court orders them to be filed; or
+
+> > (C) a party certifies that the filing is necessary for safekeeping of the papers or exhibits pending case completion, in which event the party must state the reasons safekeeping is necessary.
+
+> (4) Return of Discovery Materials.
+
+> > (A) The clerk shall return the following documents to the filing party upon final disposition of an appeal or, if no appeal is filed, upon expiration of the time for appeal:
+
+> > > (i) depositions;
+
+> > > (ii) interrogatories;
+
+> > > (iii) requests for admission;
+
+> > > (iv) requests for interrogatories;
+
+> > > (v) requests for production of documents; and
+
+> > > (vi) answers and responses to the above documents.
+
+> > (B) If the filing party does not claim a filed document within 60 days after notification to do so, the clerk may dispose of the document as directed by court order.
+
+> > (C) The clerk must take a receipt for all documents returned.
+
+> (5) Papers to be Used on Hearing. Unless otherwise directed by the court, all affidavits, notices and other papers designed to be used on the hearing of a motion or order to show cause must be filed at least 24 hours before the hearing.
+
+> (6) Failure to Comply. If a party fails to comply with this subdivision, the court, on motion of any party or its own motion, may order the papers to be filed. If the order is not obeyed, the court may order them to be regarded as stricken and their service to be ineffective.
+
+> (7) Rejection. Except as otherwise provided under Rules 13, 14, or 15, the clerk must reject for filing any document that adds a party to an action or proceeding without a court order. The clerk must endorse on the document a notation that it is rejected for filing under this rule and return the document to the person who tendered it for filing.
+
+**(e) Removal of Pleadings for Service.** Upon a filing party's request, an original pleading or paper in any civil action, which by law is required to be filed in the clerk of court's office where the action is pending, may be removed from the files for the purpose of serving it either inside or outside the state but must be returned without delay.
+
+**(f) Proof of Service.**Proof of service under this rule is made as provided in Rule 4 or by an attorney's or court personnel's certificate showing that service was made under subdivision (b).
