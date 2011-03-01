@@ -1,17 +1,81 @@
 # N.D.R.Civ.P. 8 — GENERAL RULES OF PLEADING
 
-**(a) Claims for Relief.** A pleading which sets forth a claim for relief, whether an original claim, counterclaim, cross-claim, or third-party claim, must contain (i) a short and plain statement of the claim showing that the pleader is entitled to relief, and (ii) a demand for judgment for the relief the pleader seeks. Relief in the alternative or of several different types may be demanded.
+**(a) Claims for Relief.** A pleading that states a claim for relief -- whether an original claim, a counterclaim, a crossclaim, or a third-party claim -- must contain:
 
-**(b) Defenses-Form of Denials.** A party shall state in short and plain terms the party's defenses to each claim asserted and shall admit or deny the averments upon which the adverse party relies. If a party is without knowledge or information sufficient to form a belief as to the truth of an averment, the party shall so state and this has the effect of a denial. Denials must fairly meet the substance of the averments denied. If a pleader intends in good faith to deny only a part or a qualification of an averment, the pleader shall specify so much of it as is true and material and shall deny only the remainder. Unless the pleader intends in good faith to controvert all the averments of the preceding pleading, the pleader may make denials as specific denials of designated averments or paragraphs, or may generally deny all the averments except such designated averments or paragraphs as the pleader expressly admits; but, if the pleader does so intend to controvert all its averments, the pleader may do so by general denial, subject to the obligations set forth in Rule 11.
+> (1) a short and plain statement of the claim showing that the pleader is entitled to relief; and
 
-**(c) Affirmative Defenses.** In pleading to a preceding pleading, a party shall set forth affirmatively accord and satisfaction, arbitration and award, assumption of risk, contributory negligence, discharge in bankruptcy, duress, estoppel, failure of consideration, fraud, illegality, injury by fellow servant, laches, license, payment, release, res judicata, statute of frauds, statute of limitations, waiver, and any other matter constituting an avoidance or affirmative defense. When a party has mistakenly designated a defense as a counterclaim or a counterclaim as a defense, the court on terms, if justice so requires, shall treat the pleading as if there had been a proper designation.
+> (2) a demand for the relief sought, which may include relief in the alternative or different types of relief.
 
-**(d) Effect of Failure to Deny.** Averments in a pleading to which a responsive pleading is required, other than those as to the amount of damage, are admitted when not denied in the responsive pleading. Averments in a pleading to which no responsive pleading is required or permitted shall be taken as denied or avoided.
+**(b) Defenses and Denials.**
 
-**(e) Pleading to Be Concise and Direct-Consistency.**
+> (1) In General. In responding to a pleading, a party must:
 
-> (1) Each averment of a pleading must be simple, concise, and direct. No technical forms of pleading or motions are required.
+> > (A) state in short and plain terms its defenses to each claim asserted against it; and
 
-> (2) A party may set forth two or more statements of a claim or defense alternatively or hypothetically, either in one count or defense or in separate counts or defenses. If two or more statements are made in the alternative and one of them if made independently would be sufficient, the pleading is not made insufficient by the insufficiency of one or more of the alternative statements. A party may also state as many separate claims or defenses as the party has, regardless of consistency and whether based on legal or on equitable grounds or on both. All statements made are subject to the obligations set forth in Rule 11.
+> > (B) admit or deny the allegations asserted against it by an opposing party.
 
-**(f) Construction of Pleadings.** All pleadings shall be so construed as to do substantial justice.
+> (2) Denials -- Responding to the Substance. A denial must fairly respond to the substance of the allegation.
+
+> (3) General and Specific Denials. A party that intends in good faith to deny all the allegations of a pleading may do so by a general denial. A party that does not intend to deny all the allegations must either specifically deny designated allegations or generally deny all except those specifically admitted.
+
+> (4) Denying Part of an Allegation. A party that intends in good faith to deny only part of an allegation must admit the part that is true and deny the rest.
+
+> (5) Lacking Knowledge or Information. A party that lacks knowledge or information sufficient to form a belief about the truth of an allegation must so state, and the statement has the effect of a denial.
+
+> (6) Effect of Failing to Deny. An allegation -- other than one relating to the amount of damages -- is admitted if a responsive pleading is required and the allegation is not denied. If a responsive pleading is not required, an allegation is considered denied or avoided.
+
+**(c) Affirmative Defenses.**
+
+> (1) In General. In responding to a pleading, a party must affirmatively state any avoidance or affirmative defense, including:
+
+> > -- accord and satisfaction;
+
+> > -- arbitration and award;
+
+> > -- assumption of risk;
+
+> > -- contributory negligence;
+
+> > -- discharge in bankruptcy;
+
+> > -- duress;
+
+> > -- estoppel;
+
+> > -- failure of consideration;
+
+> > -- fraud;
+
+> > -- illegality;
+
+> > -- injury by fellow servant;
+
+> > -- laches;
+
+> > -- license;
+
+> > -- payment;
+
+> > -- release;
+
+> > -- res judicata;
+
+> > -- statute of frauds;
+
+> > -- statute of limitations; and
+
+> > -- waiver.
+
+> (2) Mistaken Designation. If a party mistakenly designates a defense as a counterclaim, or a counterclaim as a defense, the court must, if justice requires, treat the pleading as though it were correctly designated, and may impose terms for doing so.
+
+**(d) [Transferred to Rule 8(b)(6)]**
+
+**(e) Pleading to Be Concise and Direct; Alternative Statements; Inconsistency.**
+
+> (1) In General. Each allegation must be simple, concise, and direct. No technical form is required.
+
+> (2) Alternative Statements of a Claim or Defense. A party may set out two or more statements of a claim or defense alternatively or hypothetically, either in a single count or defense or in separate ones. If a party makes alternative statements, the pleading is sufficient if any one of them is sufficient.
+
+> (3) Inconsistent Claims or Defenses. A party may state as many separate claims or defenses as it has, regardless of consistency.
+
+**(f) Construing Pleadings.** Pleadings must be construed so as to do justice.
