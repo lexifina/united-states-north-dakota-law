@@ -26,7 +26,7 @@
 
 > > > (i) If a party files with the clerk of district court any motion listed in subparagraph (a) (3) (A) after a notice of appeal is filed, the party filing the motion must notify the supreme court clerk in writing, and the court may remand the case to the district court for disposition of the motion.
 
-> > > (ii) A party intending to challenge an order disposing of any motion listed in subparagraph (a) (3) (A) , or a judgment's alteration or amendment upon such a motion, must file a notice of appeal, or an amended notice of appeal, in compliance with Rule 3(c) , within the time prescribed by this rule measured from the service of notice of the entry of the order disposing of the last such remaining motion.
+> > > (ii) A party intending to challenge an order disposing of any motion listed in subparagraph (a)(3)(A), or a judgment's alteration or amendment upon such a motion, must file a notice of appeal, or an amended notice of appeal, in compliance with Rule 3(c) , within the time prescribed by this rule measured from the service of notice of the entry of the order disposing of the last such remaining motion.
 
 > > > (iii) No additional fee is required to file an amended notice.
 
@@ -80,6 +80,6 @@
 
 **(d) Appeal in Post-Conviction Proceeding.** A notice of appeal must be filed with the clerk of district court within 60 days of service of notice of entry of the judgment or order being appealed. Upon a finding of excusable neglect or good cause, the district court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
-**(e) Appeal in Proceeding Under Uniform Juvenile Court Act.** A notice of appeal must be filed with the clerk of district court within 30 days of service of notice of entry of the judgment, order or decree being appealed. Upon a finding of excusable neglect or good cause, the supreme court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+**(e) Appeal in Proceeding Under Uniform Juvenile Court Act.**Except for an appeal in a termination of parental rights proceeding, a notice of appeal in a proceeding under the Uniform Juvenile Court Act must be filed with the clerk of district court within 30 days of service of notice of entry of the judgment, order or decree being appealed. Upon a finding of excusable neglect or good cause, the supreme court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
 **(f) Mistaken Filing in Supreme Court.** If a notice of appeal in either a civil or a criminal case is mistakenly filed in the supreme court, the supreme court clerk must note on the notice the date when it was received and send it to the clerk of district court. The notice is then considered filed in the district court on the date so noted.
