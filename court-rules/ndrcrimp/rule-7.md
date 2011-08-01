@@ -2,7 +2,7 @@
 
 **(a) When Used.**
 
-> (1) Felony. All felony prosecutions in the district court must be by indictment after grand jury inquiry or information after preliminary examination.
+> (1) Felony. All felony prosecutions in the district court must be by indictment after grand jury inquiry or by information.
 
 > (2) Misdemeanor. All misdemeanor and other prosecutions in the district court, including appeals, must be by indictment, information, or complaint.
 
