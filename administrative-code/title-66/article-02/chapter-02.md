@@ -1,0 +1,6 @@
+# Chapter 66-02-02 - 66-02-02
+
+CHAPTER 66-02-02
+GUIDELINES FOR ESTABLISHING EQUIVALENCY
+[Repealed effective October 1, 2011]
+1
