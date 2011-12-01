@@ -1,6 +1,6 @@
 # N.D.R.Civ.P. 16 — PRETRIAL CONFERENCES; SCHEDULING; MANAGEMENT
 
-**(a) Purposes of a Pretrial Conference.** In any action, the court may, and when any of the triggering events specified in Rule 16(b) occur must, order the attorneys and any self-represented parties to appear in person, telephonically, or by other electronic means, for one or more protrial conferences for such purposes as:
+**(a) Purposes of a Pretrial Conference.** In any action, the court may, and when any of the triggering events specified in Rule 16(b) occur must, order the attorneys and any self-represented parties to appear in person, telephonically, or by other electronic means, for one or more pretrial conferences for such purposes as:
 
 > (1) expediting disposition of the action;
 
@@ -20,9 +20,11 @@
 
 > > (A) more than six months have passed since filing of the summons and complaint or answer without final disposition of the case or filing of a dispositive motion;
 
-> > (B) a Rule 40 (e) notice has been issued and any response to the notice contained a request that the case be left open; or
+> > (B) the summons and complaint or answer was served more than six months before filing and ninety days have passed since filing without final disposition of the case or filing or a dispositive motion;
 
-> > (C) any party makes a written request for a pretrial conference to enter a scheduling order.
+> > (C) a Rule 40 (e) notice has been issued and any response to the notice contained a request that the case be left open; or
+
+> > (D) any party makes a written request for a pretrial conference to enter a scheduling order.
 
 > (2) When Conference Held. The pretrial conference must be held within 60 days of the triggering event.
 
