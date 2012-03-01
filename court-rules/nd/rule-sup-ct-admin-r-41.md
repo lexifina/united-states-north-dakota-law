@@ -18,7 +18,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (1) other records maintained by the public official who also serves as clerk of court;
 
-> > (2) information gathered, maintained or stored by a governmental agency or other entity to which the court has access but which is not part of the court record as defined in this rule;
+> > (2) information gathered, maintained or stored by a governmental agency or other entity to which the court has access but which is not part of the court record as defined in this rule; and
 
 > > (3) a record that has been disposed of under court records management rules.
 
@@ -54,7 +54,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (1) Court records in a court facility must be available for public access during normal business hours. Court records in electronic form to which the court allows remote access will be available for access subject to technical systems availability.
 
-> > (2) Upon receiving a request for access to information, the clerk of court shall respond as promptly as practical. If a request cannot be granted promptly, or at all, an explanation must be given to the requestor as soon as possible. The requesting person has a right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requestor.
+> > (2) Upon receiving a request for access to information, the clerk of court must respond as promptly as practical. If a request cannot be granted promptly, or at all, an explanation must be given to the requestor as soon as possible. The requestor has a right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requestor.
 
 > (c) Access to Court Records Filed Before March 1, 2009. Court records filed before the adoption of N.D.R.Ct. 3.4 may contain protected information listed under N.D.R.Ct. 3.4(a). This rule does not require the review and redaction of protected information from a court record that was filed before the adoption of N.D.R.Ct. 3.4 on March 1, 2009.
 
@@ -64,11 +64,11 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > (a) Access to Court Records at Court Facility.
 
-> > (1) Request for Access. Any person desiring to inspect, examine, or copy a court record shall make an oral or written request to the clerk of court. If the request is oral, the clerk may require a written request if the clerk determines that the disclosure of the record is questionable or the request is so involved or lengthy as to need further definition. The request must clearly identify the record requested so that the clerk can locate the record without doing extensive research. Continuing requests for a document not yet in existence may not be considered.
+> > (1) Request for Access. Any person desiring to inspect, examine, or copy a court record must make an oral or written request to the clerk of court. If the request is oral, the clerk may require a written request if the clerk determines that the disclosure of the record is questionable or the request is so involved or lengthy as to need further definition. The request must clearly identify the record requested so that the clerk can locate the record without doing extensive research. Continuing requests for a document not yet in existence may not be considered.
 
 > > (2) Response to Request. The clerk of court is not required to allow access to more than ten files per day per requestor but may do so in the exercise of the clerk's discretion if the access will not disrupt the clerk's primary function. If the request for access and inspection is granted, the clerk may set reasonable time and manner of inspection requirements that ensure timely access while protecting the integrity of the records and preserving the affected office from undue disruption. The inspection area must be within full view of court personnel whenever possible. The person inspecting the records may not leave the court facility until the records are returned and examined for completeness.
 
-> > (3) Response by Court. If a clerk of court determines there is a question about whether a record may be disclosed, or if a written request is made under Section 6(b) for a ruling by the court after the clerk denies or grants an access request, the clerk shall refer the request to the court for determination. The court must use the standards listed in Section 6 to determine whether to grant or deny the access request.
+> > (3) Response by Court. If a clerk of court determines there is a question about whether a record may be disclosed, or if a written request is made under Section 6(b) for a ruling by the court after the clerk denies or grants an access request, the clerk must refer the request to the court for determination. The court must use the standards listed in Section 6 to determine whether to grant or deny the access request.
 
 > (b) Remote Access to Court Records. The following information in court records must be made remotely accessible to the public if it exists in electronic form, unless public access is restricted under this rule:
 
@@ -78,7 +78,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (3) register of actions showing what documents have been filed in a case;
 
-> > (4) calendars or dockets of court proceedings, including the case number and caption, date and time of hearing, and location of hearing;
+> > (4) calendars or dockets of court proceedings, including the case number and caption, date and time of hearing, and location of hearing; and
 
 > > (5) reports specifically developed for electronic transfer approved by the state court administrator and reports generated in the normal course of business, if the report does not contain information that is excluded from public access under Section 5 or 6.
 
@@ -86,7 +86,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (1) Bulk distribution of information in the court record is permitted for court records that are publicly accessible under Section 3(a).
 
-> > (2) A request for bulk distribution of information not publicly accessible can be made to the court for scholarly, journalistic, political, governmental, research, evaluation or statistical purposes where the identification of specific individuals is ancillary to the purpose of the inquiry. Prior to the release of information under this subsection the requestor must comply with the provisions of Section 6.
+> > (2) A request for bulk distribution of information not publicly accessible can be made to the court for scholarly, journalistic, political, governmental, research, evaluation or statistical purposes when the identification of specific individuals is ancillary to the purpose of the inquiry. Prior to the release of information under this subsection the requestor must comply with the provisions of Section 6.
 
 > > (3) A court may allow a party to a bulk distribution agreement access to birth date, street address, and social security number information if the party certifies that it will use the data for legitimate purposes as permitted by law.
 
@@ -122,33 +122,37 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 The following information in a court record is not accessible to the public:
 
-> (a) Information that is not accessible to the public under federal law.
+> (a) information that is not accessible to the public under federal law;
 
-> (b) Information that is not accessible to the public under state law, court rule, case law or court order, including:
+> (b) information that is not accessible to the public under state law, court rule, case law or court order, including:
 
 > > (1) affidavits or sworn testimony and records of proceedings in support of the issuance of a search or arrest warrant pending the return of the warrant;
 
-> > (2) information in a complaint and associated arrest or search warrant to the extent confidentiality is ordered by the court under Section 29-05-32 or 29-29-22, NDCC;
+> > (2) information in a complaint and associated arrest or search warrant to the extent confidentiality is ordered by the court under N.D.C.C. §§ 29-05-32 or 29-29-22;
 
 > > (3) documents filed with the court for in-camera examination pending disclosure;
 
-> > (4) domestic violence protection order files and disorderly conduct restraining order files when the restraining order is sought due to domestic violence, except for orders of the court;
+> > (4) case information and documents in Child Relinquishment to Identified Adoptive Parent cases brought under N.D.C.C. ch. 14-15.1;
 
-> > (5) names of qualified or summoned jurors and contents of jury qualification forms if disclosure is prohibited or restricted by order of the court;
+> > (5) domestic violence protection order files and disorderly conduct restraining order files when the restraining order is sought due to domestic violence, except for orders of the court;
 
-> > (6) records of voir dire of jurors unless disclosure is permitted by court order or rule;
+> > (6) domestic violence protection order and disorderly conduct restraining order cases in which the initial petition was dismissed by the court without further hearing;
 
-> > (7) records of deferred impositions of sentences resulting in dismissal;
+> > (7) names of qualified or summoned jurors and contents of jury qualification forms if disclosure is prohibited or restricted by order of the court;
 
-> > (8) unless exempted from redaction by N.D.R.Ct. 3.4(c), protected information:
+> > (8) records of voir dire of jurors unless disclosure is permitted by court order or rule;
 
-> > > -- except for the last four digits, social security numbers, taxpayer identification numbers, and financial account numbers,
+> > (9) records of deferred impositions of sentences resulting in dismissal;
 
-> > > -- except for the year, birth dates, and
+> > (10) unless exempted from redaction by N.D.R.Ct. 3.4(c), protected information:
 
-> > > -- except for the initials, the name of an individual known to be a minor, unless the minor is a party, and there is no statute, regulation, or rule mandating nondisclosure;
+> > > (A) except for the last four digits, social security numbers, taxpayer identification numbers, and financial account numbers,
 
-> > (9) judge and court personnel work material, including personal calendars, communications from law clerks, bench memoranda, notes, work in progress, draft documents and non-finalized documents.
+> > > (B) except for the year, birth dates, and
+
+> > > (C) except for the initials, the name of an individual known to be a minor, unless the minor is a party, and there is no statute, regulation, or rule mandating nondisclosure;
+
+> > (11) judge and court personnel work material, including personal calendars, communications from law clerks, bench memoranda, notes, work in progress, draft documents and non-finalized documents.
 
 > (c) This rule does not preclude access to court records by the following persons in the following situations:
 
@@ -171,6 +175,14 @@ The following information in a court record is not accessible to the public:
 > > (4) The closure of the records must be no broader than necessary to protect the articulated interest. The court must consider reasonable alternatives to closure, such as redaction or partial closure, and the court must make findings adequate to support the closure. The court may not deny access only on the ground that the record contains confidential or closed information.
 
 > > (5) In restricting access the court must use the least restrictive means that will achieve the purposes of this rule and the needs of the requestor.
+
+> > (6) If the court concludes, after conducting the balancing analysis and making findings as required by paragraphs (1) through (5), that the interest of justice will be served, it may prohibit public Internet access to an individual defendant's electronic court record in a criminal case:
+
+> > > (A) if the charges against the defendant are dismissed; or
+
+> > > (B) if the defendant is acquitted.
+
+> > If the court grants a request to prohibit public Internet access to an electronic court record in a criminal case, the search result for the record must display the words "Internet Access Prohibited under N.D.Sup.Ct. Admin.R 41."
 
 > (b) Request to Obtain Access.
 
