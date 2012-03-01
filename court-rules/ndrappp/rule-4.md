@@ -24,7 +24,7 @@
 
 > > (B)
 
-> > > (i) If a party files with the clerk of district court any motion listed in subparagraph (a) (3) (A) after a notice of appeal is filed, the party filing the motion must notify the supreme court clerk in writing, and the court may remand the case to the district court for disposition of the motion.
+> > > (i) If a party files with the clerk of district court any motion listed in subparagraph (a) (3) (A) after a notice of appeal is filed, the party filing the motion must notify the supreme court clerk in writing, and the court may remand the case to the district court to decide the motion. The supreme court retains jurisdiction on remand unless it expressly dismisses the appeal. If the supreme court remands and retains jurisdiction, the parties must promptly notify the supreme court clerk when the district court has decided the motion on remand.
 
 > > > (ii) A party intending to challenge an order disposing of any motion listed in subparagraph (a)(3)(A), or a judgment's alteration or amendment upon such a motion, must file a notice of appeal, or an amended notice of appeal, in compliance with Rule 3(c) , within the time prescribed by this rule measured from the service of notice of the entry of the order disposing of the last such remaining motion.
 
