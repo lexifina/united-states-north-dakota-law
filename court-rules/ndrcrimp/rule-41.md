@@ -52,9 +52,11 @@
 
 > > (D) Execution. The person who executes the warrant must enter the date and time of the execution on the face of the warrant.
 
+> (4) Warrant Seeking Electronically Stored Information. A warrant under Rule 41(c) may authorize the seizure of electronic storage media or the seizure or copying of electronically stored information. Unless otherwise specified, the warrant authorizes a later review of the media or information consistent with the warrant. The time for executing the warrant refers to the seizure or on-site copying of the media or information, and not to any later off-site copying or review.
+
 **(d) Execution and Return With Inventory.**
 
-> (1) Inventory. An officer present during the execution of the warrant must prepare and verify an inventory of any property seized. The officer must do so in the presence of the applicant for the warrant and the person from whom, or from whose premises, the property was taken. If either one is not present, the officer must prepare and verify the inventory in the presence of at least one other credible person.
+> (1) Inventory. An officer present during the execution of the warrant must prepare and verify an inventory of any property seized. The officer must do so in the presence of the applicant for the warrant and the person from whom, or from whose premises, the property was taken. If either one is not present, the officer must prepare and verify the inventory in the presence of at least one other credible person. In a case involving the seizure of electronic storage media or the seizure or copying of electronically stored information, the inventory may be limited to describing the physical storage media that were seized or copied. The officer may retain a copy of the electronically stored information that was seized or copied.
 
 > (2) Receipt. The officer taking property under the warrant must:
 
