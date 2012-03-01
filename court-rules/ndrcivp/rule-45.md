@@ -22,13 +22,15 @@
 
 > (3) Subpoena in Out-of-State Action.
 
-> > (A) In General. The clerk, may issue a subpoena under seal of the court to a party involved in a civil action pending in another state if:
+> > (A) "State" Defined. "State" means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands, a federally recognized Indian tribe, or any territory or insular possession subject to the jurisdiction of the United States.
+
+> > (B) In General. The clerk, may issue a subpoena under seal of the court to a party involved in a civil action pending in another state if:
 
 > > > (i) the party's attorney files proof of service of notice under Rule 45 (b)(2); or
 
-> > > (ii) the party files a letter of request from a foreign court.
+> > > (ii) the party files a letter of request from a court of the other state.
 
-> > (B) Requirements. The subpoena must be issued in the name of the court for the county where the subpoena will be served. The subpoena may be used and discovery obtained within this state in the same manner and subject to the same conditions and limitations as if the action were pending within this state. Any dispute regarding the subpoena, or discovery demanded, needing judicial involvement must be submitted to the court for the county where the subpoena issued.
+> > (C) Requirements. The subpoena must be issued in the name of the court for the county where the subpoena will be served. The subpoena may be used and discovery obtained within this state in the same manner and subject to the same conditions and limitations as if the action were pending within this state. Any dispute regarding the subpoena, or discovery demanded, needing judicial involvement must be submitted to the court for the county where the subpoena issued.
 
 **(b) Service; Notice.**
 
