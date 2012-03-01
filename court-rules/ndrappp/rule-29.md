@@ -4,7 +4,7 @@
 
 **(b) Motion for Leave to File.** The motion may be accompanied by the proposed brief. The motion must state:
 
-> (1) the movant's interest; and
+> (1) the moving party's interest; and
 
 > (2) the reasons why an amicus brief is desirable and why the matters asserted are relevant to the disposition of the case.
 
@@ -14,9 +14,17 @@
 
 > (2) a table of authorities -- cases (alphabetically arranged) , statutes and other authorities -- with references to the pages of the brief where they are cited;
 
-> (3) a concise statement of the identity of the amicus curiae, and its interest in the case; and
+> (3) a concise statement of the identity of the amicus curiae, and its interest in the case;
 
-> (4) an argument, which may be preceded by a summary and which need not include a statement of the applicable standard of review.
+> (4) a statement that indicates whether:
+
+> > (A) a party's counsel authored the brief in whole or in part;
+
+> > (B) a party or a party's counsel contributed money that was intended to fund preparing or submitting the brief; and
+
+> > (C) a person -- other than the amicus curiae, its members, or its counsel -- contributed money that was intended to fund preparing or submitting the brief and, if so, identifies each such person; and
+
+> (5) an argument, which may be preceded by a summary and which need not include a statement of the applicable standard of review.
 
 **(d) Length.** Except by the court's permission, an amicus brief may be no more than one-half the maximum length authorized by these rules for a party's principal brief (see Rule 32(a) (7) ). If the court grants a party permission to file a longer brief, that extension does not affect the length of an amicus brief.
 
