@@ -28,9 +28,11 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 > (1) N.D.C.C. title 14, except contested divorce trials;
 
-> (2) N.D.C.C. ch. 27-20; and
+> (2) N.D.C.C. ch. 27-20;
 
-> (3) N.D.C.C. ch. 28-25.
+> (3) N.D.C.C. ch. 28-25; and
+
+> (4) N.D.C.C. ch. 12.1-31.2.
 
 (b) A judicial referee has such other authority of a district court judge as is necessary to carry out the delegated duties, including the issuance of orders to show cause, temporary restraining orders, temporary injunctions, and the power to impose remedial sanctions for contempt of court.
 
@@ -69,5 +71,3 @@ The Rules of Judicial Conduct must be observed by each judicial referee.
 (b) The review by a district court judge must be a de novo review of the record. The district court may:
 
 (c) If the district court judge rejects the referee's findings, the court shall issue its own findings of fact, with or without a hearing.
-
-Dated: October 23, 2003.
