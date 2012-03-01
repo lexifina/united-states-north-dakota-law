@@ -34,11 +34,13 @@ E. **Formal Proceedings**.
 
 > At any time after assignment to the hearing panel, the hearing panel may refer the lawyer to the lawyer assistance program for screening for possible participation in the lawyer assistance program. Screening for possible participation in the lawyer assistance program may also be initiated by the lawyer at any time after the matter is assigned to the hearing panel. The hearing panel shall proceed with its consideration of the matter during the screening process.
 
-> (2) The lawyer shall serve an answer upon counsel and file the original with the assigned hearing panel within 20 days after the service of the petition, unless the time is extended by the chair of the hearing panel. In the event the lawyer fails to timely answer, the charges are admitted.
+> (2) The lawyer shall serve an answer upon counsel and the assigned hearing panel within 20 days after the service of the petition, unless the time is extended by the chair of the hearing panel. In the event the lawyer fails to timely answer, the charges are admitted.
 
 > (3) If there are any material issues of fact raised by the pleadings or if the lawyer requests the opportunity to be heard in mitigation, the hearing panel shall give 25 days written notice of the hearing to the lawyer, complainant, and counsel, stating the date and place of hearing. The hearing must be held in a judicial district in which the lawyer resides, is employed, or maintains an office. The notice of hearing must advise that the lawyer is entitled to be represented by counsel, to cross-examine witnesses, and to present evidence. The hearing must be recorded. The hearing panel may request that a transcript be made.
 
 > (4) Disciplinary counsel and the respondent may submit proposed findings, conclusions, and recommendations for sanction or order of dismissal to the hearing panel.
+
+> (5) All documents in a proceeding under this rule must be filed in accordance with Rule 5(d) of the North Dakota Rules of Civil Procedure, except the filing shall be made with the Secretary, with copies served upon the assigned hearing panel.
 
 F. **Review by the Court**.
 
@@ -48,4 +50,4 @@ F. **Review by the Court**.
 
 G. **Reserved Authority**. Nothing in these rules prevents the court from instituting disability or disciplinary proceedings, diversion from discipline, or participation in the lawyer assistance program on its own initiative.
 
-[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001; January 16, 2002; August 1, 2004.]
+[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001; January 16, 2002; August 1, 2004; March 1, 2012.]
