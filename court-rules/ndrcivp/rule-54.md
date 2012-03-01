@@ -6,7 +6,7 @@
 
 **(c) Demand for Judgment; Relief to be Granted.** A default judgment must not differ in kind from, or exceed in amount, what is demanded in the pleadings. Every other final judgment should grant the relief to which each party is entitled, even if the party has not demanded that relief in its pleadings.
 
-**(d) Death Before Judgment.** If a party dies after a verdict or decision on any issue of fact and before judgment, the court may still render judgment. That judgment is not a lien on the real property of the deceased party, but is payable as provided in Chapter 30.1 19, N.D.C.C.
+**(d) Death Before Judgment.** If a party dies after a verdict or decision on any issue of fact and before judgment, the court may still render judgment. That judgment is not a lien on the real property of the deceased party, but is payable as provided in N.D.C.C. ch. 30.1-19.
 
 **(e) Costs; Objections; Attorneys' Fees.**
 
