@@ -16,7 +16,7 @@ Minimum qualifications for a judicial referee include:
 
 (b) physical residence in the judicial district of the appointment after appointment unless physical residence is waived by the presiding judge of the judicial district; and
 
-(c) a license to practice law in the state of North Dakota; or a juvenile supervisor/referee meeting the requirements of N.D.C.C. � 27-20-06(i).
+(c) a license to practice law in the state of North Dakota; or a juvenile supervisor/referee meeting the requirements of N.D.C.C. � 27-20-06(1)(i).
 
 **Section 4. Appointment.**
 
@@ -24,23 +24,29 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 **Section 5. Scope of Delegable Duties.**
 
-(a) A presiding judge, after consultation with the district court judges of the judicial district, may authorize a judicial referee to preside in any individual or class of proceedings under:
+(a) A presiding judge, after consultation with the district court judges of the judicial district, may authorize a judicial referee to preside in any individual proceeding or class of proceedings under:
 
 > (1) N.D.C.C. title 14, except contested divorce trials;
 
-> (2) N.D.C.C. ch. 27-20;
+> (2) N.D.C.C. ch. 27-20; and
 
-> (3) N.D.C.C. ch. 28-25; and
+> (3) N.D.C.C. ch. 28-25.
 
-> (4) N.D.C.C. ch. 12.1-31.2.
+> 
 
-(b) A judicial referee has such other authority of a district court judge as is necessary to carry out the delegated duties, including the issuance of orders to show cause, temporary restraining orders, temporary injunctions, and the power to impose remedial sanctions for contempt of court.
+(b) A presiding judge, after consultation with the district court judges of the judicial district, may authorize a judicial referee, while serving and acting as a magistrate appointed under N.D. Sup. Ct. Admin. R. 20, to preside in any individual proceeding or class of proceedings under:
 
-(c) The order issued under Subsection (a) of this section must be reduced to writing and signed by the presiding judge of the judicial district. The order must be filed with the clerk of district court of each county of the judicial district. The presiding judge must send a copy of this document to the State Court Administrator. A copy must be made available to any party upon request.
+> (1) N.D.C.C. ch. 12.1-31.2; and
 
-(d) Within the limits set forth in the written order of the presiding judge, district court judges may refer individual cases or classes of cases to a judicial referee by written order.
+> (2) N.D.C.C. �� 50-09-08.6(6) and 50-09-14(2).
 
-(e) After July 1, 1987, a judicial referee who hears matters under N.D.C.C. ch. 27-20 may not exercise supervision of personnel who supervise juveniles.
+(c) A judicial referee has such other authority of a district court judge as is necessary to carry out the delegated duties, including the issuance of orders to show cause, temporary restraining orders, temporary injunctions, and the power to impose remedial sanctions for contempt of court.
+
+(d) The order issued under Subsection (a) of this section must be reduced to writing and signed by the presiding judge of the judicial district. The order must be filed with the clerk of district court of each county of the judicial district. The presiding judge must send a copy of this document to the State Court Administrator. A copy must be made available to any party upon request.
+
+(e) Within the limits set forth in the written order of the presiding judge, district court judges may refer individual cases or classes of cases to a judicial referee by written order.
+
+(f) After July 1, 1987, a judicial referee who hears matters under N.D.C.C. ch. 27-20 may not exercise supervision of personnel who supervise juveniles.
 
 **Section 6. Geographical Jurisdiction.**
 
