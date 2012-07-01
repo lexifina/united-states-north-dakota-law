@@ -1,178 +1,335 @@
 # N.D. Code Jud. Conduct Canon 3 — CANON 3
 
-**A JUDGE SHALL PERFORM THE DUTIES OF JUDICIAL OFFICE IMPARTIALLY AND DILIGENTLY**
+## A JUDGE SHALL CONDUCT THE JUDGE'S PERSONAL AND EXTRAJUDICIAL ACTIVITIES TO MINIMIZE THE RISK OF CONFLICT WITH THE DUTIES OF JUDICIAL OFFICE.
 
-**A****. Judicial Duties in General. The judicial duties of a judge take precedence over all the judge's other activities. The judge's judicial duties include all the duties of the judge's office prescribed by law*. In the performance of these duties, the following standards apply.**
+*Reference*: Minutes of the Judiciary Standards Committee on 04/04/08 and 08/28/09.
 
-**B****. Adjudicative Responsibilities.**
+## RULE 3.1 Extrajudicial Activities in General
 
-> **(1) A judge shall hear and decide matters assigned to the judge except those in which disqualification is required.**
+A judge may engage in extrajudicial activities, except as prohibited by law* or this Code. However, when engaging in extrajudicial activities, a judge shall not:
 
-> **(2) A judge shall be faithful to the law* and maintain professional competence in it. A judge shall not be swayed by partisan interests, public clamor or fear of criticism.**
+> (A) participate in activities that will interfere with the proper performance of the duties of judicial office;
 
-> **(3) A judge shall require* order and decorum in proceedings before the judge.**
+> 
 
-> **(4) A judge shall be patient, dignified and courteous to litigants, jurors, witnesses, lawyers and others with whom the judge deals in an official capacity, and shall require* similar conduct of lawyers, and of staff, court officials and others subject to the judge's direction and control.**
+> (B) participate in activities that will lead to frequent disqualification of the judge;
 
-Commentary:
+> (C) participate in activities that would appear to a reasonable person to undermine the judge's independence,* integrity,* or impartiality;*
 
-The duty to hear all proceedings fairly and with patience is not inconsistent with the duty to dispose promptly of the business of the court. Judges can be efficient and businesslike while being patient and deliberate.
+> (D) engage in conduct that would appear to a reasonable person to be coercive; or
 
-> **(5)A judge shall perform judicial duties without bias or prejudice. A judge shall not, in the performance of judicial duties, by words or conduct manifest bias or prejudice, including but not limited to bias or prejudice based upon race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, and shall not permit staff, court officials and others subject to the judge's direction and control to do so. A judge shall refrain from speech, gestures, or other conduct that could reasonably be perceived as sexual harassment and must require the same standard of conduct of others subject to the judge's direction and control.**
+> (E) make use of court premises, staff, stationery, equipment, or other resources, except for incidental use for activities that concern the law, the legal system, or the administration of justice, or unless such additional use is permitted by law.
 
-Commentary:
+## COMMENT
 
-A judge must perform judicial duties impartially and fairly. A judge who manifests bias on any basis in a proceeding impairs the fairness of the proceeding and brings the judiciary into disrepute. Facial expression and body language, in addition to oral communication, can give to parties or lawyers in the proceeding, jurors, the media and others an appearance of judicial bias. A judge must be alert to avoid behavior that may be perceived as prejudicial.
+[1] To the extent that time permits, and judicial independence and impartiality are not compromised, judges are encouraged to engage in appropriate extrajudicial activities. Judges are uniquely qualified to engage in extrajudicial activities that concern the law, the legal system, and the administration of justice, such as by speaking, writing, teaching, or participating in scholarly research projects. In addition, judges are permitted and encouraged to engage in educational, religious, charitable, fraternal or civic extrajudicial activities not conducted for profit, even when the activities do not involve the law. See Rule 3.7.
 
-A judge must refrain from speech, gestures or other conduct that could reasonably be perceived as gender bias and must require the same standard of conduct of others subject to the judge's direction and control. Examples of conduct that may not be sexual harassment but may exhibit bias based on gender include using terms of endearment or inappropriate forms of address or making assumptions based on gender stereotypes. See, e.g., Huesers v. Huesers, 560 N.W.2d 219, 223-224 (N.D. 1997) (Maring, J., concurring).
+[2] Participation in both law-related and other extrajudicial activities helps integrate judges into their communities, and furthers public understanding of and respect for courts and the judicial system.
 
-> **(6)A judge shall require* lawyers in proceedings before the judge to refrain from manifesting, by words or conduct, bias or prejudice based upon race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, against parties, witnesses, counsel or others. This Section 3B(6) does not preclude legitimate advocacy when race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status, or other similar factors, are issues in the proceedings.**
+[3] Discriminatory actions and expressions of bias or prejudice by a judge, even outside the judge's official or judicial actions, are likely to appear to a reasonable person to call into question the judge's integrity and impartiality. Examples include jokes or other remarks that demean individuals based upon their race, sex, gender, religion, national origin, ethnicity, disability, age, sexual orientation, or socioeconomic status. For the same reason, a judge's extrajudicial activities must not be conducted in connection or affiliation with an organization that practices invidious discrimination. See Rule 3.6.
 
-Commentary:
+[4] While engaged in permitted extrajudicial activities, judges must not coerce others or take action that would reasonably be perceived as coercive. For example, depending upon the circumstances, a judge's solicitation of contributions or memberships for an organization, even as permitted by Rule 3.7(A), might create the risk that the person solicited would feel obligated to respond favorably, or would do so to curry favor with the judge.
 
-A judge must establish, maintain, and enforce high standards of conduct to preserve the integrity of the judiciary and judicial proceedings. A judge has the duty under Section 3B(6) to intervene when inappropriate conduct occurs in proceedings before the judge. See, Johnson v. Johnson, 544 N.W.2d 519, 522 (N.D. 1996); Vitko v. Vitko, 524 N.W.2d 102, 105-106 (N.D. 1994) (Levine, J., concurring).
+*Reference*: Minutes of the Judiciary Standards Committee on 04/04/08 and 08/28/09.
 
-> **(7) A judge shall accord to every person who has a legal interest in a proceeding, or that person's lawyer, the right to be heard according to law***. **A judge shall not initiate, permit, or consider ex parte communications, or consider other communications made to the judge outside the presence of the parties concerning a pending or impending proceeding except that:**
+## RULE 3.2 Appearances before Governmental Bodies and Consultation with Government Officials
 
-> > **(a) Where circumstances require, ex parte communications for scheduling, administrative purposes or emergencies that do not deal with substantive matters or issues on the merits are authorized; provided:**
+A judge shall not appear voluntarily at a public hearing before, or otherwise consult with, an executive or a legislative body or official, except:
 
-> > > **(i) the judge reasonably believes that no party will gain a procedural or tactical advantage as a result of the ex parte communication, and**
+> (A) in connection with matters concerning the law, the legal system, or the administration of justice;
 
-> > > **(ii) the judge makes provision promptly to notify all other parties of the substance of the ex parte communication and allows an opportunity to respond.**
+> 
 
-> > **(b) A judge may obtain the advice of a disinterested expert on the law* applicable to a proceeding before the judge if the judge gives notice to the parties of the person consulted and the substance of the advice, and affords the parties reasonable opportunity to respond.**
+> (B) in connection with matters about which the judge acquired knowledge or expertise in the course of performing the duties of judicial office; or
 
-> > **(c) A judge may consult with court personnel* whose function is to aid the judge in carrying out the judge's adjudicative responsibilities or with other judges.**
+> (C) when the judge is acting pro se in a matter involving the judge's legal or economic interests, or when the judge is acting in a fiduciary* capacity.
 
-> > **(d) A judge may, with the consent of the parties, confer separately with the parties and their lawyers in an effort to mediate or settle matters pending before the judge.**
+## COMMENT
 
-> > **(e) A judge may initiate or consider any ex parte communications when expressly authorized by law* to do so.**
+[1] Judges possess special expertise in matters of law, the legal system, and the administration of justice, and may properly share that expertise with governmental bodies and executive or legislative branch officials.
 
-Commentary:
+[2] In appearing before governmental bodies or consulting with government officials, judges must be mindful that they remain subject to other provisions of this Code, such as Rule 1.3, prohibiting judges from using the prestige of office to advance their own or others' interests; Rule 2.10, governing public comment on pending and impending matters; and Rule 3.1(C), prohibiting judges from engaging in extrajudicial activities that would appear to a reasonable person to undermine the judge's independence, integrity, or impartiality.
 
-The proscription against communications concerning a proceeding includes communications from lawyers, law teachers, and other persons who are not participants in the proceeding, except to the limited extent permitted.
+[3] In general, it would be an unnecessary and unfair burden to prohibit judges from appearing before governmental bodies or consulting with government officials on matters that are likely to affect them as private citizens, such as zoning proposals affecting their real property. In engaging in such activities, however, judges must not refer to their judicial positions, and must otherwise exercise caution to avoid using the prestige of judicial office.
 
-To the extent reasonably possible, all parties or their lawyers shall be included in communications with a judge.
+*Reference*: Minutes of the Judiciary Standards Committee on 04/04/08 and 08/28/09.
 
-Whenever presence of a party or notice to a party is required by Section 3B(7), it is the party's lawyer or, if the party is unrepresented, the party who is to be present or to whom notice is to be given.
+## RULE 3.3 Testifying as a Character Witness
 
-An appropriate and often desirable procedure for a court to obtain the advice of a disinterested expert on legal issues is to invite the expert to file a brief amicus curiae.
+Except when duly summoned, a judge shall not testify as a character witness in a judicial, administrative, or other adjudicatory proceeding or otherwise vouch for the character of a person in a legal proceeding.
 
-Certain ex parte communication is approved by Section 3B(7) to facilitate scheduling and other administrative purposes and to accommodate emergencies. In general, however, a judge must discourage ex parte communication and allow it only if all the criteria stated in Section 3B(7) are clearly met. A judge must disclose to all parties all ex parte communications described in Sections 3B(7)(a) and 3B(7)(b) regarding a proceeding pending or impending before the judge.
+## COMMENT
 
-A judge must not independently investigate facts in a case and must consider only the evidence presented, except as otherwise provided by law (See, e.g., NDCC Section 27-08.1-03 governing small claims actions - "The court will conduct the proceeding and may make its own inquiry before, during, or after the hearing.").
+[1] A judge who, without being subpoenaed, testifies as a character witness abuses the prestige of judicial office to advance the interests of another. See Rule 1.3. Except in unusual circumstances where the demands of justice require, a judge should discourage a party from requiring the judge to testify as a character witness.
 
-A judge may request a party to submit proposed findings of fact and conclusions of law, so long as the other parties are apprised of the request and are given an opportunity to respond to the proposed findings and conclusions.
+*Reference*: Minutes of the Judiciary Standards Committee on 04/04/08 and 08/28/09.
 
-A judge must make reasonable efforts, including the provision of appropriate supervision, to ensure that Section 3B(7) is not violated through law clerks or other personnel on the judge's staff.
+## RULE 3.4 Appointments to Governmental Positions
 
-If communication between the trial judge and the appellate court with respect to a proceeding is permitted, a copy of any written communication or the substance of any oral communication shall be provided to all parties.
+A judge shall not accept appointment to a governmental committee, board, commission, or other governmental position, unless it is one that concerns the law, the legal system, or the administration of justice or is authorized by law.
 
-> **(8) A judge shall dispose of all judicial matters promptly, efficiently and fairly.**
+## COMMENT
 
-Commentary:
+[1] Rule 3.4 implicitly acknowledges the value of judges accepting appointments to entities that concern the law, the legal system, or the administration of justice. Even in such instances, however, a judge should assess the appropriateness of accepting an appointment, paying particular attention to the subject matter of the appointment and the availability and allocation of judicial resources, including the judge's time commitments, and giving due regard to the requirements of the independence and impartiality of the judiciary.
 
-In disposing of matters promptly, efficiently and fairly, a judge must demonstrate due regard for the rights of the parties to be heard and to have issues resolved without unnecessary cost ordelay. Containingg costs while preserving fundamental rights of parties also protects the interests of witnesses and the general public. A judge should monitor and supervise cases so as to reduce or eliminate dilatory practices, avoidable delays and unnecessary costs. A judge should encourage and seek to facilitate settlement, but parties should not feel coerced into surrendering the right to have their controversy resolved by the courts.
+[2] A judge may represent his or her country, state, or locality on ceremonial occasions or in connection with historical, educational, or cultural activities. Such representation does not constitute acceptance of a government position.
 
-Prompt disposition of the court's business requires a judge to devote adequate time to judicial duties, to be punctual in attending court and expeditious in determining matters under submission, and to insist that court officials, litigants and their lawyers cooperate with the judge to that end.
+[3] The prohibition under this rule against appointment to a governmental entity or position would not apply if the appointment is authorized by law. See, e.g., N.D.C.C. § 44-02-05 (if a vacancy occurs in a board of county commissioners, a district judge selected by the remaining commissioners and the remaining members of the board appoint a suitable person to fill the vacancy).
 
-> **(9) A judge shall not, while a proceeding is pending or impending in any court, make any public comment that might reasonably be expected to affect its outcome or impair its fairness or make any nonpublic comment that might substantially interfere with a fair trial or hearing. The judge shall require* similar abstention on the part of court personnel subject to the judge's direction and control. This Section does not prohibit judges from making public statements in the course of their official duties or from explaining for public information the procedures of the court. This Section does not apply to proceedings in which the judge is a litigant in a personal capacity.**
+*Reference*: Minutes of the Judiciary Standards Committee on 04/04/08 and 08/28/09.
 
-> **(10) A judge shall not, with respect to cases, controversies, or issues that are likely to come before the court, make pledges, promises, or commitments that are inconsistent with the impartial* performance of the adjudicative duties of the office.**
+## RULE 3.5 Use of Nonpublic Information
 
-Commentary:
+A judge shall not intentionally disclose or use nonpublic information* acquired in a judicial capacity for any purpose unrelated to the duties of judicial office.
 
-[1] Section 3B(9) and (10) restrictions on judicial speech are essential to the maintenance of the integrity, impartiality*, and independence of the judiciary. See also limitations imposed under Section 5A(3)(d). A pending proceeding is one that has begun but not yet reached final disposition. An impending proceeding is one that is anticipated but not yet begun. The requirement that judges abstain from public comment regarding a pending or impending proceeding continues during any appellate process and until final disposition. Section 3B(9) and (10) do not prohibit a judge from commenting on proceedings in which the judge is a litigant in a personal capacity, but in cases such as a writ of mandamus where the judge is a litigant in an official capacity, the judge must not comment publicly. The conduct of lawyers relating to trial publicity is governed by Rule 3.6 of the North Dakota Rules of Professional Conduct.
+## COMMENT
 
-> **(11) A judge shall not commend or criticize jurors for their verdict other than in a court order or opinion in a proceeding, but may express appreciation to jurors for their service to the judicial system and the community.**
+[1] In the course of performing judicial duties, a judge may acquire information of commercial or other value that is unavailable to the public. The judge must not reveal or use such information for personal gain or for any purpose unrelated to the judge's judicial duties.
 
-Commentary:
+[2] This rule is not intended, however, to affect a judge's ability to act on information as necessary to protect the health or safety of the judge or a member of a judge's family, court personnel, or other judicial officers if consistent with other provisions of this Code.
 
-[1] Commending or criticizing jurors for their verdict may imply a judicial expectation in future cases and may impair a juror's ability to be fair and impartial in a subsequent case.
+*Reference*: Minutes of the Judiciary Standards Committee on 04/04/08 and 08/28/09.
 
-> **(12) A judge shall not disclose or use, for any purpose unrelated to judicial duties, nonpublic information* acquired in a judicial capacity.**
+## RULE 3.6 Affiliation with Discriminatory Organizations
 
-**C****. Administrative Responsibilities.**
+A. A judge shall not hold membership in any organization that practices invidious discrimination on the basis of race, sex, gender, religion, national origin, ethnicity, or sexual orientation.
 
-> **(1) A judge shall diligently discharge the judge's administrative responsibilities without bias or prejudice and maintain professional competence in judicial administration, and should cooperate with other judges and court officials in the administration of court business.**
+B. A judge shall not use the benefits or facilities of an organization if the judge knows* or should know that the organization practices invidious discrimination on one or more of the bases identified in paragraph (A). A judge's attendance at an event in a facility of an organization that the judge is not permitted to join is not a violation of this Rule when the judge's attendance is an isolated event that could not reasonably be perceived as an endorsement of the organization's practices.
 
-> **(2)A judge shall not, in the performance of administrative duties, engage in speech, gestures, or other conduct that could reasonably be perceived as sexual harassment and must require the same standard of conduct of others subject to the judge's direction and control.**
+## COMMENT
 
-> **(3) A judge shall require* staff, court officials and others subject to the judge's direction and control to observe the high standards of fidelity and diligence that apply to the judge and to refrain from manifesting bias or prejudice in the performance of their official duties.**
+[1] A judge's public manifestation of approval of invidious discrimination on any basis gives rise to the appearance of impropriety and diminishes public confidence in the integrity and impartiality of the judiciary. A judge's membership in an organization that practices invidious discrimination creates the perception that the judge's impartiality is impaired.
 
-> **(4) A judge with supervisory authority for the judicial performance of other judges shall take reasonable measures to assure the prompt disposition of matters before those judges and the proper performance of the judges' other judicial responsibilities.**
+[2] An organization is generally said to discriminate invidiously if it arbitrarily excludes from membership on the basis of race, sex, gender, religion, national origin, ethnicity, or sexual orientation persons who would otherwise be eligible for admission. Whether an organization practices invidious discrimination is a complex question to which judges should be attentive. The answer cannot be determined from a mere examination of an organization's current membership rolls, but rather, depends upon how the organization selects members, as well as other relevant factors, such as whether the organization is dedicated to the preservation of religious, ethnic, or cultural values of legitimate common interest to its members, or whether it is an intimate, purely private organization whose membership limitations could not constitutionally be prohibited.
 
-> **(5) A judge shall not make unnecessary appointments. A judge shall exercise the power of appointment impartially and on the basis of merit. A judge shall avoid nepotism and favoritism. A judge shall not approve compensation of appointees beyond the fair value of services rendered.**
+[3] When a judge learns that an organization to which the judge belongs engages in invidious discrimination, the judge must resign immediately from the organization.
 
-Commentary:
+[4] A judge's membership in a religious organization as a lawful exercise of the freedom of religion is not a violation of this Rule.
 
-Appointees of a judge include assigned counsel, officials such as referees, commissioners, special masters, receivers and guardians and personnel such as clerks, secretaries and bailiffs. Consent by the parties to an appointment or an award of compensation does not relieve the judge of the obligation prescribed by Section 3C(5).
+[5] This Rule does not apply to national or state military service.
 
-**D****. Disciplinary Responsibilities.**
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
 
-> **(1) A judge who receives information indicating a substantial likelihood that another judge has committed a violation of this Code should take appropriate action. A judge having knowledge* that another judge has committed a violation of this Code that raises a substantial question as to the other judge's fitness for office shall inform the appropriate authority**.*****
+## RULE 3.7 Participation in Educational, Religious, Charitable, Fraternal, or Civic Organizations and Activities
 
-> **(2) A judge who receives information indicating a substantial likelihood that a lawyer has committed a violation of the Rules of Professional Conduct should take appropriate action. A judge having knowledge* that a lawyer has committed a violation of the Rules of Professional Conduct that raises a substantial question as to the lawyer's honesty, trustworthiness or fitness as a lawyer in other respects shall inform the appropriate authority.**
+A. Subject to the requirements of Rule 3.1, a judge may participate in activities sponsored by organizations or governmental entities concerned with the law, the legal system, or the administration of justice, and those sponsored by or on behalf of educational, religious, charitable, fraternal, or civic organizations not conducted for profit, including the following activities:
 
-> **(3) Acts of a judge, in the discharge of disciplinary responsibilities, required or permitted by Sections 3D(1) and 3D(2) are part of a judge's judicial duties and shall be absolutely privileged, and no civil action predicated thereon may be instituted against the judge.**
+> (1) assisting such an organization or entity in planning related to fund-raising, and participating in the management and investment of the organization's or entity's funds;
 
-Commentary:
+> 
 
-Appropriate action may include direct communication with the judge or lawyer who has committed the violation, other direct action if available, and reporting the violation to the appropriate authority or other agency or body.
+> (2) [soliciting](rule-terminology.md)* contributions* for such an organization or entity, but only from members of the judge's family,* or from judges over whom the judge does not exercise supervisory or appellate authority;
 
-**E****. Disqualification.**
+> (3) soliciting membership for such an organization or entity, even though the membership dues or fees generated may be used to support the objectives of the organization or entity, but only if the organization or entity is concerned with the law, the legal system, or the administration of justice;
 
-> **(1) A judge shall disqualify himself or herself in a proceeding in which the judge's impartiality might reasonably be questioned, including but not limited to instances where:**
+> (4) appearing or speaking at, receiving an award or other recognition at, being featured on the program of, and permitting the judge's title to be used in connection with an event of such an organization or entity, provided the participation does not reflect adversely on the judge's independence, integrity, or impartiality;
 
-Commentary:
+> (5) making recommendations to an organization or entity concerning its fund granting programs and activities; and
 
-Under this rule, a judge is disqualified whenever the judge's impartiality might reasonably be questioned, regardless whether any of the specific rules in Section 3E(1) apply. For example, if a judge were in the process of negotiating for employment with a law firm, the judge would be disqualified from any matters in which that law firm appeared, unless the disqualification was waived by the parties after disclosure by the judge.
+> (6) serving as an officer, director, trustee, or nonlegal advisor of such an organization or entity, unless it is likely that the organization or entity:
 
-A judge should disclose on the record information that the judge believes the parties or their lawyers might consider relevant to the question of disqualification, even if the judge believes there is no real basis for disqualification.
+> > (a) will be engaged in proceedings that would ordinarily come before the judge; or
 
-By decisional law, the rule of necessity may override the rule of disqualification. For example, a judge might be required to participate in judicial review of a judicial salary statute, or might be the only judge available in a matter requiring immediate judicial action, such as a hearing on probable cause or a temporary restraining order. In the latter case, the judge must disclose on the record the basis for possible disqualification and use reasonable efforts to transfer the matter to another judge as soon as practicable.
+> > 
 
-> **(a) the judge has a personal bias or prejudice concerning a party or a party's lawyer, or personal knowledge* of disputed evidentiary facts concerning the proceedings;**
+> > (b) will frequently be engaged in adversary proceedings in the court of which the judge is a member, or in any court subject to the appellate jurisdiction of the court of which the judge is a member.
 
-> **(b) the judge served as a lawyer in the matter in controversy, or a lawyer with whom the judge previously practiced law served during such association as a lawyer concerning the matter, or the judge has been a material witness concerning it;**
+(B) A judge may encourage lawyers to provide pro bono publico legal services.
 
-Commentary:
+## COMMENT
 
-A lawyer in a government agency does not ordinarily have an association with other lawyers employed by that agency within the meaning of Section 3E(1)(b); a judge formerly employed by a government agency, however, should disqualify himself or herself in a proceeding if the judge's impartiality might reasonably be questioned because of such association.
+[1] The activities permitted by paragraph (A) generally include those sponsored by or undertaken on behalf of public or private not-for-profit educational institutions, and other not-for-profit organizations, including law-related, charitable, and other organizations.
 
-> **(c) the judge knows* that he or she, individually or as a fiduciary, or the judge's spouse, parent or child wherever residing, or any other member of the judge's family residing in the judge's household,* has an economic interest* in the subject matter in controversy or in a party to the proceeding or has any other more than de minimis* interest that could be substantially affected by the proceeding;**
+[2] Even for law-related organizations, a judge should consider whether the membership and purposes of the organization, or the nature of the judge's participation in or association with the organization, would conflict with the judge's obligation to refrain from activities that reflect adversely upon a judge's independence, integrity, and impartiality.
 
-> **(d) the judge or the judge's spouse, or a person within the third degree of relationship* to either of them, or the spouse of such a person:**
+[3] Mere attendance at an event, whether or not the event serves a fund-raising purpose, does not constitute a violation of paragraph (A)(4). It is also generally permissible for a judge to serve as an usher or a food server or preparer, or to perform similar functions, at fund-raising events sponsored by educational, religious, charitable, fraternal, or civic organizations. Such activities are not solicitation and do not present an element of coercion or abuse the prestige of judicial office.
 
-> > **(i) is a party to the proceeding, or an officer, director or trustee of a party;**
+[4] Identification of a judge's position in educational, religious, charitable, fraternal, or civic organizations on letterhead used for fund-raising or membership solicitation does not violate this Rule. The letterhead may list the judge's title or judicial office if comparable designations are used for other persons.
 
-> > **(ii) is acting as a lawyer in the proceeding;**
+[5] In addition to appointing lawyers to serve as counsel for indigent parties in individual cases, a judge may promote broader access to justice by encouraging lawyers to participate in pro bono publico legal services, if in doing so the judge does not employ coercion, or abuse the prestige of judicial office. Such encouragement may take many forms, including providing lists of available programs, training lawyers to do pro bono publico legal work, and participating in events recognizing lawyers who have done pro bono publico work.
 
-> > **(iii) is known* by the judge to have a more than de minimis* interest that could be substantially affected by the proceeding;**
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
 
-> > **(iv) is to the judge's knowledge* likely to be a material witness in the proceeding.**
+## RULE 3.8 Appointments to Fiduciary Positions
 
-Commentary:
+A. A judge shall not accept appointment to serve in a fiduciary* capacity, such as executor, administrator, trustee, guardian, attorney-in-fact, conservator, or other personal representative, except for the estate, trust, or person of a member of the judge's family,* and then only if such service will not interfere with the proper performance of the duties of judicial office.
 
-The fact that a lawyer in a proceeding is affiliated with a law firm with which a relative of the judge is affiliated does not of itself disqualify the judge. Under appropriate circumstances, the fact that "the judge's impartiality might reasonably be questioned" under Section 3E(1), or that the relative is known by the judge to have an interest in the law firm that could be "substantially affected by the outcome of the proceeding" under Section 3E(1)(d)(iii) may require the judge's disqualification.
+B. A judge shall not serve in a fiduciary capacity if the judge as fiduciary will likely be engaged in proceedings that would ordinarily come before the judge, or if the estate, trust, or ward becomes involved in adversary proceedings in the court on which the judge serves, or one under its appellate jurisdiction.
 
-> **(2) A judge shall keep informed about the judge's personal and fiduciary* economic interests,* and make a reasonable effort to keep informed about the personal economic interests of the judge's spouse and minor children residing in the judge's household.**
+C. A judge acting in a fiduciary capacity shall be subject to the same restrictions on engaging in financial activities that apply to a judge personally.
 
-> **F. Remittal of Disqualification. A judge disqualified by the terms of Section 3E may disclose on the record the basis of the judge's disqualification and may ask the parties and their lawyers to consider, out of the presence of the judge, whether to waive disqualification. If following disclosure of any basis for disqualification other than personal bias or prejudice concerning a party, the parties and lawyers, without participation by the judge, all agree that the judge should not be disqualified, and the judge is then willing to participate, the judge may participate in the proceeding. The agreement shall be incorporated in the record of the proceeding.**
+D. If a person who is serving in a fiduciary capacity becomes a judge, the judge must comply with this Rule as soon as reasonably practicable, but in no event later than one year after becoming a judge.
 
-Commentary:
+## COMMENT
 
-A remittal procedure provides the parties an opportunity to proceed without delay if they wish to waive the disqualification. To assure that consideration of the question of remittal is made independently of the judge, a judge must not solicit, seek or hear comment on possible remittal or waiver of the disqualification unless the lawyers jointly propose remittal after consultation as provided in the rule. A party may act through counsel if counsel represents on the record that the party has been consulted and consents. As a practical matter, a judge may wish to have all parties and their lawyers sign the remittal agreement.
+[1] A judge should recognize that other restrictions imposed by this Code may conflict with a judge's obligations as a fiduciary; in such circumstances, a judge should resign as fiduciary. For example, serving as a fiduciary might require frequent disqualification of a judge under Rule 2.11 because a judge is deemed to have an economic interest in shares of stock held by a trust if the amount of stock held is more than de minimis.
 
-*See Terminology, "impartiality" or "impartial." 
-*See Terminology, "law."
-*See Terminology, "require."
-*See Terminology, "court personnel."
-*See Terminology, "nonpublic information."
-*See Terminology, "knowingly," "knowledge," "known" and "knows."
-*See Terminology, "appropriate authority."
-*See Terminology, "member of the judge's family residing in the judge's household."
-*See Terminology, "economic interest."
-*See Terminology, "de minimis."
-*See Terminology, "third degree of relationship."
-*See Terminology, "fiduciary."
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
+
+## RULE 3.9 Service as Arbitrator or Mediator
+
+A judge shall not act as an arbitrator or a mediator or perform other judicial functions apart from the duties of judicial office unless expressly authorized by law.*
+
+## COMMENT
+
+[1] This Rule does not prohibit a judge from participating in arbitration, mediation, or settlement conferences performed as part of the duties of judicial office. Rendering dispute resolution services apart from the duties of judicial office, whether or not for economic gain, is prohibited unless it is expressly authorized by law.
+
+[2] This Rule does not prohibit a district judge from serving as a tribal judge with the approval of the Supreme Court.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
+
+## RULE 3.10 Practice of Law
+
+A judge shall not practice law. A judge may act pro se and may, without compensation, give legal advice to and draft or review documents for a member of the judge's family,* but is prohibited from serving as the family member's lawyer in any forum.
+
+## COMMENT
+
+[1] A judge may act pro se in all legal matters, including matters involving litigation and matters involving appearances before or other dealings with governmental bodies. A judge must not use the prestige of office to advance the judge's personal or family interests. See Rule 1.3.
+
+[2] For purposes of the prohibition under this Rule and N. D. Const. art. VI, § 10, against the practice of law, service in a judge advocate position in a military reserve or guard unit may constitute the practice of law, unless the duties are judicial in nature.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
+
+## RULE 3.11 Financial, Business, or Remunerative Activities
+
+A. A judge may hold and manage investments of the judge and members of the judge's family.*
+
+B. A judge shall not serve as an officer, director, manager, general partner, advisor, or employee of any business entity except that a judge may manage or participate in:
+
+> (1) a business closely held by the judge or members of the judge's family; or
+
+> 
+
+> (2) a business entity primarily engaged in investment of the financial resources of the judge or members of the judge's family.
+
+C. A judge shall not engage in financial activities permitted under paragraphs (A) and (B) if they will:
+
+> (1) interfere with the proper performance of the duties of judicial office;
+
+> 
+
+> (2) lead to frequent disqualification of the judge;
+
+> (3) involve the judge in frequent transactions or continuing business relationships with lawyers or other persons likely to come before the court on which the judge serves; or
+
+> (4) result in violation of other provisions of this Code.
+
+## COMMENT
+
+[1] Judges are generally permitted to engage in financial activities, including managing real estate and other investments for themselves or for members of their families. Participation in these activities, like participation in other extrajudicial activities, is subject to the requirements of this Code. For example, it would be improper for a judge to spend so much time on business activities that it interferes with the performance of the duties of judicial office. See Rule 2.1. Similarly, it would be improper for a judge to use his or her official title or appear in judicial robes in business advertising, or to conduct his or her business or financial affairs in such a way that disqualification is frequently required. See Rules 1.3 and 2.11.
+
+[2] As soon as practicable without serious financial detriment, the judge must divest of investments and other financial interests that might require frequent disqualification or otherwise violate this Rule.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
+
+## RULE 3.12 Compensation for Extrajudicial Activities
+
+A judge may accept reasonable compensation for extrajudicial activities permitted by this Code or other law* unless such acceptance would appear to a reasonable person to undermine the judge's independence,* integrity,* or impartiality.*
+
+## COMMENT
+
+[1] A judge is permitted to accept honoraria, stipends, fees, wages, salaries, royalties, or other compensation for speaking, teaching, writing, and other extrajudicial activities, provided the compensation is reasonable and commensurate with the task performed. The judge should be mindful, however, that judicial duties must take precedence over other activities. See Rule 2.1.
+
+[2] Compensation derived from extrajudicial activities may be subject to public reporting. See Rule 3.15.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 06/10/08 and 08/28/09.
+
+## RULE 3.13 Acceptance of Gifts, Loans, Bequests, Benefits, or Other Things of Value
+
+A. A judge shall not accept any gifts, loans, bequests, benefits, or other things of value except as follows:
+
+> (1) items of little intrinsic value, such as plaques, certificates, trophies, and greeting cards;
+
+> 
+
+> (2) gifts, loans, bequests, benefits, or other things of value from friends, relatives, or other persons, including lawyers, whose appearance or interest in a proceeding pending* or impending* before the judge would in any event require disqualification of the judge under Rule 2.11;
+
+> (3) ordinary social hospitality;
+
+> (4) commercial or financial opportunities and benefits, including special pricing and discounts, and loans from lending institutions in their regular course of business, if the same opportunities and benefits or loans are made available on the same terms to similarly situated persons who are not judges;
+
+> (5) rewards and prizes given to competitors or participants in random drawings, contests, or other events that are open to persons who are not judges;
+
+> (6) scholarships, fellowships, and similar benefits or awards, if they are available to similarly situated persons who are not judges, based upon the same terms and criteria;
+
+> (7) books, magazines, journals, audiovisual materials, and other resource materials supplied by publishers on a complimentary basis for use in the duties of judicial office; or
+
+> (8) gifts, awards, or benefits associated with the business, profession, or other separate activity of a spouse, a domestic partner,* or other family member of a judge residing in the judge's household,* but that incidentally benefit the judge, provided the gift, award, or benefit does not give the appearance of influencing the judge in the performance of the duties of judicial office or otherwise appear to a reasonable person to undermine the judge's independence,* integrity,* or impartiality;*
+
+> (9) gifts incident to a public testimonial;
+
+> (10) invitations to the judge and the judge's spouse, domestic partner, or guest to attend without charge:
+
+> > (a) an event associated with a bar-related function or other activity relating to the law, the legal system, or the administration of justice; or
+
+> > 
+
+> > (b) an event associated with any of the judge's educational, religious, charitable, fraternal or civic activities permitted by this Code, if the same invitation is offered to nonjudges who are engaged in similar ways in the activity as is the judge; and
+
+> (11) any other thing of value, if the donor is not a party or other person who has come or is likely to come or whose interests have come or are likely to come before the judge.
+
+## COMMENT
+
+[1] Whenever a judge accepts a gift or other thing of value without paying fair market value, there is a risk that the benefit might be viewed as intended to influence the judge's decision in a case. Rule 3.13 prohibits the acceptance of such benefits, except in circumstances where the risk of improper influence is low and the acceptance is subject to applicable reporting requirements. The judge should be aware of applicable reporting requirements based on the value of the gifts or other things of value which a judge may accept under this rule. See Rule 3.15.
+
+[2] Gift-giving between friends and relatives is a common occurrence, and ordinarily does not create an appearance of impropriety or cause reasonable persons to believe that the judge's independence, integrity, or impartiality has been compromised. In addition, when the appearance of friends or relatives in a case would require the judge's disqualification under Rule 2.11, there would be no opportunity for a gift to influence the judge's decision making.
+
+[3] Businesses and financial institutions frequently make available special pricing, discounts, and other benefits, either in connection with a temporary promotion or for preferred customers, based upon longevity of the relationship, volume of business transacted, and other factors. A judge may freely accept such benefits if they are available to the general public, or if the judge qualifies for the special price or discount according to the same criteria as are applied to persons who are not judges. As an example, loans provided at generally prevailing interest rates are not gifts, but a judge could not accept a loan from a financial institution at below-market interest rates unless the same rate was being made available to the general public for a certain period of time or only to borrowers with specified qualifications that the judge also possesses.
+
+[4] Rule 3.13 applies only to acceptance of gifts or other things of value by a judge. Nonetheless, if a gift or other benefit is given to the judge's spouse, domestic partner, or member of the judge's family residing in the judge's household, it may be viewed as an attempt to evade Rule 3.13 and influence the judge indirectly. Where the gift or benefit is being made primarily to such other persons, and the judge is merely an incidental beneficiary, this concern is reduced. A judge should, however, remind family and household members of the restrictions imposed upon judges, and urge them to take these restrictions into account when making decisions about accepting such gifts or benefits.
+
+[5] Rule 3.13 does not apply to contributions to a judge's campaign for judicial office. Such contributions are governed by other Rules of this Code, including Rules 4.4 and 4.6.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 09/12/08, 11/14/08, and 08/28/09.
+
+## RULE 3.14 Reimbursement of Expenses and Waivers of Fees or Charges
+
+A. Unless otherwise prohibited by Rule 3.1 or other law,* a judge may accept reimbursement of necessary and reasonable expenses for travel, food, lodging, or other incidental expenses, or a waiver or partial waiver of fees or charges for registration, tuition, and similar items, from sources other than the judge's employing entity, if the expenses or charges are associated with the judge's participation in extrajudicial activities permitted by this Code.
+
+B. Reimbursement of expenses for necessary travel, food, lodging, or other incidental expenses shall be limited to the actual costs reasonably incurred by the judge and, when appropriate to the occasion, by the judge's spouse, domestic partner,* or guest. Any reimbursement in excess of actual cost is compensation and must be publicly reported as required by Rule 3.15.
+
+## COMMENT
+
+[1] Educational, civic, religious, fraternal, and charitable organizations often sponsor meetings, seminars, symposia, dinners, awards ceremonies, and similar events. Judges are encouraged to attend educational programs, as both teachers and participants, in law-related and academic disciplines, in furtherance of their duty to remain competent in the law. Participation in a variety of other extrajudicial activity is also permitted and encouraged by this Code.
+
+[2] Not infrequently, sponsoring organizations invite certain judges to attend seminars or other events on a fee-waived or partial-fee-waived basis, and sometimes include reimbursement for necessary travel, food, lodging, or other incidental expenses. A judge's decision whether to accept reimbursement of expenses or a waiver or partial waiver of fees or charges in connection with these or other extrajudicial activities must be based upon an assessment of all the circumstances. The judge must undertake a reasonable inquiry to obtain the information necessary to make an informed judgment about whether acceptance would be consistent with the requirements of this Code.
+
+[3] A judge must assure that acceptance of reimbursement or fee waivers would not appear to a reasonable person to undermine the judge's independence, integrity, or impartiality. The factors that a judge should consider when deciding whether to accept reimbursement or a fee waiver for attendance at a particular activity include:
+
+> (a) whether the sponsor is an accredited educational institution or bar association rather than a trade association or a for-profit entity;
+
+> 
+
+> (b) whether the funding comes largely from numerous contributors rather than from a single entity and is earmarked for programs with specific content;
+
+> (c) whether the content is related or unrelated to the subject matter of litigation pending or impending before the judge, or to matters that are likely to come before the judge;
+
+> (d) whether the activity is primarily educational rather than recreational, and whether the costs of the event are reasonable and comparable to those associated with similar events sponsored by the judiciary, bar associations, or similar groups;
+
+> (e) whether information concerning the activity and its funding sources is available upon inquiry;
+
+> (f) whether the sponsor or source of funding is generally associated with particular parties or interests currently appearing or likely to appear in the judge's court, thus possibly requiring disqualification of the judge under Rule 2.11;
+
+> (g) whether differing viewpoints are presented; and
+
+> (h) whether a broad range of judicial and nonjudicial participants are invited, whether a large number of participants are invited, and whether the program is designed specifically for judges.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 09/12/08 and 08/28/09.
+
+## RULE 3.15 Reporting Requirements
+
+A. A judge shall publicly report the amount or value of:
+
+> (1) compensation of $500 or more received alone or in the aggregate from the same source in the same calendar year for extrajudicial activities as permitted by Rule 3.12; and
+
+> 
+
+> (2) gifts and other things of value as permitted by Rule 3.13 (A)(9)-(11), unless the value of such items, alone or in the aggregate with other items received from the same source in the same calendar year, does not exceed $250.
+
+B. When public reporting is required by paragraph (A), a judge shall report the date, place, and nature of the activity for which the judge received any compensation; the description of any gift, loan, bequest, benefit, or other thing of value accepted; and the source of compensation or gifts and other things of value.
+
+C. The public report required by paragraph (A) shall be made at least annually.
+
+D. Reports made in compliance with this Rule shall be filed as public documents in the office of the clerk of the supreme court.
+
+*Reference*: Minutes of the Judiciary Standards Committee on 09/12/08 and 08/28/09.
