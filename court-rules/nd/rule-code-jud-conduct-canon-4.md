@@ -1,188 +1,149 @@
 # N.D. Code Jud. Conduct Canon 4 — CANON 4
 
-**A JUDGE SHALL SO CONDUCT THE JUDGE'S EXTRA-JUDICIAL ACTIVITIES AS TO MINIMIZE THE RISK OF CONFLICT WITH JUDICIAL OBLIGATIONS**
+## A JUDGE OR CANDIDATE FOR JUDICIAL OFFICE SHALL NOT ENGAGE IN POLITICAL OR CAMPAIGN ACTIVITY THAT IS INCONSISTENT WITH THE INDEPENDENCE, INTEGRITY, OR IMPARTIALITY OF THE JUDICIARY
 
-**A****. Extra-judicial Activities in General. A judge shall conduct all of the judge's extra-judicial activities so that they do not:**
+*Reference*: Minutes of the Judiciary Standards Committee on 11/14/08 and 08/28/09.
 
-> **(1) cast reasonable doubt on the judge's capacity to act impartially as a judge;**
+## RULE 4.1 Applicability
 
-> **(2) demean the judicial office; or**
+Canon 4 generally applies to all incumbent judges and judicial candidates.* A successful candidate, whether or not an incumbent, is subject to judicial discipline for the candidate's campaign conduct; an unsuccessful candidate who is a lawyer is subject to lawyer discipline for the candidate's campaign conduct. A lawyer who is a candidate for judicial office is subject to Rule 8.2(b) of the North Dakota Rules of Professional Conduct.
 
-> **(3) interfere with the proper performance of judicial duties.**
+*Reference*: Minutes of the Judiciary Standards Committee on 11/14/08, 02/27/09, 06/09/09, and 08/28/09.
 
-Commentary:
+## RULE 4.2
 
-Complete separation of a judge from extra-judicial activities is neither possible nor wise; a judge should not become isolated from the community in which the judge lives.
+A. All Judges and Judicial Candidates.
 
-Expressions of bias or prejudice by a judge, even outside the judge's judicial activities, may cast reasonable doubt on the judge's capacity to act impartially as a judge. Expressions which may do so include jokes or other remarks demeaning individuals on the basis of their race, sex, religion, national origin, disability, age, sexual orientation or socioeconomic status. See Section 2C and accompanying Commentary.
+(1) Except as authorized in Rules 4.3(B) and 4.4(B), a judge or judicial candidate* shall not:
 
-**B****. Avocational Activities. A judge may speak, write, lecture, teach and participate in other extra-judicial activities concerning the law,* the legal system, the administration of justice and non-legal subjects, subject to the requirements of this Code.**
+> (a) act as a leader or hold an office in a political organization* or be a delegate to a political convention;
 
-Commentary:
+> 
 
-As a judicial officer and person specially learned in the law, a judge is in a unique position to contribute to the improvement of the law, the legal system, and the administration of justice, including revision of substantive and procedural law and improvement of criminal and juvenile justice. To the extent that time permits, a judge is encouraged to do so, either independently or through a bar association, judicial conference or other organization dedicated to the improvement of the law. Judges may participate in efforts to promote the fair administration of justice, the independence of the judiciary and the integrity of the legal profession and may express opposition to the persecution of lawyers and judges in other countries because of their professional activities.
+> (b) publicly endorse or publicly oppose another candidate for public office;
 
-In this and other Sections of Canon 4, the phrase "subject to the requirements of this Code" is used, notably in connection with a judge's governmental, civic or charitable activities. This phrase is included to remind judges that the use of permissive language in various Sections of the Code does not relieve a judge from the other requirements of the Code that apply to the specific conduct.
+> (c) make speeches on behalf of a political organization;*
 
-**C****. Governmental, Civic or Charitable Activities.**
+> (d) seek, accept, or use an endorsement or letter of support from a political organization;*
 
-> **(1) A judge shall not appear at a public hearing before, or otherwise consult with, an executive or legislative body or official except on matters concerning the law,* the legal system or the administration of justice or except when acting pro se in a matter involving the judge or the judge's interests.**
+> (e) solicit funds for, pay an assessment to or make a contribution to a political organization* or candidate;
 
-Commentary:
+> (f) purchase tickets for or attend gatherings or other events sponsored by a political organization* or a candidate for legislative or executive office;
 
-See Section 2B regarding the obligation to avoid improper influence.
+> (g) publicly identify himself or herself as a candidate of a political organization;
 
-> **(2) A judge shall not accept appointment to a governmental committee or commission or other governmental position that is concerned with issues of fact or policy on matters other than the improvement of the law,* the legal system or the administration of justice. A judge may, however, represent a country, state or locality on ceremonial occasions or in connection with historical, educational or cultural activities.**
+> (h) with respect to cases, controversies, or issues that are likely to come before the court, make pledges, promises, or commitments that are inconsistent with the impartial* performance of the adjudicative duties of the office;
 
-Commentary:
+> (i) make any statement that would reasonably be expected to affect the outcome or impair the fairness of a matter pending* or impending* in any court; or
 
-Section 4C(2) prohibits a judge from accepting any governmental position except one relating to the law, legal system or administration of justice as authorized by Section 4C(3). The appropriateness of accepting extra-judicial assignments must be assessed in light of the demands on judicial resources created by crowded dockets and the need to protect the courts from involvement in extra-judicial matters that may prove to be controversial. Judges should not accept governmental appointments that are likely to interfere with the effectiveness and independence of the judiciary.
+> (j) use or permit the use of campaign contributions for the private benefit of the judge, the candidate, or others.
 
-Section 4C(2) does not govern a judge's service in a nongovernmental position. See Section 4C(3) permitting service by a judge with organizations devoted to the improvement of the law, the legal system or the administration of justice. See also Section 4C(4) permitting service by a judge with educational, religious, charitable, fraternal or civic organizations not conducted for profit. For example, service on the board of a public educational institution, unless it were a law school, would be prohibited under Section 4C(2), but service on the board of a public law school or any private educational institution would generally be permitted under Section 4C(3) or Section 4C(4), respectively. See also North Dakota Constitution, Article VI, Section 10, concerning the holding of non-judicial office.
+B. [RESERVED]
 
-> **(3) Quasi-Judicial Activities. A judge may serve as a member, officer, or director of an organization or governmental agency devoted to the improvement of the law, the legal system, or the administration of justice. A judge may assist such an organization in raising funds and may participate in their management and investment, but should not personally participate in public fund-raising activities. A judge may make recommendations to public and private fund-granting agencies on projects and programs concerning the law, the legal system, and the administration of justice.**
+## COMMENT
 
-> **(4) Civic and Charitable Activities. A judge may participate in civic and charitable activities that do not reflect adversely upon the judge's impartiality or interfere with the performance of the judge's judicial duties. A judge may serve as an officer, director, trustee, or non-legal advisor of an educational, religious, charitable, fraternal, or civic organization not conducted for the economic or political advantage of its members, subject to the following limitations:**
+[1] The state has a compelling interest in maintaining the independence, integrity, and impartiality of the judiciary, thus enhancing public confidence in the justice system. The independence of the judiciary is necessary to ensure the rule of law. Judicial independence is intended to guarantee much more than impartiality toward litigants. The judiciary acts as a check on the other branches of government and protects the rights enumerated in our Constitution. An independent judiciary is one that is not dominated by or dependent upon the other two branches of government, is not unduly entangled in the political machinery of the other two branches, and is not actuated in its decision-making by the same political policy considerations and interests as the other branches. The compelling state interest of the state in judicial independence and the separation of powers is recognized by several provisions of the North Dakota Constitution, specifically that the legislative power is vested in the Senate and House of Representatives, N.D. Const. art. III, §1; that the executive power is vested in the governor, N.D. Const. art. V, §1; that the judicial power is vested in the unified court system headed by the supreme court, N.D. Const. art. VI, §1; that the legislative, executive, and judicial branches are co-equal branches of government, N.D. Const. art. XI, §26; that a member of the judiciary may not hold a nonjudicial office nor shall any duties be imposed upon him or her which are not judicial, N.D. Const. art. VI, §10; and that a judge's or justice's compensation may not be diminished by the other branches during that judge's or justice's term of office, N.D. Const. art. VI, §§7 and 9.
 
-> > **(a) A judge should not serve if it is likely that the organization will be engaged in proceedings that would ordinarily come before the judge or will be regularly engaged in adversary proceedings in any court.**
+[2] In order to advance the state's compelling interest, Rule 4.2 imposes restrictions on the political and campaign activities of all sitting judges and all candidates for judicial office, while taking into account the methods of selecting judges and the constitutional provisions governing free speech and expressive association. In all events, a candidate for judicial office should maintain the dignity appropriate to judicial office.
 
-> > **(b) A judge should not solicit funds for any educational, religious, charitable, fraternal, or civic organization, or use or permit the use of the prestige of office for that purpose, but a judge may be listed as an officer, director, or trustee of such an organization, so long as the listing is not used for fund-raising purposes. A judge should not be a speaker or the guest of honor at an organization's fund-raising events, but may attend such events.**
+[3] In furtherance of the state's compelling interest, judges and candidates for judicial office must be kept free, and must appear to be free, from undue political influence and inappropriate political pressure. Because public confidence in the independence and impartiality of the judiciary is eroded if judges or candidates for judicial office are perceived to be subject to political influence, they are prohibited by paragraph (A)(1) from assuming a leadership role in a political organization*. However, a judge or candidate for judicial office retains the right to participate in the political process as a voter.
 
-> > **(c) A judge should not give investment advice to such an organization, but a judge may serve on its board of directors or trustees even though it has the responsibility for approving investment decisions.**
+[4] Paragraph (A)(1) does not prohibit a candidate for elective judicial office from retaining during candidacy a public office such as county prosecutor, which is not "an office in a political organization."
 
-Commentary:
+[5] Paragraphs (A)(1)(b) and (A)(1)(c) prohibit judges and candidates for judicial office from publicly endorsing or opposing candidates for public office or making speeches on behalf of political organizations*, in order to prevent them from misusing the prestige of judicial office to advance the interests of others. See, Rule 1.3. These rules do not prohibit candidates from campaigning on their own behalf or from endorsing or opposing candidates for the same judicial office. See Rule 4.3(B).
 
-The changing nature of some civic and charitable organizations and of their relationship to the law makes it necessary for a judge regularly to reexamine the activities of each organization with which the judge is affiliated to determine if it is proper to continue the judge's relationship with it .For example, in many jurisdictions, charitable hospitals are in court now more frequently than in the past. Similarly, the boards of some organizations now make policy decisions that may have political significance or imply commitment to causes that may come before the courts for adjudication.
+[6] Members of the families of judges or candidates for judicial office are free to engage in political activity of their own, including running for political office. The prohibition in paragraph (A)(1)(b) against publicly endorsing candidates for public office, however, does not include an exception for family members. Accordingly, a judge or candidate for judicial office must not become involved in or publicly associated with a family member's political activity or campaign for public office. To avoid public misunderstanding, moreover, a judge or candidate for judicial office must take, and must require the family member to take, reasonable steps to avoid any implication that the judge or candidate endorses the family member's candidacy or other political activity. For purposes of this Comment, "members of the families of candidates" has the same meaning as "member of the judge's family". See Terminology.
 
-**D****. Financial Activities.**
+[7] Paragraphs (A)(1)(b) and (A)(1)(c) do not prohibit a judge or judicial candidate from privately expressing his or her views on judicial candidates or other candidates for public office.
 
-> **(1) A judge shall not engage in financial and business dealings that:**
+[8] Judicial candidates are sometimes the subject of false, misleading, or unfair allegations made by opposing candidates, third parties, or the media. For example, false or misleading statements might be made regarding the identity, present position, experience, qualifications, or judicial rulings of a candidate. In other situations, false or misleading allegations may be made that bear upon a candidate's integrity or fitness for judicial office. As long as the candidate does not violate paragraph (A)(1)(h) or (A)(1)(i), the candidate may make a factually accurate public response. In addition, when an independent third party has made unwarranted attacks on a candidate's opponent, the candidate may disavow the attacks, and request the third party to cease and desist.
 
-> > **(a) may reasonably be perceived to exploit the judge's judicial position, or**
+[9] Paragraph (A)(1)(h) prohibits a candidate for judicial office from making statements that pledge, promise, or commit the candidate regarding cases, controversies or issues likely to come before the court. The compelling interests of the state supporting the limited restrictions imposed under paragraph (A)(1)(h) are recognized and supported by several provisions of the North Dakota Constitution, specifically with respect to ensuring the citizens of this state due process of law, N.D. Const. art. I, §§ 9 and 12; equal protection of the law, N.D. Const. art. I, § 21; open courts, N.D. Const. art. I, § 9; and justice without sale, denial, or delay, N.D. Const. art. I, § 9. Further, because of circumstances found in this state, it is necessary to protect those interests by placing the least restrictive limits on the free speech of candidates* and judges possible. North Dakota is a geographically large state with a largely rural, sparse population and a small number of appellate judges and general jurisdiction trial judges. North Dakota also has a very liberal statute providing for a change of judge upon demand, N.D. Cent. Code § 29-15-21. Within a relative short period of time, each of these judges will have been subject to election. Without paragraph (A)(1)(h), it is reasonably foreseeable that on a particular issue every judge in the state could have pledged, promised, or made a commitment that may be considered inconsistent with the impartial* performance of the judge's adjudicative duties. The limitations imposed under paragraph (A)(1)(h) are necessary as disqualification under Rule 2.11 alone may not sufficiently protect the interests described in this comment. See also the limitations imposed under Rule 2.10(B).
 
-> > **(b) involve the judge in frequent transactions or continuing business relationships with those lawyers or other persons likely to come before the court on which the judge serves.**
+[10] Under paragraph (A)(1)(h) it is improper for a judicial candidate to make pledges, promises, or commitments regarding specific classes of cases, specific litigants or classes of litigants, or specific propositions of law that would reasonably lead to the conclusion that the candidate has prejudged a decision or ruling in cases that would fall within the scope of the pledge, promise, or commitment. To fall within the proscription of this rule the statement by the candidate must pertain to matters likely to come before the court on which the candidate would serve, if elected. Statements by a candidate that would have this effect are inconsistent with the obligation of all judges to perform impartially the adjudicative duties of the office. Paragraph (A)(1)(h) does not prohibit a candidate from making pledges or promises respecting improvements in court administration. Nor does this rule prohibit an incumbent judge from making private statements to other judges or court personnel in the performance of judicial duties. Paragraph (A)(1)(h), which applies the prohibitions of Rule 2.10(B) to all candidates for judicial office, does not proscribe a candidate's public expression of personal views on disputed issues. To ensure that voters understand a judge's duty to uphold the Constitution and laws of this state where the law differs from the candidate's personal belief, however, candidates are encouraged to emphasize their duty to uphold the law regardless of their personal views. See also Rule 2.10(A), the general rule on public comment by judges.
 
-Commentary:
+[11] Candidates for judicial office often receive questionnaires or requests for interviews from the media and from issue advocacy or other community organizations seeking to learn the candidates' views on disputed or controversial legal or political issues. Paragraph (A)(1)(h) does not generally prohibit candidates from responding to this kind of inquiry, but candidates should proceed with caution if they choose to respond. Depending on the wording of the questions and the format provided for answering, a candidate's response might constitute pledges, promises, or commitments to perform the adjudicative duties of the office other than in an impartial way. In order to avoid violating paragraph (A)(1)(h), therefore, candidates who choose to respond should make clear their commitment to keeping an open mind while on the bench, regardless of their own personal views.
 
-The Effective Date for Compliance provision of this Code postpones the time for compliance with certain provisions of this Section in some cases.
+[12] Paragraphs A(1)(h) and A(1)(i) apply to any statement made in the process of securing judicial office, such as statements to commissions charged with judicial selection and tenure and legislative bodies confirming appointment. See also Rule 8.3 of the North Dakota Rules of Professional Conduct.
 
-When a judge acquires in a judicial capacity information, such as material contained in filings with the court, that is not yet generally known, the judge must not use the information for private gain. See Section 2B; see also Section 3B(11).
+[13] Subject to paragraph (A)(1)(i), a judicial candidate is permitted to respond directly to false, misleading, or unfair allegations made against him or her during a campaign, although it is preferable for someone else to respond if the allegations relate to a pending case.
 
-A judge must avoid financial and business dealings that involve the judge in frequent transactions or continuing business relationships with persons likely to come either before the judge personally or before other judges on the judge's court. In addition, a judge should discourage members of the judge's family from engaging in dealings that would reasonably appear to exploit the judge's judicial position. This rule is necessary to avoid creating an appearance of exploitation of office or favoritism and to minimize the potential for disqualification. With respect to affiliation of relatives of a judge with law firms appearing before the judge, see Commentary to Section 3E(1) relating to disqualification.
+[14] Paragraph (A)(1)(i) prohibits judicial candidates from making comments that might impair the fairness of pending or impending judicial proceedings. This provision does not restrict arguments or statements to the court or jury by a lawyer who is a judicial candidate, or rulings, statements, or instructions by a judge that may appropriately affect the outcome of a matter.
 
-Participation by a judge in financial and business dealings is subject to the general prohibitions in Section 4A against activities that tend to reflect adversely on impartiality, demean the judicial office, or interfere with the proper performance of judicial duties. Such participation is also subject to the general prohibition in Canon 2against activities involving impropriety or the appearance of impropriety and the prohibition in Section 2B against the misuse of the prestige of judicial office. In addition, a judge must maintain high standards of conduct in all of the judge's activities, as set forth in Canon 1. See Commentary for Section 4B regarding use of the phrase "subject to the requirements of this Code."
+*Reference*: Minutes of the Judiciary Standards Committee on 11/14/08, 02/27/09, 06/09/09, 08/28/09, and 03/26/10.
 
-> **(2) A judge may, subject to the requirements of this Code, hold and manage investments of the judge and member of the judge's family,* including real estate, and engage in other remunerative activity.**
+## RULE 4.3 Political and Campaign Activities of Judicial Candidates in Public Elections
 
-Commentary:
+A. A judicial candidate* :
 
-This Section provides that, subject to the requirements of this Code, a judge may hold and manage investments owned solely by the judge, investments owned solely by a member or members of the judge's family, and investments owned jointly by the judge and members of the judge's family.
+> (1) shall act at all times in a manner consistent with the impartiality,* integrity,* and independence* of the judiciary;
 
-> **(3) A judge shall not serve as an officer, director, manager, general partner, advisor or employee of any business entity except that a judge may, subject to the requirements of this Code, manage and participate in:**
+> 
 
-> > **(a) a business closely held by the judge or member of the judge's family,* or**
+> (2) shall take reasonable measures to ensure that other persons do not undertake on behalf of the candidate activities, other than those described in Rule 4.6, that the candidate is prohibited from doing by Rule 4.2; and
 
-> > **(b) a business entity primarily engaged in investment of the financial resources of the judge or members of the judge's family.**
+> (3) shall not knowingly* misrepresent the identity, qualifications, present position or other fact concerning the candidate or an opponent.
 
-Commentary:
+(B) A judicial candidate* may, except as prohibited by law:*
 
-Subject to the requirements of this Code, a judge may participate in a business that is closely held either by the judge alone, by members of the judge's family, or by the judge and members of the judge's family.
+> (1) speak on behalf of his or her candidacy through any medium, including advertisements, websites, or other campaign literature, whether or not at a gathering sponsored by a political organization;
 
-Although participation by a judge in a closely-held family business might otherwise be permitted by Section 4D(3), a judge may be prohibited from participation by other provisions of this Code when, for example, the business entity frequently appears before the judge's court or the participation requires significant time away from judicial duties. Similarly, a judge must avoid participating in a closely-held family business if the judge's participation would involve misuse of the prestige of judicial office.
+> 
 
-> **(4) A judge shall manage the judge's investments and other financial interests to minimize the number of cases in which the judge is disqualified. As soon as the judge can do so without serious financial detriment, the judge shall divest himself or herself of investments and other financial interests that might require frequent disqualification.**
+> (2) speak through any medium, including advertisements, websites, or other campaign literature, on behalf of measures to improve the law, the legal system, or the administration of justice, whether or not at a gathering sponsored by a political organization; or
 
-> **(5) A judge shall not accept, and shall urge members of the judge's family residing in the judge's household,* not to accept, a gift, bequest, favor or loan from anyone except for:**
+> (3) speak in regard to opponents for the same judicial office.
 
-Commentary:
+*Reference*: Minutes of the Judiciary Standards Committee on 02/27/09, 06/09/09, 08/28/09, and 03/26/10.
 
-Section 4D(5) does not apply to contributions to a judge's campaign for judicial office, a matter governed by Canon 5.
+## RULE 4.4 Activities of Judicial Candidates for Appointive Judicial Office.
 
-Because a gift, bequest, favor or loan to a member of the judge's family residing in the judge's household might be viewed as intended to influence the judge, a judge must inform those family members of the relevant ethical constraints upon the judge in this regard and discourage those family members from violating them. A judge cannot, however, reasonably be expected to know or control all of the financial or business activities of all family members residing in the judge's household.
+A. A judicial candidate* for appointment to judicial office shall not solicit or accept funds, personally or through a committee or otherwise, to support his or her candidacy.
 
-> > **(a) a gift incident to a public testimonial, books, tapes and other resource materials supplied by publishers on a complimentary basis for official use, or an invitation to the judge and the judge's spouse or guest to attend a bar-related function or an activity devoted to the improvement of the law,* the legal system or the administration of justice;**
+B. A judicial candidate for appointment to judicial office shall not engage in any political activity to secure the appointment except that such persons may:
 
-Commentary:
+> (1) communicate with the appointing or confirming authority, including any selection or nominating commission or other agency designated to screen candidates;
 
-Acceptance of an invitation to a law-related function is governed by Section 4D(5)(a); acceptance of an invitation paid for by an individual lawyer or group of lawyers is governed by Section 4D(5)(h).
+> 
 
-A judge may accept a public testimonial or gift incident thereto only if the donor organization is a professional legal organization interested in the promotion of justice, and the testimonial and gift are otherwise in compliance with other provisions of this Code. See Sections 4A(1) and 2B.
+> (2) seek support or endorsement for the appointment from organizations that regularly make recommendations for reappointment or appointment to the office, and from individuals to the extent requested or required by those specified in paragraph (B)(1);
 
-> > **(b) a gift, award or benefit incident to the business, profession or other separate activity of a spouse or other family member of a judge residing in the judge's household, including gifts, awards and benefits for the use of both the spouse or other family member and the judge (as spouse or family member), provided the gift, award or benefit could not reasonably be perceived as intended to influence the judge in the performance of judicial duties;**
+> (3) provide to those specified in paragraphs (B)(1) and (2) information as to the person's qualifications for the office; and
 
-> > **(c) ordinary social hospitality;**
+> (4) contact lawyers and others for expressions of support to be submitted to the appointing authority identified in paragraph (B)(1) and may distribute personal and professional information in the form of resumes that describe the person's qualifications for office.
 
-> > **(d) a gift from a relative or friend, for a special occasion, such as a wedding, anniversary or birthday, if the gift is fairly commensurate with the occasion and the relationship;**
+## COMMENT
 
-Commentary:
+[1] Paragraph (B)(2) provides a limited exception to the restrictions imposed by Rule 4.2(A). Under paragraph (B)(2), candidates seeking reappointment to the same judicial office or appointment to another judicial office may apply for the appointment and seek appropriate support.
 
-A gift to a judge, or to a member of the judge's family living in the judge's household, that is excessive in value raises questions about the judge's impartiality and the integrity of the judicial office and might require disqualification of the judge where disqualification would not otherwise be required. See, however, Section 4D(5)(e).
+[2] When seeking support or endorsement, or when communicating directly with an appointing, confirming, or nominating authority, a candidate for appointive judicial office must not make any pledges, promises, or commitments that are inconsistent with the impartial performance of the adjudicative duties of the office. See Rule 4.2(A).
 
-> > **(e) a gift, bequest, favor or loan from a relative or close personal friend whose appearance or interest in a case would in any event require disqualification under Section 3E;**
+*Reference*: Minutes of the Judiciary Standards Committee on 02/27/09, 06/09/09, 08/28/09, and 03/26/10.
 
-> > **(f) a loan from a lending institution in its regular course of business on the same terms generally available to persons who are not judges;**
+## RULE 4.5 Activities of Judges Who Become Candidates for Nonjudicial Office
 
-> > **(g) a scholarship or fellowship awarded on the same terms and based on the same criteria applied to other applicants; or**
+A. A judge shall resign from judicial office upon becoming a candidate for a nonjudicial elective office, except that the judge may continue to hold judicial office while being a candidate for election to or serving as a delegate in a state constitutional convention.
 
-> > **(h) any other gift, bequest, favor or loan, only if: the donor is not a party or other person who has come or is likely to come or whose interests have come or are likely to come before the judge; and, if its value exceeds $150.00, the judge reports it in the same manner as the judge reports compensation in Section 4H.**
+B. Upon becoming a candidate for nonjudicial appointive office, a judge is not required to resign from judicial office, provided that the judge complies with the other provisions of this Code.
 
-Commentary:
+## COMMENT
 
-Section 4D(5)(h) prohibits judges from accepting gifts, favors, bequests or loans from lawyers or their firms if they have come or are likely to come before the judge; it also prohibits gifts, favors, bequests or loans from clients of lawyers or their firms when the clients' interests have come or are likely to come before the judge.
+[1] In campaigns for nonjudicial elective public office, candidates may make pledges, promises, or commitments related to positions they would take and ways they would act if elected to office. Although appropriate in nonjudicial campaigns, this manner of campaigning is inconsistent with the role of a judge, who must remain fair and impartial to all who come before him or her. The potential for misuse of the judicial office, and the political promises that the judge would be compelled to make in the course of campaigning for nonjudicial elective office, together dictate that a judge who wishes to run for such an office must resign upon becoming a candidate. For purposes of this rule, a person becomes a candidate for nonjudicial office as soon the person circulates a petition of candidacy, makes a public announcement of candidacy, declares or files as a candidate with the election or appointment authority, authorizes, or where permitted, engages in solicitation or acceptance of contributions or support, or is nominated for election or appointment to office.
 
-**E****. Fiduciary Activities.**
+[2] The "resign to run" rule set forth in paragraph (A) ensures that a judge cannot use the judicial office to promote his or her candidacy, and prevents post-campaign retaliation from the judge in the event the judge is defeated in the election. There is a limited exception to the rule to reflect the unique circumstances related to seeking election to or serving as a delegate to a state constitutional convention. When a judge is seeking appointive nonjudicial office, however, the dangers are not sufficient to warrant imposing the "resign to run" rule.
 
-> **(1) A judge shall not serve as executor, administrator or other personal representative, trustee, guardian, attorney in fact or other fiduciary,* except for the estate, trust or person of a member of the judge's family,* and then only if such service will not interfere with the proper performance of judicial duties.**
+*Reference*: Minutes of the Judiciary Standards Committee on 11/14/08, 02/27/09, 06/09/09, 08/28/09, and 03/26/10.
 
-> **(2) A judge shall not serve as a fiduciary* if it is likely that the judge as a fiduciary will be engaged in proceedings that would ordinarily come before the judge, or if the estate, trust or ward becomes involved in adversary proceedings in the court on which the judge serves or one under its appellate jurisdiction.**
+## RULE 4.6 Campaign Committees
 
-> **(3) The same restrictions on financial activities that apply to a judge personally also apply to the judge while acting in a fiduciary* capacity.**
+A judicial candidate* shall not directly and personally solicit or accept campaign contributions or directly and personally solicit publicly stated support. A candidate may establish committees of responsible persons to conduct campaigns for the candidate through media advertisements, brochures, mailings, candidate forums and other means not prohibited by law. Such committees may solicit and accept reasonable campaign contributions, manage the expenditure of funds for the candidate's campaign and obtain public statements of support for his or her candidacy. While a candidate may not directly and personally solicit contributions or public statements of support, the candidate may orally solicit contributions or publicly stated support in front of large groups or organizations consisting, for example, of audiences of 25 or more people. The candidate's actual signature or a reproduction of the signature may appear on letters or other printed or electronic materials distributed by the committee which solicit contributions or publicly stated support from individuals or large groups. Solicitations bearing the candidate's signature must direct contributions to be sent to the address of the candidate's campaign committee and not that of the candidate. The candidate must take reasonable measures to ensure the names and responses, or lack thereof, of the recipients of solicitations for contributions will not be disclosed to the candidate. Campaign committees are not prohibited from soliciting and accepting reasonable campaign contributions and public support from lawyers. A candidate's committees may solicit contributions and public support for the candidate's campaign no earlier than one year before an election and no later than 90 days after the last election in which the candidate participates during the election year.
 
-Commentary:
+## COMMENT
 
-The Effective Date for Compliance provision of this Code postpones the time for compliance with certain provisions of this Section in some cases.
+[1] This rule seeks to insulate candidates for judicial office from personal contacts with contributors or public supporters that may lead to allegations of bias or lack of impartiality if the contributor or supporter should later appear before the judge. As a result, candidates are prohibited from directly and personally soliciting contributions or publicly stated support. This limitation is intended to minimize the occurrence of direct personal contacts with individual contributors or public supporters. However, because the activity is more removed and less likely to result in specific knowledge about any individual contributions or expressions of public support, a candidate is permitted to affix the candidate's signature, or a reproduction of the signature, to printed or electronic material soliciting contributions or support. While this rule allows a candidate to solicit contributions or publicly stated support from large groups or organizations under certain circumstances, Rule 4.2(A)(1)(d) continues to prohibit a candidate from seeking, accepting, or using an endorsement or letter of support from a political organization. In soliciting contributions or publicly stated support from large groups or organizations, a candidate should limit such activity to audiences of 25 or more people. Solicitation activity involving audiences lesser in number increases the possibility of direct personal contact with individual attendees and risks allegations of bias or lack of impartiality if the attendee should later appear before the judge. This rule permits a candidate, other than a candidate for appointment, to establish campaign committees to solicit and accept public support and reasonable financial contributions. At the start of the campaign, the candidate must instruct his or her campaign committees to solicit or accept only contributions that are reasonable under the circumstances. Though not prohibited, campaign contributions of which a judge has knowledge, made by lawyers or others who appear before the judge, may be relevant to disqualification under Rule 2.11.
 
-The restrictions imposed by this Canon may conflict with the judge's obligation as a fiduciary .For example, a judge should resign as trustee if detriment to the trust would result from divestiture of holdings the retention of which would place the judge in violation of Section 4D(4).
+[2] Campaign committees established under this rule should manage campaign finances responsibly, avoiding deficits that might necessitate post-election fund-raising, to the extent possible.
 
-> **F. Service as Arbitrator or Mediator. A judge shall not act as an arbitrator or mediator or otherwise perform judicial functions in a private capacity unless expressly authorized by** **law*.**
+[3] This rule does not prohibit a candidate from initiating an evaluation by a judicial selection commission or bar association, or, subject to the requirements of this Code, from responding to a request for information from any organization, or from directly and personally soliciting signatures for the candidate's nominating petition.
 
-Commentary:
-
-Section 4F does not prohibit a judge from participating in arbitration, mediation or settlement conferences performed as part of judicial duties. Section 4F does not apply to surrogate judges pursuant to Compliance Section A. For the purposes of Section 4F, service as a tribal judge by a county or district judge, with the approval of the Supreme Court, is not considered the performance of judicial functions in a private capacity.
-
-**G****. Practice of Law. A judge shall not practice law. Notwithstanding this prohibition, a judge may act pro se and may, without compensation, give legal advice to and draft or review documents for a member of the judge's family*.**
-
-Commentary:
-
-This prohibition refers to the practice of law in a representative capacity and not in a pro se capacity. A judge may act for himself or herself in all legal matters, including matters involving litigation and matters involving appearances before or other dealings with legislative and other governmental bodies. However, in so doing, a judge must not abuse the prestige of office to advance the interests of the judge or the judge's family. See Section 2(B).
-
-The Code allows a judge to give legal advice to and draft legal documents for members of the judge's family, so long as the judge receives no compensation. A judge must not, however, act as an advocate or negotiator for a member of the judge's family in a legal matter.
-
-For purposes of the prohibition under this Canon and N. D. Const. art. VI, � 10, against the practice of law, service in a judge advocate position in a military reserve or guard unit may constitute the practice of law, unless the duties are judicial in nature.
-
-**H****. Compensation, Reimbursement and Reporting.**
-
-> **(1) Compensation and Reimbursement. A judge may receive compensation and reimbursement of expenses for the extra-judicial activities permitted by this Code, if the source of such payments does not give the appearance of influencing the judge's performance of judicial duties or otherwise give the appearance of impropriety.**
-
-> > **(a) Compensation shall not exceed a reasonable amount nor shall it exceed what a person who is not a judge would receive for the same activity.**
-
-> > **(b) Expense reimbursement shall be limited to the actual cost of travel, food and lodging reasonably incurred by the judge and, where appropriate to the occasion, by the judge's spouse or guest. Any payment in excess of such an amount is compensation.**
-
-> **(2) Public Reports. A judge shall report the date, place and nature of any activity for which the judge received compensation, and the name of the payor and the amount of compensation so received. Compensation or income of a spouse attributed to the judge by operation of a community property law is not extra-judicial compensation to the judge. The judge's report shall be made at least annually and shall be filed as a public document in the office of the clerk of the supreme court and must be retained for a period of not less than ten years.**
-
-Commentary:
-
-See Section 4D(5) regarding reporting of gifts, bequests and loans.
-
-The Code does not prohibit a judge from accepting honoraria or speaking fees provided that the compensation is reasonable and commensurate with the task performed. A judge should ensure, however, that no conflicts are created by the arrangement. A judge must not appear to trade on the judicial position for personal advantage. Nor should a judge spend significant time away from court duties to meet speaking or writing commitments for compensation. In addition, the source of the payment must not raise any question of undue influence or the judge's ability or willingness to be impartial.
-
-**I****. Disclosure of a judge's income, debts, investments or other assets is required only to the extent provided in this Canon and in Sections 3E and law*.**
-
-Commentary:
-
-Section 3E requires a judge to disqualify himself or herself in any proceeding in which the judge has an economic interest. See "economic interest" as explained in the Terminology Section.Section 4D requires a judge to refrain from engaging in business and from financial activities that might interfere with the impartial performance of judicial duties; Section 4H requires a judge to report all compensation the judge received for activities outside judicial office. A judge has the rights of any other citizen, including the right to privacy of the judge's financial affairs, except to the extent that limitations established by law are required to safeguard the proper performance of the judge's duties.
-
-*See Terminology, "law."
-*See Terminology, "member(s) of the judge's family."
-*See Terminology, "member of the judge's family residing in the judge's household."
-*See Terminology, "fiduciary."
+*Reference*: Minutes of the Judiciary Standards Committee on 08/28/09 and 06/15/10.
