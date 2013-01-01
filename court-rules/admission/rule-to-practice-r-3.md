@@ -24,9 +24,11 @@ A. Pro Hac Vice Admission. Pro hac vice admission is required for all nonresiden
 
 > > > (3) whether the attorney is under any restriction or probation in the practice of law in any jurisdiction in which the attorney is licensed;
 
-> > > (4) whether the attorney is now or has ever been suspended or disbarred from a court in any jurisdiction; and
+> > > (4) whether the attorney is now or has ever been suspended or disbarred from a court in any jurisdiction;
 
-> > > (5) the number of North Dakota actions in which the nonresident attorney has appeared during the prior three years, and whether the attorney has ever registered under this rule.
+> > > (5) the number of North Dakota actions in which the nonresident attorney has appeared during the prior three years, and whether the attorney has ever registered under this rule; and
+
+> > > (6) that the required fee has been remitted to the State Board of Law Examiners.
 
 > 2. The motion requesting permission to appear must be filed no later than 45 days after service of the pleading, motion, or other paper.
 
