@@ -10,7 +10,7 @@
 
 > > > (ii) command each person to whom it is directed to do the following at a specified time and place: attend and testify; produce designated documents, electronically stored information, or tangible things in that person's possession, custody or control; or permit the inspection of premises; and
 
-> > > (iii) set out the text of the notice in Rule 45(f).
+> > > (iii) if the subpoena seeks only pretrial or prehearing production of documents, electronically stored information, or tangible things or the inspection of premises, set out the text of the notice in Rule 45(f).
 
 > > (B) Command to Attend a Deposition; Notice of the Recording Method. A subpoena commanding attendance at a deposition must state the method for recording the testimony.
 
@@ -20,17 +20,7 @@
 
 > (2) Issued by Whom. The clerk shall issue a subpoena in the name of the court for the county in which the action is filed, signed and sealed but otherwise blank, to a party who requests it. That party shall complete it before service. An attorney for a party also may issue a subpoena, which must be signed by the attorney, include the attorney's office address and identify the party the attorney represents.
 
-> (3) Subpoena in Out-of-State Action.
-
-> > (A) "State" Defined. "State" means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands, a federally recognized Indian tribe, or any territory or insular possession subject to the jurisdiction of the United States.
-
-> > (B) In General. The clerk, may issue a subpoena under seal of the court to a party involved in a civil action pending in another state if:
-
-> > > (i) the party's attorney files proof of service of notice under Rule 45 (b)(2); or
-
-> > > (ii) the party files a letter of request from a court of the other state.
-
-> > (C) Requirements. The subpoena must be issued in the name of the court for the county where the subpoena will be served. The subpoena may be used and discovery obtained within this state in the same manner and subject to the same conditions and limitations as if the action were pending within this state. Any dispute regarding the subpoena, or discovery demanded, needing judicial involvement must be submitted to the court for the county where the subpoena issued.
+> (3) Subpoena in Out-of-State Action. N.D.R.Ct. 5.1 defines the procedure for discovery or depositions in an out-of-state action.
 
 **(b) Service; Notice.**
 
@@ -104,7 +94,7 @@
 
 > > (C) Electronically Stored Information Produced in Only One Form. The person responding need not produce the same electronically stored information in more than one form.
 
-> > (D) Inaccessible Electronically Stored Information. The person responding need not provide discovery of electronically stored information from sources that the person identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or to quash, the person from whom discovery is sought must show that the information sought is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(2)(A). The court may specify conditions for discovery.
+> > (D) Inaccessible Electronically Stored Information. The person responding need not provide discovery of electronically stored information from sources that the person identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or to quash, the person from whom discovery is sought must show that the information sought is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(1)(B). The court may specify conditions for discovery.
 
 > (2) Claiming Privilege or Protection.
 
@@ -118,7 +108,7 @@
 
 **(e) Contempt.** The issuing court may hold in contempt a person who, having been served, fails without adequate excuse to obey the subpoena. A nonparty's failure to obey must be excused if the subpoena purports to require the nonparty to attend or produce at a place outside the limits of Rule 45(c)(3).
 
-**(f) Notice.** All subpoenas commanding pretrial or prehearing production of documents, electronically stored information, or tangible things or the inspection of premises must contain the following notice:
+**(f) Notice.** All subpoenas commanding only pretrial or prehearing production of documents, electronically stored information, or tangible things or the inspection of premises must contain the following notice:
 
 > "You may object to this subpoena by sending or delivering a written objection, stating your valid reason, to [Insert the name and address of the party, or attorney representing the party seeking production of documents, electronically stored information, or tangible things or the inspection of premises]. Any objection must be received within ten days after you receive the subpoena. If the time specified in the subpoena for compliance is less than ten days, any objection must be received at least 24 hours before the time specified for compliance.
 
