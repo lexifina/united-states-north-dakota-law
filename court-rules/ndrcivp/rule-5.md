@@ -64,11 +64,25 @@
 
 > (2) Initiating Pleading.
 
-> > (A) The summons and complaint, or other initiating pleading, must be filed before a subpoena may be issued.
+> > (A) The Summons and Complaint.
 
-> > (B) The plaintiff must serve notice of filing the complaint or initiating pleading on the defendant or respondent.
+> > > (i) The summons and complaint, or other initiating pleading, must be filed before a subpoena may be issued. Unless otherwise authorized by rule or statute, a party seeking to file an initiating pleading must provide proof that the pleading was served under Rule 4. The proof of service must be filed with the initiating pleading.
 
-> > (C) Within a reasonable time after service of the notice of filing the complaint or initiating pleading, the defendant or respondent must file the answer and notify the plaintiff of the filing.
+> > > (ii) The plaintiff must serve notice of filing the complaint or initiating pleading on the defendant or respondent.
+
+> > > (iii) The defendant may demand that the plaintiff file the complaint.
+
+> > > > - Service of the demand must be made under Rule 5(b) on the plaintiff's attorney or under Rule 4(d) on the plaintiff if the plaintiff is not represented by an attorney.
+
+> > > > - In cases with multiple defendants, service of a demand by one defendant is effective for all the defendants.
+
+> > > > - If the plaintiff does not file the complaint within 20 days after service of the demand, service of the summons is void.
+
+> > > > - The demand must contain notice that if the complaint is not filed within 20 days, service of the summons will be void, unless, after motion made within 60 days after service of the demand for filing, the court finds excusable neglect.
+
+> > > (iv) The defendant may file the summons and complaint, and the costs incurred on behalf of the plaintiff may be taxed as provided in Rule 54(e).
+
+> > (B) The Answer. Within a reasonable time after service of the notice of filing the complaint or initiating pleading, the defendant or respondent must file the answer and notify the plaintiff of the filing.
 
 > (3) Discovery Materials. A party must not file discovery materials with the clerk unless:
 
