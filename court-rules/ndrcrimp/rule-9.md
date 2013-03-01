@@ -4,7 +4,7 @@
 
 **(b) Form.**
 
-> (1) Warrant. The warrant must conform to Rule 4(b)(1) except that it must be signed by the clerk, describe the offense charged in the indictment or information, and command that the defendant be arrested and brought before the court. The court may fix the amount of bail and endorse it on the warrant.
+> (1) Warrant. The warrant must conform to Rule 4(b)(1), describe the offense charged in the indictment or information, and command that the defendant be arrested and brought before the court. The court may fix the amount of bail and endorse it on the warrant.
 
 > (2) Summons. The summons must be in the same form as a warrant except that it must require the defendant to appear before the court at a stated time and place.
 
@@ -13,3 +13,5 @@
 > (1) Execution or Service. The warrant must be executed or the summons served as provided in Rule 4(c)(1) and (2).
 
 > (2) Return. A warrant or summons must be returned in accordance with Rule 4(d).
+
+**(d) Warrant or Summons by Telephone or Other Means.** In accordance with Rule 4.1, the magistrate may issue a warrant or summons based on information communicated by telephone or other reliable electronic means.
