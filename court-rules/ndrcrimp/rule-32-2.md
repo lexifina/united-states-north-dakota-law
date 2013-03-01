@@ -6,13 +6,17 @@
 
 > (2) Additional Conditions. Subject to the court's approval after due consideration of the victim's views and upon a showing of substantial likelihood that a conviction could be obtained and that the benefits to society from rehabilitation outweigh any harm to society from suspending criminal prosecution, the agreement may specify additional conditions to be observed by the defendant during the period, including:
 
+> 
+
 > > (A) that the defendant not engage in specified activities, conduct, and associations;
 
 > > (B) that the defendant participate in, and if appropriate successfully complete, a rehabilitation program, which may include treatment, counseling, training, and education;
 
-> > (C) that the defendant make restitution in a specified manner for harm or loss caused by the crime charged; and
+> > (C) that the defendant make restitution in a specified manner for harm or loss caused by the crime charged;
 
-> > (D) that the defendant perform specified community service.
+> > (D) that the defendant pay specified fees or costs;
+
+> > (E) that the defendant perform specified community service.
 
 > (3) Limitations on Agreements. The agreement may not specify a period longer or any condition other than could be imposed upon probation after conviction of the crime charged.
 
