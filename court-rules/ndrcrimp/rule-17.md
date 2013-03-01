@@ -22,11 +22,13 @@
 
 > (2) Witness Outside State. Service on a witness outside this state may be made only as provided by law.
 
+> (3) Subpoena in Out-of-State Action. N.D.R.Ct. 5.1 defines the procedure for discovery or depositions in an out-of-state action.
+
 **(f) Issuing a Deposition Subpoena.**
 
 > (1) Issuance. An order to take a deposition authorizes the clerk of court or a magistrate to issue a subpoena for any witness named or described in the order.
 
-> (2) Place. After considering the convenience of the witness and the parties, the court may order--and the subpoena may require--the witness to appear anywhere the court designates.
+> (2) Place. After considering the convenience of the witness and the parties, the court may order—and the subpoena may require—the witness to appear anywhere the court designates.
 
 **(g) Contempt.** Failure by any witness without adequate excuse to obey a subpoena served upon that witness may be a contempt of the court from which the subpoena issued.
 
