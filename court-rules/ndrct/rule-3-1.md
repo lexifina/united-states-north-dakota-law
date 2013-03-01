@@ -14,7 +14,7 @@
 
 **(g) File Numbers.** The clerk, at the time of the filing of a case and at the time of the filing of any responsive pleading, must assign a file number to the case and immediately notify the attorney of record of the assigned file number. Thereafter, all documents and pleadings to be filed must bear the assigned file number on the front or title page in the upper righthand portion of the document to be filed.
 
-**(h) Proof of Service Required.** Proof of service must accompany pleadings and documents submitted to the clerk for filing.
+**(h) Proof of Service Required.** Proof of service must accompany pleadings and documents submitted to the clerk for filing, unless a rule or statute requires a document to be filed before it is served.
 
 **(i) Privacy Protection.** Parties must follow privacy protection instructions in N.D.R.Ct. 3.4 when making filings with the court. Court personnel have no duty to review documents for compliance with N.D.R.Ct. 3.4.
 
