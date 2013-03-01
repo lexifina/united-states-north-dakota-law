@@ -64,19 +64,7 @@
 
 > > (G) If the action involves real estate and service is by publication, include the additional information required by Rule 4(e)(8).
 
-> (2) Summons Served With Complaint. A copy of the complaint must be served with the summons, except when service is by publication under Rule 4(e).
-
-> (3) Summons Served and Complaint Not Filed; Demand to File the Complaint. The defendant may serve a written demand on the plaintiff to file the complaint as follows:
-
-> > (A) service of the demand must be made under Rule 5(b) on the plaintiff's attorney or under Rule 4(d) on the plaintiff if the plaintiff is not represented by an attorney;
-
-> > (B) in cases with multiple defendants, service of a demand by one defendant is effective for all the defendants;
-
-> > (C) if the plaintiff does not file the complaint within 20 days after service of the demand, service of the summons is void; and
-
-> > (D) the demand must contain notice that if the complaint is not filed within 20 days, service of the summons is void under this rule, unless, after motion made within 60 days after service of the demand for filing, the court finds excusable neglect.
-
-> (4) The defendant may file the summons and complaint, and the costs incurred on behalf of the plaintiff may be taxed as provided in Rule 54(e).
+> (2) Copy of Complaint. A copy of the complaint must be served with the summons, except when service is by publication under Rule 4(e).
 
 **(d) Personal Service.**
 
@@ -254,6 +242,6 @@
 
 > (4) contain the return receipt, if any, attached to the affidavit.
 
-**(l) Effect of Mail or Delivery Refusal.** If a summons and complaint or other process is mailed or sent with delivery restricted and requiring a receipt signed by the addressee, the addressee's refusal to accept the mail or delivery constitutes delivery. Return of the mail or delivery bearing an official indication on the cover that delivery was refused by the addressee is prima facie evidence of the refusal.
+**(l) Effect of Mail or Delivery Refusal.** If a summons and complaint or other process is mailed or sent with delivery restricted and requiring a receipt signed by the addressee, the addressee's refusal to accept the mail or delivery constitutes delivery. Return of the mail or delivery bearing an official indication on the cover that delivery was refused by the addressee is prima facie evidence of the refusal. Service is complete on the date of refusal.
 
 **(m) Service Under Statute.** If a statute requires service and does not specify a method of service, service must be made under this rule.
