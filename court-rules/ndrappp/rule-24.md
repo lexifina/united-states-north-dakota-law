@@ -4,7 +4,7 @@
 
 > (1) Statement Permitted. In a criminal case in which counsel representing an indigent defendant has submitted a brief, the indigent defendant may file a statement of additional grounds for review to identify and discuss matters that the indigent defendant believes were not adequately addressed in the brief filed by counsel.
 
-> (2) Length and Legibility The statement may not exceed 20 pages and may be handwritten so long as it is legible.
+> (2) Length and Legibility The statement may not exceed 16 pages and may be handwritten so long as it is legible.
 
 > (3) Identification of Errors. The court will not consider an indigent defendant's statement of additional grounds for review if it does not inform the court of the nature and occurrence of alleged errors. Reference to the record and citation to authority is required.
 
