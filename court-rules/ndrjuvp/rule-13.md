@@ -14,6 +14,8 @@
 
 > (2) Witness Outside State. Service on a witness outside this state may be made only as provided by law.
 
+> (3) Subpoena in Out-of-State Action. N.D.R.Ct. 5.1 defines the procedure for discovery or depositions in an out-of-state action.
+
 **(d) Producing Documents and Objects.** A subpoena may order the witness to produce any books, papers, documents, data, or other objects the subpoena designates. The court may direct the witness to produce the designated items in court before the adjudication or disposition or before the items are to be offered in evidence. When the items arrive, the court may permit the parties and their attorneys to inspect all or part of them.
 
 **(e) Subpoena for Deposition.**
