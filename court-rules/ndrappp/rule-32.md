@@ -36,9 +36,9 @@
 
 > **(7) Page and Type-Volume Limitations.**
 
-> > **(A) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used,a principal brief may not exceed 10,500 words, and a reply brief may not exceed 2,500 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
+> > **(A) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used,a principal brief may not exceed 8,000 words, and a reply brief may not exceed 2,000 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
 
-> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a principal brief may not exceed 40 pages, and a reply brief may not exceed ten pages, excluding the table of contents, the table of citations, and any addendum.
+> > **(B) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a principal brief may not exceed 32 pages, and a reply brief may not exceed eight pages, excluding the table of contents, the table of citations, and any addendum.
 
 > > **(C) Word and Page Limit for N.D.R.Civ.P. 54(b) Certification.** If proportionately spaced typeface is used, an argument on the appropriateness of N.D.R.Civ.P. 54(b) certification may not exceed 1,250 words. If monospaced typeface is used, an argument may not exceed five pages. Word and page limits for Rule 54(b) certification are in addition to the limits set forth in (7)(A) and (7)(B).
 
