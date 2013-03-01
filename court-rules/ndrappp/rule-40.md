@@ -18,10 +18,10 @@
 
 **(b) Form of Petition; Length.** A petition for rehearing must comply in form with Rule 32. A petition for rehearing must contain all applicable items listed in Rule 28(b). Petitions for rehearing must comply with the following length requirements:
 
-> **(1) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used, a petition for rehearing may not exceed 2,500 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
+> **(1) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used, a petition for rehearing may not exceed 2,000 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
 
 > 
 
-> **(2) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a petition for rehearing may not exceed ten pages, excluding the table of contents, the table of citations, and any addendum.
+> **(2) Page Limit for Monospaced Typeface.** If monospaced typeface is used, a petition for rehearing may not exceed eight pages, excluding the table of contents, the table of citations, and any addendum.
 
 **(c) Service and Filing.** Copies of a petition for rehearing must be served and filed as prescribed by Rule 31(b).
