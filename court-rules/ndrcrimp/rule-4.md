@@ -10,6 +10,8 @@
 
 > (4) Additional Warrants or Summonses. A magistrate may issue more than one warrant or summons on the same complaint.
 
+> (5) Warrant or Summons by Telephone or Other Reliable Electronic Means. In accordance with Rule 4.1, the magistrate may issue a warrant or summons based on information communicated by telephone or other reliable electronic means.
+
 **(b) Form.**
 
 > (1) Warrant. A warrant must:
@@ -26,19 +28,19 @@
 
 > > (F) command the defendant be arrested and brought before the nearest available magistrate.
 
-> > The warrant may also have endorsed upon it the recommended or acceptable amount of bail if the offense is bailable.
+> The warrant may also have endorsed upon it the recommended or acceptable amount of bail if the offense is bailable.
 
 > (2) Summons. A summons must be in the same form as the warrant except that it must requirethe defendant to appear before a magistrate at a stated time and place and must inform the defendant that if the defendant fails to appear, an arrest warrant will issue.
 
 **(c) Execution; Service.**
 
-> (1) Execution of Warrant. The warrant is directed to all peace officers of this state and may be executed only by a peace officer. It is executed by the arrest of the defendant and may be executed in any county of the state by any peace officer of this state. Upon arrest, an officer possessing the warrant must show it to the defendant immediately upon request. If the officer does not possess the warrant or a copy at the time of the arrest, the officer must inform the defendant of the warrant's existence and of the offense charged and, at the defendant's request must show the warrant or a copy to the defendant as soon as possible.
+> (1) Execution of Warrant. The warrant is directed to all peace officers of this state and may be executed only by a peace officer. It is executed by the arrest of the defendant and may be executed in any county of the state by any peace officer of this state. Upon arrest, an officer possessing the original or a duplicate original warrant must show it to the defendant immediately upon request. If the officer does not possess the warrant at the time of the arrest, the officer must inform the defendant of the warrant's existence and of the offense charged and, at the defendant's request must show the original or a duplicate original warrant or a copy to the defendant as soon as possible.
 
 > (2) Service of Summons. The summons must be served in the manner provided for service of a summons in a civil action. Any person authorized to serve a summons in a civil action may serve a summons.
 
 **(d) Return.**
 
-> (1) After executing a warrant, the officer must return it to the magistrate before whom the defendant is brought in accordance with Rule 5. At the request of the prosecuting attorney, an unexecuted warrant must be returned to and canceled by the magistrate who issued it.
+> (1) After executing a warrant, the officer must return it to the magistrate before whom the defendant is brought in accordance with Rule 5. The officer may do so by reliable electronic means. At the request of the prosecuting attorney, an unexecuted warrant must be returned to and canceled by the magistrate who issued it.
 
 > (2) The person to whom a summons is delivered for service must return it to the magistrate before whom the summons is returnable on or before the return day.
 
