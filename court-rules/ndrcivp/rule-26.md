@@ -16,17 +16,17 @@
 
 > (1) In General.
 
-> > (A) Scope. Unless otherwise limited by court order, the scope of discovery is as follows: Parties may obtain discovery regarding any nonprivileged matter that is relevant to any party's claim or defense, including the existence, description, nature, custody, condition, and location of any documents or other tangible things and the identity and location of persons who know of any discoverable matter. For good cause, the court may order the discovery of any matter relevant to the subject matter involved in the action. Relevant information need not be admissible at the trial if the discovery appears reasonably calculated to lead to the discovery of admissible evidence. All discovery is subject to the limitations imposed by Rule 26(b)(1)(B)(i).
+> > (A) Scope. Unless otherwise limited by court order, the scope of discovery is as follows: Parties may obtain discovery regarding any nonprivileged matter that is relevant to any party's claim or defense, including the existence, description, nature, custody, condition, and location of any documents, electronically stored information, or other tangible things and the identity and location of persons who know of any discoverable matter. For good cause, the court may order the discovery of any matter relevant to the subject matter involved in the action. Relevant information need not be admissible at the trial if the discovery appears reasonably calculated to lead to the discovery of admissible evidence. For the purposes of the discovery rules, the phrase "electronically stored information" includes reasonably accessible metadata that will enable the discovering party to have the ability to access such information as the date sent, date received, author, and recipients. The phrase does not include other metadata unless the parties agree otherwise or the court orders otherwise upon motion of a party and a showing of good cause for the production of certain metadata. All discovery is subject to the limitations imposed by Rule 26(b)(1)(B)(i).
 
 > > (B) Limitations on Frequency and Extent.
 
 > > > (i) When Required. On motion or on its own, the court must limit the frequency or extent of discovery otherwise allowed by these rules if it determines that:
 
-> > > > -- discovery sought is unreasonably cumulative or duplicative, or it can be obtained from some other source that is more convenient, less burdensome, or less expensive;
+> > > > —discovery sought is unreasonably cumulative or duplicative, or it can be obtained from some other source that is more convenient, less burdensome, or less expensive;
 
-> > > > -- the party seeking discovery has had ample opportunity to obtain the information by discovery in the action; or
+> > > > —the party seeking discovery has had ample opportunity to obtain the information by discovery in the action; or
 
-> > > > -- the burden or expense of the proposed discovery outweighs its likely benefit, considering the needs of the case, the amount in controversy, the parties' resources, the importance of the issues at stake in the action, and the importance of the discovery in resolving the issues.
+> > > > —the burden or expense of the proposed discovery outweighs its likely benefit, considering the needs of the case, the amount in controversy, the parties' resources, the importance of the issues at stake in the action, and the importance of the discovery in resolving the issues.
 
 > > > (ii) Specific Limitations on Electronically Stored Information. A party need not provide discovery of electronically stored information from sources that the party identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or for a protective order, the party from whom discovery is sought must show that the information is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(1)(B). The court may specify conditions for the discovery.
 
@@ -118,37 +118,37 @@
 
 > > (B) the identity of each person expected to be called as an expert witness at trial, the subject matter on which the person is expected to testify, and the substance of the person's testimony.
 
-**(f) Discovery Conference.**
+**(f) Discovery Meeting, Discovery Conference, Discovery Plan.**
 
-> (1) Conference Timing. At any time after an action has been filed, the court may order the parties' attorneys to appear for a discovery conference.
+> (1) Discovery Meeting. No earlier than 40 days after the complaint is filed in an action, any party's attorney or a self-represented party may request in writing a meeting on the subject of discovery, including the discovery of electronically stored information. If such a request is made, the parties must meet within 21 days, unless agreed otherwise by the parties or their attorneys or another time for the meeting is ordered by the court. Even if the parties or their attorneys do not seek to have a discovery meeting, at any time after the complaint is filed the court may direct the parties or their attorneys to appear before it for a discovery conference.
 
-> (2) Motion for Conference. On motion, the court must order a discovery conference if the motion includes:
+> (2) Matters for Consideration. During a discovery meeting held under Rule 26(f)(1), the attorneys and any self-represented parties must:
 
-> > (A) a statement of the issues;
+> > (A) consider the nature and basis of the parties' claims and defenses and the possibilities for promptly settling or resolving the case, and
 
-> > (B) a proposed discovery plan and schedule;
+> > (B) discuss the preparation of a discovery plan as set forth in Rule 26 (f)(3).
 
-> > (C) proposed limitations on discovery;
+> (3) Conduct of Meeting. Attorneys for the parties, and any self-represented parties, that have appeared in the case are jointly responsible for arranging the meeting, for being prepared to discuss a discovery plan, and for attempting in good faith to agree on a discovery plan. The meeting may be held by telephone, by videoconference, or in person, or by a combination of methods, unless the court, on motion, orders the attorneys and the self-represented parties to attend in person.
 
-> > (D) other proposed discovery orders; and
+> (4) Discovery Plan or Report.
 
-> > (E) a statement that the movant has made a reasonable effort to reach agreement with opposing attorneys on the matters set forth in the motion.
+> > (A) In General. If a discovery plan is agreed on, it must be submitted to the court within 14 days after the meeting, and the parties may request a conference with the court regarding the plan. If the parties do not agree on a discovery plan, they must submit to the court within 14 days after the meeting a joint report containing those parts of a discovery plan on which they agree and the position of each of the parties on the parts upon which they disagree. Unless the parties agree otherwise, the attorney for the first plaintiff listed on the complaint is responsible for submitting the discovery plan or joint report.
 
-> (3) Discovery Plan. If a party proposes making a discovery plan, each party has a duty to participate in good faith in the framing of the plan.
+> > (B) Discovery Plan Contents. A discovery plan must contain the following:
 
-> (4) Discovery Order. Following the discovery conference, the court must enter an order tentatively:
+> > > (i) a statement of the issues as they then appear;
 
-> > (A) identifying the discovery issues;
+> > > (ii) a proposed plan and schedule of discovery, including the discovery of electronically stored information;
 
-> > (B) establishing a discovery plan and schedule;
+> > > (iii) with respect to electronically stored information, and if appropriate under the circumstances of the case, a reference to the preservation of such information, the media form, format, or procedures by which such information will be produced, the allocation of the costs of preservation, production, and, if necessary, restoration, of such information, the method for asserting or preserving claims of privilege or of protection of the information as trial-preparation materials if different from that provided in Rule 26 (b)(5), the method for asserting or preserving confidentiality and proprietary status, and any other matters addressed by the parties;
 
-> > (C) setting discovery limits, if any; and
+> > > (iv) any limitations proposed to be placed on discovery, including, if appropriate under the circumstances of the case, that discovery be conducted in phases or be limited to or focused on particular issues;
 
-> > (D) determining matters, including the allocation of expenses, necessary for the proper management of discovery in the action.
+> > > (v) when discovery should be completed; and
 
-> > A discovery order may be altered or amended whenever justice so requires.
+> > > (vi) if appropriate under the circumstances of the case, any limitations or conditions under Rule 26 (c) regarding protective orders.
 
-> (5) Discovery and Scheduling Conference. Subject to the right of a party who properly moves for a discovery conference to a prompt convening of the conference, the court may combine the discovery conference with a pretrial conference under Rule 16.
+> (5) Discovery Conference. If the parties are unable to agree to a discovery plan at a meeting held under Rule 26 (f)(1), they must, on motion of any party, appear before the court for a discovery conference at which the court must order the entry of a discovery plan after consideration of the report required to be submitted under Rule 26 (f)(4)(A) and the position of the parties. The order may address other matters, including the allocation of discovery costs, as are necessary for the proper management of discovery in the action. An order may be altered or amended as justice may require. The court may combine the discovery conference with a pretrial conference authorized by Rule 16.
 
 **(g) Signing Discovery Request, Responses, and Objections.**
 
