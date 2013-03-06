@@ -10,7 +10,7 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 > A. There is established within the North Dakota Judicial System a Personnel Policy Board.
 
-> B. The Personnel Policy Board will consist of nine voting members:
+> B. The Personnel Policy Board will consist of eight voting members:
 
 > > (1) 1 judge elected by the district court judges;
 
@@ -24,7 +24,7 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 > > (6) 1 supreme court employee elected by the supreme court employees; and
 
-> > (7) 1 trial court administrator appointed by the Chief Justice.
+> > (7) 1 court administrator appointed by the Chief Justice.
 
 > C. The board will elect a chair and a vice-chair from among its membership. The vice-chair will serve in the absence of the chair. The chair and vice-chair may vote on all matters before the board.
 
@@ -72,7 +72,7 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 > A. Initiated by the Personnel Policy Board.
 
-> > (1) The Personnel Policy Board may recommend to the Supreme Court a new policy or an amendment to an existing policy. Before forwarding the recommendation, the board will elicit comment by notifying the judges and personnel of the judicial system by sending copies of the recommendation to each judicial district on the District Court level and each department head on the Supreme Court level at least 15 days prior to forwarding the recommendation.
+> > (1) The Personnel Policy Board may recommend to the Supreme Court a new policy or an amendment to an existing policy. Before forwarding the recommendation, the board will elicit comment by notifying the judges and personnel of the judicial system by sending copies of the recommendation to each judicial district on the District Court level and each department head on the Supreme Court level at least 15 days prior to forwarding the recommendation. However, notification to elicit comment is not required for amendments to comply with changes in law, to increase wages or benefits offered by the state, to change dollar amounts, or to clarify a policy without affecting the substance of the policy.
 
 > > (2) Following the comment period, the board may submit its recommendation to the Supreme Court. When submitting a proposal to the Supreme Court, the chairperson of the board may request a personal appearance to present the proposal.
 
@@ -96,4 +96,4 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 All actions relating to classified judicial system employees including, but not limited to, hiring, promoting, compensating, disciplining, dismissing, accumulating fringe benefits, and taking leave, will be carried out in accordance with policies adopted by the Supreme Court.
 
-[Adopted effective July 1, 1991; Amended effective January 1, 1999; Amended effective June 1, 2009; Amended effective June 1, 2011]
+[Adopted effective July 1, 1991; Amended effective January 1, 1999; Amended effective June 1, 2009; Amended effective June 1, 2011; Amended effective March 6, 2013]
