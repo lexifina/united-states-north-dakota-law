@@ -32,6 +32,6 @@ C. Continuing Obligation.
 
 > 1. An applicant has a continuing obligation to update the application with respect to all matters inquired of on the application. This obligation continues during the pendency of the application, including the period when the matter is on review to the Board or the Supreme Court.
 
-> 2. Whenever a attorney admitted to practice in this state moves from the address listed in the Board of Law Examiners records or when the name of a attorney is changed by marriage or otherwise, that attorney shall within ten days thereafter notify the Board or the Clerk of the Supreme Court, in writing, of that person's old and new addresses or of such former and new names held by that attorney.
+> 2. Whenever a lawyer admitted to practice in this state moves from the address listed in the Board of Law Examiners records or when the name of a lawyer is changed by marriage or otherwise, that lawyer shall within ten days thereafter notify the Board or the Clerk of the Supreme Court, in writing, of that person's old and new addresses or of such former and new names held by that lawyer.
 
-[Amended effective August 1, 2001; March 1, 2009.]
+[Amended effective August 1, 2001; March 1, 2009; April 1, 2013.]
