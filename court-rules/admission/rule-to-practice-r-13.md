@@ -24,6 +24,8 @@
 
 **E.** Upon an applicant's request for Supreme Court review of a negative recommendation for admission or licensure, the records pertaining to an applicant shall be public records.
 
-**F.** The Board is authorized to provide to the National Conference of Bar Examiners relevant bar passage data that does not include personally identifying information.
+**F.** The Board is authorized to provide to the National Conference of Bar Examiners relevant information for the reporting of UBE and MBE scores between jurisdictions and participation in the cross reference program.
 
-[Amended effective March 1,1999; August 1, 2001; June 16, 2004; March 1, 2009.]
+G. The Board may release the same score information provided to a failing applicant, and the MBE and UBE scores for all other applicants, to the law school from which the applicant received a juris doctor degree. The report to a law school may use the name of the applicant.
+
+[Amended effective March 1,1999; August 1, 2001; June 16, 2004; March 1, 2009; April 1, 2013.]
