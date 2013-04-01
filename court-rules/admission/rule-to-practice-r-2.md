@@ -2,11 +2,11 @@
 
 A. Essential Eligibility Requirements. Applicants must meet the following essential eligibility requirements for the practice of law:
 
-> 1. The ability to be honest and candid with clients, attorneys, courts, the Board, and others;
+> 1. The ability to be honest and candid with clients, lawyers, courts, the Board, and others;
 
 > 2. The ability to reason, recall complex factual information, and integrate that information with complex legal theories;
 
-> 3. The ability to communicate with clients, attorneys, courts, and others with a high degree of organization and clarity;
+> 3. The ability to communicate with clients, lawyers, courts, and others with a high degree of organization and clarity;
 
 > 4. The ability to use good judgment on behalf of clients and in conducting one's professional business;
 
@@ -16,7 +16,7 @@ A. Essential Eligibility Requirements. Applicants must meet the following essent
 
 > 7. The ability to comply with the requirements of the North Dakota Rules of Professional Conduct, applicable state, local, and federal laws, regulations, statutes and any applicable order of a Court or tribunal;
 
-> 8. The ability to act diligently and reliably in fulfilling one's obligations to clients, attorneys, courts, and others;
+> 8. The ability to act diligently and reliably in fulfilling one's obligations to clients, lawyers, courts, and others;
 
 > 9. The ability to use honesty and good judgment in financial dealings on behalf of oneself, clients, and others; and
 
@@ -28,7 +28,7 @@ B. Character and Fitness Standards and Investigation
 
 > > a. The Board shall determine whether an applicant's moral character is such as permits a positive recommendation when the applicant's record of conduct indicates that the applicant is presently honest, trustworthy, diligent, and reliable.
 
-> > b. The Board shall determine whether an applicant possesses the present fitness to carry out professional duties to clients, courts and the profession. Fitness involves the assessment of mental and emotional health as it affects the competence of a prospective attorney. An applicant may be of good moral character, but may be incapacitated from proper discharge of the duties as an attorney by a mental or emotional illness or condition.
+> > b. The Board shall determine whether an applicant possesses the present fitness to carry out professional duties to clients, courts and the profession. Fitness involves the assessment of mental and emotional health as it affects the competence of a prospective lawyer. An applicant may be of good moral character, but may be incapacitated from proper discharge of the duties as an lawyer by a mental or emotional illness or condition.
 
 > > c. When an applicant's record of conduct includes inappropriate behavior - such as, for example, an instance of any of the items listed below - the Board will make further inquiry before deciding whether the applicant possesses the good moral character and fitness to practice law required for a positive recommendation:
 
@@ -56,7 +56,7 @@ B. Character and Fitness Standards and Investigation
 
 > > > (12) denial of admission to the bar in another jurisdiction;
 
-> > > (13) disciplinary action by a attorney disciplinary agency or other professional agency of any jurisdiction.
+> > > (13) disciplinary action by a lawyer disciplinary agency or other professional agency of any jurisdiction.
 
 > > d. In determining whether the present moral character and fitness of an applicant qualifies the applicant for a positive recommendation, the Board will assess the weight and significance of any inappropriate conduct by considering the following factors:
 
@@ -88,7 +88,7 @@ C. Independent Evaluation. The Board may require further evidence of an applican
 
 D. Character and Fitness Committee. To assist the Board in conducting such character and fitness investigation as it deems necessary, the Board may appoint a Character and Fitness Committee.
 
-> 1.The Committee shall consist of five persons no more than three of whom may be attorneys currently licensed to practice law in North Dakota. Committee members shall be appointed to five-year terms. Upon the initial appointment of the Committee, its members shall determine by lot the term length of each member. From its members, on an annual basis, the Board shall select a Chairperson. Committee members shall serve without compensation except that they shall be reimbursed their actual expenses incurred in attending Committee meetings.
+> 1.The Committee shall consist of five persons no more than three of whom may be lawyers currently licensed to practice law in North Dakota. Committee members shall be appointed to five-year terms. Upon the initial appointment of the Committee, its members shall determine by lot the term length of each member. From its members, on an annual basis, the Board shall select a Chairperson. Committee members shall serve without compensation except that they shall be reimbursed their actual expenses incurred in attending Committee meetings.
 
 > 2.The Character and Fitness Committee shall investigate issues concerning the moral character and fitness qualifications of a registrant or an applicant for admission upon the request of the Board. Upon receipt of such referral, accompanied by all information regarding the registrant or applicant as obtained by the Board, the Character and Fitness Committee shall review the information and conduct such additional investigation as it deems necessary to make its report to the Board. The Committee shall conduct a personal interview with the registrant or applicant regarding the issues referred by the Board.
 
@@ -102,4 +102,4 @@ D. Character and Fitness Committee. To assist the Board in conducting such chara
 
 E. Reapplication and Rehabilitation. Any applicant who receives a negative recommendation for admission based on the lack of moral character and/or fitness that has been accepted by the Supreme Court, may reapply for admission by filing a new application two years after the date of the Board's negative recommendation or such other period as may be set by the Board or the Court. The applicant shall produce clear and convincing evidence of the applicant's rehabilitation and present moral character and fitness to practice law.
 
-[Amended effective August 1, 2001; March 1, 2009.]
+[Amended effective August 1, 2001; March 1, 2009; April 1, 2013.]
