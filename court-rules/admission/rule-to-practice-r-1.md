@@ -34,4 +34,6 @@ C. Continuing Obligation.
 
 > 2. Whenever a lawyer admitted to practice in this state moves from the address listed in the Board of Law Examiners records or when the name of a lawyer is changed by marriage or otherwise, that lawyer shall within ten days thereafter notify the Board or the Clerk of the Supreme Court, in writing, of that person's old and new addresses or of such former and new names held by that lawyer.
 
-[Amended effective August 1, 2001; March 1, 2009; April 1, 2013.]
+> 3. A lawyer admitted to practice in this state has a continuing obligation to provide a current e-mail address for the purpose of receiving electronic service under N.D.R.Ct. 3.5.
+
+[Amended effective August 1, 2001; March 1, 2009; April 1, 2013;[April 15, 2013](/supreme-court/Dockets/20130104).]
