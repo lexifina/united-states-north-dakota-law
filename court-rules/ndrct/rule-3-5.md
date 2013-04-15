@@ -4,9 +4,9 @@
 
 > **(1)** Documents filed electronically in the district courts must be submitted through the Odyssey® electronic filing system.
 
-> **(2)** After April 1, 2013, all documents filed after the initiating pleadings must be filed electronically except for documents filed by self-represented litigants and prisoners. After June 1, 2013, initiating pleadings must be filed electronically in civil, non-juvenile, cases.
+> **(2)** All documents filed after the initiating pleadings must be filed electronically except for documents filed by self-represented litigants and prisoners. After June 1, 2013, initiating pleadings must be filed electronically in civil, non-juvenile, cases. A party who files a complaint in a civil case must electronically serve notice of filing on the other parties or their attorneys.
 
-> **(3)** On a showing of good cause, an attorney may be granted leave of court to file paper documents. Original wills, codicils and other documents of independent legal significance may be filed as paper documents. Colored or shaded documents may be filed as paper documents if necessary to ensure legibility.
+> **(3)** On a showing of exceptional circumstances in a particular case, an attorney may be granted leave of court to file paper documents. Original wills, codicils and other documents of independent legal significance may be filed as paper documents. Colored or shaded documents may be filed as paper documents if necessary to ensure legibility.
 
 > **(4)** A document filed electronically has the same legal effect as a paper document.
 
@@ -16,7 +16,7 @@
 
 > **(1)** Approved formats for documents filed electronically are WordPerfect (.wpd), Word (.doc or.docx), Tagged Image File (.tif), Portable Document File (.pdf) and ASCII (.txt).
 
-> **(2)** All paragraphs must be numbered in documents filed electronically. Reference to material in such documents must be to paragraph number, not page number.
+> **(2)** All paragraphs must be numbered in documents filed electronically. Reference to material in such documents must be to paragraph number, not page number. Paragraph numbering is not required in exhibits, documents prepared before the action was commenced, or in documents not prepared by the parties or court.
 
 **(c) Time of Filing.**
 
@@ -28,14 +28,16 @@
 
 > **(4)** Any required filing fee must be paid by credit card or debit card at the time the document is filed.
 
-**(d) Confidentiality.** In documents prepared for filing with the court, information that would otherwise be included in the document but required by N.D.R.Ct. 3.4 to be redacted in court documents must be separately filed in a reference sheet (confidential information form, see appendix) and may be included in those documents only by reference. Any document not complying with this order is subject to N.D.R.Ct. 3.4(g). **(e) Electronic Service.**
+**(d) Confidentiality.** In documents prepared for filing with the court, information that would otherwise be included in the document but required by N.D.R.Ct. 3.4 to be redacted in court documents must be separately filed in a reference sheet (confidential information form, see appendix) and may be included in those documents only by reference. Any document not complying with this order is subject to N.D.R.Ct. 3.4(g).
 
-> **(1)** A party who files a document electronically must serve the document by electronic means if the recipient consents to accept documents served electronically. After April 1, 2013, all documents filed electronically after the initiating pleadings must be served electronically through the Odyssey® system except for documents served on or by self-represented litigants and prisoners. On a showing of good cause, an attorney may be granted leave of court to serve paper documents or to be exempt from receiving electronic service.
+(e) Electronic Service.
 
-> **(2)** Electronic service is not effective if the party making service learns through any means that the attempted service did not reach the person to be served.
+> **(1)** All documents filed electronically after the initiating pleadings must be served electronically through the Odyssey® system except for documents served on or by self-represented litigants and prisoners. On a showing of exceptional circumstances in a particular case, an attorney may be granted leave of court to serve paper documents or to be exempt from receiving electronic service. Attorneys who are required by rule or statute to serve documents on their own clients may serve paper documents.
 
-> **(3)** After April 1, 2013, any party not exempt from electronic filing must designate an e-mail address for accepting electronic service.
+> **(2)** Except as provided in N.D.R.Ct. 3.5(e)(4), electronic service of a document is not effective if the party making service learns through any means that the document did not reach the person to be served.
 
-> **(4)** For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
+> **(3)** All attorneys must provide an e-mail address to the State Board of Law Examiners for accepting electronic service. This email address will be posted on the North Dakota Supreme Court website.
+
+> **(4)** For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission. If an attorney who is not exempt from electronic service fails to provide an e-mail address for service or fails to accept or open electronically served e-mail, the server's attempt at electronic service constitutes delivery. Service made impossible due to an attorney's failure to provide an e-mail address must be shown by an affidavit or certificate of attempted service.
 
 **(f) Technical Issues; Relief.** On a showing of good cause, the court may grant appropriate relief if electronic filing or electronic service was not completed due to technical problems.
