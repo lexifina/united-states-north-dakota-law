@@ -1,8 +1,8 @@
 # N.D.R.Ct. 3.1 — PLEADINGS AND OTHER DOCUMENTS
 
-**(a) Legibility and Numbering.** All pleadings and other documents must be typewritten, printed, or reproduced and easily readable. Each sheet must be separately numbered. Pleadings and other documents filed with the court, except as otherwise permitted by the court, must be prepared on 8 x 11 inch white paper.
+**(a) Legibility and Numbering.** All pleadings and other documents must be typewritten, printed, or reproduced and easily readable. Each sheet must be separately numbered. Pleadings and other documents filed with the court, except as otherwise permitted by the court, must be prepared on 8 1/2 x 11 inch white paper.
 
-**(b) Signature.** All pleadings and other documents of a party represented by an attorney must be signed by at least one attorney of record in the attorney's individual name and contain the attorney's address, telephone number, and State Board of Law Examiners identification number. All pleadings and other documents of a party who is not represented by an attorney must be signed by the party and contain the party's address and telephone number.
+**(b) Signature.** All pleadings and other documents of a party represented by an attorney must be signed by at least one attorney of record in the attorney's individual name and contain the attorney's address, telephone number, e-mail address for electronic service, and State Board of Law Examiners identification number. All pleadings and other documents of a party who is not represented by an attorney must be signed by the party and contain the party's address and telephone number.
 
 **(c) Spacing and Names.** Writing must appear on one side of the sheet only and must be double-spaced, except for quoted material. Names must be typed or printed beneath all signatures.
 
