@@ -14,6 +14,6 @@
 
 > (2) Service. Within 14 days after entry of judgment in an action in which an appearance has been made, notice of entry of judgment in compliance with Rule 58(b)(1) must be served by the prevailing party on the opposing party. A copy of the judgment must be served with the notice of entry.
 
-> (3) Filing. The prevailing party must file the notice of entry of judgment. The copy of the judgment may not be filed.
+> (3) Filing. The prevailing party must file the notice of entry of judgment. A copy of the judgment may be filed as an attachment to the notice of entry.
 
 > (4) Post Judgment Motion or Appeal. Service of notice of entry of judgment is not required to begin the time for filing a post-judgment motion or an appeal if the record clearly evidences actual knowledge of entry of judgment through the affirmative action of the moving or appealing party.
