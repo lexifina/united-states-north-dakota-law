@@ -6,7 +6,7 @@ This order establishes a Minority Justice Implementation Committee. Its purpose 
 
 **Section 2. Membership.**
 
-The Chief Justice, in consultation with the co-chairs of the North Dakota Commission to Study Racial and Ethnic Bias in the Courts, shall appoint a thirteen member committee. The following positions shall be appointed to the Committee with their consent: Executive Director of the North Dakota Indian Affairs Commission, Dean of the University of North Dakota School of Law or designee; Executive Director of the State Bar Association of North Dakota, Director of the Department of Corrections and Rehabilitation, State Court Administrator, Executive Director of Legal Services of North Dakota, two District Judges, two attorneys and three members-at-large. The Chief Justice shall appoint the Committee chair. The Chief Justice shall appoint replacement members after consultation with the chair of this committee. Members who serve as attorneys, district judges and members-at-large shall serve three-year terms and may serve two consecutive three-year terms. By lot at the first meeting, one attorney, one district judge and one member-at-large shall be selected to serve an initial term of two years, rather than three years.
+The Chief Justice, in consultation with the co-chairs of the North Dakota Commission to Study Racial and Ethnic Bias in the Courts, shall appoint a fourteen member committee. The following positions shall be appointed to the Committee with their consent: Executive Director of the North Dakota Indian Affairs Commission, Dean of the University of North Dakota School of Law or designee; Executive Director of the State Bar Association of North Dakota, Director of the Department of Corrections and Rehabilitation, State Court Administrator, Executive Director of Legal Services of North Dakota, Executive Director of the Commission on Legal Counsel for Indigent Defense, two District Judges, two attorneys and three members-at-large. The Chief Justice shall appoint the Committee chair. The Chief Justice shall appoint replacement members after consultation with the chair of this committee. Members who serve as attorneys, district judges and members-at-large shall serve three-year terms and may serve two consecutive three-year terms. By lot at the first meeting, one attorney, one district judge and one member-at-large shall be selected to serve an initial term of two years, rather than three years.
 
 **Section 3. Duties.**
 
@@ -38,9 +38,9 @@ Committee expenses incurred by members are reimbursed by the Supreme Court.
 
 **Section 7. Effective Date.**
 
-This order is effective May 1, 2013, and remains in effect until further order of the Court.
+This order is effective June 1, 2013, and remains in effect until further order of the Court.
 
-The Supreme Court of the State of North Dakota convened this 24th day of April, 2013, with the Honorable Gerald W. VandeWalle, Chief Justice, and the Honorable Dale V. Sandstrom, the Honorable Mary Muehlen Maring, the Honorable Carol Ronning Kapsner and the Honorable Daniel J. Crothers, Justices, directing the Clerk of the Supreme Court to enter the above order.
+The Supreme Court of the State of North Dakota convened this 30th day of May, 2013, with the Honorable Gerald W. VandeWalle, Chief Justice, and the Honorable Dale V. Sandstrom, the Honorable Mary Muehlen Maring, the Honorable Carol Ronning Kapsner and the Honorable Daniel J. Crothers, Justices, directing the Clerk of the Supreme Court to enter the above order.
 
  Penny Miller
  Clerk
