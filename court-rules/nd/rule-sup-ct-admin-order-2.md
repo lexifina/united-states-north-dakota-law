@@ -8,19 +8,19 @@
 
 > *Northeast Judicial District*
 
-> Presiding Judge M. Richard Geiger
+> Presiding Judge Laurie A. Fontaine
 
 > *Northeast Central Judicial District*
 
-> Presiding Judge Karen K. Braaten
+> Presiding Judge Lawrence E. Jahnke
 
 > *East Central Judicial District*
 
-> Presiding Judge Georgia Dawson
+> Presiding Judge Frank L. Racek
 
 > *Southeast Judicial District*
 
-> Presiding Judge John T. Paulson
+> Presiding Judge John E. Greenwood
 
 > *South Central Judicial District*
 
@@ -28,15 +28,13 @@
 
 > *Southwest Judicial District*
 
-> Presiding Judge Allan L. Schmalenberger
+> Presiding Judge William Herauf
 
 2. The term of each presiding judge is three years from February 1, 2004, or until a successor is elected.
 
-Dated at Bismarck, North Dakota, February 26, 2004.
+Dated at Bismarck, North Dakota, October 2, 2013.
 
 > Gerald W. VandeWalle, Chief Justice
-
-> William A. Neumann, Justice
 
 > Dale V. Sandstrom, Justice
 
@@ -44,11 +42,13 @@ Dated at Bismarck, North Dakota, February 26, 2004.
 
 > Carol Ronning Kapsner, Justice
 
+> Daniel J. Crothers, Justice
+
 ATTEST:
 
-> Colette M. Bruggman
+> Penny Miller
 
-> Chief Deputy Clerk
+> Clerk
 
 > North Dakota Supreme Court
 
