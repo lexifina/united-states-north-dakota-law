@@ -44,9 +44,15 @@
 
 > > (C) have a license to practice law supplemented with two years ofexperience in domestic relations cases.
 
-> (4) A qualified neutral may not provide services during a period of suspensionof a professional license.
+> > 
 
-> (5) If a neutral is rostered in Minnesota within 60 days of the effective date of this rule, the neutral may be placed on the appropriate North Dakota roster within one year of the effective date of this rule as long as the neutral is still in good standing with the Minnesota rostering system.
+> (4) *Post-Judgment Domestic Relations Mediator Roster.* A domestic relations proceedings mediator shall complete 40 hours minimum of domestic relations mediation training, including two hours minimum of domestic abuse training, and nine hours of continued domestic relations mediation training during each three-year period, and have a license to practice law supplemented with two years of experience in domestic relations.
+
+> (5) *Post-Judgment Estate Mediator Roster.* An estate proceedings mediator shall complete 40 hours minimum of domestic relations or civil mediation training, and nine hours of continued trust and estate law training during each three-year period, and have a license to practice law.
+
+> (6) A qualified neutral may not provide services during a period of suspensionof a professional license.
+
+> (7) If a neutral is rostered in Minnesota within 60 days of the effective date of this rule, the neutral may be placed on the appropriate North Dakota roster within one year of the effective date of this rule as long as the neutral is still in good standing with the Minnesota rostering system.
 
 > **(c) Selection of Neutral.** The parties may select a neutral who is not listed on the State Court Administrator's roster. A court-appointed contested child proceedings mediator under N.D.C.C. § 14-09.1-03 must have the qualifications specified in subdivision (b)(3) of this rule.
 
