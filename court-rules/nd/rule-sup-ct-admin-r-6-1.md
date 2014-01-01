@@ -2,7 +2,7 @@
 
 **Section 1.** Authority and Purpose.
 
-In accordance with Article VI, Section 3, of the North Dakota Constitution, the Supreme Court adopts this rule providing for administrative units and defining the role of trial court administrators.
+Under Article VI, Section 3, of the North Dakota Constitution, the Supreme Court adopts this rule providing for administrative units and defining the role of trial court administrators.
 
 **Section 2.** Administrative Units — Establishment.
 
@@ -14,7 +14,7 @@ B. The administrative units are:
 
 > > 3. Unit 3 consisting of the South Central and Southwest judicial districts.
 
-> > 4. Unit 4 consisting of the Northwest judicial district.
+> > 4. Unit 4 consisting of the Northwest and North Central judicial districts.
 
 **Section 3.** Trial Court Administrator — Position, Duties, and Responsibilities.
 
@@ -54,24 +54,4 @@ E. The trial court administrator shall oversee the provision of administrative s
 
 **Section 4. Effective Date.**
 
-The effective date of this rule is August 1, 2004.
-
-Dated at Bismarck, North Dakota, March 8, 2004.
-
-Gerald W. VandeWalle, Chief Justice 
-William A. Neumann, Justice 
-Mary Muehlen Maring, Justice 
-Carol Ronning Kapsner, Justice
-
-I dissent. The "judicial reorganization plan" reflected in these rule changes received extensive public comment. Almost all of those who commented, including the Board of Governors of the State Bar Association and most of the district judges, objected to the plan. Although some of the objections may have been met by changes to the plan, it appears most have not.
-
-I would make implementation of the rule changes subject to approval of the North Dakota Judicial Conference.
-
-Dale V. Sandstrom, Justice
-
-ATTEST: 
-Penny Miller, Clerk
-
-SOURCE: Administrative Reorganization of the Judicial System, Supreme Court No. 20030098.
-
-[Adopted effective August 1, 2004.]
+The effective date of this rule is January 1, 2014.
