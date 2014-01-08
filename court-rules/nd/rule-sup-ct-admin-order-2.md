@@ -2,9 +2,13 @@
 
 1. The presiding judges of each judicial district are identified as follows:
 
-> *Northwest Judicial District*
+> *North Central Judicial District*
 
 > Presiding Judge William W. McLees
+
+> *Northwest Judicial District*
+
+> Presiding Judge David W. Nelson
 
 > *Northeast Judicial District*
 
@@ -32,17 +36,17 @@
 
 2. The term of each presiding judge is three years from February 1, 2004, or until a successor is elected.
 
-Dated at Bismarck, North Dakota, October 2, 2013.
+Dated at Bismarck, North Dakota, January 8, 2014.
 
 > Gerald W. VandeWalle, Chief Justice
 
 > Dale V. Sandstrom, Justice
 
-> Mary Muehlen Maring, Justice
-
 > Carol Ronning Kapsner, Justice
 
 > Daniel J. Crothers, Justice
+
+> Lisa Fair McEvers, Justice
 
 ATTEST:
 
