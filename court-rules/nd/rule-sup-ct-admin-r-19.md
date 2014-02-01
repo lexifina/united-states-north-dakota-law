@@ -71,17 +71,3 @@ The State Court Administrator will provide in the Clerk of Court Procedures Manu
 **Section 11.Microfilming Records.**
 
 Records subject to this rule may be microfilmed for purposes of retention and storage. Records microfilmed under this section must be microfilmed and maintained in accordance with the State Standards for Microfilming North Dakota Public Records developed by the Information Services Division. A copy of the standards must be included in the North Dakota Clerk of Court Manual.
-
-**Section 12.Effective Date.**
-
-This rule is effective November 1, 1998.
-
-Dated at Bismarck, North Dakota, December 19, 2001.
-
-|  | Gerald W. VandeWalle, Chief JusticeWilliam A. Neumann, JusticeDale V. Sandstrom, JusticeMary Muehlen Maring, Justice |
-
-ATTEST:
-Penny Miller, Clerk
-North Dakota Supreme Court
-
-SOURCE: Adopted effective January 1, 1995; Amended effective November 1, 1998; Schedule amended effective August 1, 2001, to reflect the name change of the State Bar Board to the State Board of Law Examiners.
