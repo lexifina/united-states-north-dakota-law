@@ -84,7 +84,9 @@
 
 > > > (iii) delivering, at the office of the process server, a copy of the summons to the individual's spouse if the spouses reside together;
 
-> > > (iv) delivering a copy of the summons to the individual's agent authorized by appointment or by law to receive service of process; or (v) any form of mail or third-party commercial delivery addressed to the individual to be served and requiring a signed receipt and resulting in delivery to that individual.
+> > > (iv) delivering a copy of the summons to the individual's agent authorized by appointment or by law to receive service of process; or
+
+> > > (v) any form of mail or third-party commercial delivery addressed to the individual to be served and requiring a signed receipt and resulting in delivery to that individual.
 
 > > (B) Serving an Individual Under the Age of Fourteen. Service must be made on an individual under the age of 14 by delivering a copy of the summons to:
 
@@ -216,7 +218,7 @@
 
 > (2) if served by any other person, by the server's affidavit of service;
 
-> (3) if served by publication, by an affidavit made as provided in N.D.C.C. � 31-04-06 and an affidavit of mailing or an affidavit of delivery via a third-party commercial carrier of a copy of the summons and complaint under paragraph (e)(4) of this rule, if the summons and complaint has been deposited;
+> (3) if served by publication, by an affidavit made as provided in N.D.C.C. § 31-04-06 and an affidavit of mailing or an affidavit of delivery via a third-party commercial carrier of a copy of the summons and complaint under paragraph (e)(4) of this rule, if the summons and complaint has been deposited;
 
 > (4) in any other case of service by mail or delivery via a third-party commercial carrier resulting in delivery under paragraph (d)(2) or (d)(3), by an affidavit of mailing or an affidavit of delivery of a copy of the summons and complaint or other process, with return receipt attached; or
 
