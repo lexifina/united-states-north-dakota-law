@@ -1,3 +1,3 @@
 # N.D.R.Ev. 607 — WHO MAY IMPEACH A WITNESS
 
-The credibility of a witness may be attacked by any party, including the party calling the witness.
+Any party, including the party that called the witness, may attack the witness's credibility.
