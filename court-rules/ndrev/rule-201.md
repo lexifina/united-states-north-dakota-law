@@ -1,15 +1,21 @@
 # N.D.R.Ev. 201 — JUDICIAL NOTICE OF ADJUDICATIVE FACTS
 
-**(a) Scope of Rule.** This rule governs only judicial notice of adjudicative facts.
+**(a) Scope.** This rule governs judicial notice of an adjudicative fact only, not a legislative fact.
 
-**(b) Kinds of Facts.** A judicially noticed fact must be one not subject to reasonable dispute in that it is either (1) generally known within the territorial jurisdiction of the trial court or (2) capable of accurate and ready determination by resort to sources whose accuracy cannot reasonably be questioned.
+**(b) Kinds of Facts That May Be Judicially Noticed.** The court may judicially notice a fact that is not subject to reasonable dispute because it:
 
-**(c) When Discretionary.** A court may take judicial notice, whether requested or not.
+> (1) is generally known within the trial court's territorial jurisdiction; or
 
-**(d) When Mandatory.** A court shall take judicial notice if requested by a party and supplied with the necessary information.
+> (2) can be accurately and readily determined from sources whose accuracy cannot reasonably be questioned.
 
-**(e) Opportunity to Be Heard.** A party is entitled upon timely request to an opportunity to be heard as to the propriety of taking judicial notice and the tenor of the matter noticed. In the absence of prior notification, the request may be made after judicial notice has been taken.
+**(c) Taking Notice.** The court:
 
-**(f) Time of Taking Notice.** Judicial notice may be taken at any stage of the proceeding.
+> (1) may take judicial notice on its own; or
 
-**(g) Instructing Jury.** The court shall instruct the jury to accept as conclusive any fact judicially noticed.
+> (2) must take judicial notice if a party requests it and the court is supplied with the necessary information.
+
+**(d) Timing.** The court may take judicial notice at any stage of the proceeding.
+
+**(e) Opportunity to Be Heard.** On timely request, a party is entitled to be heard on the propriety of taking judicial notice and the nature of the fact to be noticed. If the court takes judicial notice before notifying a party, the party, on request, is still entitled to be heard.
+
+**(f) Instructing Jury.** The court must instruct the jury to accept as conclusive any fact judicially noticed.
