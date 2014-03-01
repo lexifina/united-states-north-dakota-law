@@ -66,7 +66,7 @@
 
 > (2) Contents.
 
-> > (A) In General. A temporary restraining order or preliminary injunction must:
+> > (A) In General. Every temporary restraining order, preliminary injunction, and permanent injunction must:
 
 > > > (i) state its terms specifically.
 
@@ -74,7 +74,7 @@
 
 > > (B) Temporary Restraining Order. Unless the court specifically finds the opposing party received four day's actual notice of the temporary restraining order motion before the temporary restraining order was issued, the temporary restraining order must state that the opposing party may move to dissolve or modify the order under Rule 65(a)(7) on four day's actual notice, or on shorter notice the court for good cause sets, to the party that obtained the order.
 
-> (3) Persons Bound. A temporary restraining order or preliminary injunction binds only the following that receive actual notice of it by personal service or otherwise:
+> (3) Persons Bound. A temporary restraining order, preliminary injunction, and permanent injunction binds only the following that receive actual notice of it by personal service or otherwise:
 
 > > (A) the parties;
 
@@ -82,7 +82,7 @@
 
 > > (C) other parties that are in active concert or participation with anyone described in Rule 65(g)(3)(A) or (B).
 
-> (4) Clarification. Any party subject to, or potentially subject to, a temporary restraining order or preliminary injunction may move the court to clarify whether the order or injunction would apply to specified conduct.
+> (4) Clarification. Any party subject to, or potentially subject to, a temporary restraining order, preliminary injunction, or permanent injunction may move the court to clarify whether the order or injunction would apply to specified conduct.
 
 **(h) Security.**
 
