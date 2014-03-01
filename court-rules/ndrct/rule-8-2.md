@@ -48,7 +48,7 @@
 
 > (1) Financial Statement. In any proceedings under this rule, each party must file an itemized financial statement prepared as illustrated in appendix B.
 
-> (2) Affidavit. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by affidavit. Evidence presented by affidavit may not be considered unless the party offering the affidavit makes the affiant available for cross-examination. A party wishing to exercise his or her right to cross-examine any affiant must notify the party proffering the affidavit testimony at least 24 hours before the start of the hearing or may be considered to have waived the right to cross examination.
+> (2) Affidavit. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by affidavit. Evidence presented by affidavit may not be considered unless the party offering the affidavit makes the affiant available for cross-examination. A party wishing to exercise his or her right to cross-examine any non-party affiant must notify the party proffering the affidavit testimony at least 24 hours before the start of the hearing or may be considered to have waived the right to cross examination.
 
 > (3) Time for Service and Filing.
 
