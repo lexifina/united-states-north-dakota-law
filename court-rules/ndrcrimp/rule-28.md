@@ -1,3 +1,3 @@
 # N.D.R.Crim.P. 28 — INTERPRETERS
 
-The court may select, appoint, and set the reasonable compensation for an interpreter. The compensation must be paid from funds provided by law or as the court directs.
+If a person with limited English proficiency or a deaf person is involved in a proceeding as a defendant, witness, person with legal decision-making authority, or person with a significant legal interest in the matter, the court must provide an interpreter.
