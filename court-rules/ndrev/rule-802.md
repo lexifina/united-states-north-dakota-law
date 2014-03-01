@@ -1,3 +1,9 @@
 # N.D.R.Ev. 802 — THE RULE AGAINST HEARSAY
 
-Hearsay is not admissible except as provided by these rules, by other rules adopted by the North Dakota Supreme Court, or by statute.
+Hearsay is not admissible unless any of the following provides otherwise:
+
+> (a) a statute;
+
+> (b) these rules; or
+
+> (c) other rules prescribed by the North Dakota Supreme Court.
