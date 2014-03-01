@@ -1,61 +1,137 @@
 # N.D.R.Ev. 803 — EXCEPTIONS TO THE RULE AGAINST HEARSAY — REGARDLESS OF WHETHER THE DECLARANT IS AVAILABLE AS A WITNESS
 
-The following are not excluded by the hearsay rule, even though the declarant is available as a witness:
+The following are not excluded by the rule against hearsay, regardless of whether the declarant is available as a witness:
 
-**(1) Present Sense Impression.** A statement describing or explaining an event or condition made while the declarant was perceiving the event or condition, or immediately thereafter.
+> **(1) Present Sense Impression.** A statement describing or explaining an event or condition, made while or immediately after the declarant perceived the event or condition.
 
-**(2) Excited Utterance.** A statement relating to a startling event or condition made while the declarant was under the stress of excitement caused by the event or condition.
+> **(2) Excited Utterance.** A statement relating to a startling event or condition, made while the declarant was under the stress of excitement that the event or condition caused.
 
-**(3) Then Existing Mental, Emotional, or Physical Condition.** A statement of the declarant's then existing state of mind, emotion, sensation, or physical condition (such as intent, plan, motive, design, mental feeling, pain, and bodily health), but not including a statement of memory or belief to prove the fact remembered or believed unless it relates to the execution, revocation, identification, or terms of declarant's will.
+> **(3) Then-Existing Mental, Emotional, or Physical Condition.** A statement of the declarant's then-existing state of mind (such as motive, intent, or plan) or emotional, sensory, or physical condition (such as mental feeling, pain, or bodily health), but not including a statement of memory or belief to prove the fact remembered or believed unless it relates to the validity or terms of the declarant's will.
 
-**(4) Statements for Purposes of Medical Diagnosis or Treatment.** Statements made for purposes of medical diagnosis or treatment and describing medical history, or past or present symptoms, pain, or sensations, or the inception or general character of the cause or external source thereof insofar as reasonably pertinent to diagnosis or treatment.
+> **(4) Statement Made for Medical Diagnosis or Treatment.** A statement that:
 
-**(5) Recorded Recollection.** A memorandum or record concerning matter about which a witness once had knowledge but now has insufficient recollection to enable the witness to testify fully and accurately, shown to have been made or adopted by the witness when the matter was fresh in the witness' memory and to reflect that knowledge correctly. If admitted, the memorandum or record may be read into evidence but may not itself be received as an exhibit unless offered by an adverse party.
+> > (A) is made for, and is reasonably pertinent to, medical diagnosis or treatment; and
 
-**(6) Records of Regularly Conducted Business Activity.** A memorandum, report, record, or data compilation, in any form, of acts, events, conditions, opinions, or diagnoses, made at or near the time by, or from information transmitted by, a person with knowledge, if kept in the course of a regularly conducted business activity, and if it was the regular practice of that business activity to make the memorandum, report, record, or data compilation, all as shown by the testimony of the custodian or other qualified witness, unless the source of information or the method or circumstances of preparation indicate lack of trustworthiness. The term "business" as used in this paragraph includes business, institution, association, profession, occupation, and calling of every kind, whether or not conducted for profit.
+> > (B) describes medical history; past or present symptoms or sensations; their inception; or their general cause.
 
-**(7) Absence of Entry in Records Kept in Accordance With the Provisions of Paragraph (6).** Evidence a matter is not included in the memoranda, reports, records, or data compilations, in any form, kept in accordance with the provisions of paragraph (6), to prove the nonoccurrence or nonexistence of the matter, if the matter was of a kind of which a memorandum, report, record, or data compilation was regularly made and preserved, unless the sources of information or other circumstances indicate lack of trustworthiness.
+> **(5) Recorded Recollection.** A record that:
 
-**(8) Public Records and Reports.** Records, reports, statements, or data compilations, in any form, of public offices or agencies, setting forth (i) the activities of the office or agency, or (ii) matters observed pursuant to duty imposed by law as to which matters there was a duty to report, excluding, however, in criminal cases matters observed by police officers and other law enforcement personnel, or (iii) in civil actions and proceedings and against the State in criminal cases, factual findings resulting from an investigation made pursuant to authority granted by law, unless the sources of information or other circumstances indicate lack of trustworthiness. However, factual findings may not be admitted under this exception unless the proponent furnishes to the party against whom they are offered a copy of the factual findings, or portion thereof as relates to the controversy, sufficiently in advance of its offer in evidence to provide the adverse party with a fair opportunity to prepare. The adverse party may cross-examine under oath any person making the report or factual findings or any person furnishing information contained therein, but the lack of availability of that testimony does not affect admissibility of the report or factual findings unless, in the opinion of the court, the adverse party would be prejudiced unfairly.
+> > (A) is on a matter the witness once knew about but now cannot recall well enough to testify fully and accurately;
 
-**(9) Records of Vital Statistics.** Records or data compilations, in any form, of births, fetal deaths, deaths, or marriages, if the report was made to a public office under requirements of law.
+> > (B) was made or adopted by the witness when the matter was fresh in the witness's memory; and
 
-**(10) Absence of Public Record or Entry.** To prove the absence of a record, report, statement, or data compilation, in any form, or the nonoccurrence or nonexistence of a matter of which a record, report, statement, or data compilation, in any form, was regularly made and preserved by a public office or agency, evidence in the form of a certification in accordance with Rule 902, or testimony, that diligent search failed to disclose the record, report, statement, or data compilation, or entry.
+> > (C) accurately reflects the witness's knowledge.
 
-**(11) Records of Religious Organization.** Statements of births, marriages, divorces, deaths, parentage, ancestry, relationship by blood or marriage, or other similar facts of personal or family history, contained in a regularly kept record of a religious organization.
+> If admitted, the record may be read into evidence but may be received as an exhibit only if offered by an adverse party.
 
-**(12) Marriage, Baptismal, and Similar Certificates.** Statements of fact contained in a certificate that the maker performed a marriage or other ceremony or administered a sacrament, made by a clergyman, public official, or other person authorized by the rules or practices of a religious organization or by law to perform the act certified, and purporting to have been issued at the time of the act or within a reasonable time thereafter.
+> **(6) Records of a Regularly Conducted Activity.** A record of an act, event, condition, opinion, or diagnosis if:
 
-**(13) Family Records.** Statements of fact concerning personal or family history contained in family Bibles, genealogies, charts, engravings on rings, inscriptions on family portraits, engravings on urns, crypts, or tombstones, or the like.
+> > (A) the record was made at or near the time by, or from information transmitted by, someone with knowledge;
 
-**(14) Records of Documents Affecting an Interest in Property.** The record of a document purporting to establish or affect an interest in property, as proof of the content of the original recorded document and its execution and delivery by each person by whom it purports to have been executed, if the record is a record of a public office and an applicable statute authorizes the recording of documents of that kind in that office.
+> > (B) the record was kept in the course of a regularly conducted activity of a business, organization, occupation, or calling, whether or not for profit;
 
-**(15) Statements in Documents Affecting an Interest in Property.** A statement contained in a document purporting to establish or affect an interest in property if the matter stated was relevant to the purpose of the document, unless dealings with the property since the document was made have been inconsistent with the truth of the statement or the purport of the document.
+> > (C) making the record was a regular practice of that activity;
 
-**(16) Statements in Ancient Documents.** Statements in a document in existence twenty years or more the authenticity of which is established.
+> > (D) all these conditions are shown by the testimony of the custodian or another qualified witness, or by a certification that complies with Rule 902(11) or (12); and
 
-**(17) Market Reports, Commercial Publications.** Market quotations, tabulations, lists, directories, or other published compilations, generally used and relied upon by the public or by persons in particular occupations.
+> > (E) neither the source of information nor the method or circumstances of preparation indicate a lack of trustworthiness.
 
-**(18) Learned Treatises.** To the extent called to the attention of an expert witness upon cross-examination or relied upon by the expert witness in direct examination, statements contained in published treatises, periodicals, or pamphlets on a subject of history, medicine, or other science or art, established as a reliable authority by the testimony or admission of the witness or by other expert testimony or by judicial notice. If admitted, the statements may be read into evidence but may not be received as exhibits.
+> **(7) Absence of a Record of a Regularly Conducted Activity.**Evidence that a matter is not included in a record described in paragraph (6) if:
 
-**(19) Reputation Concerning Personal or Family History.** Reputation among members of a person's family by blood, adoption, or marriage, or among a person's associates, or in the community, concerning a person's birth, adoption, marriage, divorce, death, parentage, relationship by blood, adoption, or marriage, ancestry, or other similar fact of personal or family history.
+> > (A) the evidence is admitted to prove that the matter did not occur or exist;
 
-**(20) Reputation Concerning Boundaries or General History.** Reputation in a community, arising before the controversy, as to boundaries of or customs affecting lands in the community, and reputation as to events of general history important to the community or State or nation in which located.
+> > (B) a record was regularly kept for a matter of that kind; and
 
-**(21) Reputation as to Character.** Reputation of a person's character among associates or in the community.
+> > (C) neither the possible source of the information nor other circumstances indicate a lack of trustworthiness.
 
-**(22) Judgment of Previous Conviction.** Evidence of a final judgment, entered after a trial or upon a plea of guilty, adjudging a person guilty of a felony, to prove any fact essential to sustain the judgment, but not including, when offered by the prosecution in a criminal prosecution for purposes other than impeachment, judgments against persons other than the accused. The pendency of an appeal or post-conviction proceeding may be shown but does not affect admissibility.
+> **(8) Public Records.** A record or statement of a public office if:
 
-**(23) Judgment as to Personal, Family, or General History, or Boundaries.**Judgments as proof of matters of personal, family or general history, or boundaries, essential to the judgment, if the same would be provable by evidence of reputation.
+> > (A) it sets out:
 
-**(24) Child's Statement About Sexual Abuse.** An out-of-court statement by a child under the age of 12 years about sexual abuse of that child or witnessed by that child is admissible as evidence (when not otherwise admissible under another hearsay exception) if:
+> > > (i) the office's activities;
 
-> (a) The trial court finds, after hearing upon notice in advance of the trial of the sexual abuse issue, that the time, content, and circumstances of the statement provide sufficient guarantees of trustworthiness; and
+> > > (ii) a matter observed while under a legal duty to report, but, in a criminal case, not including a matter observed by law-enforcement personnel; or
 
-> (b) The child either:
+> > > (iii) in a civil case or against the government in a criminal case, factual findings from a legally authorized investigation; and
 
-> > (i) Testifies at the proceedings; or
+> > (B) neither the source of information nor other circumstances indicate a lack of trustworthiness.
 
-> > (ii) Is unavailable as a witness and there is corroborative evidence of the act which is the subject of the statement.
+> Before offering factual findings in evidence under this exception, a party must provide the opposing party a copy of the findings, or the portion that relates to the controversy. The opposing party may cross-examine under oath the person who prepared a record, statement or factual findings submitted under this exception, or any person furnishing information recorded in the record, statement or findings. If the person is unavailable for cross-examination, the record, statement, or findings may be admitted under this exception unless the court decides the opposing party would be prejudiced unfairly.
 
-**(25) [Transferred to Rule 807]**
+> **(9) Public Records of Vital Statistics.** A record of a birth, fetal death, death, or marriage, if reported to a public office in accordance with a legal duty.
+
+> **(10) Absence of a Public Record.** Testimony, or a certification under Rule 902, that a diligent search failed to disclose a public record or statement if the testimony or certification is admitted to prove that:
+
+> > (A) the record or statement does not exist; or
+
+> > (B) a matter did not occur or exist, if a public office regularly kept a record or statement for a matter of that kind.
+
+> **(11) Records of Religious Organizations Concerning Personal or Family History.** A statement of birth, legitimacy, ancestry, marriage, divorce, death, relationship by blood or marriage, or similar facts of personal or family history, contained in a regularly kept record of a religious organization.
+
+> **(12) Certificates of Marriage, Baptism, and Similar Ceremonies.** A statement of fact contained in a certificate:
+
+> > (A) made by a person who is authorized by a religious organization or by law to perform the act certified;
+
+> > (B) attesting that the person performed a marriage or similar ceremony or administered a sacrament; and
+
+> > (C) purporting to have been issued at the time of the act or within a reasonable time after it.
+
+> **(13) Family Records.** A statement of fact about personal or family history contained in a family record, such as a Bible, genealogy, chart, engraving on a ring, inscription on a portrait, or engraving on an urn or burial marker.
+
+> **(14) Records of Documents That Affect an Interest in Property.** The record of a document that purports to establish or affect an interest in property if:
+
+> > (A) the record is admitted to prove the content of the original recorded document, along with its signing and its delivery by each person who purports to have signed it;
+
+> > (B) the record is kept in a public office; and
+
+> > (C) a statute authorizes recording documents of that kind in that office.
+
+> **(15) Statements in Documents That Affect an Interest in Property.** A statement contained in a document that purports to establish or affect an interest in property if the matter stated was relevant to the document's purpose, unless later dealings with the property are inconsistent with the truth of the statement or the purport of the document.
+
+> **(16) Statements in Ancient Documents.** A statement in a document that is at least 20 years old and whose authenticity is established.
+
+> **(17) Market Reports and Similar Commercial Publications.**Market quotations, lists, directories, or other compilations that are generally relied on by the public or by persons in particular occupations.
+
+> **(18) Statements in Learned Treatises, Periodicals, or Pamphlets.** A statement contained in a treatise, periodical, or pamphlet if:
+
+> > (A) the statement is called to the attention of an expert witness on cross-examination or relied on by the expert on direct examination; and
+
+> > (B) the publication is established as a reliable authority by the expert's admission or testimony, by another expert's testimony, or by judicial notice.
+
+> If admitted, the statement may be read into evidence but not received as an exhibit.
+
+> **(19) Reputation Concerning Personal or Family History.** A reputation among a person's family by blood, adoption, or marriage, or among a person's associates or in the community, concerning the person's birth, adoption, legitimacy, ancestry, marriage, divorce, death, relationship by blood, adoption, or marriage, or similar facts of personal or family history.
+
+> **(20) Reputation Concerning Boundaries or General History.**A reputation in a community, arising before the controversy, concerning boundaries of land in the community or customs that affect the land, or concerning general historical events important to that community, state, or nation.
+
+> **(21) Reputation Concerning Character.** A reputation among a person's associates or in the community concerning the person's character.
+
+> **(22) Judgment of a Previous Conviction.** Evidence of a final judgment of conviction if:
+
+> > (A) the judgment was entered after a trial or guilty plea;
+
+> > (B) the conviction was for a crime punishable by death or by imprisonment for more than a year;
+
+> > (C) the evidence is admitted to prove any fact essential to the judgment; and
+
+> > (D) when offered by the prosecutor in a criminal case for a purpose other than impeachment, the judgment was against the defendant.
+
+> The pendency of an appeal or post-conviction proceeding may be shown but does not affect admissibility.
+
+> **(23) Judgments Involving Personal, Family, or General History, or a Boundary.** A judgment that is admitted to prove a matter of personal, family, or general history, or boundaries, if the matter:
+
+> > (A) was essential to the judgment; and
+
+> > (B) could be proved by evidence of reputation.
+
+> **(24) Child's statement about sexual abuse.** A statement by a child under the age of 12 years about sexual abuse of that child or witnessed by that child if:
+
+> > (A) the trial court finds, after hearing on notice in advance of the trial of the sexual abuse issue, that the time, content, and circumstances of the statement provide sufficient guarantees of trustworthiness; and
+
+> > (B) the child either:
+
+> > > (i) testifies at the trial; or
+
+> > > (ii) is unavailable as a witness and there is corroborative evidence of the act which is the subject of the statement.
+
+> (25) [Other Exceptions.] [Transferred to Rule 807]
