@@ -1,7 +1,7 @@
 # N.D.R.Ev. 614 — CALLING AND INTERROGATION OF WITNESSES BY COURT
 
-**(a) Calling by Court.** The court, on its own motion or at the suggestion of a party, may call witnesses, and all parties are entitled to cross-examine witnesses thus called.
+**(a) Calling.** The court may call a witness on its own or at a party's request. Each party is entitled to cross-examine the witness.
 
-**(b) Interrogation by Court.** The court may interrogate witnesses, whether called by itself or by a party.
+**(b) Examining.** The court may examine a witness regardless of who calls the witness.
 
-**(c) Objections.** Objections to the calling of witnesses by the court or to interrogation by it or to specific questions by it may be made at the time or at the next available opportunity when the jury is not present.
+**(c) Objections.** A party may object to the court's calling or examining a witness either at that time or at the next opportunity when the jury is not present.
