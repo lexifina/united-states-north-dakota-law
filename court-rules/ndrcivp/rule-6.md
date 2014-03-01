@@ -40,7 +40,7 @@
 
 > > (B) on motion made after the time has expired if the party failed to act because of excusable neglect.
 
-> (2) Exceptions. A court cannot extend the time to act under Rules 4(e) (7), 52(b), 59(c), (i) and (j), and 60(b).
+> (2) Exceptions. A court cannot extend the time to act under Rules 4(e) (7), 50(b) and (d), 52(b), 59(i) and (j), and 60(b).
 
 **(c) [Rescinded]**
 
@@ -52,7 +52,7 @@
 
 > > (B) when these rules set a different period; or
 
-> > (C) when a court order -- which a party may, for good cause, apply for ex parte -- sets a different period.
+> > (C) when a court order—which a party may, for good cause, apply for ex parte—sets a different period.
 
 **(e) Service Made Electronically, by Mail or Third-Party Commercial Carrier.**
 
