@@ -2,14 +2,36 @@
 
 The following definitions apply under this Article:
 
-**(a) Statement.** A "statement" is (1) an oral or written assertion or (2) nonverbal conduct of a person, if it is intended by the person as an assertion.
+**(a) Statement.** "Statement" means a person's oral assertion, written assertion, or nonverbal conduct, if the person intended it as an assertion.
 
-**(b) Declarant.** A "declarant" is a person who makes a statement.
+**(b) Declarant.** "Declarant" means the person who made the statement.
 
-**(c) Hearsay.** "Hearsay" is a statement, other than one made by the declarant while testifying at the trial or hearing, offered in evidence to prove the truth of the matter asserted.
+**(c) Hearsay.** "Hearsay" means a statement that:
 
-**(d) Statements Which Are Not Hearsay.** A statement is not hearsay if:
+> (1) the declarant does not make while testifying at the current trial or hearing; and
 
-> (1) Prior Statement by Witness. The declarant testifies at the trial or hearing and is subject to cross-examination concerning the statement, and the statement is (i) inconsistent with the declarant's testimony but, if offered in a criminal proceeding, was given under oath and subject to the penalty of perjury at a trial, hearing, or other proceeding, or in a deposition, or (ii) consistent with the declarant's testimony and is offered to rebut an express or implied charge against the declarant of recent fabrication or improper influence or motive, or (iii) one of identification of a person made after perceiving the person; or
+> (2) a party offers in evidence to prove the truth of the matter asserted in the statement.
 
-> (2) Admission by Party-Opponent. The statement is offered against a party and is (i) the party's own statement, in either an individual or a representative capacity, (ii) a statement of which the party has manifested an adoption or belief in its truth, (iii) a statement by a person authorized by the party to make a statement concerning the subject, (iv) a statement by the party's agent or servant concerning a matter within the scope of the agency or employment, made during the existence of the relationship, or (v) a statement by a co-conspirator of a party during the course and in furtherance of the conspiracy.
+**(d) Statements That Are Not Hearsay.** A statement that meets the following conditions is not hearsay:
+
+> (1) A Declarant-Witness's Prior Statement. The declarant testifies and is subject to cross-examination about a prior statement, and the statement:
+
+> > (A) is inconsistent with the declarant's testimony and, if offered in a criminal proceeding, was given under penalty of perjury at a trial, hearing, or other proceeding or in a deposition;
+
+> > (B) is consistent with the declarant's testimony and is offered to rebut an express or implied charge that the declarant recently fabricated it or acted from a recent improper influence or motive in so testifying; or
+
+> > (C) identifies a person as someone the declarant perceived earlier.
+
+> (2) An Opposing Party's Statement. The statement is offered against an opposing party and:
+
+> > (A) was made by the party in an individual or representative capacity;
+
+> > (B) is one the party manifested that it adopted or believed to be true;
+
+> > (C) was made by a person whom the party authorized to make a statement on the subject;
+
+> > (D) was made by the party's agent or employee on a matter within the scope of that relationship and while it existed; or
+
+> > (E) was made by the party's coconspirator during and in furtherance of the conspiracy.
+
+The statement must be considered but does not by itself establish the declarant's authority under (C); the existence or scope of the relationship under (D); or the existence of the conspiracy or participation in it under (E).
