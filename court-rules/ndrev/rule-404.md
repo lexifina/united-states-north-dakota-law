@@ -1,11 +1,29 @@
 # N.D.R.Ev. 404 — CHARACTER EVIDENCE; OTHER CRIMES, WRONGS OR ACTS
 
-**(a) Character Evidence Generally.** Evidence of a person's character or a trait of character is not admissible for the purpose of proving action in conformity therewith on a particular occasion, except:
+**(a) Character Evidence.**
 
-> (1) Character of Accused. Evidence of a pertinent trait of character offered by an accused, or by the prosecution to rebut the same, or if evidence of a trait of character of the alleged victim of the crime is offered by an accused and admitted under Rule 404(a)(2), evidence of the same trait of character of the accused offered by the prosecution;
+> (1) Prohibited Uses. Evidence of a person's character or character trait is not admissible to prove that on a particular occasion the person acted in accordance with the character or trait.
 
-> (2) Character of Victim. Subject to the limitations imposed by Rule 412, evidence of a pertinent trait of character of the victim of the crime offered by an accused, or by the prosecution to rebut the same, or evidence of a character trait of peacefulness of the victim offered by the prosecution in a homicide case to rebut evidence that the victim was the first aggressor;
+> (2) Exceptions for a Defendant or Victim in a Criminal Case. The following exceptions apply in a criminal case:
 
-> (3) Character of Witness. Evidence of the character of a witness, as provided in Rules 607, 608, and 609.
+> > (A) a defendant may offer evidence of the defendant's pertinent trait, and if the evidence is admitted, the prosecutor may offer evidence to rebut it;
 
-**(b) Other Crimes, Wrongs, or Acts.** Evidence of other crimes, wrongs, or acts is not admissible to prove the character of a person in order to show action in conformity therewith. However, it may be admissible for other purposes, such as proof of motive, opportunity, intent, preparation, plan, knowledge, identity, or absence of mistake or accident, provided that the prosecution in a criminal case shall provide reasonable notice in advance of trial, or during trial if the court excuses pretrial notice on good cause shown, of the general nature of any such evidence it intends to introduce at trial.
+> > (B) subject to the limitations in Rule 412, a defendant may offer evidence of an alleged victim's pertinent trait, and if the evidence is admitted, the prosecutor may:
+
+> > > (i) offer evidence to rebut it; and
+
+> > > (ii) offer evidence of the defendant's same trait; and
+
+> > (C) in a homicide case, the prosecutor may offer evidence of the alleged victim's trait of peacefulness to rebut evidence that the victim was the first aggressor.
+
+> (3) Exceptions for a Witness. Evidence of a witness's character may be admitted under Rules 607, 608, and 609.
+
+**(b) Crimes, Wrongs, or Other Acts.**
+
+> (1) Prohibited Uses. Evidence of a crime, wrong, or other act is not admissible to prove a person's character in order to show that on a particular occasion the person acted in accordance with the character.
+
+> (2) Permitted Uses; Notice in a Criminal Case. This evidence may be admissible for another purpose, such as proving motive, opportunity, intent, preparation, plan, knowledge, identity, absence of mistake, or lack of accident. The prosecutor must:
+
+> > (A) provide reasonable notice of the general nature of any such evidence that the prosecutor intends to offer at trial; and
+
+> > (B) do so before trial or during trial if the court, for good cause, excuses lack of pretrial notice.
