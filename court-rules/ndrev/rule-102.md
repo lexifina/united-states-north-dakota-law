@@ -1,3 +1,3 @@
 # N.D.R.Ev. 102 — PURPOSE
 
-These rules shall be construed to secure fairness in administration, elimination of unjustifiable expense and delay, and promotion of growth and development of the law of evidence, to the end that the truth may be ascertained and proceedings justly determined.
+These rules should be construed so as to administer every proceeding fairly, eliminate unjustifiable expense and delay, and promote the development of evidence law, to the end of ascertaining the truth and securing a just determination.
