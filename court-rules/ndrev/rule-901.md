@@ -1,25 +1,39 @@
 # N.D.R.Ev. 901 — AUTHENTICATING OR IDENTIFYING EVIDENCE
 
-**(a) General Provision.** The requirement of authentication or identification as a condition precedent to admissibility is satisfied by evidence sufficient to support a finding that the matter in question is what its proponent claims.
+**(a) In General.** To satisfy the requirement of authenticating or identifying an item of evidence, the proponent must produce evidence sufficient to support a finding that the item is what the proponent claims it is.
 
-**(b) Illustrations.** By way of illustration only, and not by way of limitation, the following are examples of authentication or identification conforming with the requirements of this rule:
+**(b) Examples.** The following are examples only, not a complete list, of evidence that satisfies the requirement:
 
-> (1) Testimony of Witness With Knowledge. Testimony of a witness with knowledge that a matter is what it is claimed to be.
+> (1) Testimony of a Witness with Knowledge. Testimony that an item is what it is claimed to be.
 
-> (2) Nonexpert Opinion on Handwriting. Nonexpert opinion as to the genuineness of handwriting, based upon familiarity not acquired for purposes of the litigation.
+> (2) Nonexpert Opinion About Handwriting. A nonexpert's opinion that handwriting is genuine, based on a familiarity with it that was not acquired for the current litigation.
 
-> (3) Comparison by Trier or Expert Witness. Comparison by the trier of fact or by expert witnesses with specimens which have been authenticated.
+> (3) Comparison by an Expert Witness or the Trier of Fact. A comparison with an authenticated specimen by an expert witness or the trier of fact.
 
-> (4) Distinctive Characteristics and the Like. Appearance, contents, substance, internal patterns, or other distinctive characteristics, taken in conjunction with circumstances.
+> (4) Distinctive Characteristics and the Like. The appearance, contents, substance, internal patterns, or other distinctive characteristics of the item, taken together with all the circumstances.
 
-> (5) Voice Identification. Identification of a voice, whether heard firsthand or through mechanical or electronic transmission or recording, by opinion based upon hearing the voice at any time under circumstances connecting it with the alleged speaker.
+> (5) Opinion About a Voice. An opinion identifying a person's voice, whether heard firsthand or through mechanical or electronic transmission or recording, based on hearing the voice at any time under circumstances that connect it with the alleged speaker.
 
-> (6) Telephone Conversations. Telephone conversations, by evidence that a call was made to the number assigned at the time by the telephone company to a particular person or business, if (i) in the case of a person, circumstances, including self-identification, show the person answering to be the one called, or (ii) in the case of a business, the call was made to a place of business and the conversation related to business reasonably transacted over the telephone.
+> (6) Evidence About a Telephone Conversation. For a telephone conversation, evidence that a call was made to the number assigned at the time to:
 
-> (7) Public Records or Reports. Evidence that a writing authorized by law to be recorded or filed and in fact recorded or filed in a public office, or a purported public record, report, statement, or data compilation, in any form, is from the public office where items of this nature are kept.
+> > (A) a particular person, if circumstances, including self-identification, show that the person answering was the one called; or
 
-> (8) Ancient Documents or Data Compilation. Evidence that a document or data compilation, in any form, (i) is in such condition as to create no suspicion concerning its authenticity, (ii) was in a place where it, if authentic, would likely be, and (iii) has been in existence 20 years or more at the time it is offered.
+> > (B) a particular business, if the call was made to a business and the call related to business reasonably transacted over the telephone.
 
-> (9) Process or System. Evidence describing a process or system used to produce a result and showing that the process or system produces an accurate result.
+> (7) Evidence About Public Records. Evidence that:
 
-> (10) Methods Provided by Statute or Rule. Any method of authentication or identification complying with these rules, or other rules adopted by the North Dakota Supreme Court, or as provided by statute.
+> > (A) a document was recorded or filed in a public office as authorized by law; or
+
+> > (B) a purported public record or statement is from the office where items of this kind are kept.
+
+> (8) Evidence About Ancient Documents or Data Compilations. For a document or data compilation, evidence that it:
+
+> > (A) is in a condition that creates no suspicion about its authenticity;
+
+> > (B) was in a place where, if authentic, it would likely be; and
+
+> > (C) is at least 20 years old when offered.
+
+> (9) Evidence About a Process or System. Evidence describing a process or system and showing that it produces an accurate result.
+
+> (10) Methods Provided by a Statute or Rule. Any method of authentication or identification allowed by a statute or a rule prescribed by the North Dakota Supreme Court.
