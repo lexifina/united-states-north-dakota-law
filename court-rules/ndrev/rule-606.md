@@ -1,5 +1,17 @@
 # N.D.R.Ev. 606 — JUROR'S COMPETENCY AS A WITNESS
 
-**(a) At the Trial.** A member of the jury may not testify as a witness before that jury in the trial of the case in which the juror is sitting. If the juror is called so to testify, the opposing party must be afforded an opportunity to object out of the presence of the jury.
+**(a) At the Trial.** A juror may not testify as a witness before the other jurors at the trial. If a juror is called to testify, the court must give a party an opportunity to object outside the jury's presence.
 
-**(b) Inquiry into Validity of Verdict or Indictment.** Upon an inquiry into the validity of a verdict or indictment, a juror may not testify as to any matter or statement occurring during the course of the jury's deliberations or to the effect of anything upon the juror or any other juror's mind or emotions as influencing the juror to assent to or dissent from the verdict or indictment or concerning the juror's mental processes in connection therewith. However, a juror may testify about (1) whether extraneous prejudicial information was improperly brought to the jury's attention, (2) whether any outside influence was improperly brought to bear upon any juror, (3) whether the verdict of the jury was arrived at by chance, or (4) whether there was a mistake in entering the verdict onto the verdict form. A juror's affidavit or evidence of any statement by the juror may not be received on a matter about which the juror would be precluded from testifying.
+**(b) During an Inquiry into the Validity of a Verdict or Indictment.**
+
+> (1) Prohibited Testimony or Other Evidence. During an inquiry into the validity of a verdict or indictment, a juror may not testify about any statement made or incident that occurred during the jury's deliberations; the effect of anything on that juror's or another juror's vote; or any juror's mental processes concerning the verdict or indictment. The court may not receive a juror's affidavit or evidence of a juror's statement on these matters.
+
+> (2) Exceptions. A juror may testify about whether:
+
+> > (A) extraneous prejudicial information was improperly brought to the jury's attention;
+
+> > (B) an outside influence was improperly brought to bear on any juror;
+
+> > (C) the verdict was arrived at by chance; or
+
+> > (D) a mistake was made in entering the verdict on the verdict form.
