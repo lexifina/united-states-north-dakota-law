@@ -1,3 +1,13 @@
 # N.D.R.Ev. 407 — SUBSEQUENT REMEDIAL MEASURES
 
-Whenever, after an injury or harm allegedly caused by an event, measures are taken that, if taken previously, would have made the injury or harm less likely to occur, evidence of the subsequent measures is not admissible to prove fault, culpable conduct, a defect in a product, a defect in a product's design, or a need for a warning or instruction . This rule does not require the exclusion of evidence of subsequent measures if offered for another purpose, such as proving ownership, control, or feasibility of precautionary measures, if controverted, or impeachment.
+When measures are taken that would have made an earlier injury or harm less likely to occur, evidence of the subsequent measures is not admissible to prove:
+
+> (a) fault;
+
+> (b) culpable conduct;
+
+> (c) a defect in a product or its design; or
+
+> (d) a need for a warning or instruction.
+
+The court may admit this evidence for another purpose, such as impeachment or, if disputed, proving ownership, control, or the feasibility of precautionary measures.
