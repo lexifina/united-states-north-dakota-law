@@ -1,3 +1,3 @@
 # N.D.R.Ev. 411 — LIABILITY INSURANCE
 
-Evidence that a person was or was not insured against liability is not admissible upon the issue of whether the person acted negligently or otherwise wrongfully. This rule does not require the exclusion of evidence of insurance against liability if offered for another purpose, such as proof of agency, ownership, or control, or bias or prejudice of a witness.
+Evidence that a person was or was not insured against liability is not admissible to prove whether the person acted negligently or otherwise wrongfully. But the court may admit this evidence for another purpose, such as proving a witness's bias or prejudice or proving agency, ownership, or control.
