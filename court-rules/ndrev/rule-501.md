@@ -6,6 +6,6 @@ Except as otherwise provided by constitution or statute or by these or other rul
 
 > (2) refuse to disclose any matter;
 
-> (3) refuse to produce any object or writing; or
+> (3) refuse to produce any object or record; or
 
-> (4) prevent another from being a witness or disclosing any matter or producing any object or writing.
+> (4) prevent another from being a witness or disclosing any matter or producing any object or record.
