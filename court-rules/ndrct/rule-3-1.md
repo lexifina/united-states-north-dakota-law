@@ -8,13 +8,13 @@
 
 **(d) Binding.** All pleadings and other documents in an action or proceeding must be filed by the clerk flat and unfolded and each set of papers firmly fastened together.
 
-**(e) Filing of Documents.** A party seeking to file a pleading or other document must submit it to the clerk. The first submitted version of a pleading or document will be treated as the original unless otherwise ordered by the court. A party need only file the original demand for change of judge.
+**(e) Filing of Documents.** A party seeking to file a pleading or other document must submit it to the clerk. The first submitted version of a pleading or document will be treated as the original unless otherwise ordered by the court. A party need only file a single copy of any pleading or document.
 
 **(f) Lost Papers.** If any original document is lost or withheld by any person, the court may authorize a copy to be filed.
 
 **(g) File Numbers.** The clerk, at the time of the filing of a case and at the time of the filing of any responsive pleading, must assign a file number to the case and immediately notify the attorney of record of the assigned file number. Thereafter, all documents and pleadings to be filed must bear the assigned file number on the front or title page in the upper righthand portion of the document to be filed.
 
-**(h) Proof of Service Required.** Proof of service must accompany pleadings and documents submitted to the clerk for filing, unless a rule or statute requires a document to be filed before it is served.
+**(h) Filing After Service.** After the complaint is filed, all documents required to be served on a party, together with certificate of service, must be filed with the court within a reasonable time after service. Discovery documents may only be filed as allowed by N.D.R.Civ.P. 5(d)(3).
 
 **(i) Privacy Protection.** Parties must follow privacy protection instructions in N.D.R.Ct. 3.4 when making filings with the court. Court personnel have no duty to review documents for compliance with N.D.R.Ct. 3.4.
 
