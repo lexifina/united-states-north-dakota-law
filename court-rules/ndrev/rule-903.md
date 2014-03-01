@@ -1,3 +1,3 @@
 # N.D.R.Ev. 903 — SUBSCRIBING WITNESS'S TESTIMONY
 
-The testimony of a subscribing witness is not necessary to authenticate a writing unless required by the laws of the jurisdiction whose laws govern the validity of the writing.
+A subscribing witness's testimony is necessary to authenticate a writing only if required by the law of the jurisdiction that governs its validity.
