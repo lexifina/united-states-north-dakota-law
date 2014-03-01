@@ -1,11 +1,17 @@
 # N.D.R.Ev. 104 — PRELIMINARY QUESTIONS
 
-**(a) Questions of Admissibility Generally.** Preliminary questions concerning the qualification of a person to be a witness, the existence of a privilege, or the admissibility of evidence, shall be determined by the court, subject to the provisions of subdivision (b). In making its determination it is not bound by the rules of evidence except those with respect to privileges.
+**(a) In General.** The court must decide any preliminary question about whether a witness is qualified, a privilege exists, or evidence is admissible. In so deciding, the court is not bound by evidence rules, except those on privilege.
 
-**(b) Relevancy Conditioned on Fact.** Whenever the relevancy of evidence depends upon the fulfillment of a condition of fact, the court shall admit it upon, or in the court's discretion subject to, the introduction of evidence sufficient to support a finding of the fulfillment of the condition.
+**(b) Relevance That Depends on a Fact.** When the relevance of evidence depends on whether a fact exists, proof must be introduced sufficient to support a finding that the fact does exist. The court may admit the proposed evidence on the condition that the proof be introduced later.
 
-**(c) Hearing of Jury.** Hearings on the admissibility of confessions in criminal cases must be conducted out of the hearing of the jury. Hearings on other preliminary matters in all cases must be so conducted whenever the interests of justice require or, in criminal cases, whenever an accused is a witness and so requests.
+**(c) Conducting a Hearing So That the Jury Cannot Hear It.** The court must conduct any hearing on a preliminary question so that the jury cannot hear it if:
 
-**(d) Testimony by Accused.** By testifying upon a preliminary matter, an accused does not become subject to cross-examination as to other issues in the case.
+> (1) the hearing involves the admissibility of a confession;
 
-**(e) Weight and Credibility.** This rule does not limit the right of a party to introduce before the jury evidence relevant to weight or credibility.
+> (2) a defendant in a criminal case is a witness and so requests; or
+
+> (3) justice so requires.
+
+**(d) Cross-Examining a Defendant in a Criminal Case.** By testifying on a preliminary question, a defendant in a criminal case does not become subject to cross-examination on other issues in the case.
+
+**(e) Evidence Relevant to Weight and Credibility.** This rule does not limit a party's right to introduce before the jury evidence that is relevant to the weight or credibility of other evidence.
