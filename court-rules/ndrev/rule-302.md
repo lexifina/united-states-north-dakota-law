@@ -1,3 +1,3 @@
 # N.D.R.Ev. 302 — APPLYING FEDERAL LAW TO PRESUMPTIONS IN CIVIL CASES
 
-In civil actions and proceedings, the effect of a presumption respecting a fact which is an element of a claim or defense as to which federal law supplies the rule of decision is determined in accordance with federal law.
+In a civil case, federal law governs the effect of a presumption regarding a claim or defense for which federal law supplies the rule of decision.
