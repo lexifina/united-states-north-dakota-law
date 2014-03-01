@@ -22,9 +22,9 @@
 
 > 
 
-**(b) Service--How made.**
+**(b) Service—How made.**
 
-> (1) Service in general. A document that is required to be filed must be served electronically under the procedure specified in N.D.R.Ct. 3.5. Electronic service is complete on transmission, but is not effective if the serving party learns through any means that the document did not reach the person to be served.
+> (1) Service in general. A document that is required to be filed must be served electronically under the procedure specified in N.D.R.Ct. 3.5. Electronic service on an attorney must be made to the designated e-mail service address posted on the N.D. Supreme Court website. Electronic service is complete on transmission. Except as provided in N.D.R.Ct. 3.5(e)(4), electronic service is not effective if the serving party learns through any means that the document did not reach the person to be served.
 
 > (2) Persons Served.
 
