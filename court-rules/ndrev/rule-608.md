@@ -1,7 +1,11 @@
 # N.D.R.Ev. 608 — A WITNESS'S CHARACTER FOR TRUTHFULNESS OR UNTRUTHFULNESS
 
-**(a) Opinion and Reputation Evidence of Character.** The credibility of a witness may be attacked or supported by evidence in the form of opinion or reputation, but subject to these limitations: (1) the evidence may refer only to character for truthfulness or untruthfulness, and (2) evidence of truthful character is admissible only after the character of the witness for truthfulness has been attacked by opinion or reputation evidence or otherwise.
+**(a) Reputation or Opinion Evidence.** A witness's credibility may be attacked or supported by testimony about the witness's reputation for having a character for truthfulness or untruthfulness, or by testimony in the form of an opinion about that character. But evidence of truthful character is admissible only after the witness's character for truthfulness has been attacked.
 
-**(b) Specific Instances of Conduct.** Specific instances of the conduct of a witness, for the purpose of attacking or supporting the witness' character for truthfulness, other than conviction of crime as provided in Rule 609, may not be proved by extrinsic evidence. However, in the discretion of the court, if probative of truthfulness or untruthfulness, they may be inquired into on cross-examination of the witness (1) concerning the witness' character for truthfulness or untruthfulness, or (2) concerning the character for truthfulness or untruthfulness of another witness as to which character the witness being cross-examined has testified.
+**(b) Specific Instances of Conduct.** Except for a criminal conviction under Rule 609, extrinsic evidence is not admissible to prove specific instances of a witness's conduct in order to attack or support the witness's character for truthfulness. But the court may, on cross-examination, allow them to be inquired into if they are probative of the character for truthfulness or untruthfulness of:
 
-**(c) Privilege Against Self-Incrimination.** The giving of testimony, whether by an accused or by any other witness, does not operate as a waiver of the accused's or the witness' privilege against self-incrimination when examined with respect to matters relating only to character for truthfulness.
+> (1) the witness; or
+
+> (2) another witness whose character the witness being cross-examined has testified about.
+
+**(c) Privilege Against Self-Incrimination.** A witness does not waive the privilege against self-incrimination by testifying about a matter that relates only to a character for truthfulness.
