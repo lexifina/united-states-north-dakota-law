@@ -1,9 +1,9 @@
 # N.D.R.Ev. 408 — COMPROMISE OFFERS AND NEGOTIATIONS
 
-(a) Prohibited Uses. Evidence of the following is not admissible on behalf of any party, when offered to prove liability for, invalidity of, or amount of a claim that was disputed as to validity or amount, or to impeach through a prior inconsistent statement or contradiction:
+**(a) Prohibited Uses.** Evidence of the following is not admissible, on behalf of any party, either to prove or disprove the validity or amount of a disputed claim or to impeach by a prior inconsistent statement or a contradiction:
 
-> (1) furnishing, offering, or promising to furnish or accepting, offering, or promising to accept a valuable consideration in compromising or attempting to compromise the claim; and
+> (1) furnishing, promising, offering, accepting, promising to accept, or offering to accept a valuable consideration in compromising or attempting to compromise the claim; and
 
-> (2) conduct or statements made in compromise negotiations is likewise not admissible. Exclusion of any evidence otherwise discoverable merely because it is presented in the course of compromise negotiations is not required.
+> (2) conduct or a statement made during compromise negotiations.
 
-(b) Permitted uses. This rule does not require exclusion if the evidence is offered for purposes not prohibited by subdivision (a). Examples of permissible purposes include proving a witness's bias or prejudice; disproving a contention of undue delay; proving an effort to obstruct a criminal investigation or prosecution.
+**(b) Exceptions.** The court may admit this evidence for another purpose, such as proving a witness's bias or prejudice, negating a contention of undue delay, or proving an effort to obstruct a criminal investigation or prosecution. The court need not exclude evidence otherwise discoverable merely because it is presented in the course of compromise negotiations.
