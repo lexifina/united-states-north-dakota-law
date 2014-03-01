@@ -1,5 +1,5 @@
 # N.D.R.Ev. 405 — METHODS OF PROVING CHARACTER
 
-**(a) Reputation or Opinion.** In all cases in which evidence of character or a trait of character of a person is admissible, proof may be made by testimony as to reputation or by testimony in the form of an opinion. On cross-examination, inquiry is allowable into relevant specific instances of conduct.
+**(a) By Reputation or Opinion.** When evidence of a person's character or character trait is admissible, it may be proved by testimony about the person's reputation or by testimony in the form of an opinion. On cross-examination of the character witness, the court may allow an inquiry into relevant specific instances of the person's conduct.
 
-**(b) Specific Instances of Conduct.** In cases in which character or a trait of character of a person is an essential element of a charge, claim, or defense, proof may also be made of specific instances of the person's conduct.
+**(b) By Specific Instances of Conduct.** When a person's character or character trait is an essential element of a charge, claim, or defense, the character or trait may also be proved by relevant specific instances of the person's conduct.
