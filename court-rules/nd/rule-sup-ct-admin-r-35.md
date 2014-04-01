@@ -46,7 +46,7 @@ The Juvenile Policy Board may issue operating procedures and guidelines to be fo
 
 C. *Notice.*
 
-Before forwarding a recommended policy or adopting a procedure, the Juvenile Policy Board will solicit comments by notifying all district court judges and appropriate district court personnel of the proposed policy or procedure. The notice shall be at least 45 days prior
+Before forwarding a recommended policy or adopting a procedure, the Juvenile Policy Board will solicit comments by notifying all district court judges and appropriate district court personnel of the proposed policy or procedure. The notice shall be at least 30 days prior
 
 > 1) to forwarding the recommendation to the Supreme Court or the Joint Procedure Committee, or
 
@@ -62,4 +62,6 @@ It is also the intent to assure the consistent delivery of programs and services
 
 B. The State Juvenile Services Coordinator shall have the responsibility and authority to assure implementation of policies as approved by the Supreme Court and procedures approved by the Board. The coordinator will work with the juvenile courts on a statewide basis and on an individual basis to assure implementation. The Coordinator shall make recommendations and reports to the judges of the district, the Policy Board, or the Supreme Court in matters relating to budget, staffing, personnel, programs, performance and other related matters.
 
-SOURCE: N.D.Const., Art. VI, Sec. 3; Sec. 27-02-05.1, NDCC; Sec. 27-20-01, NDCC.AR 35 adopted as an emergency rule effective June 24, 1992; amended and readopted July 27, 1992; amended and readopted effective January 1, 1995; amended effective April 1, 2006 (Supreme Court No. 20060059); amended effective August 15, 2007, amended effective March 6, 2013.
+Rule 35 was adopted as an emergency rule effective June 24, 1992; amended and readopted July 27, 1992; amended and readopted effective January 1, 1995; amended effective April 1, 2006(Supreme Court No. 20060059); amended effective August 15, 2007; amended effective March 6, 2013; and amended effective April 1, 2014.
+
+SOURCE: N.D.Const., Art. VI, Sec. 3; Sec. 27-02-05.1, NDCC; Sec. 27-20-01.
