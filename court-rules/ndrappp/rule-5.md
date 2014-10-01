@@ -46,7 +46,7 @@
 
 > > (E) any case under the Uniform Probate Code or the Uniform Trust Code.
 
-> (3) *Exemption from Mediation.* Any party may request referral of an eligible case to post-judgment mediation. Referral must be granted unless a party requests an order from the court exempting the case from post-judgment mediation by filing a motion and an affidavit with the supreme court clerk within seven days of service of the mediation request. The court may exempt the case if:
+> (3) *Exemption from Mediation.* Any party may request referral of an eligible case to post-judgment mediation. Referral must be granted unless a party requests an order from the court exempting the case from post-judgment mediation by filing a motion and an affidavit with the clerk of the supreme court within seven days of service of the mediation request. The court may exempt the case if:
 
 > > (A) the issues raised are limited to a question of law; or
 
@@ -66,11 +66,11 @@
 
 > > (E) the victim has an attorney or other advocate or support person of their choice in the mediation.
 
-> The Rule 5 (d)(4) exclusion and exceptions are intended to comply with the N.D.C.C. � 14-09.1-02 standards for family mediation.
+> The Rule 5 (d)(4) exclusion and exceptions are intended to comply with the N.D.C.C. § 14-09.1-02 standards for family mediation.
 
-> (5) *Screening and Assignment of Mediator.* On receipt of a request for post-judgment mediation, the program administrator must determine whether a case meets the requirements for eligibility and appropriateness for mediation. Once a case has been approved for post-judgment mediation, the program administrator must assign a mediator eligible under Rule 5(e). The program administrator must send a notice of mediation to counsel, any unrepresented party, and the supreme court clerk. The notice of mediation must identify the mediator who has been assigned, and a deadline for completion of the mediation. The mediation must be completed within 45 days of the assignment of a post-judgment mediator.
+> (5) *Screening and Assignment of Mediator.* On receipt of a request for post-judgment mediation, the program administrator must determine whether a case meets the requirements for eligibility and appropriateness for mediation. Once a case has been approved for post-judgment mediation, the program administrator must assign a mediator eligible under Rule 5(e). The program administrator must send a notice of mediation to counsel, any unrepresented party, and the clerk of the supreme court. The notice of mediation must identify the mediator who has been assigned, and a deadline for completion of the mediation. The mediation must be completed within 45 days of the assignment of a post-judgment mediator.
 
-> (6) *Ordering of Transcript and Filing of Briefs.* To expedite the mediation process and spare the parties as much initial expense as possible, the ordering of the transcript in cases assigned for mediation is extended to 21 days after the filing of the notice of appeal. The time for filing briefs is not automatically tolled pending mediation. In cases in which mediation has been requested, any motions for enlargement of time for briefs must be filed with the supreme court clerk under Rule 26(b).
+> (6) *Ordering of Transcript and Filing of Briefs.* To expedite the mediation process and spare the parties as much initial expense as possible, the ordering of the transcript in cases assigned for mediation is extended to 21 days after the filing of the notice of appeal. The time for filing briefs is not automatically tolled pending mediation. In cases in which mediation has been requested, any motions for enlargement of time for briefs must be filed with the clerk of the supreme court under Rule 26(b).
 
 > (7) *Mediation Orientation.* The post-judgment mediation program will provide up to six hours of combined pre-mediation orientations and mediation. Mediators will be compensated at a rate set annually by the state court administrator. The post-judgment mediation program requires the parties to individually attend a pre-mediation orientation and screening with a designated mediator, and at least one joint mediation session. The program will provide up to six hours of mediation without charge to the parties. Should the parties require additional sessions, they may purchase mediation from the mediator. Parties may also apply to the program administrator for additional mediation sessions and may apply for a fee waiver or sliding scale fee should they qualify based on economic factors. The program administrator will determine whether a party is eligible for a fee waiver or fee reduction based on party income according to a schedule adopted by the Supreme Court. If the parties qualify for a fee reduction and have been approved for additional mediation, any "gap" between the set rate and their ability to pay will be paid to the mediator by the court under this program.
 
@@ -88,7 +88,7 @@
 
 > > (F) any proposals for settlement.
 
-> The mediation statement may not be filed in the office of the supreme court clerk. Mediation by telephone or other electronic means may be used if all parties and the mediator agree.
+> The mediation statement may not be filed in the office of the clerk of the supreme court. Mediation by telephone or other electronic means may be used if all parties and the mediator agree.
 
 **(e) Selection of Mediators.**
 
@@ -98,7 +98,7 @@
 
 > (3) *Conflicts of Interest and Bias.* A mediator may not be removed unless the mediator and/or the parties' petition the program administrator based on bias or conflicts of interest. Parties and attorneys may not request a change of mediator unless they present clear evidence of bias or conflict of interest.
 
-**(f) Mediation Outcome.** Within seven days after completion of the mediation decision summary in appeals settled in whole or in part under Rule 5, the parties must file a copy of the decision summary and a request for the Supreme Court to take appropriate action, such as dismissal of the appeal under Rule 43 or remand to the district court. If a matter is remanded, the parties must file the appropriate papers with the district court to obtain an amended judgment, which must incorporate all terms of the decision summary. On entry of an amended judgment, the parties must request the Supreme Court to enter an appropriate order. In appeals not settled and terminated from mediation, briefing and oral argument will proceed under the rules. In cases settled by post-judgment mediation prior to the filing of a notice of appeal, the requesting party is responsible for obtaining an amended judgment incorporating all terms of the decision summary from the district court.
+**(f) Mediation Outcome.** Within seven days after completion of the mediation decision summary in appeals settled in whole or in part under Rule 5, the parties must file a copy of the decision summary and a request for the Supreme Court to take appropriate action, such as dismissal of the appeal under Rule 43 or remand to the district court. If a matter is remanded, the parties must file the appropriate documents with the district court to obtain an amended judgment, which must incorporate all terms of the decision summary. On entry of an amended judgment, the parties must request the Supreme Court to enter an appropriate order. In appeals not settled and terminated from mediation, briefing and oral argument will proceed under the rules. In cases settled by post-judgment mediation prior to the filing of a notice of appeal, the requesting party is responsible for obtaining an amended judgment incorporating all terms of the decision summary from the district court.
 
 **(g) Closing.**
 
