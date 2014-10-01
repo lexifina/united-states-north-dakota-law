@@ -28,8 +28,8 @@
 
 **(f) Costs in Supreme Court.**
 
-> **(1) Taxable Costs.** In original proceedings before the court, costs as applicable under subdivision (e) may be taxed by the supreme court clerk in favor of the party entitled to costs.
+> **(1) Taxable Costs.** In original proceedings before the court, costs as applicable under subdivision (e) may be taxed by the clerk of the supreme court in favor of the party entitled to costs.
 
-> **(2) Execution for Costs.** An execution signed by the supreme court clerk may issue upon direction of the court to enforce any judgment for costs made and entered in an original proceeding before the court. The execution may issue and be directed to the sheriff of any county, and may be enforced in any county in the state in which a transcript of the judgment for costs is filed and docketed.
+> **(2) Execution for Costs.** An execution signed by the clerk of the supreme court may issue upon direction of the court to enforce any judgment for costs made and entered in an original proceeding before the court. The execution may issue and be directed to the sheriff of any county, and may be enforced in any county in the state in which a transcript of the judgment for costs is filed and docketed.
 
 **(g) Costs on Appeal in Criminal Actions.** Costs incurred in the appeal of a criminal action may be taxed in the district court upon motion of a party to the appeal and order of the supreme court.
