@@ -8,7 +8,7 @@
 
 > (2) the reasons why an amicus brief is desirable and why the matters asserted are relevant to the disposition of the case.
 
-**(c) Contents and Form.** An amicus brief must comply with Rule 32. In addition to the requirements of Rule 32, the cover must identify the party or parties supported, if any, and indicate whether the brief supports affirmance or reversal. An amicus brief need not comply with Rule 28, but must include the following:
+**(c) Contents and Form.** An amicus brief must comply with Rule 25 and Rule 32. In addition to the requirements of Rule 25 and Rule 32, the cover must identify the party or parties supported, if any, and indicate whether the brief supports affirmance or reversal. An amicus brief need not comply with Rule 28, but must include the following:
 
 > (1) a table of contents, with page references;
 
