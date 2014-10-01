@@ -6,7 +6,7 @@
 
 > **(2) Standards.** Oral argument may be denied if a party fails to file a brief or if the court, upon examination of the briefs and record, decides that oral argument is unnecessary.
 
-> **(3) Notice.** The supreme court clerk must advise all parties whether oral argument will be scheduled and, if so, the date, time, and place for argument.
+> **(3) Notice.** The clerk of the supreme court must advise all parties whether oral argument will be scheduled and, if so, the date, time, and place for argument.
 
 **(b) Time Allowed for Argument; Postponement.** Regardless of the number of counsel on each side, the appellant will be allowed 30 minutes and the appellee will be allowed 20 minutes to present argument. Arguments on motions will be granted only in extraordinary circumstances. A motion to postpone the argument or to allow longer argument must be filed reasonably in advance of the hearing date. A party is not obliged to use all of the time allowed, and the court may terminate the argument at any time.
 
