@@ -8,7 +8,7 @@
 
 > (3) set forth the order or relief sought.
 
-If a motion is supported by briefs, affidavits, or other papers, they must be served and filed with the motion.
+If a motion is supported by briefs, affidavits, or other documents, they must be served and filed with the motion.
 
 **(b) Response to Motion.** Any party may file a response in opposition to a motion other than one for a procedural order (see subdivision (c) ) within 14 days after service of the motion, but motions authorized by Rules 8, 9, and 41 may be acted upon after reasonable notice. The court may shorten or extend the time for responding to any motion.
 
@@ -22,6 +22,6 @@ If a motion is supported by briefs, affidavits, or other papers, they must be se
 
 The action of a single justice may be reviewed by the court.
 
-**(e) Form of Papers; Number of Copies.** The form of all papers relating to motions must comply with the requirements of Rule 32. Seven copies of all papers relating to motions must be filed with the original, but the court may require that additional copies be furnished.
+**(e) Form of Documents; Number of Copies.** The form of all documents relating to motions must comply with the requirements of Rule 25, if applicable, and Rule 32. If filed by mail or third-party commercial carrier, seven copies of all documents relating to motions must be filed with the original, but the court may require that additional copies be furnished. One electronic copy of all documents relating to a motion must be filed if the motion is filed electronically.
 
-**(f) Motion to Dismiss Based on Ground Appeal Not Authorized by Law.** Unless otherwise ordered by the court, the filing of a motion to dismiss based on the ground that the appeal is not authorized by law tolls the time for filing briefs on the merits. If the motion is denied, the running of the time for filing briefs on the merits resumes upon service of the notice of entry of the order.
+**(f) Motion to Dismiss Based on Ground Appeal Not Authorized by Law.** Unless otherwise ordered by the court, the filing of a motion to dismiss based on the ground that the appeal is not authorized by law tolls the time for filing briefs on the merits. If the motion is denied, the running of the time for filing briefs on the merits resumes upon notice of entry of the order.
