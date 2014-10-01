@@ -28,7 +28,7 @@ B. Character and Fitness Standards and Investigation
 
 > > a. The Board shall determine whether an applicant's moral character is such as permits a positive recommendation when the applicant's record of conduct indicates that the applicant is presently honest, trustworthy, diligent, and reliable.
 
-> > b. The Board shall determine whether an applicant possesses the present fitness to carry out professional duties to clients, courts and the profession. Fitness involves the assessment of mental and emotional health as it affects the competence of a prospective lawyer. An applicant may be of good moral character, but may be incapacitated from proper discharge of the duties as an lawyer by a mental or emotional illness or condition.
+> > b. The Board shall determine whether an applicant possesses the present fitness to carry out professional duties to clients, courts and the profession. Fitness involves the assessment of mental and emotional health as it affects the competence of a prospective lawyer. An applicant may be of good moral character, but may be incapacitated from proper discharge of the duties as a lawyer by a mental or emotional illness or condition.
 
 > > c. When an applicant's record of conduct includes inappropriate behavior - such as, for example, an instance of any of the items listed below - the Board will make further inquiry before deciding whether the applicant possesses the good moral character and fitness to practice law required for a positive recommendation:
 
@@ -84,6 +84,8 @@ B. Character and Fitness Standards and Investigation
 
 > 3. At any stage of the registration or application proceedings, the Board may request the applicant to appear before it or a designated Board member to answer any questions.
 
+> 4. Seeking counsel from the State Bar Association of North Dakota Lawyer Assistance Program (LAP) for mental health or substance abuse problems that might affect law practice administration or compromise professional competence may not be considered adversely by the Board in its evaluation. If the applicant chooses to participate in a program designed for the applicant by LAP and successfully completes that program by the time of graduation, the evidence of such rehabilitation and recovery may be considered favorably by the Board when evaluating the applicant�s character and fitness. The applicant�s failure to complete a treatment program may be considered adversely by the Board.
+
 C. Independent Evaluation. The Board may require further evidence of an applicant's mental stability and fitness to practice law reasonably related to the standards for admission, which may require the applicant to undergo an independent evaluation by a licensed professional selected by the Board. The applicant shall be required to complete any necessary releases to facilitate the evaluation. The Board shall request a written report from the professional, including results of all tests made, diagnoses and conclusions. A copy of the report shall be provided to the applicant when the Board receives the report. The cost of any independent evaluation required under this Rule shall be the responsibility of the Board.
 
 D. Character and Fitness Committee. To assist the Board in conducting such character and fitness investigation as it deems necessary, the Board may appoint a Character and Fitness Committee.
@@ -102,4 +104,4 @@ D. Character and Fitness Committee. To assist the Board in conducting such chara
 
 E. Reapplication and Rehabilitation. Any applicant who receives a negative recommendation for admission based on the lack of moral character and/or fitness that has been accepted by the Supreme Court, may reapply for admission by filing a new application two years after the date of the Board's negative recommendation or such other period as may be set by the Board or the Court. The applicant shall produce clear and convincing evidence of the applicant's rehabilitation and present moral character and fitness to practice law.
 
-[Amended effective August 1, 2001; March 1, 2009; April 1, 2013.]
+[Amended effective August 1, 2001; March 1, 2009; April 1, 2013; October 1, 2014.]
