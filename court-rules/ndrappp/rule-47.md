@@ -19,11 +19,11 @@
 
 **(d) Preparation of Certification Order.** The certification order must be prepared by the certifying court, signed by the judge presiding at the hearing, and forwarded to the supreme court by the clerk of the certifying court. The supreme court may require the original or a copy of the record, or of any portion of the record, before the certifying court to be filed with the certification order if, in the opinion of the court, the record or a portion of the record may be necessary in answering the questions.
 
-**(e) Fees and Costs.** Fees and costs are> the same as in civil appeals docketed before the supreme court and must be equally divided among the parties unless the certifying court orders otherwise in its certification order.
+**(e) Fees and Costs.** Fees and costs are the same as in civil appeals docketed before the supreme court and must be equally divided among the parties unless the certifying court orders otherwise in its certification order.
 
 **(f) Briefs and Argument.** Unless the certifying court specifies the order and time within which the briefs must be filed and served, all proceedings, including oral argument, in the supreme court will be governed by these rules and the plaintiff will be deemed to be the appellant.
 
-**(g) Opinion.** The written opinion of the supreme court stating the law governing the questions certified must be sent by the supreme court clerk to the certifying court and to the parties.
+**(g) Opinion.** The written opinion of the supreme court stating the law governing the questions certified must be sent by the clerk of the supreme court to the certifying court and to the parties.
 
 **(h) Power to Certify.** The supreme court, on its own motion or the motion of any party, may order certification of questions of law to the highest court of any state when the following conditions are met:
 
