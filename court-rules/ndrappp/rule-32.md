@@ -6,9 +6,9 @@
 
 > > (A) A brief must be typewritten, printed, or reproduced by any process that yields a clear black image on white paper. Only one side of a paper may be used.
 
-> > (B) Photographs, illustrations, and tables may be reproduced by any method that results in a good copy of the original.
+> > (B) Photographs, illustrations, and tables may be reproduced by any method that results in a good copy of the original. If filed electronically, documents must be submitted in the same form as if submitted by mail, by third-party commercial carrier, i.e. color. Notice to the clerk of the supreme court must be given of anything other than black and white printed documents.
 
-> **(2) Cover.** The cover of the appellant's brief must be blue; the appellee's red; an intervenor's or amicus curiae's green; a cross-appellee's and any reply brief gray. Covers of petitions for rehearing must be the same color as the petitioning party's principal brief. The front cover of a brief must contain:
+> **(2) Cover.** The cover of the appellant's brief must be blue; the appellee's red; an intervenor's or amicus curiae's green; a cross-appellee's and any reply brief gray. Covers of petitions for rehearing must be the same color as the petitioning party's principal brief. If the brief is filed electronically, the supreme court will affix the correct color cover. The front cover of a brief must contain:
 
 > > (A) the number of the case;
 
@@ -22,7 +22,7 @@
 
 > > (F) the name, bar identification number, office address, and telephone number of counsel representing the party for whom the brief is filed.
 
-> **(3) Binding.** The brief must be bound at the left in a secure manner that does not obscure the text and permits the brief to lie reasonably flat when open.
+> **(3) Binding.** The brief must be bound at the left in a secure manner that does not obscure the text and permits the brief to lie reasonably flat when open. If the brief is filed electronically, the supreme court will bind the brief.
 
 > **(4) Paper Size, Line Spacing, and Margins.** The brief must be on 8½ by 11 inch paper. Margins must be at least one and one-half inch at the left and at least one inch on all other sides. Pages must be numbered at the bottom, either centered or at the right side.
 
@@ -34,7 +34,9 @@
 
 > **(6) Type Styles.** A brief must be set in a plain, roman style, although italics or boldface may be used for emphasis. Case names must be italicized or underlined.
 
-> **(7) Page and Type-Volume Limitations.**
+> **(7) Paragraph Numbers.** Paragraphs must be numbered in briefs. Reference to material in any document that contains paragraph numbers must be to the paragraph number.
+
+> **(8) Page and Type-Volume Limitations.**
 
 > > **(A) Word Limit for Proportional Typeface.** If proportionately spaced typeface is used,a principal brief may not exceed 8,000 words, and a reply brief may not exceed 2,000 words, excluding words in the table of contents, the table of citations, and any addendum. Footnotes must be included in the word count.
 
@@ -42,7 +44,7 @@
 
 > > **(C) Word and Page Limit for N.D.R.Civ.P. 54(b) Certification.** If proportionately spaced typeface is used, an argument on the appropriateness of N.D.R.Civ.P. 54(b) certification may not exceed 1,250 words. If monospaced typeface is used, an argument may not exceed five pages. Word and page limits for Rule 54(b) certification are in addition to the limits set forth in (7)(A) and (7)(B).
 
-**(b) Form of an Appendix.** An appendix must comply with paragraphs (a) (1) , (2) , (3) , and (4) , with the following exceptions:
+**(b) Form of an Appendix.** An appendix must comply with Rule 25and paragraphs (a) (1), (2), (3), and (4), with the following exceptions:
 
 > (1) the cover of a separately bound appendix must be white;
 
@@ -54,16 +56,18 @@
 
 The appendix must be 8 ½ by 11 inches in size. Documents of a size other than 8 ½ by 11 inches may be included in the appendix but must be folded or placed in a file or folder within the 8 ½ by 11 inch appendix.
 
-**(c) Form of Other Papers.**
+**(c) Form of Other Documents.**
 
-> **(1) Motion.** Rule 27 governs motion content. The form of all motion papers must comply with the requirements of paragraph (c) (3) below.
+> **(1)** All paragraphs must be numbered in documents filed with the court except for exhibits, documents prepared before the action was commenced, or documents not prepared by the parties or court. Reference to material in any document that contains paragraph numbers must be to the paragraph number.
 
-> **(2) Petition for Rehearing.** Rule 40 governs petition for rehearing content.
+> **(2) Motion.** Rule 27 governs motion content. The form of all motion documents must comply with the requirements of paragraph (c) (4) below.
 
-> **(3) Other Papers.** Any other paper must be reproduced in the manner prescribed by subdivision (a) , with the following exceptions:
+> **(3) Petition for Rehearing.** Rule 40 governs petition for rehearing content.
 
-> > (A) a cover is not necessary if the caption and signature page together contain the information required by subdivision (a) ;
+> **(4) Other Documents.** Any other document must be reproduced in the manner prescribed by subdivision (a) , with the following exceptions:
 
-> > (B) Paragraph (a) (7) does not apply.
+> > (A) a cover is not necessary if the caption and signature page together contain the information required by subdivision (a); and
+
+> > (B) Paragraph (a) (8) does not apply.
 
 **(d) Non-compliance.** Documents not in compliance with this rule will not be filed.
