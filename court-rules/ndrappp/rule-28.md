@@ -1,12 +1,12 @@
 # N.D.R.App.P. 28 — BRIEFS
 
-**(a) Form of Briefs.** All briefs must comply with Rule 32.
+**(a) Form of Briefs.** All briefs must comply with [Rule 25](rule-25.md) and [Rule 32](rule-32.md).
 
 **(b) Appellant's Brief.** The appellant's brief must contain, under appropriate headings and in the order indicated:
 
-> (1) a table of contents, with page references;
+> (1) a table of contents, with paragraph references;
 
-> (2) a table of authorities -- cases (alphabetically arranged), statutes, and other authorities -- with references to the pages of the brief where they are cited;
+> (2) a table of authorities—cases (alphabetically arranged), statutes, and other authorities—with references to the paragraphs in the brief where they are cited;
 
 > (3) in an application for the exercise of original jurisdiction, a concise statement of the grounds on which the jurisdiction of the supreme court is invoked, including citations of authorities;
 
@@ -22,7 +22,7 @@
 
 > > (B) for each issue, a concise statement of the applicable standard of review (which may appear in the discussion of the issue or under a separate heading placed before the discussion of the issues); and
 
-> > (C) if the appeal is from a judgment ordered under N.D.R.Civ.P. 54(b), whether the certification was appropriate; and
+> > (C) if the appeal is from a judgment ordered under [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md), whether the certification was appropriate; and
 
 > (8) a short conclusion stating the precise relief sought.
 
@@ -38,7 +38,7 @@
 
 > (5) the statement of the standard of review.
 
-**(d) Reply Brief.** The appellant may file a single brief in reply to the appellee's brief. Unless the court permits, no further briefs may be filed. A reply brief must contain a table of contents, with page references, and a table of authorities -- cases (alphabetically arranged), statutes, and other authorities -- with references to the pages of the reply brief where they are cited.
+**(d) Reply Brief.** The appellant may file a single brief in reply to the appellee's brief. Unless the court permits, no further briefs may be filed. A reply brief must contain a table of contents, with paragraph references, and a table of authorities—cases (alphabetically arranged), statutes, and other authorities—with references to the paragraphs in the reply brief where they are cited.
 
 **(e) References to Parties.** In briefs and at oral argument, counsel should minimize use of the terms "appellant"and "appellee. "To make briefs clear, counsel should use the parties' actual names or the designations used in the lower court or agency proceeding, or such descriptive terms as "the employee," "the injured person," "the taxpayer," "the purchaser."
 
@@ -58,6 +58,6 @@
 
 **(j) Briefs In a Case Involving Multiple Parties.** Any number of parties may join in a single brief or adopt by reference any part of another's brief. Parties may similarly join in reply briefs.
 
-**(k) Citation of Supplemental Authorities.** If pertinent and significant authorities come to a party's attention after the party's brief has been filed -- or after oral argument but before decision -- a party may promptly advise the court by letter, with a copy to all other parties, setting forth the citations. The letter must state without argument the reasons for the supplemental citations, referring either to the page of the brief or to a point argued orally. Any response must be made promptly and must be similarly limited.
+**(k) Citation of Supplemental Authorities.** If pertinent and significant authorities come to a party's attention after the party's brief has been filed—or after oral argument but before decision—a party may promptly advise the court by letter, with a copy to all other parties, setting forth the citations. The letter must state without argument the reasons for the supplemental citations, referring either to the page of the brief or to a point argued orally. Any response must be made promptly and must be similarly limited.
 
 **(l) Requirements.** All briefs under this rule must be concise, presented with accuracy, logically arranged with proper headings, and free from burdensome, irrelevant or immaterial matters.
