@@ -21,14 +21,10 @@
 > > (B) Limitations on Frequency and Extent.
 
 > > > (i) When Required. On motion or on its own, the court must limit the frequency or extent of discovery otherwise allowed by these rules if it determines that:
-
-> > > > —discovery sought is unreasonably cumulative or duplicative, or it can be obtained from some other source that is more convenient, less burdensome, or less expensive;
-
-> > > > —the party seeking discovery has had ample opportunity to obtain the information by discovery in the action; or
-
-> > > > —the burden or expense of the proposed discovery outweighs its likely benefit, considering the needs of the case, the amount in controversy, the parties' resources, the importance of the issues at stake in the action, and the importance of the discovery in resolving the issues.
-
-> > > (ii) Specific Limitations on Electronically Stored Information. A party need not provide discovery of electronically stored information from sources that the party identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or for a protective order, the party from whom discovery is sought must show that the information is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(1)(B). The court may specify conditions for the discovery.
+discovery sought is unreasonably cumulative or duplicative, or it can be obtained from some other source that is more convenient, less burdensome, or less expensive;
+the party seeking discovery has had ample opportunity to obtain the information by discovery in the action; or
+the burden or expense of the proposed discovery outweighs its likely benefit, considering the needs of the case, the amount in controversy, the parties' resources, the importance of the issues at stake in the action, and the importance of the discovery in resolving the issues.
+(ii) Specific Limitations on Electronically Stored Information. A party need not provide discovery of electronically stored information from sources that the party identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or for a protective order, the party from whom discovery is sought must show that the information is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(1)(B). The court may specify conditions for the discovery.
 
 > (2) Insurance Agreements. If a person carrying on an insurance business might be liable to satisfy part or all of a judgment in an action or to indemnify or reimburse for payments made to satisfy the judgment, a party may obtain discovery of the existence and contents of the insurance agreement. Disclosure of the insurance agreement is not reason for its admission in evidence at trial. An application for insurance may not be treated as part of an insurance agreement.
 
@@ -52,7 +48,10 @@
 
 > > (A) Expert Who May Testify. Discovery of facts known and opinions held by experts, otherwise discoverable under Rule 26(b)(1) and acquired or developed in anticipation of litigation or for trial, may be obtained only as follows:
 
-> > > (i) a party may through interrogatories require any other party to identify each person whom the other party expects to call as an expert witness at trial; to state the subject matter on which the expert is expected to testify; and to state the substance of the facts and opinions to which the expert is expected to testify and a summary of the grounds for each opinion;
+> > > (i) a party may through interrogatories require any other party to identify each person whom the other party expects to call as an expert witness at trial; to state:
+the subject matter on which the expert is expected to testify;
+and to state the substance of the facts and opinions to which the expert is expected to testify;
+and a summary of the grounds for each opinion;
 
 > > > (ii) a party may depose any person who has been identified as an expert witness whose opinions may be presented at trial unless the court finds, on motion, that the deposition is unnecessary, overly burdensome, or unfairly oppressive.
 
@@ -96,7 +95,7 @@
 
 > > (G) requiring that a trade secret or other confidential research, development, or commercial information not be revealed or be revealed only in a specified way; and
 
-> > (H) requiring that the parties simultaneously file specified documents or information enclosed in sealed envelopes to be opened as the court directs.
+> > (H) requiring that the parties simultaneously file specified sealed documents or information to be opened as the court directs.
 
 > (2) Ordering Discovery. If a motion for a protective order is wholly or partially denied, the court may, on just terms, order that any party or person provide or permit discovery.
 
@@ -152,7 +151,7 @@
 
 **(g) Signing Discovery Request, Responses, and Objections.**
 
-> (1) Signature Required; Effect of Signature. Every discovery request, response, or objection must be signed by at least one attorney of record in the attorney's individual name, or by the party personally, if self-represented, state the signer's address, electronic mail address, telephone number, and State Board of Law Examiners identification number, if applicable. By signing, the attorney or party certifies that the signer has read the request, response, or objection, and that to the best of the signer's knowledge, information, and belief formed after a reasonable inquiry it is:
+> (1) Signature Required; Effect of Signature. Every discovery request, response, or objection must be signed by at least one attorney of record in the attorney's individual name, or by the party personally, if self-represented, state the signer's address, electronic mail address for electronic service, telephone number, and State Board of Law Examiners identification number, if applicable. By signing, the attorney or party certifies that the signer has read the request, response, or objection, and that to the best of the signer's knowledge, information, and belief formed after a reasonable inquiry it is:
 
 > > (A) consistent with these rules and warranted by existing law or by a good faith argument for extending, modifying or reversing existing law;
 
