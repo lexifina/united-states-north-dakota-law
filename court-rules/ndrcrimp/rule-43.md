@@ -10,7 +10,7 @@
 
 > > (C) sentencing.
 
-> (2) Interactive Television. Presence by interactive television is presence for the purposes of this rule.
+> (2) Reliable Electronic Means. Presence permitted by contemporaneous audio or audiovisual transmission by reliable electronic means is presence for the purposes of this rule.
 
 > (3) Jury Question.
 
@@ -18,13 +18,15 @@
 
 > > (B) Agreed Manner of Response. In the alternative, after consultation with counsel in the presence of the defendant, the court may respond to a jury's question or request for testimony in a manner other than in open court if agreed to by counsel and the defendant.
 
-**(b) When Not Required.** A defendant need not be present under any of the following circumstances:
+**(b) When Not Required.** If the court permits, a defendant need not be present under any of the following circumstances:
 
-> (1) Misdemeanor Offense. The offense is punishable by fine or by imprisonment for not more than one year, or both, and with the defendant's written consent, the court permits arraignment, plea, trial, and sentencing to occur in the defendant's absence.
+> (1) Felony Offense. The offense is punishable by imprisonment for more than one year, and with a represented defendant's written consent, entry of a not guilty plea and the preliminary hearing may occur in the defendant's absence.
 
-> (2) Conference or Hearing on Legal Question. The proceeding involves only a conference or hearing on a question of law.
+> (2) Misdemeanor Offense or Infraction. The offense is punishable by fine or by imprisonment for not more than one year, or both, and with the defendant's written consent, the arraignment, plea, trial, or sentencing may occur in the defendant's absence.
 
-> (3) Sentence Correction. The proceeding involves the correction or reduction of sentence under Rule 35.
+> (3) Conference or Hearing on Legal Question. The proceeding involves only a conference or hearing on a question of law.
+
+> (4) Sentence Correction. The proceeding involves the correction or reduction of sentence under Rule 35.
 
 **(c) Waiving Continued Presence.** The further progress of the trial, including the return of the verdict and the imposition of sentence, may not be prevented and the defendant waives the right to be present if the defendant, initially present at trial or having pleaded guilty:
 
