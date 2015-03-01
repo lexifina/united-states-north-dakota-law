@@ -136,7 +136,7 @@ The following information in a court record is not accessible to the public:
 
 > > (5) domestic violence protection order files and disorderly conduct restraining order files when the restraining order is sought due to domestic violence, except for orders of the court;
 
-> > (6) domestic violence protection order and disorderly conduct restraining order cases in which the initial petition was dismissed by the court without further hearing;
+> > (6) documents in domestic violence protection order and disorderly conduct restraining order cases in which the initial petition was dismissed summarily by the court without a contested hearing;
 
 > > (7) names of qualified or summoned jurors and contents of jury qualification forms if disclosure is prohibited or restricted by order of the court;
 
