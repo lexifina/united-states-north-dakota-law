@@ -1,24 +1,32 @@
 # N.D.R.Juv.P. 17 — JUVENILE COURT LAY GUARDIAN AD LITEM
 
-(a) Qualifications.
-Before a person is eligible for service as a lay guardian ad litem, the person must satisfy the following minimum qualifications:
-> (1) Possess written credentials establishing that the person has:
+**(a) Qualifications.**
 
-> > (A) a bachelor's degree, preferably in a human service, education or related field; or
+> (1) Before a person is eligible for service as a lay guardian ad litem, the person must satisfy the following minimum qualifications:
 
-> > (B) an associate degree in an academic field related to child care, child development, or children's services and at least three years of experience in the delivery or supervision of child care or children's services, child development services, or in the education of children.
+> > (A) Possess written credentials establishing that the person has:
 
-> (2) Complete a minimum of 18 hours of specialized lay guardian ad litem training;
+> > > (i) a bachelor's degree, preferably in a human service, education or related field; or
 
-> (3) Complete an additional 18 hours of approved guardian ad litem training every three years;
+> > > (ii) an associate degree in an academic field related to child care, child development, or children's services and at least three years of experience in the delivery or supervision of child care or children's services, child development services, or in the education of children.
 
-> (4) Possess communication skills necessary to successfully conduct an interview, prepare a written report, and make an oral presentation; and
+> > (B) Complete a minimum of 18 hours of specialized lay guardian ad litem training;
 
-> (5) Have no criminal conviction or substantiated instance of child abuse or neglect.
+> > (C) Complete an additional 18 hours of approved guardian ad litem training every three years;
 
-**(b) Responsibilities of a lay guardian ad litem.**
+> > (D) Possess communication skills necessary to successfully conduct an interview, prepare a written report, and make an oral presentation.
 
-> A lay guardian ad litem must:
+> (2) A person is not eligible for service as a lay guardian ad litem if the person:
+
+> > (A) has pled guilty or been found guilty of a felony;
+
+> > (B) has pled guilty or been found guilty of an offense under N.D.C.C. ch. 12.1-20 or equivalent statute or ordinance;
+
+> > (C) has admitted or been adjudicated in juvenile court of an offense under N.D.C.C. ch. 12.1-20 or equivalent statute or ordinance; or
+
+> > (D) has committed a substantiated instance of child abuse or neglect, regardless of whether a criminal conviction was obtained.
+
+**(b) Responsibilities of a lay guardian ad litem.** A lay guardian ad litem must:
 
 > (1) advocate for the best interests of the child;
 
@@ -80,6 +88,6 @@ Before a person is eligible for service as a lay guardian ad litem, the person m
 
 > (7) Confidentiality. A complaint and any associated records are confidential unless the panel has determined under Rule 17(e)(5) that the complaint has merit. Confidential records may be disclosed only in response to a court order.
 
-> (8) Time frames for Disposition. Complaints must be resolved within 25 days of receipt of the complaint if the complaint involves a pending case. All other complaints must be resolved within 120 days of receipt of the complaint. These time frames may be extended by the chair of the board upon a finding by the chair that good cause exists for an extension.
+> (8) Time Frames for Disposition. Complaints must be resolved within 25 days of receipt of the complaint if the complaint involves a pending case. All other complaints must be resolved within 120 days of receipt of the complaint. These time frames may be extended by the chair of the board upon a finding by the chair that good cause exists for an extension.
 
 **(e) Lay guardian ad litem training.** The state court administrator must provide for regular training programs to satisfy the qualification requirements under Rule 17(a)(2) and (3). The state court administrator must provide for the development and maintenance of a lay guardian ad litem manual to serve as a resource for those providing services under Rule 17 and as a basis for lay guardian ad litem training programs.
