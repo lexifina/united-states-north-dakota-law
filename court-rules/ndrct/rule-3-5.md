@@ -14,7 +14,7 @@
 
 **(b) Filing Formats.**
 
-> **(1)** Approved formats for documents filed electronically are WordPerfect (.wpd), Word (.doc or.docx), Tagged Image File (.tif), Portable Document File (.pdf) and ASCII (.txt).
+> **(1)** Approved formats for documents filed electronically are WordPerfect (.wpd), Tagged Image File (.tif), Portable Document File (.pdf) and ASCII (.txt).
 
 > **(2)** All paragraphs must be numbered in documents filed electronically. Reference to material in such documents must be to paragraph number, not page number. Paragraph numbering is not required in exhibits, documents prepared before the action was commenced, or in documents not prepared by the parties or court.
 
