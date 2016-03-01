@@ -30,11 +30,15 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 > D. The State Court Administrator's Office will provide staff assistance for the board.
 
-**Section 3. Terms**
+**Section 3. Terms and Elections**
 
 > A. Members of the Personnel Policy Board will serve a three year term with terms staggered so that no more than three members are up for appointment or election annually.
 
 > B. A member may not serve more than three consecutive terms. A former member who served three consecutive terms is eligible for reappointment after a six-year break in service.
+
+> C. Employees must be given a minimum of 15 working days to submit candidacy to the Human Resource Director.
+
+> D. The voting period must be a minimum of 15 working days.
 
 **Section 4. Duties and Responsibilities**
 
@@ -95,5 +99,3 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 **Section 7. Effect of Policies.**
 
 All actions relating to classified judicial system employees including, but not limited to, hiring, promoting, compensating, disciplining, dismissing, accumulating fringe benefits, and taking leave, will be carried out in accordance with policies adopted by the Supreme Court.
-
-[Adopted effective July 1, 1991; Amended effective January 1, 1999; Amended effective June 1, 2009; Amended effective June 1, 2011; Amended effective March 6, 2013]
