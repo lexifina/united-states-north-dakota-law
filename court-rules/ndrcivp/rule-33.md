@@ -6,7 +6,7 @@
 
 > (2) Scope. An interrogatory may relate to any matter that may be inquired into under Rule 26(b). An interrogatory is not objectionable merely because it asks for an opinion or contention that relates to fact or the application of law to fact, but the court may order that the interrogatory need not be answered until designated discovery is complete, or until a pretrial conference or some other time.
 
-> (3) Number. Unless otherwise stipulated or ordered by the court, a party may serve on any other party no more than 50 written interrogatories, including all discrete subparts. Leave to serve additional interrogatories may be granted to the extent consistent with Rule 26(b)(1)(B).
+> (3) Number. Unless otherwise stipulated or ordered by the court, a party may serve on any other party no more than 50 written interrogatories. Interrogatory subparts are not counted as separate interrogatories if they are logically or factually subsumed within and necessarily related to the primary question. Leave to serve additional interrogatories may be granted to the extent consistent with Rule 26(b)(1)(B).
 
 **(b) Answers and Objections.**
 
