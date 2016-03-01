@@ -46,7 +46,7 @@
 
 **(d) Motions and Notices of Hearing.**
 
-> (1) In General. A written motion and notice of the motion must be served at least 21 days before the motion may be heard, with the following exceptions:
+> (1) In General. If an evidentiary hearing is requested, the written motion and notice of the motion must be served at least 21 days before the time specified for the hearing, with the following exceptions:
 
 > > (A) when the motion be heard ex parte;
 
