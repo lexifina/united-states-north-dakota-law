@@ -14,7 +14,7 @@
 
 > (5) the lawyer performs a service that may be performed by a person without a license to practice law or without other authorization from a federal, state or local governmental body.
 
-**(c)** A lawyer admitted to practice in another jurisdiction but not in this jurisdiction, who establishes an office or whose presence is other than temporary in this jurisdiction does not engage in the unauthorized practice of law in this jurisdiction when:
+**(c)** A lawyer admitted to practice in another jurisdiction but not in this jurisdiction, who establishes an office or whose presence for performing legal services is other than temporary in this jurisdiction does not engage in the unauthorized practice of law in this jurisdiction when:
 
 > (1) the lawyer who is an employee of a client, acts on the client's behalf, or on behalf of the client's commonly owned affiliates, and the lawyer is eligible for and has complied with the lawyer registration rules under Admission to Practice R.3, or
 
@@ -28,7 +28,7 @@
 
 [1] Paragraph (a) states the general rule that each state judiciary may regulate the legal profession within the borders of the jurisdiction. A lawyer may regularly practice law only in a jurisdiction in which the lawyer is admitted to practice. The practice of law in violation of lawyer-licensing standards of another jurisdiction constitutes a violation of these Rules. This Rule does not restrict the ability of lawyers authorized by federal statute or other federal law to represent the interests of the United States or other persons in any jurisdiction.
 
-[2] There are occasions when out-of state lawyers perform services in this state on a temporary basis under circumstances that do not create a significant risk of harm to clients, the courts, or the public. Paragraph (b) identifies five situations in which the out-of-state lawyer may perform services in this state without fear of violating this Rule. By creating these five specific "safe harbors" for multijurisdictional practice, this Rule does not address the question of whether other conduct constitutes the unauthorized practice of law. The fact that conduct is not specifically included or described in this Rule is not intended to imply that such conduct is the unauthorized practice of law. Nothing in this Rule is intended to authorize a lawyer to establish an office or other permanent presence in this jurisdiction without being admitted to practice here. In addition, nothing in this Rule is intended to authorize an out-of-state lawyer to solicit clients in this jurisdiction.
+[2] There are occasions when out-of state lawyers perform services in this state on a temporary basis under circumstances that do not create a significant risk of harm to clients, the courts, or the public. Paragraph (b) identifies five situations in which the out-of-state lawyer may perform services in this state without fear of violating this Rule. By creating these five specific "safe harbors" for multijurisdictional practice, this Rule does not address the question of whether other conduct constitutes the unauthorized practice of law. The fact that conduct is not specifically included or described in this Rule is not intended to imply that such conduct is the unauthorized practice of law. Nothing in this Rule is intended to authorize a lawyer to establish an office or presence other than temporary for performing legal services in this jurisdiction without being admitted to practice here. In addition, nothing in this Rule is intended to authorize an out-of-state lawyer to solicit clients in this jurisdiction.
 
 [3] Paragraph (b)(1) permits in-house corporate counsel and governmental lawyers to represent their employers and their employers' commonly-owned affiliates on a temporary basis without being admitted to the bar of this state. The safe harbor in this rule does not cover appearances in court or other work for which pro hac vice admission or registration is required under Admission to Practice R.3.
 
@@ -52,4 +52,6 @@
 
 [13] Lawyers desiring to provide pro bono legal services on a temporary basis in a jurisdiction that has been affected by a major disaster, but in which they are not otherwise authorized to practice law, as well as lawyers from the affected jurisdiction who seek to practice law temporarily in another jurisdiction, but in which they are not otherwise authorized to practice law, should consult Admission to Practice R. 3.2.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 11/08/85 and 01/31/86; Minutes of the Joint Committee on Attorney Standards on 06/24/03, 09/25/03, 11/14/03, 04/16/04, 08/06/04, 09/16/11, 12/09/11.
+Rule 5.5 amended effective 03/01/05, 08/01/06, 05/01/12, 03//01/16.
+
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 11/08/85 and 01/31/86; Minutes of the Joint Committee on Attorney Standards on 06/24/03, 09/25/03, 11/14/03, 04/16/04, 08/06/04, 09/16/11, 12/09/11, 09/13/13, 12/06/13, 09/12/14.
