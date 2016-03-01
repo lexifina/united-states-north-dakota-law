@@ -10,4 +10,4 @@
 
 If the defendant appears at the arraignment without counsel, the defendant must be informed of the right to counsel as provided in Rule 44.
 
-**(b) Interactive Television.** Interactive television may be used to arraign a defendant as permitted by N.D. Sup. Ct. Admin. R 52.
+**(b) Reliable Electronic Means.** Contemporaneous audio or audiovisual transmission by reliable electronic means may be used to arraign a defendant as permitted by N.D. Sup. Ct. Admin. R 52.
