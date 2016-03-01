@@ -44,7 +44,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > (a) Public Access to Court Records.
 
-> > (1) Information in the court record is accessible to the public except as prohibited by this rule.
+> > (1) Court records are accessible to the public except as prohibited by this rule.
 
 > > (2) There must be a publicly accessible indication of the existence of information in a court record to which access has been prohibited, which indication may not disclose the nature of the information protected.
 
@@ -54,7 +54,9 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (1) Court records in a court facility must be available for public access during normal business hours. Court records in electronic form to which the court allows remote access will be available for access subject to technical systems availability.
 
-> > (2) Upon receiving a request for access to information, the clerk of court must respond as promptly as practical. If a request cannot be granted promptly, or at all, an explanation must be given to the requestor as soon as possible. The requestor has a right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requestor.
+> > (2) Upon receiving a request for access to a court record, the clerk of court must respond as promptly as practical. If a request cannot be granted promptly, or at all, an explanation must be given to the requestor as soon as possible. The requestor has a right to at least the following information: the nature of any problem preventing access and the specific statute, federal law, or court or administrative rule that is the basis of the denial. The explanation must be in writing if desired by the requestor.
+
+> > (3) The clerk of court is not required to search within a court record for specific information that may be sought by a requestor.
 
 > (c) Access to Court Records Filed Before March 1, 2009. Court records filed before the adoption of N.D.R.Ct. 3.4 may contain protected information listed under N.D.R.Ct. 3.4(a). This rule does not require the review and redaction of protected information from a court record that was filed before the adoption of N.D.R.Ct. 3.4 on March 1, 2009.
 
@@ -153,6 +155,8 @@ The following information in a court record is not accessible to the public:
 > > > (C) except for the initials, the name of an individual known to be a minor, unless the minor is a party, and there is no statute, regulation, or rule mandating nondisclosure;
 
 > > (11) judge and court personnel work material, including personal calendars, communications from law clerks, bench memoranda, notes, work in progress, draft documents and non-finalized documents.
+
+> > (12) party, witness and crime victim contact information gathered and recorded by the court for administrative purposes, including telephone numbers and e-mail, street and postal addresses.
 
 > (c) This rule does not preclude access to court records by the following persons in the following situations:
 
