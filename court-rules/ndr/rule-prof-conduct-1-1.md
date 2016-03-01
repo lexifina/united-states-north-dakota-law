@@ -14,10 +14,18 @@ A lawyer shall provide competent representation to a client. Competent represent
 
 [4] A lawyer may accept representation where the requisite level of competence can be achieved by reasonable preparation.
 
-[5] To maintain the requisite knowledge and skill, a lawyer must keep abreast of changes in the law and its practice, engage in continuing study and education and comply with all continuing legal education requirements.
+[5] To maintain the requisite knowledge and skill, a lawyer must keep abreast of changes in the law and its practice, including the benefits and risks associated with relevant technology, engage in continuing study and education and comply with all continuing legal education requirements.
 
 **Thoroughness and Preparation**
 
 [6] Competent handling of a particular matter includes inquiry into and analysis of the factual and legal elements of the problem, and use of methods and procedures meeting the standards of competent practitioners. It also includes adequate preparation. The required attention and preparation are determined in part by what is at stake; major litigation and complex transactions ordinarily require more extensive treatment than matters of lesser consequence. An agreement between the lawyer and the client regarding the scope of the representation may limit the matters for which the lawyer is responsible. See Rule 1.2(c).
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 09/29/83, 09/20/85 and 01/31/86; Minutes of the Joint Committee on Attorney Standards on 11/19/04, 06/14/05.
+**Retaining or Contracting With Other Lawyers**
+
+[7] Before a lawyer retains or contracts with other lawyers outside the lawyer's own firm to provide or assist in the provision of legal services to a client, the lawyer should ordinarily obtain consent from the client and must reasonably believe that the other lawyers' services will contribute to the competent and ethical representation of the client. See also Rules 1.2 (allocation of authority), 1.4 (communication with client), 1.5(e) (fee sharing), 1.6 (confidentiality), and 5.5(a) (unauthorized practice of law). The reasonableness of the decision to retain or contract with other lawyers outside the lawyer's own firm will depend upon the circumstances, including the education, experience and reputation of the nonfirm lawyers; the nature of the services assigned to the nonfirm lawyers; and the legal protections, professional conduct rules, and ethical environments of the jurisdictions in which the services will be performed, particularly relating to confidential information.
+
+[8] When lawyers from more than one law firm are providing legal services to the client on a particular matter, the lawyers ordinarily should consult with each other and the client about the scope of their respective representations and the allocation of responsibility among them. See Rule 1.2. When making allocations of responsibility in a matter pending before a tribunal, lawyers and parties may have additional obligations that are a matter of law beyond the scope of these Rules.
+
+Rule 1.1 was amended effective 08/01/06, 03/01/16 .
+
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 09/29/83, 09/20/85 and 01/31/86; Minutes of the Joint Committee on Attorney Standards on 11/19/04, 06/14/05, 09/13/13, 09/12/14.
