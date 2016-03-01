@@ -6,14 +6,8 @@
 
 **(c) Upon Motion of the Court.** Upon its own motion, the court may transfer the trial to another county. If any party files an objection to the transfer no later than ten days after notification of the place of trial, the trial must be held at the original location unless grounds exist for transfer under Rule 21(a), (b) or (f).
 
-**(d) Proceedings on Transfer.**
+**(d) Proceedings on Transfer.** Upon a transfer under Rule 21, the prosecuting attorney of the county where the action or proceeding was commenced, or any other person appointed to prosecute, must prosecute the case, and the judge ordering the transfer must preside at the trial. The action or proceeding, except for the payment and collection of costs, must be conducted as if it had been commenced in the transferee court.
 
-> (1) Transfer of File. When the court orders a transfer, the clerk shall send to the transferee court the file, or a certified copy, and any bail taken. The prosecution will then continue in the transferee county.
+**(e) Transfer by Prosecution.** Upon the prosecution's motion, the court may transfer the proceeding for the reasons listed in Rule 21(a) and (b).
 
-> (2) Conduct of Case. Upon a transfer under Rule 21, the prosecuting attorney of the county where the action or proceeding was commenced, or any other person appointed to prosecute, shall prosecute the case, and the judge ordering the transfer shall preside at the trial. The action or proceeding, except for the payment and collection of costs, must be conducted as if it had been commenced in the transferee court.
-
-**(e) Transfer of Records.** After acquittal or conviction in the action or proceeding, the transferee court must retransmit all documents in the action or proceeding to the court where the action was commenced.
-
-**(f) Transfer by Prosecution.** Upon the prosecution's motion, the court may transfer the proceeding for the reasons listed in Rule 21(a) and (b).
-
-**(g) Transfer of Defendant.** The transferring court must order the officer who has the defendant in custody to transfer the defendant to the custody of the proper officer of the transferee county. The transfer must be made under the terms of the order.
+**(f) Transfer of Defendant.** The transferring court must order the officer who has the defendant in custody to transfer the defendant to the custody of the proper officer of the transferee county. The transfer must be made under the terms of the order.
