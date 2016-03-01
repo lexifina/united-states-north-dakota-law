@@ -20,6 +20,8 @@
 
 > (3) Seizing Property. If an action is begun by seizing property and no person is or need be named as a defendant, any service required before the filing of an answer, claim, or appearance must be made on the person who had custody or possession of the property when it was seized.
 
+> (4) Reopening Proceedings. In any proceeding to modify an order for spousal support or child support or an order on parental rights and responsibilities, service may be made on each party under Rule 5(b), unless the court orders service on a party under Rule 4.
+
 > 
 
 **(b) Service—How made.**
