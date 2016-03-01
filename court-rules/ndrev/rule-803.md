@@ -34,7 +34,7 @@ The following are not excluded by the rule against hearsay, regardless of whethe
 
 > > (D) all these conditions are shown by the testimony of the custodian or another qualified witness, or by a certification that complies with Rule 902(11) or (12); and
 
-> > (E) neither the source of information nor the method or circumstances of preparation indicate a lack of trustworthiness.
+> > (E) the opponent does not show that the source of information or the method or circumstances of preparation indicate a lack of trustworthiness.
 
 > **(7) Absence of a Record of a Regularly Conducted Activity.**Evidence that a matter is not included in a record described in paragraph (6) if:
 
@@ -42,7 +42,7 @@ The following are not excluded by the rule against hearsay, regardless of whethe
 
 > > (B) a record was regularly kept for a matter of that kind; and
 
-> > (C) neither the possible source of the information nor other circumstances indicate a lack of trustworthiness.
+> > (C) the opponent does not show that the possible source of the information or other circumstances indicate a lack of trustworthiness.
 
 > **(8) Public Records.** A record or statement of a public office if:
 
@@ -54,17 +54,21 @@ The following are not excluded by the rule against hearsay, regardless of whethe
 
 > > > (iii) in a civil case or against the government in a criminal case, factual findings from a legally authorized investigation; and
 
-> > (B) neither the source of information nor other circumstances indicate a lack of trustworthiness.
+> > (B) the opponent does not show that the source of information or other circumstances indicate a lack of trustworthiness.
 
 > Before offering factual findings in evidence under this exception, a party must provide the opposing party a copy of the findings, or the portion that relates to the controversy. The opposing party may cross-examine under oath the person who prepared a record, statement or factual findings submitted under this exception, or any person furnishing information recorded in the record, statement or findings. If the person is unavailable for cross-examination, the record, statement, or findings may be admitted under this exception unless the court decides the opposing party would be prejudiced unfairly.
 
 > **(9) Public Records of Vital Statistics.** A record of a birth, fetal death, death, or marriage, if reported to a public office in accordance with a legal duty.
 
-> **(10) Absence of a Public Record.** Testimony, or a certification under Rule 902, that a diligent search failed to disclose a public record or statement if the testimony or certification is admitted to prove that:
+> **(10) Absence of a Public Record.** Testimony, or a certification under Rule 902, that a diligent search failed to disclose a public record or statement if:
 
-> > (A) the record or statement does not exist; or
+> > (A) the testimony or certification is admitted to prove that:
 
-> > (B) a matter did not occur or exist, if a public office regularly kept a record or statement for a matter of that kind.
+> > > (i) the record or statement does not exist; or
+
+> > > (ii) a matter did not occur or exist, if a public office regularly kept a record or statement for a matter of that kind; and
+
+> > (B) in a criminal case, a prosecutor who intends to offer a certification provides written notice of that intent at least 14 days before trial, and the defendant does not object in writing within 7 days of receiving the notice, unless the court sets a different time for the notice or the objection.
 
 > **(11) Records of Religious Organizations Concerning Personal or Family History.** A statement of birth, legitimacy, ancestry, marriage, divorce, death, relationship by blood or marriage, or similar facts of personal or family history, contained in a regularly kept record of a religious organization.
 
