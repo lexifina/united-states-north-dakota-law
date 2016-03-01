@@ -28,7 +28,7 @@
 
 > > (J) to help the public, judiciary, and bar become more aware of the benefits and nature of the mediation process;
 
-> *(4) Scope and Definition.* Rule 8.1 governs mediation in parental rights and responsibilities disputes in the district courts. "Mediation" is a process by which a non-judicial neutral mediator facilitates communication between parties to assist the parties in reaching voluntary decisions related to their dispute. A case evaluation or settlement conference under N.D.R.Civ.P. 16is not "mediation" under Rule 8.1. To the extent the requirements of N.D.R.Civ.P. 16(b) and N.D.R.Ct. 8.3(b) conflict with Rule 8.1, Rule 8.1's provisions control. The N.D.R.Ct. 8.8 alternative dispute resolution statement requirement is satisfied by compliance with Rule 8.1.
+> *(4) Scope and Definition.* Rule 8.1 governs mediation in parental rights and responsibilities disputes in the district courts. "Mediation" is a process by which a non-judicial neutral mediator facilitates communication between parties to assist the parties in reaching voluntary decisions related to their dispute. A case evaluation or settlement conference under[ N.D.R.Civ.P. 16](../ndrcivp/rule-16.md) is not "mediation" under Rule 8.1. To the extent the requirements of N.D.R.Civ.P. 16(b) and N.D.R.Ct. 8.3(b) conflict with Rule 8.1, Rule 8.1's provisions control. The [N.D.R.Ct. 8.8 ](rule-8-8.md)alternative dispute resolution statement requirement is satisfied by compliance with Rule 8.1.
 
 (b) Program Management.
 
@@ -38,9 +38,7 @@
 
 > (3) The program administrator will be a state employee and compensated at a rate commensurate with market value and state policies.
 
-> (4) The University of North Dakota Conflict Resolution Center will offer assistance to the program as needed by providing expertise, professional assistance, training and education. Compensation will be negotiated as required.
-
-> (5) Research and Evaluation. The program will include a research and evaluation component. Bids will be solicited through a request for proposal process according to state regulations, and require approval by the program administrator and the Joint Committee on Alternative Dispute Resolution.
+> (4) Research and Evaluation. The program will include a research and evaluation component.
 
 (c) Mediation Process.
 
@@ -48,7 +46,7 @@
 
 > > (A) any civil proceeding in which there is a dispute or an unresolved issue regarding parental rights and responsibilities, relocation of a child, or grandparent visitation, including an original proceeding for a divorce, separation, paternity, or guardianship in which the issue may appear.
 
-> > (B) a post-judgment proceeding to modify parental rights and responsibilities, requesting to remove a child from the state, or seeking grandparent visitation, but if the proceeding is to modify parental rights and responsibilities, a referral to mediation will be made only after a court order has determined that a prima facie case under N.D.C.C. � 14-09-06.6 has been established, and if the court believes mediation may be useful to the parties and the children.
+> > (B) a post-judgment proceeding to modify parental rights and responsibilities, requesting to remove a child from the state, or seeking grandparent visitation, but if the proceeding is to modify parental rights and responsibilities, a referral to mediation will be made only after a court order has determined that a prima facie case under N.D.C.C. § 14-09-06.6 has been established, and if the court believes mediation may be useful to the parties and the children.
 
 > *(2) Court Referral.* A district judge or referee assigned to a parental rights and responsibilities proceeding may at any time refer the case to family mediation, except as prohibited by this or any other rule or statute.
 
@@ -72,7 +70,7 @@
 
 > > > (v) the victim has an advocate or support person of their choice in the mediation.
 
-> The Rule 8.1(c)(3)(D) exclusion and exceptions are intended to comply with the N.D.C.C. � 14-09.1-02 standards for family mediation.
+> The Rule 8.1(c)(3)(D) exclusion and exceptions are intended to comply with the N.D.C.C. § 14-09.1-02 standards for family mediation.
 
 > *(4) Mediation in General.*
 
@@ -86,15 +84,15 @@
 
 (d) Mediation Procedure.
 
-> *(1) Order and Schedule.* On receipt of a case from the clerk, the program administrator will assign a mediator to the case and prepare an order and schedule for mediation (Form A) for approval by the assigned judge. The order and a copy of Form D, Guide to Participants in Mediation, must be sent to the parties, attorneys, and the mediator, setting the following time frame for the mediation to take place:
+> *(1) Order and Schedule.* On receipt of a case from the clerk, the program administrator will assign a mediator to the case and prepare an order and schedule for mediation (Form A) under the authority of the assigned judge. The order and a copy of Form D, Guide to Participants in Mediation, must be sent to the parties, attorneys, and the mediator, setting the following time frame for the mediation to take place:
 
 > > (A) the parties must contact the mediator and attend a pre-mediation orientation separately within 20 days of the date of the mediation scheduling order;
 
-> > (B) the mediation sessions must take place within 90 days of the date of the mediation scheduling order;
+> > (B) the mediation sessions must take place within 120 days of the date of the mediation scheduling order;
 
 > > (C) any requests to deviate from this time frame must be submitted to the judge presiding over the case in writing by the mediator and the parties, and the judge may allow a time extension for good cause.
 
-> *(2) Case Management.* Once a case is assigned, the mediator will manage the case and report to the court as required by Rule 8.1. If any party fails to appear for orientation or mediation sessions, the mediator must promptly notify the program administrator for assistance. The program administrator may report the violation to the court, which may order the party to show cause for failure to appear. The mediation process is not a stay on any interim process.
+> *(2) Case Management.* Once a case is assigned, the mediator will manage the case and report to the court as required by Rule 8.1. If any party fails to appear for orientation or mediation sessions, the mediator must promptly notify the court, which may order the party to show cause for failure to appear. The mediation process is not a stay on any interim process.
 
 > *(3) Pre-Mediation Orientation.* The program will provide a mediation orientation session for all parties in cases assigned for mediation. The orientation sessions must be provided to the parties separately by the assigned mediator in a way that best meets the needs of the parties. The parties will receive a copy of Form E, How to Prepare for Mediation, as part of the orientation. Prior to the orientation, the mediator should study Supplement 1, Components of Mediation Orientation. Form F, the Mediator Domestic Violence Screening Tool and Safety Planning, is also intended to assist the mediator during orientation. The orientation session should be designed to make the parties aware of important mediation factors including:
 
@@ -126,7 +124,7 @@
 
 > *(4) Standards.* All mediators must agree to follow the standards in Supplement 2. Any violation of standards may be reported to the program administrator.
 
-> *(5) Confidentiality.* The program requires the highest ethical standards, including confidentiality. Mediators may not discuss or reveal the details of any mediation proceeding or any information provided by a party in a mediation proceeding to any judge, magistrate, or third party. See Rule 8.8(b) (Alternative Dispute Resolution Procedure); N.D.C.C. � 14-09.1-06 (Confidentiality); N.D.C.C. � 31-04-11 (Mediation � Inadmissibility of evidence � Exception).
+> *(5) Confidentiality.* The program requires the highest ethical standards, including confidentiality. Mediators may not discuss or reveal the details of any mediation proceeding or any information provided by a party in a mediation proceeding to any judge, magistrate, or third party. See Rule 8.8(b) (Alternative Dispute Resolution Procedure); N.D.C.C. § 14-09.1-06 (Confidentiality); N.D.C.C. § 31-04-11 (Mediation � Inadmissibility of evidence � Exception).
 
 > 
 
