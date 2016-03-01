@@ -44,6 +44,24 @@ Attendance of witnesses and production of documentary evidence and objects may b
 
 > > (B) if the deposition is taken at the instance of the prosecution, the prosecuting attorney may direct that the commencement of its taking be postponed until the defendant's attendance can be obtained, and the court, upon application of the prosecuting attorney, by order may direct a law enforcement officer to take the defendant into custody during the taking of the deposition.
 
+> (4) Taking Depositions Outside the United States Without the Defendant's Presence. The deposition of a witness who is outside the United States may be taken without the defendant's presence if the court makes case-specific findings of all the following:
+
+> > (A) the witness's testimony could provide substantial proof of a material fact in a felony prosecution;
+
+> > (B) there is a substantial likelihood that the witness's attendance at trial cannot be obtained;
+
+> > (C) the witness's presence for a deposition in the United States cannot be obtained;
+
+> > (D) the defendant cannot be present because:
+
+> > > (i) the country where the witness is located will not permit the defendant to attend the deposition;
+
+> > > (ii) for an in-custody defendant, secure transportation and continuing custody cannot be assured at the witness's location; or
+
+> > > (iii) for an out-of-custody defendant, no reasonable conditions will assure an appearance at the deposition or at trial or sentencing; and
+
+> > (E) the defendant can meaningfully participate in the deposition through reasonable means.
+
 **(g) Payment Of Expenses.** If the deposition is taken at the instance of the prosecution, the court may, and in all cases where the defendant is unable to bear the expense the court must, direct the state to pay the expense of taking the deposition, including the reasonable expenses of travel and subsistence of defense counsel and, if the deposition is to perpetuate testimony or if the court permits for a discovery deposition, of the defendant in attending the deposition.
 
 **(h) Substantive Use On Grounds Of Unavailability.** So far as otherwise admissible under the rules of evidence, a deposition to perpetuate testimony may be used as substantive evidence at the trial or upon any hearing if the deponent is unavailable as defined in N.D.R.Ev. 804(a). A discovery deposition may then be so used if the court determines that the use is fair in light of the nature and extent of the total examination at the taking thereof, but it may be offered by the prosecution only if the defendant was present at its taking. If only a part of a deposition is offered in evidence by a party, an adverse party may require the offering of all of it that is relevant to the part offered.
