@@ -6,4 +6,4 @@
 
 **(c) Withdrawal on Appeal.** If a notice of appeal is filed in a matter, any attorney seeking leave to withdraw must file the motion with the supreme court clerk.
 
-**(d) Limited Appearance.** This rule does not apply to attorneys representing a party under a notice of limited representation served under N.D.R.Civ.P. 11(e) unless the attorney seeks to withdraw from the limited representation itself.
+**(d) Limited Appearance.** Rule 11.2 (a), (b), and (c) do not apply to attorneys representing a party under a notice of limited appearance served under N.D.R.Civ.P. 11(e) unless the attorney seeks to withdraw from the limited appearance prior to its completion. Upon completion of the limited appearance, the attorney must within 14 days file a "Certificate of Completion of Limited Appearance" with the court. Copies of the certificate must be provided to the client and served upon opposing counsel or opposing party if unrepresented. After the filing, the attorney has no further obligation to represent the client. The filing of the certificate is considered to be the attorney's withdrawal of appearance and does not require court approval.
