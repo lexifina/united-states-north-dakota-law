@@ -32,8 +32,14 @@
 
 **(e) Limited Representation.**
 
-> (1) Notice. An attorney who assists an otherwise self-represented party on a limited basis must serve a notice of limited representation on each party involved in the matter. The notice must state precisely the scope of the limited representation. An attorney who seeks to act beyond the stated scope of the limited representation must serve an amended notice of limited representation. The attorney must also serve a notice of termination of limited representation on each party involved in the matter.
+> (1) Preparation of Pleadings. An attorney who complies with Rule 1.2 of the N.D. Rules of Prof. Conduct, may prepare pleadings, briefs, and other documents to be filed with the court by a self-represented party. The attorney's preparation of pleadings, briefs, or other documents does not constitute an appearance by the attorney in the case and no notice under Rule 11(e)(2) is required. Any filing prepared under this paragraph must be signed by the party designated as "self-represented."
 
-> 2) Filing. If the action is filed, the party who received assistance of an attorney on a limited basis must file the notice of limited representation with the court.
+> (2) Limited Appearance.
+
+> > (A) In General. An attorney who complies with Rule 1.2 of the N.D. Rules of Prof. Conduct, may make a "limited appearance" on behalf of an otherwise self-represented party involved in a proceeding to which these rules apply.
+
+> > (B) Notice. An attorney who makes a limited appearance on behalf of an otherwise self-represented party must serve a notice of limited appearance on each party involved in the matter. The notice must state precisely the scope of the limited appearance. An attorney who seeks to act beyond the stated scope of the limited appearance must serve an amended notice of limited appearance. Upon completion of the limited appearance, the attorney must file and serve a "Certificate of Completion of Limited Appearance" as required by N.D.R.Ct. 11.2(d).
+
+> > (C) Filing. If the action is filed, the party who received assistance of an attorney on a limited basis must file the notice of limited appearance with the court.
 
 > (3) Scope of Rule. The requirements of this rule apply to every pleading, written motion and other paper signed by an attorney acting within the scope of a limited representation.
