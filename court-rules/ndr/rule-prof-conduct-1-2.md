@@ -4,7 +4,7 @@
 
 **(b)** A lawyer's representation of a client, including representation by appointment, does not constitute an endorsement of the client's political, economic, social or moral views or activities.
 
-**(c)** A lawyer may limit the scope of the representation if the client consents after consultation.
+**(c)** A lawyer may limit the scope of the representation if the client consents in writing after consultation.
 
 **(d)** A lawyer shall not counsel a client to engage, or assist a client, in conduct that the lawyer knows is criminal or fraudulent, but a lawyer may discuss the legal consequences of any proposed course of conduct with a client and may counsel or assist a client to make a good faith effort to determine the validity, scope, meaning or application of the law.
 
@@ -26,7 +26,7 @@
 
 **Agreements Limiting Scope of Representation**
 
-[6] The scope of services to be provided by a lawyer may be limited by agreement with the client or by the terms under which the lawyer's services are made available to the client. Paragraph (c) allows the lawyer to limit the scope of representation if the client consents. Obtaining the client's consent in writing the preferred practice. Lack of a writing may make it difficult to prove client consent if a dispute arises later. When a lawyer has been retained by an insurer to represent an insured, for example, the representation may be limited to matters related to the insurance coverage. A limited representation may be appropriate because the client has limited objectives for the representation. In addition, terms upon which representation is undertaken may exclude specific means that might otherwise be used to accomplish the client's objectives. Such limitations may exclude actions that the client thinks are too costly or that the lawyer regards as repugnant or imprudent.
+[6] The scope of services to be provided by a lawyer may be limited by agreement with the client or by the terms under which the lawyer's services are made available to the client. Paragraph (c) allows the lawyer to limit the scope of representation if the client consents. When a lawyer has been retained by an insurer to represent an insured, for example, the representation may be limited to matters related to the insurance coverage. A limited representation may be appropriate because the client has limited objectives for the representation. In addition, terms upon which representation is undertaken may exclude specific means that might otherwise be used to accomplish the client's objectives. Such limitations may exclude actions that the client thinks are too costly or that the lawyer regards as repugnant or imprudent.
 
 [7] Although an agreement for a limited representation does not exempt a lawyer from the duty to provide competent representation, the limitation is a factor to be considered when determining the legal knowledge, skill, thoroughness and preparation reasonably necessary for the representation. See Rule 1.1.
 
@@ -44,4 +44,4 @@
 
 [13] If a lawyer comes to know or reasonably should know that a client expects assistance not permitted by these Rules or other law or if the lawyer intends to act contrary to the client's instructions, the lawyer must consult with the client regarding the limitations on the lawyer's conduct. See Rule 1.4(a)(5).
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee as amended 10/21/83, 02/03/84, 03/16/84, 05/23/84, 06/27/84; Minutes of the Joint Committee on Attorney Standards on 11/15/02, 02/28/03, 09/25/03, 11/19/04.
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee as amended 10/21/83, 02/03/84, 03/16/84, 05/23/84, 06/27/84; Minutes of the Joint Committee on Attorney Standards on 11/15/02, 02/28/03, 09/25/03, 11/19/04, 02/26/16.
