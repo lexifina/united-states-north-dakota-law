@@ -48,7 +48,7 @@ The purpose of this rule is to provide a comprehensive framework for public acce
 
 > > (2) There must be a publicly accessible indication of the existence of information in a court record to which access has been prohibited, which indication may not disclose the nature of the information protected.
 
-> > (3) A court may not adopt a more restrictive access policy or otherwise restrict access beyond that provided for in this rule, nor provide greater access than that provided for in this rule.
+> > (3) A court may not adopt a more restrictive access policy or otherwise restrict access beyond that provided for in this rule, nor provide greater access than that provided for in this rule or as governed by N.D. Sup. Ct. Admin. R. 40 with respect to recordings of trial court proceedings.
 
 > (b) When Court Records May Be Accessed.
 
