@@ -1,6 +1,6 @@
 # N.D.R.Crim.P. 10 — ARRAIGNMENT
 
-**(a) In General.** Arraignment must be conducted in open court and consists of:
+**(a) In General.** Unless the defendant has waived presence under Rule 43, arraignment must be conducted in open court and consists of:
 
 > (1) ensuring the defendant has a copy of the indictment, information, or complaint;
 
