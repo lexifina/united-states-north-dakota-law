@@ -20,9 +20,9 @@
 
 **(b) When Not Required.** If the court permits, a defendant need not be present under any of the following circumstances:
 
-> (1) Felony Offense. The offense is punishable by imprisonment for more than one year, and with a represented defendant's written consent, entry of a not guilty plea and the preliminary hearing may occur in the defendant's absence.
+> (1) Felony Offense. The offense is punishable by imprisonment for more than one year, and with a represented defendant's written consent, and written acknowledgment that the defendant was advised of the rights listed in Rules 5(b)(1) and (2) and 5(c), the preliminary hearing, the arraignment, and entry of a not guilty plea may occur in the defendant's absence.
 
-> (2) Misdemeanor Offense or Infraction. The offense is punishable by fine or by imprisonment for not more than one year, or both, and with the defendant's written consent, the arraignment, plea, trial, or sentencing may occur in the defendant's absence.
+> (2) Misdemeanor Offense or Infraction. The offense is punishable by fine or by imprisonment for not more than one year, or both, and with the defendant's written consent and written acknowledgment that the defendant was advised of the rights listed in Rules 5(b)(1) and (3) and 11(b), the arraignment, plea, trial, or sentencing may occur in the defendant's absence.
 
 > (3) Conference or Hearing on Legal Question. The proceeding involves only a conference or hearing on a question of law.
 
