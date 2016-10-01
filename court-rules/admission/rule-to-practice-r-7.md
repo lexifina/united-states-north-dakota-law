@@ -2,11 +2,11 @@
 
 **A. Eligibility by Practice.**
 
-> 1.Any person who is a member of the bar of another state or the District of Columbia may apply for admission by motion if that person:
+> 1.Any person who is a licensed member of the bar of another state or the District of Columbia may apply for admission by motion if that person:
 
 > > a. meets the requirements of Rules 1 and 2;
 
-> > b. has been a member of the bar of another state or the District of Columbia for at least five (5) years;
+> > b. has been a licensed member of the bar of another state or the District of Columbia for at least five (5) years;
 
 > > c. has for at least four (4) of the last five (5) years immediately preceding the application for admission on motion been actively engaged, to an extent deemed by the Board to demonstrate competency in the practice of law, in one or more of the following:
 
@@ -54,4 +54,4 @@
 
 **D.** Taking into consideration each applicant's moral character, and the results of the lawyer's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
 
-[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013.]
+[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016.]
