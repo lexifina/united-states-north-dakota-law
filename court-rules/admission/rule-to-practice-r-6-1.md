@@ -2,13 +2,13 @@
 
 (A) Any lawyer meeting the following qualifications may apply for the privilege to practice law temporarily in North Dakota as provided in this rule.
 
-> (1) The lawyer must be a member in good standing of the bar of another state or the District of Columbia and shall:
+> (1) The lawyer must be a licensed member in good standing of the bar of another state or the District of Columbia and shall:
 
 > > (a) be an applicant for admission to the North Dakota Bar under Rule 6 or Rule 7, or relicensure on Rule 8, and meet all eligibility requirements of those rules; and
 
 > > (b) not be the subject of any suspension or disbarment proceedings in any court or the subject of any pending disciplinary complaints.
 
-> 2. A lawyer who has failed the North Dakota bar examination within the past three years is not eligible to apply for a temporary license.
+> (2) A lawyer who has failed the North Dakota bar examination within the past three years is not eligible to apply for a temporary license.
 
 (B) The lawyer shall file an application with the Board, which must be attested to or sworn and state:
 
@@ -32,16 +32,18 @@
 
 > (4) receives a negative recommendation for admission or relicensure;
 
-> (5) has formal disciplinary proceedings instituted against the applicant;
+> (5) has formal disciplinary proceedings instituted against the applicant in any jurisdiction;
 
-> (6) withdraws the application for admission to practice law under Rule 6 or 7;
+> (6) is no longer licensed to practice law in the jurisdiction identified by the applicant in Rule 6.1A(1);
 
-> (7) is admitted to the practice of law in North Dakota under Rule 6 or 7;
+> (7) withdraws the application for admission to practice law under Rule 6 or 7;
 
-> (8) withdraws the application for relicensure under Rule 8; or
+> (8) is admitted to the practice of law in North Dakota under Rule 6 or 7;
 
-> (9) is relicensed to practice law in North Dakota under Rule 8.
+> (9) withdraws the application for relicensure under Rule 8; or
+
+> (10) is relicensed to practice law in North Dakota under Rule 8.
 
 If the Board revokes a temporary license based on evidence of professional misconduct in this or another jurisdiction, the Board shall notify the Disciplinary Board of the Supreme Court.
 
-[Amended effective March 1, 2009; April 1, 2013.]
+[Amended effective March 1, 2009; April 1, 2013; October 1, 2016.]
