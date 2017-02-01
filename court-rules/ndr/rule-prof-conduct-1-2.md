@@ -8,6 +8,8 @@
 
 **(d)** A lawyer shall not counsel a client to engage, or assist a client, in conduct that the lawyer knows is criminal or fraudulent, but a lawyer may discuss the legal consequences of any proposed course of conduct with a client and may counsel or assist a client to make a good faith effort to determine the validity, scope, meaning or application of the law.
 
+**(e)** A lawyer may counsel or assist a client regarding conduct expressly permitted by North Dakota law. To the extent required by Rule 1.1, a lawyer shall counsel such a client about the legal consequences, under other applicable law, of the client's proposed course of conduct.
+
 **Comment**
 
 **Scope of Representation**
@@ -44,4 +46,4 @@
 
 [13] If a lawyer comes to know or reasonably should know that a client expects assistance not permitted by these Rules or other law or if the lawyer intends to act contrary to the client's instructions, the lawyer must consult with the client regarding the limitations on the lawyer's conduct. See Rule 1.4(a)(5).
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee as amended 10/21/83, 02/03/84, 03/16/84, 05/23/84, 06/27/84; Minutes of the Joint Committee on Attorney Standards on 11/15/02, 02/28/03, 09/25/03, 11/19/04, 02/26/16.
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee as amended 10/21/83, 02/03/84, 03/16/84, 05/23/84, 06/27/84; Minutes of the Joint Committee on Attorney Standards on 11/15/02, 02/28/03, 09/25/03, 11/19/04, 02/26/16, 09/15/17.
