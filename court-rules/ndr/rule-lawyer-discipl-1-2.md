@@ -14,7 +14,7 @@ A. **Grounds for Discipline**. A lawyer may be disciplined for the following mis
 
 > (6) Assisting a judge or judicial officer in conduct in violation of canons of judicial conduct or other law;
 
-> (7) Willfully failing to appear before the court, board, or district inquiry Committee when required to do so;
+> (7) Willfully failing to appear before the court, board, or district inquiry committee when required to do so;
 
 > (8) Engaging in conduct prejudicial to the administration of justice, including willful violation of a valid order of the court or board imposing discipline, or willfully failing to respond to a lawful demand from a disciplinary authority, except that this rule does not require disclosure of information otherwise protected by applicable rules of privilege or confidentiality;
 
@@ -29,3 +29,5 @@ B. **Exception**.
 A lawyer who acts with good faith and reasonable reliance on a written opinion or advisory letter of the ethics committee of the association is not subject to sanction for violation of the North Dakota Rules of Professional Conduct as to the conduct that is the subject of the opinion or advisory letter.
 
 In order to preserve the identities and confidentialities of attorneys' clients, all proceedings of the ethics committee of the association, the identity of requesting attorneys, and all requests, drafts and other records of the committee, other than its final opinions, are confidential.
+
+Amended effective March 1, 2017.
