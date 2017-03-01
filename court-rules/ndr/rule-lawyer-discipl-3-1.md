@@ -1,32 +1,42 @@
 # N.D.R. Lawyer Discipl. 3.1 — GENERALLY.
 
-A. **Initiation of Disciplinary Process.** The board or district inquiry committees may consider on their own motions alleged grounds for disciplinary action or disability proceedings. All complaints other than those upon motion by the board or district inquiry committees must be in writing, signed by the complainant, filed with the secretary and assigned to the appropriate inquiry committee. The secretary may assign new complaints to another inquiry committee when it appears that the inquiry committee to which the complaint would normally be assigned has a disproportionately high caseload.
+A. **Initiation of Disciplinary Process.** The board or district inquiry committees may consider on their own motions alleged grounds for disciplinary action or disability proceedings. All complaints other than those upon motion by the board or district inquiry committees must be in writing, signed by the complainant, filed with disciplinary counsel, and assigned to the appropriate inquiry committee for appropriate future action.
 
-B. **Initial Consideration**. The chair or, upon designation by the chair, the vice-chair of the district inquiry committee shall evaluate complaints received. If the lawyer is not subject to the jurisdiction of the court, the chair or vice-chair shall refer the matter to the appropriate entity in the jurisdiction in which the lawyer is admitted.
+B. **Initial Consideration**. Disciplinary counsel shall evaluate complaints received. If the lawyer is not subject to the jurisdiction of the court, counsel shall refer the matter to the appropriate entity in the jurisdiction in which the lawyer is admitted.
 
-C. **Summary Dismissal**. A complaint must be summarily dismissed by the district inquiry committee if the alleged facts, if true, are not grounds for disciplinary action or disability.After summary dismissal of a complaint, the chair or vice-chair, as appropriate, shall promptly notify the lawyer and complainant of the action and furnish a copy of the complaint to the lawyer.The lawyer is not required to respond to the complaint. There is no appeal from a summary dismissal.
+C. **Dismissal of Complaint**. Subject to this section, a complaint may be summarily dismissed by disciplinary counsel if the alleged facts, if true, are not grounds for disciplinary action or disability.
+
+At least every 30 days, counsel shall submit to the inquiry committee to which the complaint is assigned a list of all complaints considered subject to summary dismissal. The list must include a summary of reasons for each dismissal. Upon review of the reported complaints, any committee member may, within 14 days of the date the list was mailed, request that the committee further consider a particular complaint.
+
+If the committee concludes summary dismissal of a particular complaint may be inappropriate, the committee shall direct that counsel conduct additional investigation.
+
+The committee shall review the recommendation and additional investigation for purposes of determining whether dismissal is appropriate. Counsel shall issue a letter of summary dismissal if a request for further consideration is not received within 14 days of the date the list of complaints was mailed or if the committee, following further consideration, notifies counsel that additional investigation is not required and summary dismissal is appropriate.
+
+If dismissal of a complaint is recommended by disciplinary counsel following investigation, the recommendation and accompanying investigative report must be submitted to the inquiry committee for consideration.
+
+An inquiry committee may direct disciplinary counsel to issue an advisory letter in accordance with Rule 2.5C.
+
+After summary dismissal or dismissal of a complaint, counsel shall promptly notify the lawyer and complainant of the action and the reasons for the action and furnish a copy of the complaint to the lawyer.The lawyer is not required to respond to a complaint subject to summary dismissal. There is no appeal from a summary dismissal.
 
 D. **Investigation and District Inquiry Committee Procedures**.
 
-> (1) Complaints not summarily dismissed must be promptly investigated by a member of the district inquiry committee or counsel.
+> (1) Complaints not summarily dismissed must be promptly investigated by counsel. Failure to timely complete an investigation does not prejudice the complaint.
 
-> (2) Upon assignment of the investigator, a copy of the complaint must be served on the lawyer.
+> (2) A copy of the complaint must be served on the lawyer.
 
-> (3) The lawyer, within twenty days of service of the complaint, shall serve a written response to the allegations in the complaint upon the assigned investigator. An extension may be granted by the chair only upon a showing of good cause. Failure to make a timely response is an admission that the factual allegations of the complaint are true for purposes of proceedings before the district inquiry committee.
+> (3) The lawyer, within twenty days of service of the complaint, shall serve a written response to the allegations in the complaint upon counsel. An extension may be granted by counsel only upon a showing of good cause. Failure to make a timely response may be deemed an admission that the factual allegations of the complaint are true for purposes of proceedings before the district inquiry committee.
 
-> At any time the complaint is under consideration by the district inquiry committee, the district inquiry committee may refer the lawyer to the lawyer assistance program for screening for possible participation in the lawyer assistance program. Screening for possible participation in the lawyer assistance program may also be initiated by the lawyer at any time the complaint is under consideration by the district inquiry committee.
+> At any time the complaint is under consideration by the district inquiry committee or counsel, the lawyer may be referred to the lawyer assistance program for screening for possible participation in the lawyer assistance program. Screening for possible participation in the lawyer assistance program may also be initiated by the lawyer at any time the complaint is under consideration by the district inquiry committee or counsel.
 
-> (4) Concurrent with submission of the lawyer's written response under section D(3), the lawyer shall serve a copy of the response, including all attachments, upon the complainant. The lawyer shall provide to the assigned investigator proof of service of the response upon the complainant. Any subsequent written reply to the lawyer's response by the complainant must be provided to the lawyer within a reasonable time after receipt by the investigator.
+> (4) Concurrent with submission of the lawyer's written response under section D(3), the lawyer shall serve a copy of the response, including all attachments, upon the complainant. The lawyer shall provide to counsel proof of service of the response upon the complainant. Any subsequent written reply to the lawyer's response by the complainant must be provided to the lawyer within a reasonable time after receipt by counsel.
 
-> (5) Within 60 days of assignment, absent an extension from the chair, the investigator shall file a written report with the chair containing a summary of the investigation and conclusions, the response received from the lawyer, and relevant documents.An extension may be granted by the chair only upon a showing of good cause.
+> (5) Within 60 days of receiving the complaint or a request for investigation, whichever occurs later, counsel shall file a written report with the chair containing a summary of the investigation and conclusions, the response received from the lawyer, and relevant documents.An extension may be granted by the chair only upon a showing of good cause. Counsel shall serve the written report upon the lawyer and the complainant at the time the report is filed with the chair.
 
-> (6) Notice of the opportunity to appear before the district inquiry committee must be provided to the complainant unless the complaint is subject to summary dismissal under Rule 3.1C, unless there is a diversion from discipline, or unless in the chair's opinion the complainant poses a threat of harm to the committee.
+> (6) Notice of the opportunity to appear before the district inquiry committee must be provided to the complainant unless the complaint is subject to summary dismissal under Rule 3.1C, unless there is a diversion from discipline.
 
 > (7) Notice of the opportunity to appear before the district inquiry committee must be provided to the lawyer before entry of any discipline by the district inquiry committee, before diversion from discipline, or before referral for formal proceedings.
 
-> (8) Counsel shall promptly notify the complainant and lawyer in writing of the disposition of the complaint and the reasons for the inquiry committee's decision. The complainant, lawyer, or counsel may appeal any disposition, except a determination that there is probable cause or a diversion from discipline, to the board by filing a written request for review with counsel within 30 days of mailing of notice. Upon receipt of the written request, counsel shall refer the file to the board which shall consider the merits of the appeal. The determination of the board may be the subject of a petition for leave to appeal to the court, but leave will not be granted unless the person seeking leave to appealshows that the board acted arbitrarily, capriciously, or unreasonably.
-
-> (9) The report required under section D(5) must be filed with the secretary upon disposition of the matter by the district inquiry committee.
+> (8) Counsel shall promptly notify the complainant and lawyer in writing of the disposition of the complaint and the reasons for the inquiry committee's decision. The complainant, lawyer, or counsel may appeal any disposition, except a determination that there is probable cause or a diversion from discipline, to the board by filing a written request for review with counsel within 30 days of mailing of notice. The person appealing the inquiry committee's decision must show that the committee acted arbitrarily, capriciously, or unreasonably. Upon receipt of the written request, counsel shall refer the file to the board which shall consider the merits of the appeal. The determination of the board may be the subject of a petition for leave to appeal to the court, but leave will not be granted unless the person seeking leave to appeal shows that the board acted arbitrarily, capriciously, or unreasonably. A petition for leave to appeal must be submitted within 30 days of mailing of notice of the board's determination.
 
 E. **Formal Proceedings**.
 
@@ -36,11 +46,11 @@ E. **Formal Proceedings**.
 
 > (2) The lawyer shall serve an answer upon counsel and the assigned hearing panel within 20 days after the service of the petition, unless the time is extended by the chair of the hearing panel. In the event the lawyer fails to timely answer, the charges are admitted.
 
-> (3) If there are any material issues of fact raised by the pleadings or if the lawyer requests the opportunity to be heard in mitigation, the hearing panel shall give 25 days written notice of the hearing to the lawyer, complainant, and counsel, stating the date and place of hearing. The hearing must be held in a judicial district in which the lawyer resides, is employed, or maintains an office. The notice of hearing must advise that the lawyer is entitled to be represented by counsel, to cross-examine witnesses, and to present evidence. The hearing must be recorded. The hearing panel may request that a transcript be made.
+> (3) If there are any material issues of fact raised by the pleadings or if the lawyer requests the opportunity to be heard in mitigation, the hearing panel shall give 25 days' written notice of the hearing to the lawyer, complainant, and counsel, stating the date and place of hearing. The hearing must be held in a judicial district in which the lawyer resides, is employed, or maintains an office. The notice of hearing must advise that the lawyer is entitled to be represented by counsel, to cross-examine witnesses, and to present evidence. The hearing must be recorded. The hearing panel may request that a transcript be made.
 
 > (4) Disciplinary counsel and the respondent may submit proposed findings, conclusions, and recommendations for sanction or order of dismissal to the hearing panel.
 
-> (5) All documents in a proceeding under this rule must be filed in accordance with Rule 5(d) of the North Dakota Rules of Civil Procedure, except the filing shall be made with the Secretary, with copies served upon the assigned hearing panel.
+> (5) All documents in a proceeding under this rule must be filed in accordance with Rule 5(d) of the North Dakota Rules of Civil Procedure, except the filing shall be made with the secretary, with copies served upon the assigned hearing panel.
 
 F. **Review by the Court**.
 
@@ -50,4 +60,4 @@ F. **Review by the Court**.
 
 G. **Reserved Authority**. Nothing in these rules prevents the court from instituting disability or disciplinary proceedings, diversion from discipline, or participation in the lawyer assistance program on its own initiative.
 
-[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001; January 16, 2002; August 1, 2004; March 1, 2012.]
+[Adopted effective January 1, 1995. Amended effective July 1, 1999; August 1, 2001; January 16, 2002; August 1, 2004; March 1, 2012; March 1, 2017.]
