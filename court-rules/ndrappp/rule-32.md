@@ -48,7 +48,7 @@
 
 > (1) the cover of a separately bound appendix must be white;
 
-> (2) an appendix may include a legible photocopy of any document found in the record of a printed judicial or agency decision;
+> (2) an appendix may include a legible photocopy of any document found in the record;
 
 > (3) pages in the appendix must be consecutively numbered;
 
