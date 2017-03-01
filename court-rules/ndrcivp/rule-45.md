@@ -18,7 +18,7 @@
 
 > > (D) Command to Produce; Included Obligations. A command in a subpoena to produce documents, electronically stored information, or tangible things requires the responding party to permit inspection, copying, testing, or sampling of the materials.
 
-> (2) Issued by Whom. The clerk shall issue a subpoena in the name of the court for the county in which the action is filed, signed and sealed but otherwise blank, to a party who requests it. That party shall complete it before service. An attorney for a party also may issue a subpoena, which must be signed by the attorney, include the attorney's office address and identify the party the attorney represents.
+> (2) Issued by Whom. The clerk must issue a subpoena in the name of the court for the county in which the action is filed, signed but otherwise blank, to a party who requests it. That party must complete it before service. An attorney authorized to practice in North Dakota also may issue a subpoena, which must be signed by the attorney, include the attorney's office address and identify the party the attorney represents.
 
 > (3) Subpoena in Out-of-State Action. N.D.R.Ct. 5.1 defines the procedure for discovery or depositions in an out-of-state action.
 
@@ -42,7 +42,7 @@
 
 **(c) Protecting a Person Subject to a Subpoena.**
 
-> (1) Avoiding Undue Burden or Expense; Sanctions. A party or attorney responsible for issuing and serving a subpoena shall take reasonable steps to avoid imposing undue burden or expense on a person subject to the subpoena. The issuing court must enforce this duty and impose an appropriate sanction, which may include lost earnings and reasonable attorney's fees, on a party or attorney who fails to comply.
+> (1) Avoiding Undue Burden or Expense; Sanctions. A party or attorney responsible for issuing and serving a subpoena must take reasonable steps to avoid imposing undue burden or expense on a person subject to the subpoena. The issuing court must enforce this duty and impose an appropriate sanction, which may include lost earnings and reasonable attorney's fees, on a party or attorney who fails to comply.
 
 > (2) Command to Produce Materials or Permit Inspection.
 
@@ -88,7 +88,7 @@
 
 > (1) Producing Documents or Electronically Stored Information.
 
-> > (A) Documents. A person responding to a subpoena to produce documents shall produce them as they are kept in the ordinary course of business or shall organize and label them to correspond to the categories in the demand.
+> > (A) Documents. A person responding to a subpoena to produce documents must produce them as they are kept in the ordinary course of business or must organize and label them to correspond to the categories in the demand.
 
 > > (B) Form for Producing Electronically Stored Information. If a subpoena does not specify a form for producing electronically stored information, the person responding must produce it in a form or forms in which it is ordinarily maintained or in a reasonably usable form or forms.
 
