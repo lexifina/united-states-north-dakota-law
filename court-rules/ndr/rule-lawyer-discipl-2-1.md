@@ -16,7 +16,7 @@ G. **Abstention**. A board member shall refrain from taking part in any proceedi
 
 H. **Powers and Duties**. The board shall:
 
-> (1) Upon receiving an appeal of a district inquiry Committee disposition, approve, modify or disapprove the disposition, or remand to the district inquiry Committee for further proceedings;
+> (1) Upon receiving an appeal of a district inquiry committee disposition, approve, modify or disapprove the disposition, or remand to the district inquiry committee for further proceedings;
 
 > (2) Conduct hearings through a hearing panel on formal charges of misconduct, petitions for reinstatement, and petitions for transfer to and from disability inactive or incapacitated status;
 
@@ -28,4 +28,4 @@ H. **Powers and Duties**. The board shall:
 
 > (6) Propose amendments to these rules for adoption by the court.
 
-[Adopted effective January 1, 1995; amended on an emergency basis effective July 16, 1998; adopted on a final basis effective September 8, 1998; amended effective November 15, 1998; amended effective July 1, 1999; amended effective January 1, 2014.]
+[Adopted effective January 1, 1995; amended on an emergency basis effective July 16, 1998; adopted on a final basis effective September 8, 1998; amended effective November 15, 1998; amended effective July 1, 1999; amended effective[ January 1, 2014](/supreme-court/Dockets/20130308); amended effective March 1, 2017.]
