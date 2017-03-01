@@ -16,7 +16,7 @@
 
 > (1) In General.
 
-> > (A) Scope. Unless otherwise limited by court order, the scope of discovery is as follows: Parties may obtain discovery regarding any nonprivileged matter that is relevant to any party's claim or defense, including the existence, description, nature, custody, condition, and location of any documents, electronically stored information, or other tangible things and the identity and location of persons who know of any discoverable matter. For good cause, the court may order the discovery of any matter relevant to the subject matter involved in the action. Relevant information need not be admissible at the trial if the discovery appears reasonably calculated to lead to the discovery of admissible evidence. For the purposes of the discovery rules, the phrase "electronically stored information" includes reasonably accessible metadata that will enable the discovering party to have the ability to access such information as the date sent, date received, author, and recipients. The phrase does not include other metadata unless the parties agree otherwise or the court orders otherwise upon motion of a party and a showing of good cause for the production of certain metadata. All discovery is subject to the limitations imposed by Rule 26(b)(1)(B)(i).
+> > (A) Scope. Unless otherwise limited by court order, the scope of discovery is as follows: Parties may obtain discovery regarding any nonprivileged matter that is relevant to any party's claim or defense, including the existence, description, nature, custody, condition, and location of any documents, electronically stored information, or other tangible things and the identity and location of persons who know of any discoverable matter. For good cause, the court may order the discovery of any matter relevant to the subject matter involved in the action. Relevant information need not be admissible at the trial if the discovery appears reasonably calculated to lead to the discovery of admissible evidence. All discovery is subject to the limitations imposed by Rule 26(b)(1)(B)(i).
 
 > > (B) Limitations on Frequency and Extent.
 
@@ -24,7 +24,7 @@
 discovery sought is unreasonably cumulative or duplicative, or it can be obtained from some other source that is more convenient, less burdensome, or less expensive;
 the party seeking discovery has had ample opportunity to obtain the information by discovery in the action; or
 the burden or expense of the proposed discovery outweighs its likely benefit, considering the needs of the case, the amount in controversy, the parties' resources, the importance of the issues at stake in the action, and the importance of the discovery in resolving the issues.
-(ii) Specific Limitations on Electronically Stored Information. A party need not provide discovery of electronically stored information from sources that the party identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or for a protective order, the party from whom discovery is sought must show that the information is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(1)(B). The court may specify conditions for the discovery.
+(ii) Specific Limitations on Electronically Stored Information. For the purposes of the discovery rules, the phrase "electronically stored information" includes reasonably accessible metadata that will enable the discovering party to have the ability to access such information as the date sent, date received, author, and recipients. The phrase does not include other metadata unless the parties agree otherwise or the court orders otherwise upon motion of a party and a showing of good cause for the production of certain metadata. A party need not provide discovery of electronically stored information from sources that the party identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or for a protective order, the party from whom discovery is sought must show that the information is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(1)(B). The court may specify conditions for the discovery.
 
 > (2) Insurance Agreements. If a person carrying on an insurance business might be liable to satisfy part or all of a judgment in an action or to indemnify or reimburse for payments made to satisfy the judgment, a party may obtain discovery of the existence and contents of the insurance agreement. Disclosure of the insurance agreement is not reason for its admission in evidence at trial. An application for insurance may not be treated as part of an insurance agreement.
 
@@ -38,7 +38,7 @@ the burden or expense of the proposed discovery outweighs its likely benefit, co
 
 > > (B) Protection Against Disclosure. If the court orders discovery of those materials, it must protect against disclosure of the mental impressions, conclusions, opinions, or legal theories of a party's attorney or other representative concerning the litigation.
 
-> > (C) Previous Statement. Any party or other person may, on request and without the required showing, obtain the person's own previous statement about the action or its subject matter. If the request is refused, the person may move for a court order and Rule 37(a)(5) applies to the award of expenses. A previous statement is:
+> > (C) Previous Statement. Any party or other person may, on request and without the required showing, obtain the person's own previous statement about the action or its subject matter. If the request is refused, the person may move for a court order and Rule [37(a)(5)](rule-37.md) applies to the award of expenses. A previous statement is:
 
 > > > (i) a written statement that the person has signed or otherwise adopted or approved; or
 
@@ -49,9 +49,10 @@ the burden or expense of the proposed discovery outweighs its likely benefit, co
 > > (A) Expert Who May Testify. Discovery of facts known and opinions held by experts, otherwise discoverable under Rule 26(b)(1) and acquired or developed in anticipation of litigation or for trial, may be obtained only as follows:
 
 > > > (i) a party may through interrogatories require any other party to identify each person whom the other party expects to call as an expert witness at trial; to state:
-the subject matter on which the expert is expected to testify;
-and to state the substance of the facts and opinions to which the expert is expected to testify;
-and a summary of the grounds for each opinion;
+
+> > > > the subject matter on which the expert is expected to testify;
+the substance of the facts and opinions to which the expert is expected to testify; and
+a summary of the grounds for each opinion;
 
 > > > (ii) a party may depose any person who has been identified as an expert witness whose opinions may be presented at trial unless the court finds, on motion, that the deposition is unnecessary, overly burdensome, or unfairly oppressive.
 
@@ -99,7 +100,7 @@ and a summary of the grounds for each opinion;
 
 > (2) Ordering Discovery. If a motion for a protective order is wholly or partially denied, the court may, on just terms, order that any party or person provide or permit discovery.
 
-> (3) Awarding Expenses. Rule 37(a)(5) applies to the award of expenses.
+> (3) Awarding Expenses. Rule [37(a)(5)](rule-37.md) applies to the award of expenses.
 
 **(d) Sequence and Timing of Discovery.** Unless, on motion, the court orders otherwise for the parties' and witnesses' convenience and in the interests of justice, methods of discovery may be used in any sequence and discovery by one party does not require any other party to delay its discovery.
 
