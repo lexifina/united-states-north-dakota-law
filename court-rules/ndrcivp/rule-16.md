@@ -32,7 +32,7 @@
 
 > (1) Attendance. A represented party must authorize at least one of its attorneys to make stipulations and admissions about all matters that can reasonably be anticipated for discussion at a pretrial conference. If appropriate, the court may require that a party or its representative be present or reasonably available by telephone or other means to consider possible settlement.
 
-> (2) Matters for Consideration. At any pretrial conference, the court may consider and take appropriate actionon the following matters:
+> (2) Matters for Consideration. At any pretrial conference, the court may consider and take appropriate action on the following matters:
 
 > > (A) formulating and simplifying the issues, and eliminating claims or defenses;
 
@@ -46,7 +46,7 @@
 
 > > (F) controlling and scheduling discovery;
 
-> > (G) resolving issues relating to disclosure or discovery of electronically stored information, including the form or forms in which it should be produced;
+> > (G) resolving issues relating to disclosure, discovery, or preservation of electronically stored information, including the form or forms in which it should be produced;
 
 > > (H) scheduling the identification of witnesses and documents, scheduling the filing and exchange of any pretrial briefs, and setting dates for further conferences and for trial;
 
@@ -70,18 +70,18 @@
 
 > > (R) facilitating in other ways the just, speedy, and inexpensive disposition of the action.
 
-> **(d) Pretrial Orders.** After any conference under this rule, the court must issue an order reciting the action taken. This order controls the course of the action unless the court modifies it.
+**(d) Pretrial Orders.** After any conference under this rule, the court must issue an order reciting the action taken. This order controls the course of the action unless the court modifies it.
 
-> **(e) Final Pretrial Conference.** The court may hold a final pretrial conference to formulate a trial plan, including a plan to facilitate the admission of evidence. The conference must be held as close to the time of trial as is reasonable, and must be attended by at least one attorney who will conduct the trial for each party and by any self-represented party. The court may modify the order issued after a final pretrial conference only to prevent manifest injustice.
+**(e) Final Pretrial Conference.** The court may hold a final pretrial conference to formulate a trial plan, including a plan to facilitate the admission of evidence. The conference must be held as close to the time of trial as is reasonable, and must be attended by at least one attorney who will conduct the trial for each party and by any self-represented party. The court may modify the order issued after a final pretrial conference only to prevent manifest injustice.
 
-> **(f) Sanctions.**
+**(f) Sanctions.**
 
-> > (1) In General. On motion or on its own, the court may issue any just orders, including those authorized by Rule 37, if a party or its attorney:
+> (1) In General. On motion or on its own, the court may issue any just orders, including those authorized by Rule 37, if a party or its attorney:
 
-> > > (A) fails to appear at a pretrial conference;
+> > (A) fails to appear at a pretrial conference;
 
-> > > (B) is substantially unprepared to participate, or does not participate in good faith, in the conference; or
+> > (B) is substantially unprepared to participate, or does not participate in good faith, in the conference; or
 
-> > > (C) fails to obey a scheduling or other pretrial order.
+> > (C) fails to obey a scheduling or other pretrial order.
 
-> > (2) Imposing Fees and Costs. Instead of or in addition to any other sanction, the judge must order the party, its attorney, or both to pay the reasonable expenses, including attorney fees, incurred because of any noncompliance with this rule, unless the noncompliance was substantially justified or that other circumstances make an award of expenses unjust.
+> (2) Imposing Fees and Costs. Instead of or in addition to any other sanction, the judge must order the party, its attorney, or both to pay the reasonable expenses, including attorney fees, incurred because of any noncompliance with this rule, unless the noncompliance was substantially justified or that other circumstances make an award of expenses unjust.
