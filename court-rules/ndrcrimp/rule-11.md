@@ -4,7 +4,7 @@
 
 > (1) In General. A defendant may plead not guilty or guilty.
 
-> (2) Conditional Plea. With the consent of the court and the prosecuting attorney, a defendant may enter a conditional plea of guilty, reserving in writing the right to have an appellate court review an adverse determination of a specified pretrial motion. A defendant who prevails on appeal must be allowed to withdraw the plea.
+> (2) Conditional Plea. With the consent of the court and the prosecuting attorney, a defendant may enter a conditional plea of guilty, reserving in writing the right to have an appellate court review an adverse determination of a specified pretrial motion. The defendant, any defendant's attorney, and the prosecuting attorney must consent in writing to a conditional plea filed with the court. If the court accepts the conditional plea, it must enter an order. The resulting judgment must specify it is conditional. A defendant who prevails on appeal must be allowed to withdraw the plea.
 
 > (3) Failure to Enter a Plea. If a defendant refuses to enter a plea, the court must enter a plea of not guilty.
 
