@@ -24,10 +24,8 @@ B. **Public Proceedings**. Upon filing of the petition with the board by counsel
 
 > (3) The work product of counsel, hearing panels, inquiry committees, and the board.
 
-C. **Expunction of Records**. The secretary shall expunge records relating to dismissed complaints as follows:
+C. **Expungement of Records**. The secretary or disciplinary counsel, as applicable, shall expunge records relating to dismissed complaints as follows:
 
 > (1) *Destruction Schedule*. All records or other evidence of the existence of a dismissed complaint must be destroyed three years after the dismissal.
 
 > (2) *Retention of Records*. Upon application to the board by counsel, for good cause shown and with notice to the lawyer and opportunity to be heard, records that should otherwise be expunged under this rule may be retained for additional time not exceeding three years as the board directs. Counsel may, for good cause shown and with notice to the lawyer and opportunity to be heard, seek a further extension of the period for which retention of the records is authorized whenever a previous application has been granted for the maximum period of three years permitted under this paragraph.
-
-[Amended effective August 1, 2004. Amended effective July 1, 1999. Adopted effective January 1, 1995.]
