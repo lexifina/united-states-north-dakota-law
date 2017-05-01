@@ -1,14 +1,20 @@
 # N.D.R.Ct. 3.4 — PRIVACY PROTECTION FOR FILINGS MADE WITH THE COURT
 
-**(a) Redacted Filings.** Unless the court orders otherwise, in an electronic or paper filing with the court that contains an individual's social-security number, taxpayer-identification number, or birth date, the name of an individual known to be a minor, a financial-account number, a party or nonparty making the filing must include only:
+**(a) Redacted Filings.**
 
-> (1) the last four digits of the social-security number and taxpayer-identification number;
+> (1) In General. Unless the court orders otherwise, in an electronic or paper filing with the court that contains an individual's social-security number, taxpayer-identification number, or birth date, the name of an individual known to be a minor, a financial-account number, a party or nonparty making the filing must include only:
 
-> (2) the year of the individual's birth;
+> 
 
-> (3) the minor's initials; and
+> > (A) the last four digits of the social-security number and taxpayer-identification number;
 
-> (4) the last four digits of the financial-account number.
+> > (B) the year of the individual's birth;
+
+> > (C) the minor's initials; and
+
+> > (D) the last four digits of the financial-account number.
+
+> (2) Victim Information. If a victim requests, all victim contact information must be redacted from documents to be filed with the court in a criminal or delinquency case.
 
 **(b) Responsibility of Party or Nonparty to Redact.** A party or nonparty making a filing with the court is solely responsible for ensuring that protected information does not appear on the filing.
 
