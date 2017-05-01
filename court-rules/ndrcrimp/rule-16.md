@@ -50,13 +50,13 @@
 
 > (1) Information Subject to Disclosure.
 
-> > (A) Documents and Objects. If a defendant, in writing, requests disclosure under Rule 16 (a)(1)(C) or (D), and the prosecution complies, then the defendant, upon written request of the prosecution, must permit the prosecution to inspect and to copy or photograph books, papers, documents, data, photographs, tangible objects, buildings or places, or copies or portions of any of these items if:
+> > (A) Documents and Objects. If a defendant, in writing, requests disclosure under Rule 16 (a)(1)(D), and the prosecution complies, then the defendant, upon written request of the prosecution, must permit the prosecution to inspect and to copy or photograph books, papers, documents, data, photographs, tangible objects, buildings or places, or copies or portions of any of these items if:
 
 > > > (i) the item is within the defendant's possession, custody, or control: and
 
 > > > (ii) the defendant intends to use the item in the defendant's case-in-chief at trial.
 
-> > (B) Reports of Examinations and Tests. If a defendant, in writing, requests disclosure under Rule 16(a)(1)(C) or (D) and the prosecution complies, the defendant, upon written request of the prosecution, must permit the prosecution to inspect and to copy or photograph the results or reports of any physical or mental examination and of any scientific test or experiment if:
+> > (B) Reports of Examinations and Tests. If a defendant, in writing, requests disclosure under Rule 16(a)(1)(E) and the prosecution complies, the defendant, upon written request of the prosecution, must permit the prosecution to inspect and to copy or photograph the results or reports of any physical or mental examination and of any scientific test or experiment if:
 
 > > > (i) the item is within the defendant's possession, custody, or control; and
 
@@ -64,7 +64,7 @@
 
 > > (C) Expert Witnesses. The defendant must, upon written request of the prosecution, give to the prosecution a written statement of any testimony that the defendant intends to use under N.D.R.Ev. 702, 703, or 705 as evidence at trial, if:
 
-> > > (i) the defendant requests disclosure under Rule 16(a)(1)(E) and the prosecution complies; or
+> > > (i) the defendant requests disclosure under Rule 16(a)(1)(F) and the prosecution complies; or
 
 > > > (ii) the defendant has given notice under Rule 12.2(b) of an intent to present expert testimony on the defendant's mental condition.
 
@@ -106,7 +106,7 @@
 
 > > (C) any records of prior criminal convictions of the listed prosecution witnesses that the prosecuting attorney knows—or by the exercise of due diligence could know—to exist.
 
-> > If a defendant makes a written request for discovery of the names, addresses, and statements of witnesses, the prosecuting attorney must be allowed to perpetuate the testimony of those witnesses under Rule 15.
+> > A prosecutor may not disclose victim contact information, including the address of a victim, if the victim has requested nondisclosure. If a defendant makes a written request for discovery of the names, addresses, and statements of witnesses, the prosecuting attorney must be allowed to perpetuate the testimony of those witnesses under Rule 15.
 
 > (2) Statements of Codefendants. Upon a defendant's written request the prosecution must permit the defendant to inspect and to copy or photograph any relevant written or recorded confession, admission, or statement of a codefendant, or copies of any of these items if:
 
