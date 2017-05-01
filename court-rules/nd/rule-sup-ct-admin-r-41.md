@@ -206,7 +206,9 @@ The following information in a court record is not accessible to the public:
 
 > > (5) In restricting access the court must use the least restrictive means that will achieve the purposes of this rule and the needs of the requestor.
 
-> > (6) If the court concludes, after conducting the balancing analysis and making findings as required by paragraphs (1) through (5), that the interest of justice will be served, it may prohibit public Internet access to an individual defendant's electronic court record in a criminal case:
+> > (6) If a victim requests, all victim contact information in a criminal court record must be redacted;
+
+> > (7) If the court concludes, after conducting the balancing analysis and making findings as required by paragraphs (1) through (5), that the interest of justice will be served, it may prohibit public Internet access to an individual defendant's electronic court record in a criminal case:
 
 > > 
 
