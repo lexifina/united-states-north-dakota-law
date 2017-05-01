@@ -6,9 +6,11 @@
 
 > (2) a discovery deposition may be taken after the time set by the court only with leave of court;
 
-> (3) a deposition to perpetuate testimony may be taken only with leave of court, which must be granted upon motion of any party if it appears that the deponent may be able to give material testimony but may be unable to attend a trial or hearing; and
+> (3) a deposition to perpetuate testimony may be taken only with leave of court, which must be granted upon motion of any party if it appears that the deponent may be able to give material testimony but may be unable to attend a trial or hearing;
 
-> (4) upon motion of a party or of the deponent and upon a showing that the taking of the deposition does or will unreasonably annoy, embarrass, or oppress, or cause undue burden or expense to, the deponent or a party, the court in which the prosecution is pending or a court of the jurisdiction where the deposition is being taken may order that the deposition not be taken or continued or may limit the scope and manner of its taking. Upon demand of the objecting party or deponent, the taking of the deposition may be suspended for the time necessary to make the motion.
+> (4) upon motion of a party or of the deponent and upon a showing that the taking of the deposition does or will unreasonably annoy, embarrass, or oppress, or cause undue burden or expense to, the deponent or a party, the court in which the prosecution is pending or a court of the jurisdiction where the deposition is being taken may order that the deposition not be taken or continued or may limit the scope and manner of its taking. Upon demand of the objecting party or deponent, the taking of the deposition may be suspended for the time necessary to make the motion; and
+
+> (5) a victim may refuse to participate in a deposition requested by the defendant or the defendant's attorney.
 
 Attendance of witnesses and production of documentary evidence and objects may be compelled by subpoena under Rule 17.
 
