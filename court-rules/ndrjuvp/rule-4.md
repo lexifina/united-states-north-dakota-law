@@ -2,12 +2,14 @@
 
 Persons who may participate in a juvenile matter include:
 
-(1) the parties as defined in Rule 3(b);
+> (1) the parties as defined in Rule 3(b);
 
-(2) the child's guardian ad litem;
+> (2) the child's guardian ad litem;
 
-(3) in the case of an Indian child, the child's Indian custodian and Indian tribe through the tribal representative;
+> (3) the victim to the extent required by N.D. Const. Art. I, § 25 in a delinquency case, if requested by the victim;
 
-(4) in the case of a foster child, the child's foster parents, pre-adoptive parents and relatives providing care for the child;
+> (4) in the case of an Indian child, the child's Indian custodian and Indian tribe through the tribal representative;
 
-(5) any other person who is named by the court to be important to a resolution that is in the best interests of the child.
+> (5) in the case of a foster child, the child's foster parents, pre-adoptive parents and relatives providing care for the child;
+
+> (6) any other person who is named by the court to be important to a resolution that is in the best interests of the child.
