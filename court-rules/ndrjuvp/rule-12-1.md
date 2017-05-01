@@ -20,7 +20,11 @@
 
 **(e) Scope and Manner of Examination; Objections; Motion to Terminate or Limit.**
 
-> (1) Consent Required. In no event shall the deposition of a child who is charged with an offense be taken without the child's consent.
+> (1) Participation.
+
+> > (A) In no event shall the deposition of a child who is charged with an offense be taken without the child's consent.
+
+> > (B) A victim may refuse to participate in a deposition requested by a respondent or a respondent's attorney.
 
 > (2) Scope and Manner of Taking. The scope and manner of examination and cross examination in the taking of a deposition to be used at the hearing must be the same as that allowed at the hearing.
 
