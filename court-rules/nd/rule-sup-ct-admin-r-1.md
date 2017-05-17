@@ -16,17 +16,17 @@ Pursuant to Article VI, Section 3, of the North Dakota Constitution, the Supreme
 
 5. The State Court Administrator shall perform other services and assume other responsibilities as the Chief Justice or the Supreme Court may direct.
 
-6. Nothing herein shall be construed to interfere with the primary authority of the Clerk of the Supreme Court over the staff of the Clerk of the Supreme Court, or of the authority of the State Law Librarian over the staff of the Law Library or of the authority of the respective justices over their respective secretaries and law clerks.
+6. Nothing herein shall be construed to interfere with the primary authority of the Clerk of the Supreme Court over the staff of the Clerk of the Supreme Court, or of the authority of the State Law Librarian over the staff of the Law Library or of the authority of the respective justices over their respective judicial assistants and law clerks.
 
-Dated this 30th day of January, 2002.
+Dated this 17th day of May, 2017.
 
 Gerald W. VandeWalle, Chief Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
 Carol Ronning Kapsner, Justice
+Daniel J. Crothers, Justices
+Lisa Fair McEvers, Justice
+Jerod E. Tufte, Justice
 
 ATTEST:
 Penny Miller, Clerk, Supreme Court
 
-[Adopted May 12, 1978; amended January 15, 1992; amended January 30, 2002.]
+[Adopted May 12, 1978; amended January 15, 1992; amended January 30, 2002; May17, 2017.]
