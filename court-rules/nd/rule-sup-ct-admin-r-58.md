@@ -22,7 +22,7 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 
 > > (6) impedes the normal and essential functioning of the judicial process.
 
-> (c) Presiding judge means the presiding judge of a district under N.D. Sup. 19 Ct. Admin. R. 2.
+> (c) Presiding judge means the presiding judge of a district under N.D. Sup. Ct. Admin. R. 2.
 
 **Section 3. Pre-filing Order.**
 
@@ -52,7 +52,7 @@ If the presiding judge finds that there is a basis to conclude that a person is 
 
 **Section 6. Appeal.**
 
-A pre-filing order entered by a presiding judge designating a person as a vexatious litigant may be appealed to the Supreme Court under N.D.C.C. � 28-27-02 and N.D.R.App.P. 4.
+A pre-filing order entered by a presiding judge designating a person as a vexatious litigant may be appealed to the Supreme Court under N.D.C.C. § 28-27-02 and N.D.R.App.P. 4.
 
 **Section 7. Supreme Court Order.**
 
@@ -69,3 +69,7 @@ The Supreme Court may, on the Court's own motion or the motion of any party to a
 **Section 9. Roster.**
 
 The clerk of court must provide a copy of any pre-filing order issued under this rule to the State Court Administrator, who will maintain a list of vexatious litigants subject to pre-filing orders.
+
+Section 10. Effect of Pre-filing Order.
+
+A pre-filing order entered under this rule supercedes any other order limiting or enjoining a person's ability to file or serve papers or pleadings in any North Dakota State court litigation.
