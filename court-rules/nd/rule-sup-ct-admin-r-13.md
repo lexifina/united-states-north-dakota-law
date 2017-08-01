@@ -28,19 +28,21 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 > (1) N.D.C.C. ch. 12.1-31.2;
 
-> (2) N.D.C.C. title 14, except contested divorce trials;
+> (2) N.D.C.C. 12.1-31-01.2;
 
-> (3) N.D.C.C. §§ 20.1-01-28 and 20.1-01-29;
+> (3) N.D.C.C. title 14, except contested divorce trials;
 
-> (4) N.D.C.C. ch. 27-08.1;
+> (4) N.D.C.C. §§ 20.1-01-28 and 20.1-01-29;
 
-> (5) N.D.C.C. ch. 27-20;
+> (5) N.D.C.C. ch. 27-08.1;
 
-> (6) N.D.C.C. ch. 28-25;
+> (6) N.D.C.C. ch. 27-20;
 
-> (7) N.D.C.C. § 30.1-28-10.1; and
+> (7) N.D.C.C. ch. 28-25;
 
-> (8) N.D.C.C. §§ 50-09-08.6(6) and 50-09-14(2).
+> (8) N.D.C.C. § 30.1-28-10.1; and
+
+> (9) N.D.C.C. §§ 50-09-08.6(6) and 50-09-14(2).
 
 (b) A presiding judge, after consultation with the district court judges of the judicial district, may authorize a judicial referee, while serving and acting as a magistrate appointed under N.D. Sup. Ct. Admin. R. 20, to preside in any individual proceeding or class of proceedings under N.D.C.C. § 39-06.1-03.
 
