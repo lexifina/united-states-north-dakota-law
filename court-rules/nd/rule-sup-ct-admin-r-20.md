@@ -30,7 +30,7 @@ The presiding judge of the judicial district may appoint a magistrate to serve a
 
 > (2) to issue administrative search warrants under N.D.C.C. § 29-29.1-01;
 
-> (3) to approve complaints and to issue summonses or warrants under N.D.C.C. ch. 29-05 and N.D.R.Crim.P. 3 and N.D.R.Crim.P. 4;
+> (3) to approve complaints and to issue summonses or warrants under N.D.C.C. ch. 29-05 and [N.D.R.Crim.P. 3 ](../ndrcrimp/rule-3.md)and N.D.R.Crim.P. 4;
 
 > (4) to hold initial appearance under N.D.R.Crim.P. 5, and to set bail under N.D.C.C. ch. 29-08 and N.D.R.Crim.P. 46;
 
@@ -40,9 +40,11 @@ The presiding judge of the judicial district may appoint a magistrate to serve a
 
 > (7) to conduct preliminary mental health commitment proceedings under N.D.C.C. § 25-03.1-09, notwithstanding and consistent with § 25-03.1-02(3) and (8);
 
-> (8) to issue temporary domestic violence protection orders under N.D.C.C. ch. 14-07.1; and
+> (8) to issue temporary domestic violence protection orders under N.D.C.C. ch. 14-07.1;
 
-> (9) to issue temporary disorderly conduct restraining orders under N.D.C.C. ch. 12.1-31.2.
+> (9) to issue temporary disorderly conduct restraining orders under N.D.C.C. ch. 12.1-31.2; and
+
+> (10) to issue temporary sexual assault restraining orders under N.D.C.C. § 12.1-31-01.2.
 
 (b) The duties delegated to each magistrate under this section must be reduced to writing and signed by the presiding judge of the judicial district.
 
@@ -82,6 +84,6 @@ The Code of Judicial Conduct is the standard of conduct which must be observed b
 
 This Rule, as amended, is effective March 1, 2012.
 
-Rule 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; N.D.C.C. § 27�05�31, amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998; amended March 1, 2005; amended effective July 1, 2007; amended effective January 1, 2009; amended effective July 1, 2009; amended effective March 1, 2012.
+Rule 20 adopted December 22, 1982, effective January 1, 1983; amended effective June 24, 1985; emergency amendments adopted effective December 20, 1989, readopted February 22, 1990; amended June 24, 1992, which amendments became effective on August 1, 1993; N.D.C.C. § 27-05-31, amended November 16, 1994, with amendments effective January 1, 1995; amended April 1, 1998; amended March 1, 2005; amended effective July 1, 2007; amended effective January 1, 2009; amended effective July 1, 2009; amended effective March 1, 2012; amended effective August 1, 2017.
 
-Sources: Joint Procedure Committee Minutes of September 23-24, 2010, pages 14-15, 21. N.D. Const., Art. VI, § 3; N.D.C.C. § 27-07.1-07.
+Sources: [Joint Procedure Committee Minutes](/supreme-court/committees/joint-procedure-committee) of September 23-24, 2010, pages 14-15, 21. N.D. Const., Art. VI, § 3; N.D.C.C. § 27-07.1-07.
