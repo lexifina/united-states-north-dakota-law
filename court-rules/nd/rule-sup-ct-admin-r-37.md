@@ -10,21 +10,25 @@ The Committee on Tribal and State Court Affairs is a standing committee of the N
 
 **Section 3. Membership—Terms—Rotation.**
 
-A. The Committee on Tribal and State Court Affairs consists of eighteen members:
+A. The Committee on Tribal and State Court Affairs consists of the following members:
 
-> 1. Four state court judges appointed by the Chief Justice for three-year terms.
+> 1. Two state court judges appointed by the Chief Justice for three-year terms.
 
 > 2. The Chief Tribal Judge, or designee, of each of the five tribal judicial systems serving reservation areas in North Dakota.
 
 > 3. Two representatives each, selected according to subsection B, of tribal and state court administrative support services, including clerks of court. Each representative is limited to one three-year term, but may be reappointed as provided in subsection B.
 
-> 4. Three public members, who have an interest or expertise in the operation of tribal and state judicial systems, appointed by the Chief Justice for three-year terms.
+> 4. Two public members, who have an interest or expertise in the operation of tribal and state judicial systems, appointed by the Chief Justice for three-year terms.
 
-> 5. The Chief Judge, or designee, of the United States District Court for the North Dakota District.
+> 5. One representative each, selected according to subsection B, of tribal and state juvenile courts. Each representative is limited to one three-year term, but may be reappointed as provided in subsection B.
 
 > 6. The Director, or designee, of the Northern Plains Tribal Judicial Training Institute.
 
-B. At the Committee's first meeting, the judge members of the Committee shall forward to the Chief Justice two nominations for each tribal and state court administrative support services representative. The Chief Justice shall appoint two members for each representative category. Before expiration of the term of a tribal or state court administrative support services representative, or in the event of a vacancy during a term, the judge members of the Committee shall forward to the Chief Justice two nominations for each present or impending vacancy. If a suitable replacement cannot be identified, the serving member may be reappointed.
+> 7. The Executive Director, or designee, of the North Dakota Indian Affairs Commission.
+
+> 8. The Chairperson of the Indian Law Section of the State Bar Association.
+
+B. At the Committee's first meeting, the judge members of the Committee shall forward to the Chief Justice two nominations for each tribal and state court administrative support services and juvenile court representative. The Chief Justice shall appoint two members for each administrative support services representative category and one member for each juvenile court representative category. Before expiration of the term of a tribal or state court administrative support services or juvenile court representative, or in the event of a vacancy during a term, the judge members of the Committee shall forward to the Chief Justice two nominations for each present or impending vacancy. If a suitable replacement cannot be identified, the serving member may be reappointed.
 
 C. Each member who serves for a specified term serves until the member's successor is appointed. State court judges and public members may not serve more than three consecutive three-year terms. A state judge or public member who served three consecutive terms is eligible for reappointment after a six-year break in service.
 
@@ -54,4 +58,4 @@ Staffing for the Committee will be provided through staff of the Office of State
 
 Dated March 1, 2006.
 
-SOURCE: Adopted on an emergency basis effective May 18, 1994; amended and readopted effective October 3, 1994; amended and readopted under § 6, effective March 13, 1996, and notice given N.D.R.Proc.R. § 7. The Court does not apply the provisions of N.D.R.Proc.R. § 3. Amended effective April 1, 2006 (Supreme Court No. 20060059).
+SOURCE: Adopted on an emergency basis effective May 18, 1994; amended and readopted effective October 3, 1994; amended and readopted under § 6, effective March 13, 1996, and notice given N.D.R.Proc.R. § 7. The Court does not apply the provisions of N.D.R.Proc.R. § 3. Amended effective April 1, 2006 (Supreme Court No. 20060059); January 1, 2018.
