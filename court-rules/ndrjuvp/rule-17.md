@@ -30,15 +30,15 @@
 
 > (1) advocate for the best interests of the child;
 
-> (2) exercise independent judgment, gather information, participate in negotiations, and monitor the case, including:
+> (2) complete work in a timely, unbiased, and respectful manner while exercising independent judgment, gathering information, participating in negotiations, and monitoring the case as ordered by the court, including:
 
-> > (A) reviewing relevant documents; including social services, psychological, psychiatric, medical, therapy, and education records;
+> > (A) review relevant documents; including social services, psychological, psychiatric, medical, therapy, and education records;
 
-> > (B) meeting with and observing the child in the home setting or placement;
+> > (B) meet with and observe the child in the home setting or placement;
 
-> > (C) interviewing parents, siblings, caregivers, and other interested parties with relevant information to the case.
+> > (C) interview parents and other interested parties with relevant information to the case.
 
-> (3) complete work in a professional manner by participating in meetings impacting the life of a child, including attending all court proceedings related to the deprivation matter, child-family team meetings, settlement negotiations, appropriate school meetings, and other activities as may be directed by the court in the child's best interest for pre- or post-adjudication matters.
+> (3) participate in meetings impacting the life of a child, including attending all court proceedings related to the deprivation matter and other activities as directed by the court in the child's best interest for pre or post adjudication matters such as, child-family team meetings, settlement negotiations and appropriate school meetings.
 
 > (4) obtain releases of information as required and observe all statutes, rules and regulations, regarding confidentiality. A lay guardian ad litem must not disclose or participate in the disclosure of information to any person, except as necessary to perform the guardian ad litem duties specifically provided by law.
 
@@ -64,7 +64,7 @@
 
 > (4) Complaints - Procedure for Review.
 
-> > (A) All complaints must be submitted in writing to the chair of the board. The complaint must include facts underlying the complaint, must specify the misconduct that is the subject of the complaint, and must be signed by the complainant.
+> > (A) All complaints must be submitted in writing to the staff attorney for the State Court Administrators Office who will forward the complaint to the chair of the board. The complaint must include facts underlying the complaint, must specify the misconduct that is the subject of the complaint, and must be signed by the complainant.
 
 > > (B) Upon receipt of a written complaint, the chair of the board must determine if the complaint is with regard to a pending case in which lay guardian ad litem services are being provided. If the complaint involves lay guardian ad litem conduct in a pending case, the chair must inform the complainant that the complaint may only be addressed before the court that is hearing the pending case, either by seeking removal of the lay guardian or by contesting the information or recommendation contained in the lay guardian ad litem's report or testimony. In pending cases, review of the complaint and communications with the complainant must be handled by the chair of the board in a manner that assures the judge or referee presiding in the case remains uninformed about the complaint. If the complaint concerns conduct unrelated to a pending case, the following procedures apply:
 
