@@ -36,7 +36,9 @@ A. The Juvenile Policy Board may recommend to the Supreme Court policies relatin
 
 > > e. workload standards;
 
-> > f. training standards.
+> > f. training standards;
+
+> > g. child welfare.
 
 > 3. Any matter relating to pleadings, practice, or procedure including Appellate Procedure, Rules of Evidence, Rules of Criminal Procedure, Rules of Civil Procedure, or special rules of Procedure for the conduct of formal juvenile court hearings shall be forwarded to the Joint Procedure Committee, for its consideration, approval and recommendation to the Supreme Court.
 
@@ -62,6 +64,6 @@ It is also the intent to assure the consistent delivery of programs and services
 
 B. The State Juvenile Services Coordinator shall have the responsibility and authority to assure implementation of policies as approved by the Supreme Court and procedures approved by the Board. The coordinator will work with the juvenile courts on a statewide basis and on an individual basis to assure implementation. The Coordinator shall make recommendations and reports to the judges of the district, the Policy Board, or the Supreme Court in matters relating to budget, staffing, personnel, programs, performance and other related matters.
 
-Rule 35 was adopted as an emergency rule effective June 24, 1992; amended and readopted July 27, 1992; amended and readopted effective January 1, 1995; amended effective April 1, 2006(Supreme Court No. 20060059); amended effective August 15, 2007; amended effective March 6, 2013; and amended effective April 1, 2014.
+Rule 35 was adopted as an emergency rule effective June 24, 1992; amended and readopted July 27, 1992; amended and readopted effective January 1, 1995; amended effective April 1, 2006(Supreme Court No. 20060059); amended effective August 15, 2007; amended effective March 6, 2013; and amended effective April 1, 2014; amended effective January 1, 2018.
 
 SOURCE: N.D.Const., Art. VI, Sec. 3; Sec. 27-02-05.1, NDCC; Sec. 27-20-01.
