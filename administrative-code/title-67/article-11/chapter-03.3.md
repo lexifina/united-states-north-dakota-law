@@ -1,0 +1,6 @@
+# Chapter 67-11-03.3 - 67-11-03.3
+
+CHAPTER 67-11-03.3
+TITLE I COORDINATOR CREDENTIAL
+[Repealed effective January 1, 2018]
+1
