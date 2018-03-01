@@ -2,79 +2,140 @@
 
 **Section 1. Statement of Policy**.
 
-a. A goal of the judicial system of North Dakota is prompt disposition of cases.
+> a. A goal of the judicial system of North Dakota is to promote efficient and timely disposition of cases.
 
-b. The Supreme Court recognizes the need to provide administrative mechanisms within the unified judicial system to maintain current trial court dockets. These trial court docket currency standards and procedures are established to meet this administrative goal.
+> b. The North Dakota Judicial System recognizes the need to provide administrative procedures and time standards to guide the management of trial court dockets and avoid unecessary delay. These case management time standards and procedures are established to meet this administrative goal.
 
-c. These standards guide the management of the trial courts of North Dakota. However, these court management standards and procedures are not intended and may not form the basis to change or affect the substantive and procedural rights of the parties in any case. Further, a violation of these standards does not cause the dismissal of any case.
+> c. These standards and procedures guide the management of cases in the North Dakota trial courts. They are not intended and may not form the basis to change or affect the substantive and procedural rights of the parties in any case. Deviation from these standards does not cause the dismissal of any case.
 
-d. Adherence to these standards by trial judges requires lawyers to recognize consequent adjustments in local practice. Members of the bar should anticipate the prompt disposition of cases.
+> d. Judges will ensure that all cases or contested matters are scheduled in a manner that minimizes delay for the parties and reduces the possibility of continuances. The court will control cases from case initiation through post-disposition proceedings.
 
-e. Trial court docket currency standards are established to assist judicial leaders in determining the need of particular parts of the unified judicial system and to assist presiding judges and individual judges in management of their caseload.
+> 
 
-f. Basic accountability for docket currency rests with each individual judge. The formal unit of accountability for docket currency is the judicial district and the presiding judge. Because there are variations in case management techniques among the judicial districts, the assignment of accountability to the district permits flexibility in local management style while establishing uniform accountability among districts. Each judge is expected to participate actively within the judicial district.
+> e. Judges should monitor open cases and contested matters to ensure that all pending matters are set for a future action or review. A case or contested matter should not remain on the court’s docket in excess of the guidelines set forth in this rule without prompt judicial review.
 
-g. Each presiding judge has the authority under AR 2 to assign cases and coordinate judicial services in order to maintain a current docket throughout the district. To this end, the presiding judges have been directed to take appropriate action to meet this goal. The Supreme Court, through the Chief Justice, has communicated to each presiding judge the Court's commitment to respond to any particular request for assistance in meeting the docket currency standards.
+> f. Case management time standards are established to assist judicial leaders in identifying specific cases which are in need of attention and to assist presiding judges and individual judges in management of their caseloads.
 
-h. Each presiding judge should exercise the authority to assure a current docket within the judicial district. This authority includes assignment of cases among the judges of the judicial district (Sec. 8, AR 2), referral to the Advisory Board (Sec. 8, ND Local CtR), convening meetings of the judges within the judicial district (Sec. 7, AR 2), and supervision of all local administrative practice and procedure regulations by judges, clerks of court, and other officers and employees of the courts (Sec. 12, AR 2). The presiding judge may refer any matter to the Chief Justice for assistance.
+> g. The responsibility for management of cases rests with each individual judge. The formal unit of accountability for case management is the judicial district and the presiding judge. Because there are variations in case management techniques among the judicial districts, the assignment of accountability to the district permits flexibility in determining the best approach to case management while maintaining accountability among districts. Each judge is expected to actively participate in the management of their assigned cases and collaborate with other members of the bench, judicial support staff, and other justice system stakeholders within the judicial district.
 
-i. These docket currency standards apply to civil and criminal cases filed in district court .They do not apply to formal or informal juvenile proceedings, trust cases, cases in municipal courts, probate cases, mental health proceedings, administrative traffic cases, criminal cases in which arrest warrants are outstanding, or criminal cases in which there is a deferred imposition of sentence under Section 12.1-32-02(4), NDCC.
+> h. Each presiding judge has authority under AR 2 to assign cases and coordinate judicial resources and support services in order to maintain a current docket throughout the district. To this end, the presiding judges have been directed to take appropriate action to meet this goal. The Supreme Court, through the Chief Justice, has communicated to each presiding judge the Court's commitment to respond to requests for assistance in meeting the standards.
 
-**Section 2. Time Standards**.
+> i. Each presiding judge should exercise the authority to assure the timely resolution of cases within their respective judicial district. This authority includes assignment of cases among the judges of the judicial district (Sec. 8, AR 2), referral to the Advisory Board (Sec. 8, ND Local CtR), convening meetings of the judges within the judicial district (Sec. 7, AR 2), and supervision of all local administrative practice and procedure regulations by judges, clerks of court, and other officers and employees of the courts (Sec. 12, AR 2). The presiding judge may refer any matter to the Chief Justice for assistance.
 
-a. Civil.
+> j. These case management and time standards apply to cases filed in district court .They do not apply to trust cases (post disposition), mental health, or criminal cases in which there is a deferred imposition of sentence under Section 12.1-32-02(4), NDCC. For purposes of calculating time to disposition, the period in which a criminal case is on active warrant status or under interlocutory appeal review does not count towards the calculation of case age.
 
-1. Judgments in general civil cases must be entered within 24 months of the date the complaint was filed or within 90 days of the end of the trial, whichever is earlier.
+**Section 2. Time Standards.**
 
-2. Judgments in cases filed under the Administrative Agencies Practices Act must be entered within 120 days of the date the notice of appeal was filed.
+> a. These standards run from the date of filing to the date of entry of a disposition. The running of time is suspended under these standards by occurrences such as the filing of an interlocutory appeal or issuance of a warrant. If a file is re-opened these standards run from the date of the reopen event to the date of entry of a disposition.
 
-3. Small claims judgments must be entered within 60 days of the date proof of service on the defendant was filed.
+| Case Categories | Time Standard Groups | Case Types Included | Standard |
+| Criminal | Criminal Major | Felony | 75% within 120 days
+90% within 180 days
+100% within 365 days |
+| Criminal Minor | City Transfer
+Misdemeanors
+Municipal Appeals | 75% within 90 days
+90% within 120 days
+100% within 270 days |
+| Infractions | Infractions | 100% within 90 days |
+| Civil | Administrative Appeal | Administrative Appeal | 75% within 120 days
+90% within 180 days
+100% within 365 days |
+| Asbestos | Asbestos | 100% within 730 days |
+| Post Conviction Relief | Post Conviction Relief | 75% within 120 days
+90% within 270 days
+100% within 365 days |
+| Small Claims | Small Claims | 100% within 90 days |
+| Civil Major | Condemnation/Eminent
+     Domain
+Malpractice
+Personal Injury
+Property Damage | 75% within 365 days
+90% within 545 days
+100% within 730 days |
+| Civil Minor | Contract Collection
+Foreclosure
+Other Civil
+Trust
+Quiet Title | 75% within 120 days
+90% within 545 days
+100% within 730 days |
+| Civil Summary | Disorderly Conduct
+     Restraining Order
+Foreign Judgment
+Forcible Detainer
+Name Change
+Special Proceedings | 100% within 90 days |
+| Family | Family Major | Divorce
+Legal Separation | 75% within 180 days
+90% within 270 days
+100% within 365 days |
+| Family Minor | Child Support
+Paternity
+Parenting Responsibility | 75% within 90 days
+90% within 180 days
+100% within 365 days |
+| Family Summary | Adoption
+Annulment
+Domestic Violence
+     Protection Order
+Other Family
+Post-Paternity
+Relinquishment of Rights
+Uniform Interstate Family
+     Support Act (UIFSA)
+Uniform Child Custody
+     Jurisdiction and
+     Enforcement Act | 100% within 90 days |
+| Probate | Formal/Informal Probate | Probate Administration
+     (Formal)
+Probate of a Will (Formal)
+Probate Administration
+     (Informal)
+Probate of a Will
+     (Informal) | 75% within 90 days
+90% within 180 days
+100% within 365 days |
+| Guardianships/ Conservatorships | Conservatorship
+Guardianship
+Conservatorship of Minor
+Guardianship of an
+     Incapacitated Person
+Guardianship of a Minor | 75% within 90 days
+90% within 180 days
+100% within 365 days |
+| Sexually Dangerous Individual | Sexually Dangerous Individual | 100% within 365 days |
+| Domiciliary Proceeding/ Heirship/Other PR | Domiciliary Proceeding
+Heirship
+Other PR | 100% within 120 days |
+| Juvenile | Delinquent/
+Unruly | Delinquent/
+Unruly | Returned to Parental Home - 100% within 150 days |
+| Placed into Shelter Care - 100% within 120 days of placement |
+| Placed into Detention -
+100% within 60 days |
+| Deprivation | Deprivation | Returned to Parental Home - 100% within 150 days |
+| Placed in Shelter Care - 100% within 120 days |
+|  | Termination of Parental Rights | Termination of Parental Rights | 100% within 180 days |
 
-4. Orders disposing of motions must be entered within 90 days of oral argument or the filing of the last brief, whichever is later.
+> b. Matters Submitted for Decision.
 
-5. Orders establishing or enforcing child support must be entered within 90 days of the date the initiating document was filed.
+> > 1. Orders disposing of matters submitted for decision that are under advisement must be entered within ninety (90) days of oral argument, the end of trial, or the filing of the last brief, whichever is later.
 
-b. Criminal.
+> > 2. If a matter will not be decided within ninety (90) days, the judicial officer must report to the presiding judge within ten (10) days after the due date, indicating the reason the judicial officer has failed to decide the matter. If good cause is found for the delay, the presiding judge may grant an extension of up to ninety (90) additional days to decide the matter.
 
-1. Judgments must be entered within 180 days of the date the initial charging document was filed or within 90 days of the end of the trial, whichever is earlier.
+> > 3. If the matter remains undecided after the extension, the Chief Justice may grant an additional thirty (30) day extension upon a showing of good cause, or may file a report with the Judicial Conduct Commission.
 
-2. Orders disposing of motions must be entered within 90 days of the date of oral argument of the filing or the last brief, whichever is later.
+> > 4. If the Chief Justice grants an extension and the matter is not decided in the time granted, the Chief Justice may file a report with the Judicial Conduct Commission.
 
-c. Juvenile Proceedings.
+> c. Disability or Illness
 
-1. Orders of disposition must be entered within 150 days of a child being taken into custody for a child who is held in secure detention or 30 days after the final disposition hearing, whichever is sooner.
+> The requirements of this policy may be waived by the presiding judge in consultation with the Chief Justice in cases of disability or illness. In such situations, time standards may be waived or cases may be reassigned.
 
-2. Orders of disposition must be entered within 150 days of the initial shelter care hearing if the child is in shelter care or 30 days after the final disposition hearing, whichever is sooner.
+**Section 3. Caseflow Management Plans.**
 
-3. Orders of disposition must be entered within 150 days of the filing of a petition if a child is not in custody or 30 days after the final disposition hearing, whichever is sooner.
+Each district court shall prepare and maintain a current caseflow management plan in the format specified by the Supreme Court. These plans and any subsequent amendments shall be filed with the State Court Administrator. Each presiding judge is encouraged to convene a local caseflow management committee to solicit input from other justice system agencies and representative, including the local bar, in the development of a local caseflow management plan.
 
-**Section 3. Reporting Process**.
+**Section 4. Caseflow Management Information.**
 
-a. According to timeframes established by the state court administrator, but at least twice each year, each judge will be provided a list of cases assigned to that judge which exceed docket currency standards.
-
-b. Within 45 days of receiving the list of non-complying cases, the judge will make an annotation on the list indicating the status of each case which has not been disposed of and the date certain that a judgment, order, or next event aimed at expediting conclusion of the case will take place .A copy of the annotated list must be provided to the presiding judge.
-
-c. The presiding judge shall promptly confer with other district judges of the judicial district to determine how to expedite and complete cases that exceed the standards.
-
-d. Within 30 days of receiving the annotated lists from the judges, the presiding judge for good cause shown may waive application of the standard to any case. The presiding judge shall provide a copy of the annotated lists, indicating cases for which standards have been waived, to the state court administrator.
-
-e. The state court administrator shall prepare a consolidated list of cases that do not comply with docket currency standards and provide the list to the chief justice and the presiding judge.
-
-f. The chief justice shall take appropriate action to assure compliance with these standards .The chief justice for good cause shown may waive application of a standard to any case.
-
-g. Within 30 days of sending the consolidated list to the chief justice, the state court administrator shall send to the Judicial Conduct Commission a consolidated list of cases for which standards have not been waived and which have not reached disposition. Each case submitted to the Commission constitutes a complaint against the judge assigned to the case.
-
-This rule, as amended, is effective immediately.
-
-Dated: January 23, 2003.
-
-Gerald W. VandeWalle, Chief Justice
-William A. Neumann, Justice
-Dale V. Sandstrom, Justice
-Mary Muehlen Maring, Justice
-Carol Ronning Kapsner, Justice
-
-ATTEST:
-Penny Miller, Clerk
-
-Source: AR 12-1980, effective July 1, 1980; AR 2-1978, AR 2-1981; Section 8, ND Local Ct R. AR 12 amended December 22, 1982, effective November 1, 1983, and July 1, 1983. AR 12 amended March 14, 1985, effective July 1, 1985; amended November 16, 1994, effective January 1, 1995; amended, effective October 16, 1996; amended effective January 23, 2003.
+Consistent with Policy 507, judges, clerks, and administrators are to review caseflow management reports and information available from the case management system to aid in monitoring the progress of individual cases, as well as assessing overall court performance towards meeting caseflow management goals.
