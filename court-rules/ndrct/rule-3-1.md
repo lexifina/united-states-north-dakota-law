@@ -22,4 +22,6 @@
 
 > (1) Documents and pleadings that do not conform to this rule may not be filed.
 
-> (2) If a non-conforming document is filed by mistake, the court on motion or on its own may order the pleading or other document reformed. If the order is not obeyed, the court may order the document stricken and its service to be of no effect.
+> (2) If a non-conforming document is filed by mistake, the court on motion or on its own may order the pleading or other document reformed. If the order is not obeyed, the court may order the document stricken.
+
+> (3) If a document is stricken, the time for filing is tolled from the time of submission to the time the order striking the document is filed. The document will be considered timely filed if resubmitted in corrected form within three days after the order striking the document is filed.
