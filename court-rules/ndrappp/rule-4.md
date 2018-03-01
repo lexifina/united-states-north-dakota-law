@@ -1,14 +1,14 @@
 # N.D.R.App.P. 4 — APPEAL—WHEN TAKEN
 
-**(a) Appeal in Civil Case.**
+(a) Appeal in Civil Case.
 
-> **(1) Time For Filing Notice of Appeal.** In a civil case, except as provided in paragraph (a)(4), the notice of appeal required by Rule 3 must be filed with the clerk of the supreme court within 60 days from service of notice of entry of the judgment or order being appealed.
+> (1) Time For Filing Notice of Appeal. In a civil case, except as provided in paragraph (a)(4), the notice of appeal required by Rule 3 must be filed with the clerk of the supreme court within 60 days from service of notice of entry of the judgment or order being appealed.
 
-> **(2) Multiple Appeals.** If one party timely files a notice of appeal, any other party may file a notice of appeal within 14 days after the date when the first notice was filed, or within the time otherwise prescribed by this subdivision, whichever period ends later.
+> (2) Multiple Appeals. If one party timely files a notice of appeal, any other party may file a notice of appeal within 14 days after the date when the first notice was filed, or within the time otherwise prescribed by this subdivision, whichever period ends later.
 
-> **(3) Effect of Motion on Notice of Appeal.**
+> (3) Effect of Motion on Notice of Appeal.
 
-> > (A) If a party timely files with the clerk of district court any of the following motions under the North Dakota Rules of Civil Procedure, however titled, the full time to file an appeal runs for all parties from service of notice of the entry of the order disposing of the last such remaining motion:
+> > (A) If a party files with the clerk of district court any of the following motions under the North Dakota Rules of Civil Procedure, however titled, and does so within the time allowed by those rules, the full time to file an appeal runs for all parties from service of notice of the entry of the order disposing of the last such remaining motion:
 
 > > > (i) for judgment under Rule 50(b) ;
 
@@ -30,7 +30,7 @@
 
 > > > (iii) No additional fee is required to file an amended notice.
 
-> **(4) Motion for Extension of Time.**
+> (4) Motion for Extension of Time.
 
 > > (A) The supreme court may extend the time to file a notice of appeal if:
 
@@ -42,17 +42,17 @@
 
 > > (C) No extension under paragraph (a)(4) may exceed 30 days after the prescribed time.
 
-**(b) Appeal in Criminal Case.**
+(b) Appeal in Criminal Case.
 
-> **(1) Time for Filing Notice of Appeal.**
+> (1) Time for Filing Notice of Appeal.
 
 > > (A) In a criminal case, a defendant's notice of appeal must be filed with the clerk of the supreme court within 30 days after the entry of the judgment or order being appealed.
 
 > > (B) If an appeal by the state is authorized by statute, the notice of appeal must be filed with the clerk of the supreme court within 30 days after the entry of the judgment or order being appealed.
 
-> **(2) Filing Before Entry of Judgment.** A notice of appeal filed after the district court announces a decision, sentence, or order, but before the entry of the judgment or order, is treated as filed on the date of and after the entry.
+> (2) Filing Before Entry of Judgment. A notice of appeal filed after the district court announces a decision, sentence, or order, but before the entry of the judgment or order, is treated as filed on the date of and after the entry.
 
-> **(3) Effect of Motion on Notice of Appeal.**
+> (3) Effect of Motion on Notice of Appeal.
 
 > > (A) If a defendant timely makes any of the following motions under the North Dakota Rules of Criminal Procedure, the notice of appeal from a judgment of conviction must be filed within 30 days after the entry of the order disposing of the last such remaining motion, or within 30 days after the entry of the judgment of conviction, whichever period ends later:
 
@@ -70,16 +70,16 @@
 
 > > (D) A valid notice of appeal is effective, without amendment, to appeal from an order disposing of any of the motions referred to in subparagraph (b) (3) (A).
 
-> **(4) Motion for Extension of Time.** Upon a finding of excusable neglect or good cause, the supreme court may—before or after the time has expired, with or without motion and notice—extend the time to file a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+> (4) Motion for Extension of Time. Upon a finding of excusable neglect or good cause, the supreme court may—before or after the time has expired, with or without motion and notice—extend the time to file a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
-> **(5) Jurisdiction.** The filing of a notice of appeal under this subdivision does not divest a district court of jurisdiction to correct a sentence under N. D. R. Crim. P. 35(a) , nor does the filing of a motion under Rule 35(a) affect the validity of a notice of appeal filed before entry of the order disposing of the motion. The filing of a motion under N.D.R.Crim.P. 35(a) does not suspend the time for filing a notice of appeal from a judgment of conviction.
+> (5) Jurisdiction. The filing of a notice of appeal under this subdivision does not divest a district court of jurisdiction to correct a sentence under N.D.R.Crim.P. 35(a) , nor does the filing of a motion under Rule 35(a) affect the validity of a notice of appeal filed before entry of the order disposing of the motion. The filing of a motion under N.D.R.Crim.P. 35(a) does not suspend the time for filing a notice of appeal from a judgment of conviction.
 
-> **(6) Entry Defined.** A judgment or order is entered for purposes of this subdivision when it is entered on the criminal docket.
+> (6) Entry Defined. A judgment or order is entered for purposes of this subdivision when it is entered on the criminal docket.
 
-**(c) Appeal in Contempt Case.** A notice of appeal must be filed with the clerk of the supreme court within 60 days after entry of the judgment or order being appealed. Upon a finding of excusable neglect or for good cause, the district court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+(c) Appeal in Contempt Case. A notice of appeal must be filed with the clerk of the supreme court within 60 days after entry of the judgment or order being appealed. Upon a finding of excusable neglect or for good cause, the district court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
-**(d) Appeal in Post-Conviction Proceeding.** A notice of appeal must be filed with the clerk of the supreme court within 60 days of service of notice of entry of the judgment or order being appealed. Upon a finding of excusable neglect or good cause, the supreme court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+(d) Appeal in Post-Conviction Proceeding. A notice of appeal must be filed with the clerk of the supreme court within 60 days of service of notice of entry of the judgment or order being appealed. Upon a finding of excusable neglect or good cause, the supreme court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
-**(e) Appeal in Proceeding Under Uniform Juvenile Court Act.**Except for an appeal in a termination of parental rights proceeding, a notice of appeal in a proceeding under the Uniform Juvenile Court Act must be filed with the clerk of the supreme court within 30 days of service of notice of entry of the judgment, order or decree being appealed. Upon a finding of excusable neglect or good cause, the supreme court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
+(e) Appeal in Proceeding Under Uniform Juvenile Court Act.Except for an appeal in a termination of parental rights proceeding, a notice of appeal in a proceeding under the Uniform Juvenile Court Act must be filed with the clerk of the supreme court within 30 days of service of notice of entry of the judgment, order or decree being appealed. Upon a finding of excusable neglect or good cause, the supreme court may, before or after the time has expired, with or without motion and notice, extend the time for filing a notice of appeal for a period not to exceed 30 days from the expiration of the time otherwise prescribed by this subdivision.
 
-**(f) Mistaken Filing in District Court.** If a notice of appeal in either a civil or a criminal case is mistakenly filed in the district court, the clerk of district court must note on the notice the date when it was received and send it to the clerk of the supreme court. The notice is then considered filed in the supreme court on the date so noted.
+(f) Mistaken Filing in District Court. If a notice of appeal in either a civil or a criminal case is mistakenly filed in the district court, the clerk of district court must note on the notice the date when it was received and send it to the clerk of the supreme court. The notice is then considered filed in the supreme court on the date so noted.
