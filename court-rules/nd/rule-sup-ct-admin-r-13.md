@@ -40,9 +40,11 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 > (7) N.D.C.C. ch. 28-25;
 
-> (8) N.D.C.C. § 30.1-28-10.1; and
+> (8) N.D.C.C. ch. 30.1-28;
 
-> (9) N.D.C.C. §§ 50-09-08.6(6) and 50-09-14(2).
+> (9) N.D.C.C. §§ 50-09-08.6(6) and 50-09-14(2); and
+
+> (10) N.D.C.C. 47-32.
 
 (b) A presiding judge, after consultation with the district court judges of the judicial district, may authorize a judicial referee, while serving and acting as a magistrate appointed under N.D. Sup. Ct. Admin. R. 20, to preside in any individual proceeding or class of proceedings under N.D.C.C. § 39-06.1-03.
 
