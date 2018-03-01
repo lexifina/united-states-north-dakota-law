@@ -32,11 +32,7 @@
 
 > (5) "Next Day" Defined. The "next day" is determined by continuing to count forward when the period is measured after an event and backward when measured before an event.
 
-> (6) "Legal Holiday" Defined. As used in this rule, "legal holiday" means:
-
-> > (A) a specific day set aside as a holiday under N.D.C.C. § 1-03-01; or
-
-> > (B) any day declared a public holiday by the President of the United States or the Governor of North Dakota.
+> (6) "Legal Holiday" Defined. As used in this rule, "legal holiday" means a day set aside as a holiday under N.D.C.C. §§ 1-03-01,1-03-02 and 1-03-02.1.
 
 **(b) Extending Time.**
 
@@ -48,4 +44,4 @@
 
 > (2) Exceptions. The court may not extend the time for taking any action under Rules 35 and 37, except as stated in those rules.
 
-**(c) Additional Time After Service Made Electronically, by Mail or Commercial Carrier.** Whenever a party must or may act within a prescribed period after service and service is made electronically, by mail or by third-party commercial carrier, three days are added after the prescribed period would otherwise expire under Rule 45(a). For purposes of computation of time, any document electronically served must be treated as if it were mailed on the date of transmission.
+**(c) Additional Time After Service by Mail or Commercial Carrier.** Whenever a party must or may act within a prescribed period after service and service is made by mail or by third-party commercial carrier, three days are added after the prescribed period would otherwise expire under Rule 45(a).
