@@ -16,7 +16,7 @@
 
 > (7) if the court orders one, a reply to an answer or a third-party answer.
 
-**(b) Motions and Other Papers.**
+**(b) Motions.**
 
 > (1) In General. A request for a court order must be made by motion. The motion must:
 
@@ -26,6 +26,4 @@
 
 > > (C) state the relief sought.
 
-> > The writing requirement is fulfilled if the motion is stated in a written notice of the hearing of the motion.
-
-> (2) Form. The rules governing captions and other matters of form in pleadings apply to motions and other papers.
+> (2) Form. The rules governing captions and other matters of form in pleadings apply to motions and other documents.
