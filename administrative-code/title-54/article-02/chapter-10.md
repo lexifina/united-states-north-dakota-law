@@ -1,0 +1,6 @@
+# Chapter 54-02-10 - 54-02-10
+
+CHAPTER 54-02-10
+RN AND LPN NURSE LICENSURE COMPACT
+[Repealed effective July 1, 2018]
+1
