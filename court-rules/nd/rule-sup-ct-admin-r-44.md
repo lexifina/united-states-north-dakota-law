@@ -12,19 +12,21 @@ The Informal Complaint Panel consists of three judges and one lay person appoint
 
 A. The Panel shall provide a means of informally addressing complaints concerning the conduct of judicial officers and employees of the state judicial system. Complaints are limited to conduct occurring in connection with judicial proceedings or in the judicial employment environment.
 
-B. Complaints eligible for consideration include those involving temperament; bias related to race, sex, religion, national origin, disability, age, sexual orientation, or socio-economic status; or other inappropriate behavior. Complaints that a judicial officer committed legal error are not included.
+B. Complaints eligible for consideration include those involving temperament; bias related to race, sex, religion, national origin, disability, age, sexual orientation, or socio-economic status; or other inappropriate behavior.
 
-C. Complaints will be accepted only if the identities of the complainant and the person who is the subject of the complaint are known to the Panel. The complainant's identity may be disclosed to the person who is the subject of the complaint only if the complainant consents to the disclosure.
+C. Complaints that a judicial officer committed legal error or complaints against a judicial officer in a pending case are not eligible for consideration. If the panel chair determines that a complaint involves a pending case, the chair shall notify the complainant that the complaint must be addressed through a motion for disqualification.
 
-D. Complaints may be submitted to individual Panel members or may be submitted to the Panel Chair for consideration by the full Panel. If a complaint is submitted to an individual Panel member, the member, after consultation with the Panel Chair, may pursue such informal methods of addressing the complaint as are considered appropriate under the circumstances. An individual Panel member, after receiving a complaint, may refer the complaint to the full Panel for consideration.
+D. Complaints will be accepted only if the identities of the complainant and the person who is the subject of the complaint are known to the Panel. The complainant's identity may be disclosed to the person who is the subject of the complaint only if the complainant consents to the disclosure.
 
-E. If a complaint involves a Panel member, that Panel member may not participate in any review or consideration of the complaint.
+E. Complaints may be submitted to individual Panel members or may be submitted to the Panel Chair for consideration by the full Panel. If a complaint is submitted to an individual Panel member, the member, after consultation with the Panel Chair, may pursue such informal methods of addressing the complaint as are considered appropriate under the circumstances. An individual Panel member, after receiving a complaint, may refer the complaint to the full Panel for consideration.
 
-F. Before the complaint is fully reviewed, the complainant must be informed of the procedures available for initiating a grievance or disciplinary proceeding. Nothing in this procedure prevents or discourages the complainant from taking such action. However, initiating an informal complaint under this rule does not constitute initiation of a complaint under the Rules of the Judicial Conduct Commission, or notice of a grievance under Unified Judicial System Policy 108.
+F. If a complaint involves a Panel member, that Panel member may not participate in any review or consideration of the complaint.
 
-G. The Panel, or an individual Panel member, may contact the appropriate Presiding Judge or another judge or judicial system employee for purposes of assisting in contacting the person who is the subject of the complaint and addressing the matter. The complainant's identity must be kept confidential unless the complainant agrees those assisting in addressing the complaint will be informed of the complainant's identity.
+G. Before the complaint is fully reviewed, the complainant must be informed of the procedures available for initiating a grievance or disciplinary proceeding. Nothing in this procedure prevents or discourages the complainant from taking such action. However, initiating an informal complaint under this rule does not constitute initiation of a complaint under the Rules of the Judicial Conduct Commission, or notice of a grievance under North Dakota Court System Policy 142.
 
-H. Except as provided in these procedures, the identity of the complainant and the person who is the subject of the complaint must be kept confidential. The Panel shall not retain any records regarding complaints filed with the Panel, and the fact a complaint was filed may not be used in any subsequent disciplinary action or litigation, but the Panel may collect non-identifying data on types of complaints or underlying anecdotes that might be useful in educational programs.
+H. The Panel, or an individual Panel member, may contact the appropriate Presiding Judge or another judge or judicial system employee for purposes of assisting in contacting the person who is the subject of the complaint and addressing the matter. The complainant's identity must be kept confidential unless the complainant agrees those assisting in addressing the complaint will be informed of the complainant's identity.
+
+I. Except as provided in these procedures, the identity of the complainant and the person who is the subject of the complaint must be kept confidential. The Panel shall not retain any records regarding complaints filed with the Panel, and the fact a complaint was filed may not be used in any subsequent disciplinary action or litigation, but the Panel may collect non-identifying data on types of complaints or underlying anecdotes that might be useful in educational programs.
 
 **Section 4. Application of Other Provisions.**
 
@@ -36,8 +38,6 @@ The Panel shall submit a report, which includes information on the number and na
 
 **Section 6. Effective Date.**
 
-This rule is amended effective April 1, 2006.
+This rule is amended effective September 1, 2018.
 
-Dated March 1, 2006.
-
-SOURCE: Adopted effective March 1, 2001; amended effective November 12, 2003; amended effective April 1, 2006 (Supreme Court No. 20060059).
+SOURCE: Adopted effective March 1, 2001; amended effective November 12, 2003; amended effective April 1, 2006 (Supreme Court No. 20060059); amended effective September 1, 2018(Supreme Court No. 20180306).
