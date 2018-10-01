@@ -34,8 +34,8 @@
 
 > (5) "Next Day" Defined. The "next day" is determined by continuing to count forward when the period is measured after an event and backward when measured before an event.
 
-> (6) As used in this rule, "legal holiday" means a day specified as a holiday in N.D.C.C. § 1-03-01.
+> (6) "Legal Holiday" Defined. As used in this rule, "legal holiday" means a day set aside as a holiday under N.D.C.C. §§ 1-03-01, 1-03-02 and 1-03-02.1.
 
 **(b) Extending Time.** For good cause, the court may extend the time prescribed by these rules or by its order to perform any act, or may permit an act to be done after that time expires. The court may not extend the time to file a notice of appeal, except as authorized by law.
 
-**(c) Additional Time after Service by Mail or Third-Party Commercial Carrier.** When a party may or must act within a specified time after service, three days must be added after the period would otherwise expire, unless the document is delivered on the date of service stated in the proof of service. For purposes of this rule, a document that is served electronically is not treated as delivered on the date of service stated in the proof of service.
+**(c) Additional Time after Service by Mail or Third-Party Commercial Carrier.** When a party may or must act within a specified time after being served, three days must be added after the period would otherwise expire, unless the document is delivered on the date of service stated in the proof of service. For purposes of this rule, a document that is served electronically is treated as delivered on the date of service stated in the proof of service.
