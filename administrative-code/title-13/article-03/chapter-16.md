@@ -1,0 +1,6 @@
+# Chapter 13-03-16 - 13-03-16
+
+CHAPTER 13-03-16
+MEMBER BUSINESS LOAN LIMITS
+[Repealed effective January 1, 2019]
+1
