@@ -42,9 +42,11 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 > (8) N.D.C.C. ch. 30.1-28;
 
-> (9) N.D.C.C. §§ 50-09-08.6(6) and 50-09-14(2); and
+> (9) N.D.C.C. ch. 30.1-29;
 
-> (10) N.D.C.C. 47-32.
+> (10) N.D.C.C. §§ 50-09-08.6(6) and 50-09-14(2); and
+
+> (11) N.D.C.C. 47-32.
 
 (b) A presiding judge, after consultation with the district court judges of the judicial district, may authorize a judicial referee, while serving and acting as a magistrate appointed under N.D. Sup. Ct. Admin. R. 20, to preside in any individual proceeding or class of proceedings under N.D.C.C. § 39-06.1-03.
 
@@ -83,5 +85,11 @@ The Rules of Judicial Conduct must be observed by each judicial referee.
 (a) Except in small claims court cases under N.D.C.C. ch. 27-08.1 and in traffic cases under N.D.C.C. § 39-06.1-03, a review of the findings and order of a judicial referee may be ordered at any time by a district court judge and must be ordered if a party files a written request for a review within seven days after service of the notice in Section 10(b). The request for review must state the reasons for the review. A party requesting review must give notice to all other parties. A party seeking to respond to a request for review must file their response within 14 days after service of notice of the request.
 
 (b) The review by a district court judge must be a de novo review of the record. The district court may:
+
+> (1) adopt the referee's findings;
+
+> (2) remand to the referee for additional findings; or
+
+> (3) reject the referee's findings.
 
 (c) If the district court judge rejects the referee's findings, the court shall issue its own findings of fact, with or without a hearing.
