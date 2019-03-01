@@ -38,7 +38,19 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 > > > (c) the court allows confidential attorney-client communication, if requested.
 
-**Section 5. Mental Health Proceeding.**
+**Section 5. Revocation of Probation Proceedings for Out of State Offenders.**
+
+> (A) When a petition for revocation of probation has been issued for a probationer who is in another state and who has been sentenced by a court having jurisdiction in the other state to a period of incarceration, a North Dakota district court may conduct the revocation of probation hearing by reliable electronic means. Before a district court may conduct a revocation of probation hearing by reliable electronic means for a probationer serving a sentence of incarceration in another state, the district court shall:
+
+> > (1) confirm on the record that the probationer has knowingly and voluntarily consented to a revocation of probation hearing by reliable electronic means; and
+
+> > (2) confirm on the record that the probationer has knowingly and voluntarily consented to the probationer's attorney's representation from a site separate from the probationer; and
+
+> > (3) allow the probationer opportunity for confidential attorney-client representation.
+
+> (B) If the district court orders probation be revoked, the district court shall state on the record whether the period of incarceration imposed by the other state fully or partially satisfies the sentence imposed by the district court.
+
+**Section 6. Mental Health Proceeding.**
 
 > (A) In a mental health proceeding, a district court may conduct a proceeding by reliable electronic means and allow the following persons to appear or present testimony:
 
