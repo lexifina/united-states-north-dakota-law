@@ -64,7 +64,7 @@ The court must give the prosecution an opportunity to be heard on any matter mat
 
 > > > A written record of the court's findings and determinations must be appended to and accompany any copy of the presentence report later made available to the parole board or the pardon clerk.
 
-**(d) [Transferred]**
+**(d) Sentencing of Violent Offenders.** In determining the sentence imposed upon a violent offender in accordance with N.D.C.C. § 12.1-32-09.1, the trial court must compute the remaining life expectancy of the offender by reference to N.D. Sup. Ct. Admin. R. 51.
 
 **(e) Probation.** After conviction of an offense, the defendant may be placed on probation as provided by law.
 
