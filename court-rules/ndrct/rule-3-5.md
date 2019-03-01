@@ -20,7 +20,7 @@
 
 > **(1)** Approved formats for documents filed electronically are WordPerfect (.wpd), Tagged Image File (.tif), Portable Document File (.pdf) and ASCII (.txt).
 
-> **(2)** All paragraphs must be numbered using arabic numerals in documents filed electronically. Reference to material in such documents must be to paragraph number, not page number. Paragraph numbering is not required in exhibits, documents prepared before the action was commenced, or in documents not prepared by the parties or court.
+> **(2)** All paragraphs must be numbered using arabic numerals in documents filed electronically. Reference to material in such documents must be to paragraph number, not page number. Paragraph numbering is not required in exhibits, documents that consist of a single paragraph, documents prepared before the action was commenced, or in documents not prepared by the parties or court.
 
 > **(3)** A document submitted for electronic filing must comply with published guidelines ([N.D.R.Ct. Appendix K Rule 3.5 Electronic Filing Requirements](rule-appendix-k.md)).
 
@@ -46,7 +46,7 @@
 
 > **(4)** For purposes of computation of time, any document electronically served must be treated as if it were delivered on the date of transmission. If an attorney who is not exempt from electronic service fails to provide an e-mail address for service or fails to accept or open electronically served e-mail, the server's attempt at electronic service constitutes delivery. Service made impossible due to an attorney's failure to provide an e-mail address must be shown by an affidavit or certificate of attempted service.
 
-> **(5)** Counsel are required to use the Attorney Subscription Management System for notice of filing by the court in the Odyssey system.
+> **(5)** Counsel are required to use the [Attorney Subscription Management System](https://subscribe.ndcourts.gov/) for notice of filing by the court in the Odyssey system.
 
 **(f) Technical Issues; Relief.** On a showing of good cause, the court may grant appropriate relief if electronic filing or electronic service was not completed due to technical problems.
 
