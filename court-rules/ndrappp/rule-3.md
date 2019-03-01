@@ -16,7 +16,7 @@
 
 > (3) name the court to which the appeal is taken; and
 
-> (4) in an appeal from a civil case or a post-conviction relief proceeding, include a preliminary statement of issues.
+> (4) include a concise preliminary statement of issues.
 
 (d) Serving the Notice of Appeal.
 
