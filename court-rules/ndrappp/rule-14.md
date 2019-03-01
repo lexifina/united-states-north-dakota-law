@@ -8,10 +8,14 @@
 
 > (3) the respondent in a juvenile proceeding;
 
-> (4) the child and parents in a proceeding to terminate parental rights;
+> (4) the child and members of the child's family in a proceeding to terminate parental rights;
 
 > (5) a minor child;
 
 > (6) a victim or alleged victim of a sexual offense.
 
-(b) Modification of Electronic Opinions. Upon request, if the name of an individual eligible for protection under subdivision (a) appears in the electronic version of a specific appellate opinion, it must be replaced by the individual's initials and the opinion annotated with the words "Modified under N.D.R.App.P. 14."
+(b) Modification of Electronic Opinions.
+
+> (1) Individual Names. On request, if the name of an individual eligible for protection under subdivision (a) appears in the electronic version of a specific appellate opinion, it must be replaced by the individual's initials and the opinion annotated with the words "Modified under N.D.R.App.P. 14."
+
+> (2) Birth Dates. On request, if the full birth date of any individual appears in the electronic version of a specific appellate opinion, it may be replaced by the individual's birth year and the opinion annotated with the words "Modified under N.D.R.App.P. 14."
