@@ -40,19 +40,19 @@ The filing will be rejected if these guidelines are not followed:
 
 > (4) The document must be legible, complete, of adequate quality, and in black and white. Colored or shaded documents may be filed as paper documents if necessary to ensure legibility. See N.D.R.Ct. 3.5(a)(4).
 
-> (5) The case number must be on the document (leading zeroes are not required). See N.D.R.Ct. 3.1(g).
+> (5) The case number must be on the document (leading zeroes are not required). See N.D.R.Ct. 3.1(e).
 
 > (6) The document description must correspond to the document filed. Avoid unnecessary abbreviations or acronyms.
 
 > (7) Correspondence requesting action from the clerk's office (e.g., cover letters indicating documents are enclosed for filing, requests for certified copies, requests for executions.) may not be included.
 
-> (8) The attorney signature block must include all of the following: the attorney's individual name, address, phone number, service email address, and State Board of Law Examiners Bar identification number. See N.D.R.Ct. 3.1.
+> (8) The attorney signature block must include all of the following: the attorney's individual name, address, phone number, service email address, and State Board of Law Examiners Bar identification number. See N.D.R.Ct. 3.1(b).
 
 > (9) A confidential information form must be filed when a redacted document is filed. See N.D.R.Ct. 3.4(f).
 
-> (10) All pages in the document must be included and be in the proper sequence. See N.D.R.Ct. 3.1(a).
+> (10) All pages in the document must be included and be in the proper sequence.
 
-> (11) All paragraphs must be numbered in documents. Paragraph numbering is not required in exhibits, documents prepared before the action was commenced, or in documents not prepared by the parties or court. See N.D.R.Ct. 3.5(b)(2).
+> (11) All paragraphs must be numbered in documents. Paragraph numbering is not required in exhibits, documents that consist of a single paragraph, documents prepared before the action was commenced, or in documents not prepared by the parties or court. See N.D.R.Ct. 3.5(b)(2).
 
 **(d) Exhibits**
 
