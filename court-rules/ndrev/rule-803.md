@@ -92,7 +92,7 @@ The following are not excluded by the rule against hearsay, regardless of whethe
 
 > **(15) Statements in Documents That Affect an Interest in Property.** A statement contained in a document that purports to establish or affect an interest in property if the matter stated was relevant to the document's purpose, unless later dealings with the property are inconsistent with the truth of the statement or the purport of the document.
 
-> **(16) Statements in Ancient Documents.** A statement in a document that is at least 20 years old and whose authenticity is established.
+> **(16) Statements in Ancient Documents.** A statement in a document that was prepared before January 1, 1998, and whose authenticity is established.
 
 > **(17) Market Reports and Similar Commercial Publications.**Market quotations, lists, directories, or other compilations that are generally relied on by the public or by persons in particular occupations.
 
