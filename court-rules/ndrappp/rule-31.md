@@ -6,12 +6,14 @@
 
 > (1) Each brief must be served and filed as follows:
 
-> > (A) one copy of each brief must be served on each self-represented party and on counsel for each party separately represented;
+> > (A) one electronic copy of each brief must be served on counsel for each party separately represented and on each self-represented party or prisoner;
 
-> > (B) one electronic copy of each brief must be filed with, or electronically transmitted to, the clerk of the supreme court, unless the filing party certifies the brief was not prepared on a computer or word processor;
+> > (B) if a self-represented party or prisoner cannot accept electronic service, a paper copy of each brief must be served;
 
-> > (C) for briefs filed in person, by mail or third-party commercial carrier, seven bound copies and an unbound original of each brief must be filed with the clerk of the supreme court.
+> > (C) one electronic copy of each brief must be filed with, or electronically transmitted to, the clerk of the supreme court; and
 
-> (2) All electronic copies of briefs must contain in a single file all information contained in the paper brief, including cover, table of contents, and certifications, in the same order as in the paper brief. The electronic copy of a brief must be formatted in WordPerfect; or, if WordPerfect is not available, Microsoft Word; or, if Microsoft Word is not available, ASCII; or other compatible electronic language authorized by the clerk of the supreme court.
+> > (D) for briefs filed in person, by mail or third-party commercial carrier, seven bound copies and an unbound original must be filed with the clerk of the supreme court.
+
+> (2) All electronic copies of briefs must comply with Rule 25(a)(3). If a paper brief is filed or served, it must contain all the parts of the electronic brief and be in the same order as in the electronic brief.
 
 **(c) Consequence of Failure to File.** If an appellant fails to file a brief within the time provided by this rule or within a time extended by the court, the court on its own motion may dismiss the appeal or an appellee may move to dismiss the appeal. An appellee who fails to file a brief will not be heard at oral argument.
