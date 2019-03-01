@@ -12,7 +12,7 @@
 
 > > (A) By the Court. If the court, after examination of any prospective juror, finds grounds for challenge for cause, the court must excuse that prospective juror.
 
-> > (B) By a Party. If the court does not excuse a prospective juror for cause, any party may make a challenge for cause. A challenge to a prospective juror must be made before the juror is sworn to try the case, unless the court permits it to be made after the prospective juror is sworn but before jeopardy has attached.
+> > (B) By a Party. If the court does not excuse a prospective juror for cause, any party may make a challenge for cause. A challenge to a prospective juror must be made before the juror is sworn to try the case.
 
 > (2) Peremptory Challenges. Each side is entitled to:
 
@@ -32,7 +32,7 @@
 
 > > (B) Alternate jurors replace jurors in the same sequence in which the alternates were selected. An alternate juror who replaces a juror has the same authority as the other jurors.
 
-> (3) Release of Alternate Jurors. An alternate juror who does not replace a juror must be discharged after the jury retires to consider its verdict, unless the parties otherwise agree.
+> (3) Retaining Alternate Jurors. The court may retain alternate jurors after the jury retires to deliberate. The court must ensure that a retained alternate does not discuss the case with anyone until that alternate replaces a juror or is discharged. If an alternate replaces a juror after deliberations have begun, the court must instruct the jury to begin its deliberations anew.
 
 > (4) Peremptory Challenges. Each side is entitled to the number of additional peremptory challenges to prospective alternate jurors specified below. These additional challenges may be used only to remove alternate jurors.
 
