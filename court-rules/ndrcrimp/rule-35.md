@@ -2,7 +2,7 @@
 
 **(a) Correction of Sentence.**
 
-> (1) Illegal Sentence. The sentencing court may correct an illegal sentence at any time and may correct a sentence imposed in an illegal manner within the time provided for reduction of sentence in Rule 35(b)(1).
+> (1) Illegal Sentence. The sentencing court shall correct an illegal sentence at any time and may correct a sentence imposed in an illegal manner within the time provided for reduction of sentence in Rule 35(b)(1).
 
 > (2) Clear Error. After giving any notice it considers appropriate, the sentencing court may correct a sentence that resulted from arithmetical, technical, or other clear error.
 
