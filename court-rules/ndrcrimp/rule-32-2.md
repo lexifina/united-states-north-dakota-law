@@ -14,9 +14,11 @@
 
 > > (C) that the defendant make restitution in a specified manner for harm or loss caused by the crime charged;
 
-> > (D) that the defendant pay specified fees or costs;
+> > (D) that the defendant pay to the court fees or costs allowed by law;
 
-> > (E) that the defendant perform specified community service.
+> > (E) that the defendant pay to others additional amounts as agreed upon by the parties;
+
+> > (F) that the defendant perform specified community service.
 
 > (3) Limitations on Agreements. The agreement may not specify a period longer or any condition other than could be imposed upon probation after conviction of the crime charged.
 
