@@ -2,7 +2,7 @@
 
 RULE 2.1 MENTAL HEALTH APPEALS UNDER CHAPTER 25-03.1, NORTH DAKOTA CENTURY CODE
 
-(a) Filing Notice of Expedited Appeal. An expedited appeal from an order under N.D.C.C. § 25-03.1-29 may be taken by filing a notice of appeal with the clerk of the supreme court within 30 days after entry of the order.
+(a) Filing Notice of Expedited Appeal. An expedited appeal from an order under N.D.C.C. § 25-03.1-29 may be taken by filing a notice of appeal with the clerk of the supreme court within 30 days after entry of the order. Extensions of time to file a notice of appeal under this rule are not permitted.
 
 (b) Content of Notice of Appeal. The notice of appeal must:
 
@@ -14,7 +14,7 @@ RULE 2.1 MENTAL HEALTH APPEALS UNDER CHAPTER 25-03.1, NORTH DAKOTA CENTURY CODE
 
 (c) Motion for Temporary Stay and Specifications of Error. Any motion for a temporary stay of the order appealed from while the appeal is pending must be served and filed with the notice of appeal along with specifications of error specifying the grounds for appeal. Any stay granted by the district court prior to appeal remains valid only if a temporary stay request is filed with the supreme court with the notice of appeal. Once the supreme court acts on the stay request, any district court stay terminates.
 
-(d) Record on Appeal. The record on appeal consists of the record required by Rule 10(a) . A recording of the proceedings or an agreed statement of the case may substitute for the transcript.
+(d) Record on Appeal. The record on appeal consists of the record required by Rule 10(a). A recording of the proceedings or an agreed statement of the case may substitute for the transcript.
 
 (e) Briefs. Unless the appellant moves for a temporary stay of the order of the district court, the appellant's brief must be filed with the notice of appeal and must be served upon the opposing party at the time of filing. The appellee's brief must be served and filed no later than seven days after service of the appellant's brief. If the appellant moves for a temporary stay of the order of the district court, the appellant's brief must be served and filed no later than five days after the notice of appeal is filed and the appellee's brief must be served and filed no later than five days after service of the appellant's brief.
 
