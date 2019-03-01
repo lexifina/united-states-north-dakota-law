@@ -22,9 +22,7 @@
 
 > > (B) for each issue, a concise statement of the applicable standard of review (which may appear in the discussion of the issue or under a separate heading placed before the discussion of the issues); and
 
-> > (C) if the appeal is from a judgment ordered under [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md), whether the certification was appropriate; and
-
-> (8) a short conclusion stating the precise relief sought.
+> > (C) if the appeal is from a judgment ordered under [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md), whether the certification was appropriate; and (8) a short conclusion stating the precise relief sought.
 
 **(c) Appellee's Brief.** The appellee's brief must conform to the requirements of subdivision (b), except that none of the following need appear unless the appellee is dissatisfied with the appellant's statement:
 
@@ -40,13 +38,13 @@
 
 **(d) Reply Brief.** The appellant may file a single brief in reply to the appellee's brief. Unless the court permits, no further briefs may be filed. A reply brief must contain a table of contents, with paragraph references, and a table of authorities—cases (alphabetically arranged), statutes, and other authorities—with references to the paragraphs in the reply brief where they are cited.
 
-**(e) References to Parties.** In briefs and at oral argument, counsel should minimize use of the terms "appellant"and "appellee. "To make briefs clear, counsel should use the parties' actual names or the designations used in the lower court or agency proceeding, or such descriptive terms as "the employee," "the injured person," "the taxpayer," "the purchaser."
+**(e) References to Parties.**  Except as required under Rule 14, counsel should use the parties' actual names or the designations used in the lower court or agency proceeding, or such descriptive terms as "the employee," "the injured person," "the taxpayer," "the purchaser."
 
 **(f) References to the Record.** References to the parts of the record contained in the appendix filed with the appellant's brief must be to the pages of the appendix. If the appendix is prepared after the briefs are filed or if references are made in the briefs to parts of the record not reproduced in the appendix, the references must be to the docket number of that part of the record. A party referring to evidence for which admissibility is in controversy must cite the pages of the appendix or of the transcript at which the evidence was identified, offered, and received or rejected.
 
 **(g) Reproduction of Statutes, Rules, Regulations, and Other Sources.** If the court's determination of the issues presented requires the study of statutes, rules, regulations, etc., the relevant parts must be set out in the brief or in an addendum at the end of the brief.
 
-**(h) [Reserved].**
+**(h) Oral Arguments Requested.** Any party who desires oral argument must place the words "ORAL ARGUMENT REQUESTED" conspicuously on the cover page of the appellant's, appellee's or cross-appellee's reply brief. Any party requesting oral argument must include in their brief a short statement explaining why oral argument would be helpful to the court.
 
 **(i) Briefs in a Case Involving a Cross-Appeal.**
 
