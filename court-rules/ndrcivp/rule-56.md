@@ -8,7 +8,19 @@
 
 **(b) By a Defending Party.** A party against whom relief is sought may move at any time, with or without supporting affidavits, for summary judgment on all or part of the claim.
 
-**(c) Serving the Motion; Proceedings.** The motion and supporting papers must be served at least 34 days before the day set for the hearing. An opposing party must have 30 days after service of a brief to serve and file an answer brief and supporting papers. The judgment sought shall be rendered if the pleadings, the discovery and disclosure materials on file, and any affidavits show that there is no genuine issue as to any material fact and that the moving party is entitled to judgment as a matter of law. Summary judgment, when appropriate, may be rendered against the moving party.
+**(c) Serving the Motion; Proceedings.**
+
+> (1) Time for Service. The motion and supporting documents must be filed at least 90 days before the day set for trial and 45 days before the day set for the hearing unless otherwise ordered. An opposing party has 30 days after service of a brief to serve and file an answer brief and supporting documents. The moving party has 14 days to serve and file a reply brief.
+
+> (2) Length of Brief.
+
+> > (A) Page Limit. A principal brief or answer brief may not exceed 38 pages and a reply brief may not exceed 12 pages. Footnotes must be included in the page count.
+
+> > (B) Typeface. The typeface must be 12 point or larger with no more than 16 characters per inch. The text must be double-spaced, except quotations may be single-spaced and indented.
+
+> > (C) Request to Exceed Volume Limitations. Upon written application and good cause shown, the court may enlarge the page volume limits provided in this rule. The application may not exceed two pages and must be filed no later than seven days prior to the deadline for filing the brief.
+
+> (3) Judgment. The judgment sought shall be rendered if the pleadings, the discovery and disclosure materials on file, and any affidavits show that there is no genuine issue as to any material fact and that the moving party is entitled to judgment as a matter of law. Summary judgment, when appropriate, may be rendered against the moving party.
 
 **(d) Case Not Fully Adjudicated on the Motion.**
 
@@ -18,7 +30,7 @@
 
 **(e) Affidavits; Further Testimony.**
 
-> (1) In General. A supporting or opposing affidavit must be made on personal knowledge, set out facts that would be admissible in evidence, and show that the affiant is competent to testify on the matters stated. If a paper or part of a paper is referred to in an affidavit, a sworn or certified copy must be attached to or served with the affidavit. The court may permit an affidavit to be supplemented or opposed by depositions, answers to interrogatories, or additional affidavits.
+> (1) In General. A supporting or opposing affidavit must be made on personal knowledge, set out facts that would be admissible in evidence, and show that the affiant is competent to testify on the matters stated. If a document or part of a document is referred to in an affidavit, a sworn or certified copy must be attached to or served with the affidavit. The court may permit an affidavit to be supplemented or opposed by depositions, answers to interrogatories, or additional affidavits.
 
 > (2) Opposing Party's Obligation to Respond. When a motion for summary judgment is properly made and supported, an opposing party may not rely merely on allegations or denials in its own pleading; rather, its response must, by affidavits or as otherwise provided in this rule, set out specific facts showing a genuine issue for trial. If the opposing party does not so respond, summary judgment shall, if appropriate, be entered against that party.
 
