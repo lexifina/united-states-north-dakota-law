@@ -8,33 +8,33 @@ The Judicial System's policy is to ensure that adequate court interpreter servic
 
 > A. Interpreter at No Cost. A limited English proficiency individual is one whose first language is other than English and who has a limited ability to speak, read, write or understand English. Interpreters will be provided at no cost to a limited English proficiency individual or deaf individual under the following circumstances:
 
-> > 1. for deaf or hearing impaired individuals who are a litigant or witness in any type of case;
+> > 1. for deaf or hearing impaired individuals who are a party or witness in any type of case;
 
-> > 2. for limited English proficiency litigants and witnesses in criminal, administrative traffic, or infraction cases;
+> > 2. for limited English proficiency parties and witnesses in criminal, administrative traffic, or infraction cases;
 
-> > 3. for limited English proficiency litigants and witnesses in juvenile hearings;
+> > 3. for limited English proficiency parties and witnesses in juvenile hearings;
 
-> > 4. for limited English proficiency litigants and witnesses in Mental Health cases under N.D.C.C. ch. 25-03.1;
+> > 4. for limited English proficiency parties and witnesses in Mental Health cases under N.D.C.C. ch. 25-03.1;
 
-> > 5. for limited English proficiency litigants and witnesses in Sexually Dangerous Commitment cases under N.D.C.C. ch. 25-03.3;
+> > 5. for limited English proficiency parties and witnesses in Sexually Dangerous Commitment cases under N.D.C.C. ch. 25-03.3;
 
-> > 6. for limited English proficiency litigants and witnesses in Guardianship cases under N.D.C.C. ch. 30.1-27 (minors) and 30.1-28 (incapacitated person);
+> > 6. for limited English proficiency parties and witnesses in Guardianship cases under N.D.C.C. ch. 30.1-27 (minors) and 30.1-28 (incapacitated person);
 
-> > 7. for limited English proficiency litigants and witnesses in Conservatorship cases under N.D.C.C. ch. 30.1-29;
+> > 7. for limited English proficiency parties and witnesses in Conservatorship cases under N.D.C.C. ch. 30.1-29;
 
-> > 8. for limited English proficiency litigants and witnesses in Domestic Violence Protection Order cases under N.D.C.C. ch. 14-07.1;
+> > 8. for limited English proficiency parties and witnesses in Domestic Violence Protection Order cases under N.D.C.C. ch. 14-07.1;
 
-> > 9. for limited English proficiency litigants and witnesses in Disorderly Conduct Restraining Order cases under N.D.C.C. ch. 12.1-31.2;
+> > 9. for limited English proficiency parties and witnesses in Sexual Assault Restraining Order cases under N.D.C.C. § 12.1-31-01.2;
 
-> > 10. for limited English proficiency litigants and witnesses in Annulment of Marriage cases under N.D.C.C. ch. 14-04;
+> > 10. for limited English proficiency parties and witnesses in Disorderly Conduct Restraining Order cases under N.D.C.C. ch. 12.1-31.2;
 
-> > 11. for limited English proficiency litigants and witnesses in Divorce cases under N.D.C.C. ch. 14-05;
+> > 11. for limited English proficiency parties and witnesses in Annulment of Marriage cases under N.D.C.C. ch. 14-04;
 
-> > 12. for limited English proficiency litigants and witnesses in Paternity cases under N.D.C.C. ch. 14-20;
+> > 12. for limited English proficiency parties and witnesses in Divorce cases under N.D.C.C. ch. 14-05;
 
-> > 13. for limited English proficiency litigants and witnesses in Contempt of Court cases under N.D.C.C. ch. 27-10.
+> > 13. for limited English proficiency parties and witnesses in Paternity cases under N.D.C.C. ch. 14-20;
 
-> B. Appointment under Rule. An interpreter will be appointed for a person with limited English proficiency who does not qualify for a free interpreter under Section 2 (A) but who meets the standards of N.D.R.Civ.P. 43 or N.D.R.Crim.P. 28. A party in a civil case may be required to reimburse the court for interpreter costs based upon ability to pay.
+> > 14. for limited English proficiency parties and witnesses in Contempt of Court cases under N.D.C.C. ch. 27-10. B. Appointment under Rule. An interpreter will be appointed for a person with limited English proficiency who does not qualify for a free interpreter under Section 2 (A) but who meets the standards of N.D.R.Civ.P. 43 or N.D.R.Crim.P. 28. A party in a civil case may be required to reimburse the court for interpreter costs based upon ability to pay.
 
 > C. Payment for Interpreters. Payment for interpreter services on behalf of law enforcement, counsel for indigents, prosecutors or corrections agents, other than at court appearances, is the responsibility of the agency that requested the services or the political subdivision that appointed counsel. Interpreter services required for evaluations, treatment, classes, or other similar services is the responsibility of the agency providing the service.
 
@@ -44,9 +44,9 @@ The Judicial System's policy is to ensure that adequate court interpreter servic
 
 Except as otherwise provided in this rule, in order to provide court interpreter services in a judicial proceeding as required by statute, rule, or order of the court, a person must have the following qualifications:
 
-A. If providing interpreter services for a person who is deaf or hearing impaired, certification by the Registry of Interpreters for the Deaf, certification by the National or North Dakota Association for the Deaf, or approval by the superintendent for the state school for the deaf.
+> A. If providing interpreter services for a person who is deaf or hearing impaired, certification by the Registry of Interpreters for the Deaf, certification by the National or North Dakota Association for the Deaf, or approval by the superintendent for the state school for the deaf.
 
-B. If providing interpreter services for a non-English speaking person, certification by a recognized interpreter certification program in another jurisdiction and presence on a statewide roster of interpreters, if any, maintained by that jurisdiction.
+> B. If providing interpreter services for a non-English speaking person, certification by a recognized interpreter certification program in another jurisdiction and presence on a statewide roster of interpreters, if any, maintained by that jurisdiction.
 
 **SECTION 4. QUALIFICATIONS EXCEPTION.**
 
@@ -80,4 +80,4 @@ If a court interpreter satisfying the requirements of Section 2 is not available
 
 **SECTION 6. EFFECTIVE DATE.**
 
-This rule is effective March 1, 2005. This rule was amended, effective [August 1, 2015. ](/supreme-court/Dockets/20150067)
+This rule is effective March 1, 2005. This rule was amended, effective [August 1, 2015](/supreme-court/Dockets/20150067); [March 1, 2019](/news/north-dakota/north-dakota-supreme-court/notices/order-of-adoption-12)
