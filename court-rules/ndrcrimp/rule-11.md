@@ -32,7 +32,7 @@
 
 > > (J) that, if convicted, a defendant who is not a United States citizen may be removed from the United States, denied citizenship, and denied admission to the United States in the future.
 
-> (2) Ensuring That a Plea is Voluntary. Before accepting a plea of guilty, the court must address the defendant personally in open court, unless the defendant's presence is not required under Rule 43(c), and determine that the plea is voluntary and did not result from force, threats, or promises other than promises in a plea agreement. The court must also inquire whether the defendant's willingness to plead guilty results from discussion between the prosecuting attorney and the defendant or the defendant's attorney.
+> (2) Ensuring That a Plea is Voluntary. Before accepting a plea of guilty, the court must address the defendant personally in open court, unless the defendant's presence is not required under Rule 43(b)(2) or (c), and determine that the plea is voluntary and did not result from force, threats, or promises other than promises in a plea agreement. The court must also inquire whether the defendant's willingness to plead guilty results from discussion between the prosecuting attorney and the defendant or the defendant's attorney.
 
 > (3) Determining the Factual Basis for a Plea. Before entering judgment on a guilty plea, the court must determine that there is a factual basis for the plea.
 
