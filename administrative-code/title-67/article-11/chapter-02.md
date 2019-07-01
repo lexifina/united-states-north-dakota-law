@@ -1,0 +1,6 @@
+# Chapter 67-11-02 - 67-11-02
+
+CHAPTER 67-11-02
+ELEMENTARY PRINCIPAL'S CREDENTIAL
+[Repealed effective July 1, 2019]
+1
