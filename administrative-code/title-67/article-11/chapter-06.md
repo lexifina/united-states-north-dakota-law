@@ -1,0 +1,6 @@
+# Chapter 67-11-06 - 67-11-06
+
+CHAPTER 67-11-06
+SECONDARY PRINCIPAL'S CREDENTIAL
+[Repealed effective July 1, 2019]
+1
