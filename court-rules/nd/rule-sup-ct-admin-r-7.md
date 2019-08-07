@@ -110,6 +110,8 @@ Judgeship No. 8, with chambers at Linton.
 
 Judgeship No. 9, with chambers at Mandan.
 
+Judgeship No. 10, with chambers at Mandan.
+
 8. *Southwest Judicial District.*
 
 Judgeship No. 1, with chambers at Dickinson.
