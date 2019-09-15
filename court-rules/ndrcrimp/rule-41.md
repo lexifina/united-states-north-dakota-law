@@ -22,7 +22,7 @@
 
 > > (A) In General. A warrant other than a warrant on oral testimony under Rule 41 (c)(2) may issue only when the grounds for issuing the warrant are established in:
 
-> > > (i) a written declaration by a licensed peace officer made and subscribed under penalty of perjury, or
+> > > (i) a written declaration made and subscribed under penalty of perjury, or
 
 > > > (ii) an affidavit or affidavits sworn to or sworn recorded testimony taken before a state or federal magistrate.
 
