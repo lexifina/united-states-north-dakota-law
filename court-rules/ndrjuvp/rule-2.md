@@ -14,11 +14,13 @@
 
 > (3) Petition Hearing. After the petition has been filed, the court must set a hearing, except in a continued foster care matter under N.D.C.C. § 27-20-30.1, in which a hearing is optional.
 
-> > (A) Unless a continuance is granted under Rule 2(c), the hearing on the petition must not be held later than 30 days after the filing of the petition.
+> > (A) Unless a continuance is granted under Rule 2(c), the initial hearing on the petition must be held within 30 days after the filing of the petition.
 
-> > (B) If the child is in detention, the time for the initial hearing on the petition must not be later than 14 days after the child has been taken into custody.
+> > (B) If the child is in detention, the time for the initial hearing on the petition must be held within 14 days after the child has been taken into custody.
 
-> > (C) If a child is in shelter care, the petition must be filed within 30 days after the child has been taken into shelter care. The hearing on the petition must be held and findings made within 60 days of the initial removal.
+> > (C) If an initial hearing is held, the adjudication hearing must be held within 30 days of the initial hearing. Unless a continuance is granted under Rule 2(c).
+
+> > (D) If a child is in shelter care, the petition must be filed within 30 days after the child has been taken into shelter care. The hearing on the petition must be held and findings made within 60 days of the initial removal.
 
 **(b) Weekends and Holidays.** If the period of time for a hearing expires on a Saturday, Sunday or legal holiday, the hearing must be held on the next day that is not a Saturday, Sunday or legal holiday.
 
