@@ -6,7 +6,7 @@ Under Article VI, Section 3 of the North Dakota Constitution, the supreme court 
 
 **SECTION 2. PRESERVING THE RECORD**
 
-The record of testimony and proceedings of the district court must be preserved using audio-recording devices, video-recording devices, or stenographic shorthand notes. All electronic recording devices must meet the minimum specifications established in administrative policies.
+Except in small claims court cases under N.D.C.C. ch. 27-08.1 and in traffic cases under N.D.C.C. § 39-06.1-03, the record of testimony and proceedings of the district court must be preserved using audio-recording devices, video-recording devices, or stenographic shorthand notes. All electronic recording devices must meet the minimum specifications established in administrative policies.
 
 **SECTION 3. FILING**
 
