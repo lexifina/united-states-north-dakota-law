@@ -1,0 +1,6 @@
+# Chapter 67-11-11 - 67-11-11
+
+CHAPTER 67-11-11
+GIFTED AND TALENTED TEACHER CREDENTIAL
+[Repealed effective January 1, 2020]
+1
