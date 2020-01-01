@@ -1,14 +1,14 @@
 # Admission to Practice R. 3 — Pro Hac Vice Admission and Registration of Nonresident Lawyers
 
-A.Pro Hac Vice Admission - Generally. Pro hac vice admission is required for all nonresident lawyers admitted and licensed to practice law in another state or the District of Columbia, but not licensed in North Dakota, and who engage in the practice of law in this state by appearing, either in person, by signing pleadings, or by being designated as counsel in actions filed in state courts, administrative agencies, or tribunals.
+A. Pro Hac Vice Admission - Generally. Pro hac vice admission is required for all nonresident lawyers admitted and licensed to practice law in another state or the District of Columbia, but not licensed in North Dakota, and who engage in the practice of law in this state by appearing, either in person, by signing pleadings, or by being designated as counsel in actions filed in state courts, administrative agencies, or tribunals.
 
 > 1. Filing Requirements.
 
-> > a. A nonresident lawyer may occasionally be permitted to appear as counsel in an action in a trial court of this state or before an administrative agency or tribunal in this state if the lawyer first:
+> > a. A nonresident lawyer may be permitted to appear as counsel in an action in a trial court of this state or before an administrative agency or tribunal in this state if the lawyer first:
 
 > > > (1) designates an associate lawyer admitted and licensed to practice law in this state;
 
-> > > (2)files a motion requesting permission to appear and an affidavit in support of the motion with the clerk of the trial court, the hearing officer of the administrative agency matter, or the presiding officer of the tribunal;
+> > > (2) files a motion requesting permission to appear and an affidavit in support of the motion with the clerk of the trial court, the hearing officer of the administrative agency matter, or the presiding officer of the tribunal;
 
 > > > (3) files a copy of the motion and affidavit with the State Board of Law Examiners at the same time they are filed with the appropriate individual identified in Section A(1)(a)(2);
 
@@ -38,7 +38,13 @@ A.Pro Hac Vice Admission - Generally. Pro hac vice admission is required for all
 
 > 3. Names and Appearances. The name and address of the associate lawyer must be shown on all papers served and filed. The associate lawyer shall appear personally and, unless excused by the court, hearing officer, or presiding officer, remain in attendance with the nonresident lawyer in all appearances before the court, administrative agency, or tribunal.
 
-> 4. Frequency of Motions. Separate permission is required for each action in which a nonresident lawyer appears in a North Dakota state court proceeding, before an administrative agency, or before another tribunal in the state.
+> 4. Frequency of Motions.
+
+> > a. Separate permission is required for each action in which a nonresident lawyer appears in a North Dakota state court proceeding, before an administrative agency, or before another tribunal in the state.
+
+> > b. In the absence of good cause, repeated appearances by a nonresident lawyer, other than as pro bono counsel, under this rule shall be cause for denial of permission. It is presumed more than five appearances by a nonresident lawyer under this rule within the preceding 12 months is excessive use of this rule.
+
+> > > (1) A non-resident attorney seeking in excess of five appearances within the preceding 12 months must demonstrate good cause justifying the admission, including facts or circumstances affecting the personal or financial welfare of the client and not the attorney. Such facts may include the following: (1) a showing that the cause involves a complex field of law in which the non-resident attorney is a specialist, (2) a long-standing attorney-client relationship, (3) lack of local counsel with expertise in the field involved, (4) the existence oflegal questions involving the law of a jurisdiction in which the non-resident attorney regularly practices, (5) the need for extensive discovery proceedings in the foreign jurisdiction, or (6) multiple representations arising out of a single event.
 
 > 5. Appeal.
 
@@ -50,7 +56,7 @@ A.Pro Hac Vice Admission - Generally. Pro hac vice admission is required for all
 
 > 6. Alternative dispute resolution process. If a nonresident lawyer represents a client in an alternative dispute resolution process in this state, except one involving an administrative agency proceeding, the lawyer must file with the State Board of Law Examiners an affidavit containing the information required in this rule and the fee, and provide a copy to the mediator. An associate lawyer admitted and licensed to practice law in this state must also provide a letter confirming the designation as an associate and whether the arbitrator or mediator requires the associate lawyer to be present during the alternative dispute resolution process.
 
-> > a.The nonresident lawyer cannot proceed with an alternative dispute resolution process without confirmation from the State Board of Law Examiners that the lawyer has met all filing requirements of this rule.
+> > a. The nonresident lawyer cannot proceed with an alternative dispute resolution process without confirmation from the State Board of Law Examiners that the lawyer has met all filing requirements of this rule.
 
 B. Pro Hac Vice Admission - Foreign Lawyers
 
