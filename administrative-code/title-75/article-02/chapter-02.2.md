@@ -1,0 +1,6 @@
+# Chapter 75-02-02.2 - 75-02-02.2
+
+CHAPTER 75-02-02.2
+CHILDREN'S HEALTH INSURANCE PROGRAM
+[Repealed effective January 1, 2020]
+1
