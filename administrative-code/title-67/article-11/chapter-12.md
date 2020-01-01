@@ -1,0 +1,6 @@
+# Chapter 67-11-12 - 67-11-12
+
+CHAPTER 67-11-12
+PHYSICAL DISABILITIES TEACHER CREDENTIAL
+[Repealed effective January 1, 2020]
+1
