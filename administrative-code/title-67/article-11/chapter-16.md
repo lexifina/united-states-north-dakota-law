@@ -1,0 +1,6 @@
+# Chapter 67-11-16 - 67-11-16
+
+CHAPTER 67-11-16
+SPECIAL EDUCATION STRATEGIST CREDENTIAL
+[Repealed effective January 1, 2020]
+1
