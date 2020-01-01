@@ -1,0 +1,6 @@
+# Chapter 67-11-10 - 67-11-10
+
+CHAPTER 67-11-10
+EMOTIONAL DISTURBANCE TEACHER CREDENTIAL
+[Repealed effective January 1, 2020]
+1
