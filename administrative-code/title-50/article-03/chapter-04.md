@@ -1,0 +1,6 @@
+# Chapter 50-03-04 - 50-03-04
+
+CHAPTER 50-03-04
+FLUOROSCOPY TECHNOLOGISTS
+[Repealed effective January 1, 2020]
+1
