@@ -44,7 +44,7 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 > A. The Personnel Policy Board will make decisions on:
 
-> > (1) Classification and pay grade appeals; and
+> > (1) Classification and pay grade reconsideration; and
 
 > > (2) Grievance appeals.
 
@@ -78,11 +78,13 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 
 > > (1) The Personnel Policy Board may recommend to the Supreme Court a new policy or an amendment to an existing policy. Before forwarding the recommendation, the board will elicit comment by notifying the judges and personnel of the judicial system by sending copies of the recommendation to each judicial district on the District Court level and each department head on the Supreme Court level at least 15 days prior to forwarding the recommendation. However, notification to elicit comment is not required for amendments to comply with changes in law, to increase wages or benefits offered by the state, to change dollar amounts, or to clarify a policy without affecting the substance of the policy.
 
-> > (2) Following the comment period, the board may submit its recommendation to the Supreme Court. When submitting a proposal to the Supreme Court, the chairperson of the board may request a personal appearance to present the proposal.
+> > (2) Following the comment period, the board may submit its recommendation to the Supreme Court.
 
-> > (3) If it is determined by the board that circumstances require expedited action, the notification time-frames may be suspended and recommendations made immediately to the Supreme Court along with the justification of the expedited recommendation. When submitting a proposal to the Supreme Court, the chair of the board may request a personal appearance to present the proposals.
+> > (3) If it is determined by the board that circumstances require expedited action, the notification time-frames may be suspended and recommendations made immediately to the Supreme Court along with the justification of the expedited recommendation.
 
-> > (4) The Supreme Court will act on the board's recommendation.
+> > (4) When submitting a proposal to the Supreme Court, the chair of the board may request a personal appearance to present the proposals.
+
+> > (5) The Supreme Court will act on the board's recommendation.
 
 > B. Initiated by Supreme Court.
 
@@ -99,3 +101,9 @@ It is the intent of the North Dakota Judicial System to formalize a process wher
 **Section 7. Effect of Policies.**
 
 All actions relating to classified judicial system employees including, but not limited to, hiring, promoting, compensating, disciplining, dismissing, accumulating fringe benefits, and taking leave, will be carried out in accordance with policies adopted by the Supreme Court.
+
+**Section 8. Employee Grievances.**
+
+> A. Procedures. Employee grievances and appeals will be handled in accordance with policies adopted by the Supreme Court. For grievances appealed to the Personnel Policy Board, the Board must promptly investigate the grievance or complete a review of the record and issue a written decision to the employee. The decision of the Personnel Policy Board is final.
+
+> B. Records relating to an internal investigation of a grievance or appeal are exempt from disclosure in response to public records requests until the investigation of the grievance or appeal is complete, but no longer than seventy-five calendar days from the date of receipt of the grievance or appeal, whichever date is later.
