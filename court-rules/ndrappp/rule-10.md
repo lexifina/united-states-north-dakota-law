@@ -4,7 +4,7 @@
 
 > (1) the documents and exhibits filed in the district court, including the notice of appeal as filed in Odyssey by the clerk of the supreme court;
 
-> (2) an electronic copy of the transcript, if any; and
+> (2) an electronic copy of the transcript in portable document format (PDF), if any; and
 
 > (3) certification prepared by the clerk of district court stating what constitutes the record filed in the district court.
 
@@ -12,7 +12,7 @@
 
 > (1) Appellant's Duty to Order. If an appeal is taken in a case in which an evidentiary hearing was held, the appellant must order a transcript of the proceedings as follows:
 
-> > (A) an electronic copy of the transcript must be ordered for the supreme court;
+> > (A) an electronic copy of the transcript in portable document format (PDF) must be ordered for the supreme court;
 
 > > (B) one copy of the transcript must be ordered for each self-represented party and each party separately represented;
 
@@ -30,7 +30,7 @@
 
 > > (C) the number of copies required; and
 
-> > (D) the names and addresses or e-mail addresses of the parties to be served with copies.
+> > (D) the names and addresses or e-mail addresses of the parties to be served and whether they are to be served with portable document format (PDF) or paper copies.
 
 > (3) Unreasonable Refusal to Stipulate. If a party affected by the appeal unreasonably refuses to stipulate to exclude from the transcript portions of the record not necessary to the resolution of the issues raised by the appellant, the party proposing the stipulation may apply to the district court for an order requiring the refusing party to pay for the unnecessary portions of the transcript and reasonable attorney's fees for making the application.
 
@@ -38,7 +38,7 @@
 
 (c) Preparation of Transcript.
 
-> (1) Time for Furnishing Transcript. Within 60 days after the date the order for transcript is electronically transmitted by the clerk of district court, the person preparing the transcript must complete the transcript and file it electronically with the clerk of the supreme court clerk unless an extension of time is received under subdivision (d). In expedited appeals, when a transcript is ordered, the person preparing the transcript must promptly complete the transcript and file it electronically with the clerk of the supreme court unless otherwise directed by the supreme court.
+> (1) Time for Furnishing Transcript. Within 60 days after the date the order for transcript is electronically transmitted by the clerk of district court, the person preparing the transcript must complete the transcript and file it electronically with the clerk of the supreme court in portable document format (PDF) unless an extension of time is received under subdivision (d). In expedited appeals, when a transcript is ordered, the person preparing the transcript must promptly complete the transcript and file it electronically with the clerk of the supreme court unless otherwise directed by the supreme court.
 
 > (2) Submission of Transcript.
 
@@ -48,9 +48,9 @@
 
 > > > (ii) proof of service of the transcript must be filed by electronic means with the clerk of the supreme court; and
 
-> > > (iii) an electronic copy of the transcript must be electronically transmitted to the clerk of the supreme court. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
+> > > (iii) an electronic copy of the transcript in portable document format (PDF) must be electronically transmitted to the clerk of the supreme court. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
 
-> > (B) In an appeal of the determination of an administrative agency, the agency must file an electronic copy of the transcript or electronically transmit the transcript to the clerk of the supreme court unless the agency certifies the transcript was not prepared on a computer or word processor.
+> > (B) In an appeal of the determination of an administrative agency, the agency must file an electronic copy of the transcript in portable document format (PDF) or electronically transmit the transcript to the clerk of the supreme court unless the agency certifies the transcript was not prepared on a computer or word processor.
 
 > (3) Financial Arrangements. The appellant or a party obligated under paragraph (b) (3) to pay transcription costs must provide advance payment for the estimated cost of preparing the transcript, provided:
 
