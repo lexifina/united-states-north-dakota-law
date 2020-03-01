@@ -1,6 +1,6 @@
 # N.D.R.App.P. 14 — IDENTITY PROTECTION
 
-(a) Form of Confidential References. In appellate briefs, at oral argument and in opinions, the following individuals may not be referred to by name but may be referred to by the individual's initials:
+(a) Form of Confidential References. In all filed documents, at oral argument and in opinions, the following individuals may not be referred to by name but may be referred to by the individual's initials:
 
 > (1) the respondent in a mental health proceeding;
 
@@ -14,7 +14,9 @@
 
 > (6) a victim or alleged victim of a sexual offense.
 
-(b) Modification of Electronic Opinions.
+**(b) Other Privacy Protection.** Privacy protections in N.D.R.Ct. 3.4, in the North Dakota Century Code, and the North Dakota Constitution must be complied with in all filed documents, at oral argument and in opinions.
+
+(c) Modification of Electronic Opinions.
 
 > (1) Individual Names. On request, if the name of an individual eligible for protection under subdivision (a) appears in the electronic version of a specific appellate opinion, it must be replaced by the individual's initials and the opinion annotated with the words "Modified under N.D.R.App.P. 14."
 
