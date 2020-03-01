@@ -22,7 +22,7 @@
 
 (b) Action; Response to Petition; Briefs.
 
-> (1) The court may act on a petition without a response. Otherwise, the court will fix a time for a response and may set a hearing.
+> (1) The court may act on a petition without a response. Otherwise, the court will fix a time for a response and may set a hearing. Unless the court requests, no response to a petition is permitted.
 
 > (2) Two or more parties may respond jointly to a petition.
 
