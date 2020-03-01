@@ -8,4 +8,4 @@ At a party's request, the court must order witnesses excluded so that they canno
 
 > (c) a person whose presence a party shows to be essential to presenting the party's claim or defense; or
 
-> (d) a person authorized by statute to be present.
+> (d) a person authorized by law to be present.
