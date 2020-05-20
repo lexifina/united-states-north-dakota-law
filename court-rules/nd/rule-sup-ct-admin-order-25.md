@@ -24,7 +24,7 @@
 
 > 7. Any matter in which a party is detained beyond a deadline or held pending extradition must be reviewed within 14 days after June 1, 2020.
 
-> 8. Multi-person, in-person, compelled group meetings or hearings of specialty courts are suspended from March 16, 2020 through July 1, 2020.  Specialty courts retain authority to use electronic communication, small meetings or individual hearings with participants.
+> 8. The prior suspension of multi-person, in-person, compelled group meetings or hearings of specialty courts is repealed. Specialty courts may resume convening in-person at the discretion of the presiding judge, subject to following the recommended guidelines for social distancing as provided by the North Dakota Department of Health. Specialty courts retain authority to use electronic communication, small meetings or individual hearings with participants.
 
 > 9. Unless otherwise ordered, for proceedings suspended under authority of this order the days covered by the judicial emergency are considered legal holidays for time computation under North Dakota’s court rules.
 
@@ -34,9 +34,9 @@
 
 [¶8] IT IS FURTHER ORDERED that deadlines to file a notice of appeal to the district court in administrative matters and to the Supreme Court are not extended.
 
-[¶9] This order is adopted on an emergency basis, effective immediately. Amended March 17, 2020, effective immediately. Amended April 15, 2020, effective immediately.
+[¶9] This order is adopted on an emergency basis, effective immediately. Amended March 17, 2020, effective immediately. Amended April 15, 2020, effective immediately. Amended May 20, 2020, effective immediately.
 
-[¶9] The Supreme Court of the State of North Dakota convened this 15th day of April, 2020, with the Honorable Jon J. Jensen, Chief Justice, and the Honorable Gerald W. VandeWalle, the Honorable Daniel J. Crothers, the Honorable Lisa Fair McEvers, and the Honorable Jerod E. Tufte, Justices, directing the Clerk of the Supreme Court to enter the above order.
+[¶9] The Supreme Court of the State of North Dakota convened this 20th day of May, 2020, with the Honorable Jon J. Jensen, Chief Justice, and the Honorable Gerald W. VandeWalle, the Honorable Daniel J. Crothers, the Honorable Lisa Fair McEvers, and the Honorable Jerod E. Tufte, Justices, directing the Clerk of the Supreme Court to enter the above order.
 
 ____________________________
 
