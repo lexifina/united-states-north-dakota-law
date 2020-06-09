@@ -10,11 +10,11 @@
 
 [¶5] After consideration, it is hereby ORDERED:
 
-> 1. Civil jury trials are suspended through July 1, 2020 unless otherwise ordered by the Court.
+> 1. Civil jury trials are suspended until July 1, 2020 unless otherwise ordered by the Court.
 
-> 2. Criminal jury trials are suspended through July 1, 2020 unless otherwise ordered by the Court.
+> 2. Criminal jury trials are suspended until July 1, 2020 unless otherwise ordered by the Court.
 
-> 3. Civil and criminal bench trials and hearings are not suspended. However, presiding judges are given discretion until June 1, 2020 to continue bench trials or hearings.
+> 3. Civil and criminal bench trials and hearings are not suspended. However, presiding judges are given discretion until July 1, 2020 to continue bench trials or hearings.
 
 > 4. For criminal trials, if a district court grants a continuance in a case where a speedy trial has been demanded, by this Order, the Supreme Court determines the period from March 16, 2020 to July 1, 2020 shall be deducted from the date by which trial must be commenced.
 
@@ -34,9 +34,9 @@
 
 [¶8] IT IS FURTHER ORDERED that deadlines to file a notice of appeal to the district court in administrative matters and to the Supreme Court are not extended.
 
-[¶9] This order is adopted on an emergency basis, effective immediately. Amended March 17, 2020, effective immediately. Amended April 15, 2020, effective immediately. Amended May 20, 2020, effective immediately.
+[¶9] This order is adopted on an emergency basis, effective immediately. Amended March 17, 2020, effective immediately. Amended April 15, 2020, effective immediately. Amended May 20, 2020, effective immediately. Amended June 9, 2020, effective immediately.
 
-[¶9] The Supreme Court of the State of North Dakota convened this 20th day of May, 2020, with the Honorable Jon J. Jensen, Chief Justice, and the Honorable Gerald W. VandeWalle, the Honorable Daniel J. Crothers, the Honorable Lisa Fair McEvers, and the Honorable Jerod E. Tufte, Justices, directing the Clerk of the Supreme Court to enter the above order.
+[¶9] The Supreme Court of the State of North Dakota convened this 9th day of June, 2020, with the Honorable Jon J. Jensen, Chief Justice, and the Honorable Gerald W. VandeWalle, the Honorable Daniel J. Crothers, the Honorable Lisa Fair McEvers, and the Honorable Jerod E. Tufte, Justices, directing the Clerk of the Supreme Court to enter the above order.
 
 ____________________________
 
