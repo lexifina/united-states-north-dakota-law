@@ -44,13 +44,17 @@
 
 > *(1) Clerk Referral to Family Mediation.* Within 10 days of filing, the following new cases will be referred by the district court clerk to the program administrator:
 
-> > (A) any civil proceeding in which there is a dispute or an unresolved issue regarding parental rights and responsibilities, relocation of a child, or grandparent visitation, including an original proceeding for a divorce, separation, paternity, or guardianship in which the issue may appear.
+> > (A) any civil proceeding in which there is a dispute or an unresolved issue regarding parental rights and responsibilities, relocation of a child, or grandparent visitation, including an original proceeding for a divorce, separation, or paternity in which the issue may appear.
 
 > > (B) a post-judgment proceeding to modify parental rights and responsibilities, requesting to remove a child from the state, or seeking grandparent visitation, but if the proceeding is to modify parental rights and responsibilities, a referral to mediation will be made only after a court order has determined that a prima facie case under N.D.C.C. § 14-09-06.6 has been established, and if the court believes mediation may be useful to the parties and the children.
 
-> *(2) Court Referral.* A district judge or referee assigned to a parental rights and responsibilities proceeding may at any time refer the case to family mediation, except as prohibited by this or any other rule or statute.
+> *(2) Referral of Guardianship Proceedings.*
 
-> *(3) Exclusions from Referral.* A proceeding may not be referred to family mediation if:
+> > (A) any party to a guardianship proceeding may request a referral to family mediation as provided in (c), except as prohibited by this or any other rule or statute. Such requests shall be made during the initial appearance phase of the juvenile guardianship proceeding. When such a request is made, the district judge or referee shall direct the program administrator to assign a mediator to the case, and prepare an order and schedule for mediation.
+
+> *(3) Court Referral.* A district judge or referee assigned to a parental rights and responsibilities proceeding may at any time refer the case to family mediation, except as prohibited by this or any other rule or statute.
+
+> *(4) Exclusions from Referral.* A proceeding may not be referred to family mediation if:
 
 > > (A) the proceeding involves termination of parental rights;
 
@@ -70,9 +74,9 @@
 
 > > > (v) the victim has an advocate or support person of their choice in the mediation.
 
-> The Rule 8.1(c)(3)(D) exclusion and exceptions are intended to comply with the N.D.C.C. § 14-09.1-02 standards for family mediation.
+> The Rule 8.1(c)(4)(D) exclusion and exceptions are intended to comply with the N.D.C.C. § 14-09.1-02 standards for family mediation.
 
-> *(4) Mediation in General.*
+> *(5) Mediation in General.*
 
 > > (A) The program will automatically provide up to six hours of combined pre-mediation orientation and mediation. Mediators will be compensated at a rate to be set annually by the state court administrator.
 
@@ -84,11 +88,11 @@
 
 (d) Mediation Procedure.
 
-> *(1) Order and Schedule.* On receipt of a case from the clerk, the program administrator will assign a mediator to the case and prepare an order and schedule for mediation (Form A) under the authority of the assigned judge. The order and a copy of Form D, Guide to Participants in Mediation, must be sent to the parties, attorneys, and the mediator, setting the following time frame for the mediation to take place:
+> *(1) Order and Schedule.* The order and a copy of Form D, Guide to Participants in Mediation, must be sent to the parties, attorneys, and the mediator, setting the following time frame for the mediation to take place:
 
-> > (A) the parties must contact the mediator and attend a pre-mediation orientation separately within 20 days of the date of the mediation scheduling order;
+> > (A) the parties must contact the mediator and attend a pre-mediation orientation separately within 10 days of the date of the mediation scheduling order for guardianship proceedings and 20 days of the date of the mediation scheduling order for all other proceedings;
 
-> > (B) the mediation sessions must take place within 120 days of the date of the mediation scheduling order;
+> > (B) the mediation sessions must take place within 50 days of the date of the mediation scheduling order for guardianship proceedings and 120 days of the date of the mediation scheduling order;
 
 > > (C) any requests to deviate from this time frame must be submitted to the judge presiding over the case in writing by the mediator and the parties, and the judge may allow a time extension for good cause.
 
@@ -124,7 +128,7 @@
 
 > *(4) Standards.* All mediators must agree to follow the standards in Supplement 2. Any violation of standards may be reported to the program administrator.
 
-> *(5) Confidentiality.* The program requires the highest ethical standards, including confidentiality. Mediators may not discuss or reveal the details of any mediation proceeding or any information provided by a party in a mediation proceeding to any judge, magistrate, or third party. See Rule 8.8(b) (Alternative Dispute Resolution Procedure); N.D.C.C. § 14-09.1-06 (Confidentiality); N.D.C.C. § 31-04-11 (Mediation � Inadmissibility of evidence � Exception).
+> *(5) Confidentiality.* The program requires the highest ethical standards, including confidentiality. Mediators may not discuss or reveal the details of any mediation proceeding or any information provided by a party in a mediation proceeding to any judge, magistrate, or third party. See Rule 8.8(b) (Alternative Dispute Resolution Procedure); N.D.C.C. § 14-09.1-06 (Confidentiality); N.D.C.C. § 31-04-11 (Mediation - Inadmissibility of evidence - Exception).
 
 > 
 
@@ -140,6 +144,6 @@
 
 > (2) If the parties reach agreement, the mediator and parties must prepare a written summary for the parties to sign noting all agreements made and using the parties' own words. A copy of the signed summary must be given to each party.
 
-> (3) The parties have seven days from receiving the summary to reconsider the decisions made in mediation. If neither party sends a written request to reconsider to the mediator within seven days, the mediator must send a final copy of the written summary to the parties and their attorneys, and file the mediation closing form (Form G) with the clerk of court with a copy to the judge presiding over the case.
+> (3) The parties have seven days from receiving the summary to reconsider the decisions made in mediation. If neither party sends a written request to reconsider to the mediator within seven days, the mediator must send a final copy of the written summary to the parties and their attorneys, and file the mediation closing form ([Form G](https://www.ndcourts.gov/Media/Default/Legal%20Resources/family-law-mediation-program/8.1%20form%20g.pdf)) with the clerk of court with a copy to the judge presiding over the case.
 
 > (4) At the close of the case the mediator and the parties must complete the required evaluation forms. The mediator must submit the forms to the program administrator along with a copy of the closing form, mediator's log and the mediator's invoice. The mediator is responsible for collecting fees from the parties for additional mediation sessions not paid by the court.
