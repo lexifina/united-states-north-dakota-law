@@ -22,6 +22,6 @@ If a motion is supported by briefs, affidavits, or other documents, they must be
 
 The action of a single justice may be reviewed by the court.
 
-**(e) Form of Documents; Number of Copies.** The form of all documents relating to motions must comply with the requirements of Rule 25, if applicable, and Rule 32. If filed by mail or third-party commercial carrier, seven copies of all documents relating to motions must be filed with the original, but the court may require that additional copies be furnished. One electronic copy of all documents relating to a motion must be filed if the motion is filed electronically.
+**(e) Form of Documents; Number of Copies.** The form of all documents relating to a motion must comply with the requirements of Rule 25, if applicable, and Rule 32. If filed by mail or third-party commercial carrier, one copy of all documents relating to a motion must be filed with the original motion. One electronic copy of all documents relating to a motion must be filed if the motion is filed electronically.
 
 **(f) Motion to Dismiss Based on Ground Appeal Not Authorized by Law.** Unless otherwise ordered by the court, the filing of a motion to dismiss based on the ground that the appeal is not authorized by law tolls the time for filing briefs on the merits. If the motion is denied, the running of the time for filing briefs on the merits resumes upon notice of entry of the order.
