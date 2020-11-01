@@ -12,7 +12,7 @@
 
 > > (C) one electronic copy of each brief must be filed with, or electronically transmitted to, the clerk of the supreme court; and
 
-> > (D) for briefs filed in person, by mail or third-party commercial carrier, seven bound copies and an unbound original must be filed with the clerk of the supreme court.
+> > (D) for briefs filed in person, by mail or third-party commercial carrier, an original of each brief must be filed with the clerk of the supreme court.
 
 > (2) All electronic copies of briefs must comply with Rule 25(a)(3). If a paper brief is filed or served, it must contain all the parts of the electronic brief and be in the same order as in the electronic brief.
 
