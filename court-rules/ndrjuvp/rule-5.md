@@ -10,7 +10,7 @@
 
 > (4) In a continued foster care matter under N.D.C.C. § 27-20-30.1, the court may order the child to appear personally.
 
-**(b) Immediate Custody Order.** If it appears from an affidavit filed or from sworn testimony before the court that the conduct, condition, or surroundings of the child are endangering the child's health or welfare or those of others, or that the child may leave or be removed from the jurisdiction of the court or will not be brought before the court, notwithstanding the service of the summons, the court may order a law enforcement officer to serve the summons and take the child into immediate custody and bring the child before the court.
+**(b) Immediate Custody Order.** If it appears from a declaration filed or from sworn testimony before the court that the conduct, condition, or surroundings of the child are endangering the child's health or welfare or those of others, or that the child may leave or be removed from the jurisdiction of the court or will not be brought before the court, notwithstanding the service of the summons, the court may order a law enforcement officer to serve the summons and take the child into immediate custody and bring the child before the court.
 
 **(c) Right to Counsel.** The summons must state that a party is entitled to counsel in the proceedings.
 
