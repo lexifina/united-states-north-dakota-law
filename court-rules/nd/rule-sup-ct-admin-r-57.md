@@ -24,6 +24,6 @@ Section 4. Suspension, Extension, or Other Relief From Deadlines, Time Schedules
 
 An order declaring a judicial emergency, whether in civil, criminal, administrative or any other legal proceedings, as determined necessary, may suspend, toll, extend, or otherwise grant relief from deadlines, time schedules, statutes of limitations, statutes of repose, or filing requirements imposed by otherwise applicable rules, or court orders. An order declaring a judicial emergency may not, under authority of this rule, suspend, toll, extend, or otherwise grant relief from deadlines, time schedules, or filing requirements required by the Constitution of the United States or the Constitution of North Dakota. The days covered by a judicial emergency order are considered a legal holiday for time computation under North Dakota’s court rules.
 
-Section 5. Designation of Alternative Facility for Court Business.
+Section 5. Designation of Alternative Facility for, or Alternative Method of Conducting, Court Business.
 
-If the emergency or natural disaster makes access to the office of a clerk of court or a courthouse impossible or impractical, the order declaring the judicial emergency may designate another facility, which is reasonably accessible and appropriate, for the business of the court.
+If the emergency or natural disaster makes access to the office of a clerk of court or a courthouse impossible or impractical, the order declaring the judicial emergency may designate another facility, which is reasonably accessible and appropriate, for the business of the court or an alternative method of conducting court business.
