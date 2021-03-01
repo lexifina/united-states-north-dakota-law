@@ -6,7 +6,15 @@
 
 > **(2) Intermediate Orders.** Upon an appeal from a judgment, the court may review any intermediate order or ruling which involves the merits and affects the judgment appearing upon the record.
 
-> **(3) Order for New Trial or Determination of Issue.** The court may order a new trial of the case or of an issue or issues. If an issue or issues have not been tried or, if tried, not determined, the court may remand the case to the district court for a determination of the issue or issues, without relinquishing jurisdiction of the appeal. The court may defer determination of the appeal until the issue or issues have been determined and certified to the court by the district court. The proceedings and the determination of the district court, upon remand, are deemed to be part of the record on appeal.
+> **(3) Order for New Trial or Determination of Issue.**
+
+> > (A) The court may order a new trial of the case or of an issue or issues.
+
+> > (B) If an issue or issues have not been tried or, if tried, not determined, the court may remand the case to the district court for a determination of the issue or issues, without relinquishing jurisdiction of the appeal.
+
+> > > (i) The court may defer determination of the appeal until the issue or issues have been determined and certified to the court by the district court. The proceedings and the determination of the district court, upon remand, are part of the record on appeal.
+
+> > > (ii) Within 14 days of certification by the district court, a party may request in writing supplemental briefing or oral argument providing details of the specific additional submissions or proceedings the party believes would be useful to the court.
 
 > **(4) Judgment or Decision of Court.** The court must remit its final judgment or decision to the district court from which the appeal was taken to be enforced accordingly. If the appeal was from a judgment, the district court must enter final judgment in accordance with the court's judgment or decision, unless the court orders otherwise.
 
