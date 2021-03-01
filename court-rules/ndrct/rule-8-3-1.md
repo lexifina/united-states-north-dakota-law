@@ -2,7 +2,7 @@
 
 **(a) Compulsory Meeting.**
 
-> (1) In a non-divorce action for the determination of parental rights or a motion for change of residential responsibility, the parties and their attorneys must meet in person or by electronic means to prepare a joint informational statement within 30 days after service of the complaint or entry of an order for an evidentiary hearing under N.D.C.C. 14-09-06.6. The statement must be in the form shown in Appendix L.
+> (1) Unless waived by the court under Rule 8.2(c)(1)(C), in any action for the determination of parental rights or a motion to modify residential responsibility, the parties and their attorneys must meet in person or by electronic means to prepare a joint informational statement within 30 days after service of the complaint or entry of an order for an evidentiary hearing under N.D.C.C. 14-09-06.6. The statement must be in the form shown in Appendix L.
 
 > (2) The complaint and joint informational statement must be filed no later than seven days after the compulsory meeting. The parties must exchange information and documentary evidence necessary for the determination of child support. At a minimum, the parties must be prepared to exchange current paystubs, employment and income information and tax returns. The parties must determine at the meeting what additional information is necessary in order to complete the matter. The parties must decide at the meeting whether alternative dispute resolution methods are appropriate.
 
