@@ -6,7 +6,7 @@
 
 > (1) irregularity in the proceedings of the court, jury, or adverse party, or any court order or abuse of discretion that prevented a party from having a fair trial;
 
-> (2) jury misconduct, and if a juror has been induced to assent to any general or special verdict or to a finding on any question submitted to the jurors arrived at by chance, the misconduct may be proven by a juror's affidavit;
+> (2) jury misconduct, and if a juror has been induced to assent to any general or special verdict or to a finding on any question submitted to the jurors arrived at by chance, the misconduct may be proven by a juror's declaration;
 
 > (3) accident or surprise that ordinary prudence could not have guarded against;
 
@@ -26,7 +26,7 @@
 
 > (2) on any other ground, within 60 days, unless the court, for good cause shown, extends the time.
 
-**(d) On What Motion for New Trial Made.** A motion for a new trial may be made on the files, exhibits, and minutes of the court. Relevant facts not in the minutes may be shown by affidavit. Either party may obtain a complete or partial transcript of the proceedings for use on the hearing of the motion.
+**(d) On What Motion for New Trial Made.** A motion for a new trial may be made on the files, exhibits, and minutes of the court. Relevant facts not in the minutes may be shown by declaration. Either party may obtain a complete or partial transcript of the proceedings for use on the hearing of the motion.
 
 **(e)** [RESERVED FOR FUTURE USE].
 
