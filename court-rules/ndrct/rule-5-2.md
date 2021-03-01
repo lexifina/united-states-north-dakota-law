@@ -22,7 +22,7 @@
 
 > > (D) the reasons why a writ should issue and why relief should be granted.
 
-> (3) The petition must include a copy of any order or opinion or parts of the record that are necessary to understand the matters set forth in the petition. If a petition is supported by briefs, affidavits, or other papers, they must be filed with the petition.
+> (3) The petition must include a copy of any order or opinion or parts of the record that are necessary to understand the matters set forth in the petition. If a petition is supported by briefs, declarations, or other papers, they must be filed with the petition.
 
 > (4) A copy of the petition must be served on the respondents.
 
