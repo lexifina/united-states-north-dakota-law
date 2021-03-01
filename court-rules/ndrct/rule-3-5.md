@@ -44,7 +44,7 @@
 
 > **(3)** All attorneys must provide at least one e-mail address to the State Board of Law Examiners for accepting electronic service. Designated e-mail service addresses will be posted on the North Dakota Supreme Court website.
 
-> **(4)** For purposes of computation of time, any document electronically served must be treated as if it were delivered on the date of transmission. If an attorney who is not exempt from electronic service fails to provide an e-mail address for service or fails to accept or open electronically served e-mail, the server's attempt at electronic service constitutes delivery. Service made impossible due to an attorney's failure to provide an e-mail address must be shown by an affidavit or certificate of attempted service.
+> **(4)** For purposes of computation of time, any document electronically served must be treated as if it were delivered on the date of transmission. If an attorney who is not exempt from electronic service fails to provide an e-mail address for service or fails to accept or open electronically served e-mail, the server's attempt at electronic service constitutes delivery. Service made impossible due to an attorney's failure to provide an e-mail address must be shown by a declaration or certificate of attempted service.
 
 > **(5)** Counsel are required to use the [Attorney Subscription Management System](https://subscribe.ndcourts.gov/) for notice of filing by the court in the Odyssey system.
 
