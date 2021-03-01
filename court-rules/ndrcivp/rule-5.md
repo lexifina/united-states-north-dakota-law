@@ -32,7 +32,7 @@
 
 > > (A) Service on a Party Represented by an Attorney. If a party is represented by an attorney, service under this rule must be made on the attorney unless the court orders service on the party. If an attorney is providing limited representation under Rule 11(e), service must be made on the party and on the attorney for matters within the scope of the limited representation.
 
-> > (B) Persons Exempt from Electronic Service. Persons who are exempt from electronic service and filing under N.D.R.Ct. 3.5must serve documents under Rule 5(b)(3).
+> > (B) Persons Exempt from Electronic Service. Persons who are exempt from electronic service and filing under N.D.R.Ct. 3.5 must serve documents under Rule 5(b)(3).
 
 > (3) Other Service. A document that is not required to be filed, or that will be served on a person exempt from electronic service, is served under this rule by:
 
@@ -68,7 +68,7 @@
 
 **(d) Filing.**
 
-> (1) In General. Unless a statute, court rule, or court order provides otherwise, all documents in an action must be filed with the clerk electronically, through the Odyssey� system.
+> (1) In General. Unless a statute, court rule, or court order provides otherwise, all documents in an action must be filed with the clerk electronically, through the Odyssey system.
 
 > (2) Initiating Pleading.
 
@@ -120,7 +120,7 @@
 
 > > (C) The clerk must take a receipt for all documents returned.
 
-> (5) Documents to be Used on Hearing. Unless otherwise directed by the court, all affidavits, notices and other documents designed to be used on the hearing of a motion or order to show cause must be filed at least 24 hours before the hearing.
+> (5) Documents to be Used on Hearing. Unless otherwise directed by the court, all declarations, notices and other documents designed to be used on the hearing of a motion or order to show cause must be filed at least 24 hours before the hearing.
 
 > (6) Failure to Comply. If a party fails to comply with this subdivision, the court, on motion of any party or its own motion, may order the documents to be filed. If the order is not obeyed, the court may order them to be regarded as stricken and their service to be ineffective.
 
@@ -128,4 +128,4 @@
 
 **(e) Removal of Pleadings for Service.** Upon a filing party's request, an original pleading or document in any civil action, which by law is required to be filed in the clerk of court's office where the action is pending, may be removed from the files for the purpose of serving it either inside or outside the state but must be returned without delay.
 
-**(f) Proof of Service.**Proof of service under this rule is made as provided in Rule 4 or by an attorney's or court personnel's certificate showing that service was made under subdivision (b).
+**(f) Proof of Service.** Proof of service under this rule is made as provided in Rule 4 or by an attorney's or court personnel's certificate showing that service was made under subdivision (b).
