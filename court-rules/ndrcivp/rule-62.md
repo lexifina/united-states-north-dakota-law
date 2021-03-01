@@ -1,16 +1,16 @@
 # N.D.R.Civ.P. 62 — STAY OF PROCEEDINGS TO ENFORCE A JUDGMENT
 
-**(a) Automatic Stay; Exceptions for Injunctions, Receiverships, and Accountings.** Except as stated in this rule, no execution may be issued on a judgment, nor may proceedings be taken to enforce it, until 14 days have passed after notice of its entry if the opposing party appeared, and 14 days have passed after entry of a default judgment. But unless the court orders otherwise, the following are not stayed after being entered, even if an appeal is taken:
+**(a) Automatic Stay.** Except as provided in Rule 62(c) and (d), execution on a judgment and proceedings to enforce it are stayed for 30 days after notice of its entry unless the court orders otherwise.
 
-> (1) an interlocutory or final judgment in an action for an injunction or a receivership; or
+**(b) Stay by Bond or Other Security.** At any time after judgment is entered, a party may obtain a stay by providing a bond or other security. The stay takes effect when the court approves the bond or other security and remains in effect for the time specified in the bond or other security.
+
+**(c) Stay of an Injunction or Receivership.** Unless the court orders otherwise, the following are not stayed after being entered, even if an appeal is taken:
+
+> (1) an interlocutory or final judgment in an action for an injunction or receivership; or
 
 > (2) a judgment or order that directs an accounting.
 
-**(b) Stay Pending the Disposition of a Motion.** On appropriate terms for the opposing party's security, the court may stay the execution of a judgment, or any proceedings to enforce it, pending disposition of any of the following motions: (1) under Rule 50, for judgment as a matter of law; (2) under Rule 52(b), to amend the findings or for additional findings; (3) under Rule 59, for a new trial or to alter or amend a judgment; or (4) under Rule 60, for relief from a judgment or order.
-
-**(c) Injunction Pending an Appeal.** While an appeal is pending from an interlocutory order or final judgment that grants, dissolves, or denies an injunction, the court may suspend, modify, restore, or grant an injunction on terms for bond or other terms that secure the opposing party's rights.
-
-**(d) Stay with Bond on Appeal.** If an appeal is taken, the appellant may obtain a stay by supersedeas bond, except in an action described in Rule 62(a)(1) or (2). The bond may be given on or after filing the notice of appeal. The stay takes effect when the court approves the bond.
+**(d) Injunction Pending an Appeal.** While an appeal is pending from an interlocutory order or final judgment that grants, continues, modifies, refuses, dissolves, or refuses to dissolve or modify an injunction, the court may suspend, modify, restore, or grant an injunction on terms for bond or other terms that secure the opposing party's rights.
 
 **(e) Stay Without Bond on an Appeal by the State, Its Officers, or Its Agencies.** The court must not require a bond, obligation, or other security from the appellant when granting a stay on an appeal by the State, its officers, or its agencies or on an appeal directed by an agency or subdivision of the state government.
 
