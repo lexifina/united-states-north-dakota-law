@@ -1,6 +1,6 @@
 # N.D.R.Ct. 11.2 — WITHDRAWAL OF ATTORNEYS
 
-**(a) Notice of Withdrawal.** An attorney's appearance for a party may only be withdrawn upon leave of court. Reasonable notice of the motion for leave to withdraw must be given by personal service, by registered or certified mail, or via a third-party commercial carrier providing a traceable delivery, directed to the party at the party's last known business or residence address. If the notice is undeliverable, the attorney must submit an affidavit to the court reciting the efforts made to give notice.
+**(a) Notice of Withdrawal.** An attorney's appearance for a party may only be withdrawn upon leave of court. Reasonable notice of the motion for leave to withdraw must be given by personal service, by registered or certified mail, or via a third-party commercial carrier providing a traceable delivery, directed to the party at the party's last known business or residence address. If the notice is undeliverable, the attorney must submit a declaration to the court reciting the efforts made to give notice.
 
 **(b) Motion to Withdraw.** The motion for leave to withdraw must be in writing and, unless another attorney is substituted, must state the last known address, e-mail addresses and telephone numbers of the party represented.
 
