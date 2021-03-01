@@ -18,7 +18,7 @@
 
 > > (A) Any party may object to the appointment of any person as master for the same cause that a challenge for cause may be taken of a juror in the trial of a civil action.
 
-> > (B) Any objections to the appointment of any person as master must be heard and disposed of by the court. Affidavits may be read and witnesses examined as to those objections.
+> > (B) Any objections to the appointment of any person as master must be heard and disposed of by the court. Declarations may be read and witnesses examined as to those objections.
 
 > (3) Possible Expense or Delay. In appointing a master, the court must consider the fairness of imposing the likely expenses on the parties and must protect against unreasonable expense or delay.
 
@@ -40,7 +40,7 @@
 
 > (3) Issuing. The court may issue the order only after:
 
-> > (A) the master files an affidavit disclosing whether there is any ground for disqualification under N.D. Code Jud. Conduct Canon 3(E); and
+> > (A) the master files a declaration disclosing whether there is any ground for disqualification under N.D. Code Jud. Conduct Canon 3(E); and
 
 > > (B) if a ground is disclosed, the parties, with the court's approval, waive the disqualification.
 
