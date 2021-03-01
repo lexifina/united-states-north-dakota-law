@@ -8,7 +8,7 @@
 
 > (2) Creating a Record of the Testimony and Exhibits.
 
-> > (A) Testimony Limited to Attestation. If the applicant does no more than attest to the contents of a written affidavit submitted by reliable electronic means, the magistrate must acknowledge the attestation in writing on the affidavit.
+> > (A) Testimony Limited to Attestation. If the applicant does no more than attest to the contents of a written declaration submitted by reliable electronic means, the magistrate must acknowledge the attestation in writing on the declaration.
 
 > > (B) Additional Testimony or Exhibits. If the magistrate considers additional testimony or exhibits, the magistrate must:
 
