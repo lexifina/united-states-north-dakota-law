@@ -70,11 +70,11 @@
 
 > (1) Motion to District Court. A person must make any application for release, modification of release conditions, or revocation of release after a notice of appeal from a judgment of conviction has been filed, to the district court before the motion may be made to the supreme court. If the district court refuses release pending appeal, or imposes conditions of release, or revokes release, the court must state in writing the reasons for the action taken.
 
-> (2) Motion to Supreme Court. After first making a motion to the district court under Rule 46(c)(1), a person may make a motion for release, or for modification of the conditions of release, or for revocation of release, pending review to the supreme court or to one of its justices. After reasonable notice to the appellee, the supreme court or one of its justices must decide the motion promptly on the documents, affidavits, and portions of the record the parties present. The supreme court or one of its justices may order the release of the appellant pending disposition of the motion.
+> (2) Motion to Supreme Court. After first making a motion to the district court under Rule 46(c)(1), a person may make a motion for release, or for modification of the conditions of release, or for revocation of release, pending review to the supreme court or to one of its justices. After reasonable notice to the appellee, the supreme court or one of its justices must decide the motion promptly on the documents, declarations, and portions of the record the parties present. The supreme court or one of its justices may order the release of the appellant pending disposition of the motion.
 
 **(d) Release of Material Witness.** A magistrate may issue a warrant for detention of a person if:
 
-> (1) it appears by affidavit that the testimony of the person is material in any criminal proceeding; and
+> (1) it appears by a declaration that the testimony of the person is material in any criminal proceeding; and
 
 > (2) it is shown that it may be impracticable to secure the person's presence by subpoena.
 
@@ -82,7 +82,7 @@ The magistrate may impose release conditions as specified in Rule 46(a) on a det
 
 **(e) Surety.**
 
-> (1) Approval. The court must not approve a bond unless the surety appears to be qualified. Every surety, except a legally approved corporate surety, must demonstrate by affidavit that its assets are adequate. The court may require the affidavit to describe the following:
+> (1) Approval. The court must not approve a bond unless the surety appears to be qualified. Every surety, except a legally approved corporate surety, must demonstrate by a declaration that its assets are adequate. The court may require the declaration to describe the following:
 
 > > (A) the property that the surety proposes to use as security;
 
