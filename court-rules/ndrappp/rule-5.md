@@ -46,7 +46,7 @@
 
 > > (E) any case under the Uniform Probate Code or the Uniform Trust Code.
 
-> (3) Exemption from Mediation. Any party may request referral of an eligible case to post-judgment mediation. Referral must be granted unless a party requests an order from the court exempting the case from post-judgment mediation by filing a motion and an affidavit with the clerk of the supreme court within seven days of service of the mediation request. The court may exempt the case if:
+> (3) Exemption from Mediation. Any party may request referral of an eligible case to post-judgment mediation. Referral must be granted unless a party requests an order from the court exempting the case from post-judgment mediation by filing a motion and a declaration with the clerk of the supreme court within seven days of service of the mediation request. The court may exempt the case if:
 
 > > (A) the issues raised are limited to a question of law; or
 
