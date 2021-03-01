@@ -22,7 +22,7 @@
 
 > > > (i) the reasons for granting the relief requested and the facts relied on.
 
-> > > (ii) originals or copies of affidavits or other sworn statements supporting facts subject to dispute.
+> > > (ii) originals or copies of declaration or other sworn statements supporting facts subject to dispute.
 
 > > > (iii) relevant parts of the record.
 
