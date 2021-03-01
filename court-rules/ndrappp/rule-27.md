@@ -8,9 +8,9 @@
 
 > (3) set forth the order or relief sought.
 
-If a motion is supported by briefs, affidavits, or other documents, they must be served and filed with the motion.
+If a motion is supported by briefs, declarations, or other documents, they must be served and filed with the motion.
 
-**(b) Response to Motion.** Any party may file a response in opposition to a motion other than one for a procedural order (see subdivision (c) ) within 14 days after service of the motion, but motions authorized by Rules 8, 9, and 41 may be acted upon after reasonable notice. The court may shorten or extend the time for responding to any motion.
+**(b) Response to Motion.** Any party may file a response in opposition to a motion other than one for a procedural order (see subdivision (c)) within 14 days after service of the motion, but motions authorized by Rules 8, 9, and 41 may be acted upon after reasonable notice. The court may shorten or extend the time for responding to any motion.
 
 **(c) Determination of Motions for Procedural Orders.**Notwithstanding the provisions of subdivision (b) , the court may act upon motions for procedural orders, including any motion under Rule 26(b) , without awaiting a response. Any party adversely affected by action on the motion may request reconsideration, vacation, or modification of the action.
 
