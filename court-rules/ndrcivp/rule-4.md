@@ -148,9 +148,9 @@
 
 > > (G) the action is to award, partition, condemn, or escheat real or personal property in this state.
 
-> (2) Filing of Complaint and Affidavit for Service by Publication. Before service of the summons by publication is authorized, a complaint and affidavit must be filed with the clerk of court where the action is venued. The complaint must set forth a claim in favor of the plaintiff and against the defendant and be based on one or more of the situations specified in paragraph (e)(1). The affidavit must be executed by the plaintiff or the plaintiff's attorney and must state one or more of the following:
+> (2) Filing of Complaint and Declaration for Service by Publication. Before service of the summons by publication is authorized, a complaint and declaration must be filed with the clerk of court where the action is venued. The complaint must set forth a claim in favor of the plaintiff and against the defendant and be based on one or more of the situations specified in paragraph (e)(1). The declaration must be executed by the plaintiff or the plaintiff's attorney and must state one or more of the following:
 
-> > (A) that after diligent inquiry personal service of the summons cannot be made on the defendant in this state to the best knowledge, information, and belief of the affiant;
+> > (A) that after diligent inquiry personal service of the summons cannot be made on the defendant in this state to the best knowledge, information, and belief of the declarant;
 
 > > (B) that the defendant is a domestic corporation that has forfeited its charter or right to do business in this state or has failed to file its annual report as required by law;
 
@@ -160,17 +160,17 @@
 
 > (3) Number of Publications. Service of the summons by publication may be made by publishing the summons three times, once each week for three successive weeks, in a newspaper published in the county where the action is pending. If no newspaper is published in that county, publication may be made in a newspaper having a general circulation in the county.
 
-> (4) Mailing or Delivering Summons and Complaint. A copy of the summons and complaint, at any time after the filing of the affidavit for publication and no later than 14 days after the first publication of the summons, must be deposited in a post office or with a third-party commercial carrier in this state, postage or shipping prepaid, and directed to the defendant to be served at the defendant's last reasonably ascertainable address.
+> (4) Mailing or Delivering Summons and Complaint. A copy of the summons and complaint, at any time after the filing of the declaration for publication and no later than 14 days after the first publication of the summons, must be deposited in a post office or with a third-party commercial carrier in this state, postage or shipping prepaid, and directed to the defendant to be served at the defendant's last reasonably ascertainable address.
 
-> (5) Personal Service Outside State is Equivalent to Publication. After the affidavit for publication and the complaint in the action are filed, personal service of the summons and complaint on the defendant out of state is equivalent to and has the same force and effect as the publication and mailing or delivery provided for in paragraphs (e)(3) and (4).
+> (5) Personal Service Outside State is Equivalent to Publication. After the declaration for publication and the complaint in the action are filed, personal service of the summons and complaint on the defendant out of state is equivalent to and has the same force and effect as the publication and mailing or delivery provided for in paragraphs (e)(3) and (4).
 
-> (6) Time When First Publication or Service Outside State Must Be Made. The first publication of the summons, or personal service of the summons and complaint on the defendant outside the state, must be made within 60 days after the filing of the affidavit for publication. If not made, the action is considered discontinued as to any defendant not served within that time.
+> (6) Time When First Publication or Service Outside State Must Be Made. The first publication of the summons, or personal service of the summons and complaint on the defendant outside the state, must be made within 60 days after the filing of the declaration for publication. If not made, the action is considered discontinued as to any defendant not served within that time.
 
 > (7) When Defendant Served by Publication is Permitted to Defend.
 
 > > (A) The defendant who is served by publication, or the defendant's representative, on application and sufficient cause shown at any time before judgment, must be allowed to defend the action.
 
-> > (B) Except in an action for divorce, the defendant who is served by publication, or the defendant's representative, on just terms, may be allowed to defend at any time within three years after entry of judgment if the defendant files an affidavit with the court that states:
+> > (B) Except in an action for divorce, the defendant who is served by publication, or the defendant's representative, on just terms, may be allowed to defend at any time within three years after entry of judgment if the defendant files an declaration with the court that states:
 
 > > > (i) the defendant has a good and meritorious defense to the action; and
 
@@ -216,33 +216,33 @@
 
 > (1) if served by the sheriff or other officer, by the officer's certificate of service;
 
-> (2) if served by any other person, by the server's affidavit of service;
+> (2) if served by any other person, by the server's declaration of service;
 
-> (3) if served by publication, by an affidavit made as provided in N.D.C.C. § 31-04-06 and an affidavit of mailing or an affidavit of delivery via a third-party commercial carrier of a copy of the summons and complaint under paragraph (e)(4) of this rule, if the summons and complaint has been deposited;
+> (3) if served by publication, by a declaration made as provided in N.D.C.C. § 31-04-06 and a declaration of mailing or a declaration of delivery via a third-party commercial carrier of a copy of the summons and complaint under paragraph (e)(4) of this rule, if the summons and complaint has been deposited;
 
-> (4) in any other case of service by mail or delivery via a third-party commercial carrier resulting in delivery under paragraph (d)(2) or (d)(3), by an affidavit of mailing or an affidavit of delivery of a copy of the summons and complaint or other process, with return receipt attached; or
+> (4) in any other case of service by mail or delivery via a third-party commercial carrier resulting in delivery under paragraph (d)(2) or (d)(3), by a declaration of mailing or a declaration of delivery of a copy of the summons and complaint or other process, with return receipt attached; or
 
 > (5) by the written admission of the defendant.
 
 **(j) Contents of Proof of Service.**
 
-> (1) The certificate, affidavit or admission of service mentioned in subdivision (i) must state the date, time, place, and manner of service.
+> (1) The certificate, declaration or admission of service mentioned in subdivision (i) must state the date, time, place, and manner of service.
 
-> (2) If the process, pleading, order of court, or other paper is served personally by a person other than the sheriff or person designated by law, the affidavit of service must also state that:
+> (2) If the process, pleading, order of court, or other paper is served personally by a person other than the sheriff or person designated by law, the declaration of service must also state that:
 
 > > (A) the server is of legal age and not a party to the action nor interested in the action, and
 
 > > (B) the server knew the person served to be the person named in the papers served and the person intended to be served.
 
-**(k) Contents of Affidavit of Mailing or Delivery via a Third-party Commercial Carrier.** An affidavit of mailing or delivery required by this rule must:
+**(k) Contents of Declaration of Mailing or Delivery via a Third-party Commercial Carrier.** A declaration of mailing or delivery required by this rule must:
 
-> (1) state a copy of the process, pleading, order of court, or other paper to be served was deposited by the affiant, with postage or shipping prepaid, in the mail or with a third-party commercial carrier and directed to the party shown in the affidavit to be served at the party's last reasonably ascertainable address;
+> (1) state a copy of the process, pleading, order of court, or other paper to be served was deposited by the declarant, with postage or shipping prepaid, in the mail or with a third-party commercial carrier and directed to the party shown in the declaration to be served at the party's last reasonably ascertainable address;
 
 > (2) contain the date and place of deposit;
 
-> (3) indicate the affiant is of legal age; and
+> (3) indicate the declarant is of legal age; and
 
-> (4) contain the return receipt, if any, attached to the affidavit.
+> (4) contain the return receipt, if any, attached to the declaration.
 
 **(l) Effect of Mail or Delivery Refusal.** If a summons and complaint or other process is mailed or sent with delivery restricted and requiring a receipt signed by the addressee, the addressee's refusal to accept the mail or delivery constitutes delivery. Return of the mail or delivery bearing an official indication on the cover that delivery was refused by the addressee is prima facie evidence of the refusal. Service is complete on the date of refusal.
 
