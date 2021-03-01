@@ -30,4 +30,4 @@ If a spouse disposes of, sells, encumbers, or otherwise dissipates assets during
 
 **(c) Applicability of Restraining Provisions.** The restraining provisions contained in the summons apply to both parties upon service of the summons. The provisions are effective until otherwise provided by court order or by written stipulation of the parties filed with the court.
 
-**(d) Service by Publication.** If a summons is served by publication under N.D.R.Civ.P. 4(e), the Rule 8.4 restraining provisions may be omitted from the published summons. A complete summons, including the Rule 8.4 restraining provisions, must be filed with the complaint and affidavit for service by publication in the manner set out in N.D.R.Civ.P. 4(e)(2) and mailed under N.D.R.Civ.P. 4(e)(4).
+**(d) Service by Publication.** If a summons is served by publication under N.D.R.Civ.P. 4(e), the Rule 8.4 restraining provisions may be omitted from the published summons. A complete summons, including the Rule 8.4 restraining provisions, must be filed with the complaint and declaration for service by publication in the manner set out in N.D.R.Civ.P. 4(e)(2) and mailed under N.D.R.Civ.P. 4(e)(4).
