@@ -4,7 +4,7 @@
 
 **(b) Preparation of Findings of Fact and Conclusions of Law.**
 
-> (1) Preparation by One or More Parties. Preparation of proposed findings of fact and conclusions of law under N.D.R.Civ.P. 52(a)may be assigned by the court to one or more parties. Any findings of fact and conclusions of law prepared by one or more parties must be served upon all other parties for review and comment. The other parties may serve a response in writing, within 14 days of service, or such other time as the court, in its discretion, may allow. All proposed findings of fact and conclusions of law must be filed with the clerk. The court must thereafter enter findings of fact and conclusions of law as it may deem appropriate.
+> (1) Preparation by One or More Parties. Preparation of proposed findings of fact and conclusions of law under N.D.R.Civ.P. 52(a)may be assigned by the court to one or more parties. Any findings of fact and conclusions of law prepared by one or more parties must be served upon all other parties for review and comment. A party may file and serve a response in writing, within 14 days of service, or such other time as the court, in its discretion, may allow. All proposed findings of fact and conclusions of law must be filed with the clerk. The court must thereafter enter findings of fact and conclusions of law as it may deem appropriate.
 
 > (2) Preparation by Court. If the court chooses to prepare its own findings of fact and conclusions of law, the parties may, in the discretion of the court, be allowed to submit and file proposed findings of fact and conclusions of law within the time specified by the court for that purpose. The court may consider such proposed findings of fact and conclusions of law submitted and filed by the parties, and may adopt, modify, or reject any proposed findings of fact or conclusion of law regardless of who submitted and filed it with the court.
 
@@ -16,7 +16,7 @@
 
 > **(1) Satisfaction by Motion.** A judgment for money may be satisfied by the court, if no execution is outstanding and the time for appeal has expired, as follows:
 
-> > (A) The judgment debtor may file a motion for satisfaction with the court, supported by an affidavit executed by the judgment debtor or the judgment debtor's attorney stating the following:
+> > (A) The judgment debtor may file a motion for satisfaction with the court, supported by a declaration executed by the judgment debtor or the judgment debtor's attorney stating the following:
 
 > > > (i) the amount of the original judgment and the judgment balance, and accrued interest and costs due the judgment creditor;
 
@@ -28,9 +28,9 @@
 
 > > (C) For purposes of this rule, the word "judgment" includes a decree for payment of money upon which execution could issue.
 
-> **(2) Satisfaction by Affidavit.** A judgment for money may be satisfied by the clerk of the court in which the judgment was rendered, if no execution is outstanding and the time for appeal has expired, as follows:
+> **(2) Satisfaction by Declaration.** A judgment for money may be satisfied by the clerk of the court in which the judgment was rendered, if no execution is outstanding and the time for appeal has expired, as follows:
 
-> > (A) The judgment debtor or the judgment debtor's attorney may execute and file an affidavit for satisfaction with the clerk stating the following:
+> > (A) The judgment debtor or the judgment debtor's attorney may execute and file a declaration for satisfaction with the clerk stating the following:
 
 > > > (i) the amount of the original judgment and the judgment balance, and accrued interest and costs due the judgment creditor;
 
@@ -38,7 +38,7 @@
 
 > > > (iii) that after the exercise of due diligence the judgment creditor and the judgment creditor's attorney cannot be found or that the judgment creditor or the judgment creditor's attorney has failed or refused to deliver a satisfaction of judgment upon being tendered the amount due.
 
-> > (B) Upon receipt of the affidavit and payment of the amount due on the judgment with accrued interest and costs for the judgment creditor, the clerk must:
+> > (B) Upon receipt of the declaration and payment of the amount due on the judgment with accrued interest and costs for the judgment creditor, the clerk must:
 
 > > > (i) note satisfaction of the judgment on the judgment docket and on the register of the action in which the judgment was entered;
 
