@@ -4,7 +4,7 @@
 
 > (1) Motion; Proposed Complaint; Filing. The party moving for a temporary restraining order must submit a proposed complaint seeking injunctive relief with the motion. The moving party must file the motion, proposed complaint, and other supporting documents no later than the next court business day after submission. If the moving party does not timely file these documents, an issued temporary restraining order terminates at the end of that next business day.
 
-> (2) Notice. The party moving for a temporary restraining order must submit an affidavit reciting the efforts made to give the opposing party's attorney, if known, or if not known, the opposing party, reasonable notice of the motion or the reasons why notice should not be required. Reasonable notice means any form of notice reasonably calculated to give actual notice of the date and time of submission of the motion to the court, affording the opposing party an opportunity to be heard.
+> (2) Notice. The party moving for a temporary restraining order must submit a declaration reciting the efforts made to give the opposing party's attorney, if known, or if not known, the opposing party, reasonable notice of the motion or the reasons why notice should not be required. Reasonable notice means any form of notice reasonably calculated to give actual notice of the date and time of submission of the motion to the court, affording the opposing party an opportunity to be heard.
 
 > (3) Basis for Relief. The court may issue a temporary restraining order only if it finds:
 
@@ -52,9 +52,9 @@
 
 **(d) Evidence.**
 
-> (1) Temporary Restraining Order Evidence. Unless the court directs otherwise, evidence on a motion for a temporary restraining order, or a motion to dissolve or modify a temporary restraining order, must be by affidavit. An affidavit supporting or opposing a motion for a temporary restraining order or a motion to dissolve or modify a temporary restraining order may be based on information and belief. The affiant must identify those parts of the affidavit based on personal knowledge and those based on information and belief.
+> (1) Temporary Restraining Order Evidence. Unless the court directs otherwise, evidence on a motion for a temporary restraining order, or a motion to dissolve or modify a temporary restraining order, must be by declaration. A declaration supporting or opposing a motion for a temporary restraining order or a motion to dissolve or modify a temporary restraining order may be based on information and belief. The declarant must identify those parts of the declaration based on personal knowledge and those based on information and belief.
 
-> (2) Preliminary Injunction Evidence. Unless the court directs otherwise, evidence on a motion for a preliminary injunction may be by oral testimony. An affidavit supporting or opposing a preliminary injunction must be based on personal knowledge and served with the parties' briefs. The court may permit additional affidavits to be filed at or after the hearing.
+> (2) Preliminary Injunction Evidence. Unless the court directs otherwise, evidence on a motion for a preliminary injunction may be by oral testimony. A declaration supporting or opposing a preliminary injunction must be based on personal knowledge and served with the parties' briefs. The court may permit additional declarations to be filed at or after the hearing.
 
 **(e) Trial on Permanent Injunction.** If the court issues a preliminary injunction, the trial must be held within 180 days from the date a temporary restraining order or preliminary injunction was first issued unless the court for good cause extends the time or the opposing party consents to a longer time. The court should issue its decision within 60 days after the trial, unless for good cause a longer time is necessary. The court must enter the reasons for any extension in the record.
 
