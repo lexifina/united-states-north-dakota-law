@@ -4,8 +4,6 @@
 
 > (1) In General. Unless the court orders otherwise, in an electronic or paper filing with the court that contains an individual's social-security number, taxpayer-identification number, or birth date, the name of an individual known to be a minor, a financial-account number, a party or nonparty making the filing must include only:
 
-> 
-
 > > (A) the last four digits of the social-security number and taxpayer-identification number;
 
 > > (B) the year of the individual's birth;
@@ -34,9 +32,9 @@ The redaction requirement does not apply to the following:
 
 > (6) an arrest or search warrant;
 
-> (7) a charging document and an affidavit filed in support of a charging document;
+> (7) a charging document and a declaration filed in support of a charging document;
 
-> (8)the name of an individual known to be a minor when the minor is a party, and there is no statute, regulation or rule mandating nondisclosure; and
+> (8) the name of an individual known to be a minor when the minor is a party, and there is no statute, regulation or rule mandating nondisclosure; and
 
 > (9) a defendant's date of birth in a court filing that is related to criminal matters, non-criminal motor vehicle and game and fish matters, and infractions.
 
