@@ -16,7 +16,7 @@
 
 > (3) The petition must be accompanied by a copy of any order or opinion and other parts of the record that are necessary to understand the matters set forth in the petition.
 
-> > (A) If a petition is supported by briefs, affidavits, or other documents, they must be served and filed with the petition.
+> > (A) If a petition is supported by briefs, declarations, or other documents, they must be served and filed with the petition.
 
 > > (B) Supporting documents must be contained in a separately bound appendix in the format specified in Rule 25, Rule 30(d) and Rule 32(b).
 
