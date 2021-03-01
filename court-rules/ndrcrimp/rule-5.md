@@ -10,7 +10,7 @@
 
 > (1) In All Cases. The magistrate must inform the defendant of the following:
 
-> > (A) the charge against the defendant and any accompanying affidavit;
+> > (A) the charge against the defendant and any accompanying declaration;
 
 > > (B) the defendant's right to remain silent; that any statement made by the defendant may later be used against the defendant;
 
