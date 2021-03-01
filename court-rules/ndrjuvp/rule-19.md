@@ -34,6 +34,8 @@
 
 > For purposes of this paragraph, "disclosure" includes duplication of records permitted under Rule 19(c).
 
+> (6) Research. The chief justice may authorize the release of information from juvenile records for research purposes when the Supreme Court has requested such research, or a research project has been proposed, and the chief justice has determined that the research results may be used to improve court response to issues of delinquency, deprivation, minor guardianship, or termination of parental rights.
+
 **(c) Copying Records.**
 
 > (1) Documents not original to the juvenile court may not be duplicated except:
