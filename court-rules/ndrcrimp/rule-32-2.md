@@ -34,7 +34,7 @@ The court may order the agreement terminated and the prosecution resumed if, upo
 
 > (2) the defendant has committed a violation of the agreement, if the motion is made not later than one month after the expiration of the period of suspension specified in the agreement.
 
-**(e) Emergency Order.** The court by warrant may direct any officer authorized by law to bring the defendant before the court for the hearing of the motion if the court finds from affidavit or testimony:
+**(e) Emergency Order.** The court by warrant may direct any officer authorized by law to bring the defendant before the court for the hearing of the motion if the court finds from a declaration or testimony:
 
 > (1) there is probable cause to believe the defendant committed a violation of the agreement; and
 
