@@ -38,7 +38,7 @@
 
 > (7) withdraws the application for admission to practice law under Rule 6 or 7;
 
-> (8) is admitted to the practice of law in North Dakota under Rule 6 or 7;
+> (8) is admitted and licensed to the practice of law in North Dakota under Rule 6 or 7;
 
 > (9) withdraws the application for relicensure under Rule 8; or
 
@@ -46,4 +46,4 @@
 
 If the Board revokes a temporary license based on evidence of professional misconduct in this or another jurisdiction, the Board shall notify the Disciplinary Board of the Supreme Court.
 
-[Amended effective March 1, 2009; April 1, 2013; October 1, 2016.]
+[Amended effective March 1, 2009; April 1, 2013; October 1, 2016; April 1, 2021.]
