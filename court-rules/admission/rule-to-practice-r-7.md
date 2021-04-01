@@ -50,8 +50,10 @@
 
 > 2. Proof of the UBE or MBE score and a completed application must be received at the offices of the Board within two years of the date of the examination in the jurisdiction where the examination was written.
 
+> 3. An applicant who fails to achieve a passing score after taking six UBE or MBE bar examinations may not be admitted based on eligibility by test score.
+
 **C**. The application for admission by motion must be referred to the Board which shall investigate the same and its sufficiency, including the moral character of the applicant.
 
 **D.** Taking into consideration each applicant's moral character, and the results of the lawyer's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
 
-[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016.]
+[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016; April 1, 2021.]
