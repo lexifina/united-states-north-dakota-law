@@ -78,7 +78,7 @@
 
 > > > (ii) disclosing an unretained expert's opinion or information that does not describe specific occurrences in dispute and results from the expert's study that was not requested by a party.
 
-> > (C) Specifying Conditions as an Alternative. In the circumstances described in Rule 45 (c)(3)(B), the court may, instead of quashing or modifying a subpoena, order appearance or production under specified conditions if the serving party:
+> > (C) Specifying Conditions as an Alternative. In the circumstances described in Rule 45 (c)(4)(B), the court may, instead of quashing or modifying a subpoena, order appearance or production under specified conditions if the serving party:
 
 > > > (i) shows a substantial need for the testimony or material that cannot otherwise be met without undue hardship; and
 
