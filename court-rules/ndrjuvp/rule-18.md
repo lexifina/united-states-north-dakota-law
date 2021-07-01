@@ -1,6 +1,6 @@
 # N.D.R.Juv.P. 18 — DISPOSITION; CONDITIONS
 
-**(a) In General.** If a child is found to be delinquent or unruly, the court may make any order of disposition authorized by law that is best suited to the child's treatment, rehabilitation, and welfare.
+**(a) In General.** If a child is found to be delinquent, the court may make any order of disposition authorized by law that is best suited to the child's treatment, rehabilitation, and welfare.
 
 **(b) Restitution.**
 
@@ -12,7 +12,7 @@
 
 > > (B) If a restitution amount cannot be agreed to, or if there is a willful failure to pay, the case must be considered for formal adjudication.
 
-> > (C) In determining the amount of restitution owed, the court or court officer or offender accountability conferencing must make the determination in accordance with N.D.C.C. §§ 12.1-32-08 and 27-20-31.2.
+> > (C) In determining the amount of restitution owed, the court or court officer or offender accountability conferencing must make the determination in accordance with N.D.C.C. §§ 12.1-32-08 and 27-20.4-20.
 
 > > (D) If the court, court officer, or offender accountability conferencing determines that there is an inability to pay all or part of the restitution owed, assignment of community service hours may be considered.
 
@@ -38,7 +38,7 @@
 
 > > (B) use drug testing as a dispositional option in both formal and informal proceedings when the testing is reasonably related to the rehabilitation of children in need of chemical dependency treatment;
 
-> > (C) provide the testing and supervision necessary to deter chemical abuse, unruly and delinquent behavior and to help identify treatment needs of each child;
+> > (C) provide the testing and supervision necessary to deter chemical abuse, delinquent behavior and to help identify treatment needs of each child;
 
 > > (D) provide trained staff to conduct the testing.
 
@@ -68,18 +68,18 @@
 
 > (5) Informal Adjustment. A juvenile court officer, with the consent of the parties involved, may establish drug and alcohol screening as a condition of an informal adjustment consistent with the procedures and conditions set forth in the formal adjudication process.
 
-**(e) House Arrest in Lieu of Detention.**
+**(e) Home Confinement in Lieu of Detention.**
 
 > (1) In General.
 
-> > (A) House arrest may be requested by a parent in lieu of detention, authorized by a juvenile court officer as part of release conditions under N.D.C.C. § 27-20-17(1), or authorized in a court order.
+> > (A) Home confinement may be requested by a parent in lieu of detention, authorized by a juvenile court officer as part of release conditions under N.D.C.C. § 27-20.4-09(1), or authorized in a court order.
 
 > > (B) Consequences imposed for violations must be predefined and signed by parent or custodian, child and court officer.
 
 > > (C) The court order may include a standing pickup order or consequences for violation of the conditions if release from detention pending further hearing.
 
-> > (D) If a violation of house arrest occurs and if the child is placed in detention as a result, a detention hearing must be held within 24 hours to review the alleged violation.
+> > (D) If a violation of home confinement occurs and if the child is placed in detention as a result, a detention hearing must be held within 24 hours to review the alleged violation.
 
-> > (E) House arrest that is monitored by an electronic device is limited to two weeks, unless extended by the court.
+> > (E) Home confinement that is monitored by an electronic device is limited to two weeks, unless extended by the court.
 
 **(f) Juvenile Drug Court.** If a child is ordered to participate in the Juvenile Drug Court Program, N.D. Sup. Ct. Admin. R. 56 governs the treatment of the child.
