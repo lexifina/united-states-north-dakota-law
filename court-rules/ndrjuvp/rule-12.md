@@ -1,6 +1,6 @@
 # N.D.R.Juv.P. 12 — DISCOVERY
 
-**(a) Discovery in Deprivation and Termination of Parental Rights Proceedings**
+**(a) Discovery in Child in Need of Protection and Termination of Parental Rights Proceedings**
 
 > (1) Request for Discovery. On written request, each party of whom discovery is requested must, to the extent not privileged or prohibited by statute, rule, or regulation, produce promptly for inspection, copying, or photographing the following information, documents, and material in that party's custody, control, or possession:
 
@@ -40,7 +40,7 @@
 
 > > (D) Failure to Comply. If at any time during the course of the proceedings, a party brings to the attention of the court that a person has failed to comply with an order issued under this rule, the court may grant a continuance, prohibit the person from introducing in evidence the material not disclosed, or enter an order appropriate under the circumstances.
 
-**(b) Discovery in Delinquency and Unruly Child Proceedings**
+**(b) Discovery in Delinquency Proceedings**
 
 > (1) Disclosure by Prosecution Without Order of Court. Upon a written request of the child's counsel, the prosecution must promptly disclose the following:
 
@@ -72,7 +72,7 @@
 
 > > (A) Opinions, Theories or Conclusions. Unless otherwise provided by these rules, any legal research, records, correspondence, reports or memoranda to the extent that they contain the opinions, theories or conclusions of the prosecution or members of the prosecution's staff or officials or agents of the prosecution participating in the matter are not subject to disclosure.
 
-> > (B) Reports. Except as provided in subparagraphs (b)(1)(C) and (D), reports, memoranda or internal documents made by the prosecution or members of the prosecution'sstaff or by agents of the prosecution in connection with the matter are not subject to disclosure.
+> > (B) Reports. Except as provided in subparagraphs (b)(1)(C) and (D), reports, memoranda or internal documents made by the prosecution or members of the prosecution's staff or by agents of the prosecution in connection with the matter are not subject to disclosure.
 
 > (4) Disclosure by Child Without Order of Court. Upon the prosecution's written request, the child's counsel must promptly disclose the following:
 
