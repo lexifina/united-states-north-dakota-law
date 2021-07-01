@@ -2,7 +2,7 @@
 
 **(a) Hearing Requirements.** If service of summons on a party is being or will be made by publication, the court may conduct a provisional hearing on the allegations of the petition and enter an interlocutory order of disposition if:
 
-> (1) The petition alleges delinquency, unruly conduct, or deprivation of the child;
+> (1) The petition alleges delinquency or that a child is in need of protection or requests that a guardian be appointed;
 
 > (2) The summons served on any party:
 
