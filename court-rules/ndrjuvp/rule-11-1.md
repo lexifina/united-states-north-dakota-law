@@ -2,7 +2,7 @@
 
 **(a) Proceeding when Child is Believed to be Incompetent.**
 
-> (1) Authority to Order Evaluation of Child Competence. Any time after a petition is filed and before the final disposition of a case, if doubt arises as to the competence of a child, the juvenile court must suspend the case until the question of competence is determined. The court may order the child to submit to an examination by one or more mental health professionals retained by the state to determine competency. A child is incompetent and may not be permitted to admit to a delinquent or unruly offense, be tried, or receive a disposition for any offense when the child lacks sufficient ability to:
+> (1) Authority to Order Evaluation of Child Competence. Any time after a petition is filed and before the final disposition of a case, if doubt arises as to the competence of a child, the juvenile court must suspend the case until the question of competence is determined. The court may order the child to submit to an examination by one or more mental health professionals retained by the state to determine competency. A child is incompetent and may not be permitted to admit to a delinquent offense, be tried, or receive a disposition for any offense when the child lacks sufficient ability to:
 
 > > (A) appreciate the allegations against the child;
 
@@ -54,7 +54,7 @@
 
 > > (B) Suspend the delinquency proceedings against the child for a period of up to one year and order services be provided to the child as an outpatient or inpatient, by commitment to an institution for persons with intellectual disabilities or mental illness.
 
-> > (C) Dismiss the delinquency proceedings and direct that child deprivation proceedings be initiated.
+> > (C) Dismiss the delinquency proceedings and direct that child in need of protection proceedings be initiated.
 
 **(b) Notice of Defense Based on Lack of Responsibility.** A child alleged to be delinquent or unruly who intends to assert lack of responsibility by reason of mental disease or defect must serve written notice on the state of any intended lack of responsibility defense within the time designated in the scheduling order for making motions or afterward as the court directs. A child who fails to do so cannot later claim lack of responsibility. The court may, for good cause, allow a child to file the notice late, grant additional trial-preparation time, or make other appropriate orders.
 
