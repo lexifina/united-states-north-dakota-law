@@ -1,8 +1,8 @@
 # N.D.R.Juv.P. 11 — NOTICE OF ALIBI DEFENSE
 
-**(a) Notice by Child.** A child alleged to be delinquent or unruly who intends to offer an alibi defense must serve written notice on the state of any intended alibi defense within the time designated in the scheduling order for making motions or afterward as the court directs. The notice must state:
+**(a) Notice by Child.** A child alleged to be delinquent who intends to offer an alibi defense must serve written notice on the state of any intended alibi defense within the time designated in the scheduling order for making motions or afterward as the court directs. The notice must state:
 
-> (1) each specific place where the child claims to have been at the time of the alleged delinquent or unruly act; and
+> (1) each specific place where the child claims to have been at the time of the alleged delinquent act; and
 
 > (2) the name, address, and telephone number, if any, of each witness on whom the child intends to rely.
 
@@ -10,7 +10,7 @@
 
 > (1) Disclosure. If the child serves a notice of alibi, the state must disclose in writing to the child or the child's attorney:
 
-> > (A) the name, address, and telephone number, if any, of each witness the state intends to rely on to establish the child's presence at the scene of the alleged delinquent or unruly act; and
+> > (A) the name, address, and telephone number, if any, of each witness the state intends to rely on to establish the child's presence at the scene of the alleged delinquent act; and
 
 > > (B) each state rebuttal witness to the child's alibi defense.
 
