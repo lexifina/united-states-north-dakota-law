@@ -8,4 +8,4 @@ An order deferring imposition of sentence must require that, 61 days after expir
 
 > (c) the file be sealed.
 
-The court may, by order, modify an order deferring imposition of sentence no later than 60 days after expiration or termination of probation.
+The court may, by order, modify an order deferring imposition of sentence if a petition for revocation is filed no later than 60 days after expiration or termination of probation or if there is an outstanding bench warrant in the matter for which imposition of sentence was deferred.
