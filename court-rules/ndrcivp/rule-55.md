@@ -2,7 +2,7 @@
 
 **(a) Entry.** If a party against whom a judgment for affirmative relief is sought has failed to plead or otherwise appear and the failure is shown by declaration or otherwise, the court may direct the clerk to enter an appropriate default judgment in favor of the plaintiff and against the defendant as follows:
 
-> (1) If the plaintiff's claim against a defendant is for a sum certain or a sum that can be made certain by computation, the court, on a declaration of the amount due and on production of the written instrument, if any, on which the claim is based, may direct the entry of judgment.
+> (1) If the plaintiff's claim against a defendant is for a sum certain or a sum that can be made certain by computation, the court, on a declaration of the amount due and on production of the written instrument, if any, on which the claim is based, may direct the entry of judgment for the amount due plus costs and disbursements.
 
 > (2) In all other cases, the court, before directing the entry of judgment, must require the necessary proof to enable it to determine and grant any relief to the plaintiff. To this end, the court may:
 
