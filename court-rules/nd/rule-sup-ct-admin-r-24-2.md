@@ -6,7 +6,7 @@ To aid in the comparative evaluation of proposals, all grant applications must b
 
 (a) Complete summary form
 
-(b) A written narrative proposal, not to exceed the equivalent of ten double-spaced typewritten pages, which sets forth:
+(b) A written narrative proposal, not to exceed the equivalent of 10 double-spaced typewritten pages, which sets forth:
 
 > (1) A description of the objective(s) of the project/organization for which funds are requested;
 
@@ -48,21 +48,17 @@ To aid in the comparative evaluation of proposals, all grant applications must b
 
 > (3) Determination letter from the IRS that the applicant is exempt under Section 501(c)(3) of the Internal Revenue Code, if required.
 
-All documents required to be conformed shall have attached a certification signed by the secretary or similar officer that the documents are true and correct copies, have not been retracted or amended, and are in full force and effect.
+All documents required to be conformed must have attached a certification signed by the secretary or similar officer that the documents are true and correct copies, have not been retracted or amended, and are in full force and effect.
 
 **Section 3. Processing Grant Applications.**
 
-(a) Applications should be directed to the Executive Director of the Committee at the following address:
+(a) Applications should be directed to the executive director of the committee at the following address:
 
 Lawyer Trust Account Committee
 North Dakota Bar Foundation
 P.O. Box 2136
 Bismarck, ND 58502-2136
 
-(b) Applicant must submit six (6) complete copies of its proposal. There can be no extensions of or exceptions to established deadline dates and time.
+(b) Applicant must submit six complete copies of its proposal. There can be no extensions of or exceptions to established deadline dates and time.
 
-(c) Grant awards will be announced by the Committee.
-
-Dated this June 3, 2009.
-
-[Adopted May 25, 1988; amended effective July 1, 2009].
+(c) Grant awards will be announced by the committee.
