@@ -2,11 +2,11 @@
 
 **Section 1. Authority.**
 
-The 1985 Legislative Assembly provided for appointment of judicial referees under House Bill 1586. Under N.D. Const. art. VI, § 3, and N.D.C.C. § 27-05-30, the Supreme Court adopts the following administrative rule relating to judicial referees.
+The 1985 legislative assembly provided for appointment of judicial referees under House Bill 1586. Under N.D. Const. art. VI, § 3, and N.D.C.C. § 27-05-30, the supreme court adopts the following administrative rule relating to judicial referees.
 
 **Section 2. Statement of Policy.**
 
-The North Dakota Judicial System's policy is to provide for the qualifications, the extent and assignment of authority, procedure and the conduct of the role of judicial referees within the North Dakota Judicial System in each judicial district.
+The North Dakota judicial system's policy is to provide for the qualifications, the extent and assignment of authority, procedure and the conduct of the role of judicial referees within the North Dakota judicial system in each judicial district.
 
 **Section 3. Qualifications of Judicial Referees.**
 
@@ -16,11 +16,11 @@ Minimum qualifications for a judicial referee include:
 
 (b) physical residence in the judicial district of the appointment after appointment unless physical residence is waived by the presiding judge of the judicial district; and
 
-(c) a license to practice law in the state of North Dakota; or a juvenile supervisor/referee meeting the requirements of N.D.C.C. § 27-20-06(1)(i).
+(c) a license to practice law in the state of North Dakota; or a juvenile supervisor/referee meeting the requirements of N.D.C.C. § 27-20.2-05(1)(i).
 
 **Section 4. Appointment.**
 
-The presiding judge, on behalf of all of the district court judges of the judicial district, must execute in writing the appointment of all judicial referees, to serve at the pleasure of the district court judges of the judicial district. Judicial referees must be compensated under the personnel system of the North Dakota Judicial System
+The presiding judge, on behalf of all of the district court judges of the judicial district, must execute in writing the appointment of all judicial referees, to serve at the pleasure of the district court judges of the judicial district. Judicial referees must be compensated under the personnel system of the North Dakota Judicial System.
 
 **Section 5. Scope of Delegable Duties.**
 
@@ -36,7 +36,7 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 > (5) N.D.C.C. ch. 27-08.1;
 
-> (6) N.D.C.C. ch. 27-20;
+> (6) N.D.C.C. chs. 27-20.1, 27-20.2, 27-20.3, 27-20.4;
 
 > (7) N.D.C.C. ch. 28-25;
 
@@ -52,11 +52,9 @@ The presiding judge, on behalf of all of the district court judges of the judici
 
 (c) A judicial referee has such other authority of a district court judge as is necessary to carry out the delegated duties, including the issuance of orders to show cause, temporary restraining orders, temporary injunctions, and the power to impose remedial sanctions for contempt of court.
 
-(d) The order issued under Subsection (a) of this section must be reduced to writing and signed by the presiding judge of the judicial district. The order must be filed with the clerk of district court of each county of the judicial district. The presiding judge must send a copy of this document to the State Court Administrator. A copy must be made available to any party upon request.
+(d) An order issued under subsection 5(a) must be reduced to writing and signed by the presiding judge of the judicial district. The order must be filed with the clerk of district court of each county of the judicial district. The presiding judge must send a copy of this document to the state court administrator. A copy must be made available to any party upon request.
 
 (e) Within the limits set forth in the written order of the presiding judge, district court judges may refer individual cases or classes of cases to a judicial referee by written order.
-
-(f) After July 1, 1987, a judicial referee who hears matters under N.D.C.C. ch. 27-20 may not exercise supervision of personnel who supervise juveniles.
 
 **Section 6. Geographical Jurisdiction.**
 
@@ -82,7 +80,7 @@ The Rules of Judicial Conduct must be observed by each judicial referee.
 
 **Section 11. Procedure for Review.**
 
-(a) Except in small claims court cases under N.D.C.C. ch. 27-08.1 and in traffic cases under N.D.C.C. § 39-06.1-03, a review of the findings and order of a judicial referee may be ordered at any time by a district court judge and must be ordered if a party files a written request for a review within seven days after service of the notice in Section 10(b). The request for review must state the reasons for the review. A party requesting review must give notice to all other parties. A party seeking to respond to a request for review must file their response within 14 days after service of notice of the request.
+(a) Except in small claims court cases under N.D.C.C. ch. 27-08.1 and in traffic cases under N.D.C.C. § 39-06.1-03, a review of the findings and order of a judicial referee may be ordered at any time by a district court judge and must be ordered if a party files a written request for a review within seven days after service of the notice in subsection 10(b). The request for review must state the reasons for the review. A party requesting review must give notice to all other parties. A party seeking to respond to a request for review must file their response within 14 days after service of notice of the request.
 
 (b) The review by a district court judge must be a de novo review of the record. The district court may:
 
