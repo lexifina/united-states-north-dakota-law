@@ -2,15 +2,15 @@
 
 **Section 1. Purpose.**
 
-In furtherance of the Supreme Court's constitutional responsibility for the supervision of lawyer conduct, this rule provides for the establishment of a mechanism to protect the public, assist lawyers in the performance of their duties and responsibilities in the representation of clients, and to maintain and improve the integrity of the legal profession.
+In furtherance of the supreme court's constitutional responsibility for the supervision of lawyer conduct, this rule provides for the establishment of a mechanism to protect the public, assist lawyers in the performance of their duties and responsibilities in the representation of clients, and to maintain and improve the integrity of the legal profession.
 
 **Section 2. Lawyers Assistance Program** **— Establishment.**
 
-The State Bar Association of North Dakota may establish an assistance program for lawyers and for students attending the University of North Dakota School of Law to aid in preventing and alleviating problems that may adversely influence a lawyer's or student's performance.
+The state bar association of North Dakota may establish an assistance program for lawyers and for students attending the University of North Dakota School of Law to aid in preventing and alleviating problems that may adversely influence a lawyer's or student's performance.
 
 **Section 3. Lawyer Assistance Committee**
 
-A Lawyer Assistance Committee is established to oversee the operations of the lawyer assistance program established pursuant to this rule. The Committee shall be comprised of three members, including one lay member, appointed by the Board of Governors of the State Bar Association and three members, including one lay member, appointed by the Chief Justice. Of the members initially appointed and as determined by lot at the first meeting, two members will be appointed for one year, two members will be appointed for two years, and two members will be appointed for three years. Thereafter, each appointment is for a three year term. Each member is eligible for reappointment, but may not serve more than two consecutive terms. Each member serves until the member's successor is appointed. Each member is entitled to reimbursement by the member's appointing authority for actual expenses incurred in the performance of committee duties. The president of the State Bar Association, after consultation with the Chief Justice, shall appoint the committee chair, whose term as chair shall not exceed two years.
+A lawyer assistance committee is established to oversee the operations of the lawyer assistance program established under this rule. The committee will be comprised of three members, including one lay member, appointed by the board of governors of the state bar association and three members, including one lay member, appointed by the chief justice. Of the members initially appointed and as determined by lot at the first meeting, two members will be appointed for one year, two members will be appointed for two years, and two members will be appointed for three years. Thereafter, each appointment is for a three year term. Each member is eligible for reappointment, but may not serve more than two consecutive terms. Each member serves until the member's successor is appointed. Each member is entitled to reimbursement by the member's appointing authority for actual expenses incurred in the performance of committee duties. The president of the state bar association, after consultation with the chief justice, will appoint the committee chair, whose term as chair may not exceed two years.
 
 **Section 4. Confidentiality.**
 
