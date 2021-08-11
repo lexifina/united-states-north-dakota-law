@@ -2,48 +2,40 @@
 
 **Section 1. Creation.**
 
-This order establishes a Minority Justice Implementation Committee. Its purpose is to provide a means to implement the recommendations of the North Dakota Commission to Study Racial and Ethnic Bias in the Courts submitted to the Supreme Court in the Final Report of the Commission dated June 2012.
+This order establishes a minority justice implementation committee. Its purpose is to provide a means to implement the recommendations of the North Dakota commission to study racial and ethnic bias in the courts submitted to the supreme court in the final report of the commission dated June 2012.
 
 **Section 2. Membership.**
 
-The Chief Justice, in consultation with the chair of this committee, shall appoint a fourteen member committee. The following positions shall be appointed to the Committee with their consent: Executive Director of the North Dakota Indian Affairs Commission, Dean of the University of North Dakota School of Law or designee; Executive Director of the State Bar Association of North Dakota, Director of the Department of Corrections and Rehabilitation, State Court Administrator, Executive Director of Legal Services of North Dakota, Executive Director of the Commission on Legal Counsel for Indigent Defense, two District Judges, two attorneys and three members-at-large. The Chief Justice shall appoint the Committee chair. The Chief Justice shall appoint replacement members after consultation with the chair of this committee. Members who serve as attorneys, district judges and members-at-large shall serve three-year terms and may serve two consecutive three-year terms.
+The chief justice, in consultation with the chair of this committee, will appoint a 14-member committee. The following positions will be appointed to the committee with their consent: executive director of the North Dakota Indian affairs commission, dean of the University of North Dakota School of Law or designee; executive director of the state bar association of North Dakota, director of the department of corrections and rehabilitation, state court administrator, executive director of legal services of North Dakota, executive director of the commission on legal counsel for indigent defense, two district judges, two attorneys and three members-at-large. The chief justice will appoint the committee chair. The chief justice will appoint replacement members after consultation with the chair of this committee. Members who serve as attorneys, district judges and members-at-large will serve three-year terms and may serve two consecutive three-year terms.
 
 **Section 3. Duties.**
 
-The committee shall
+The committee will
 
-> A. Develop a detailed course of action to implement the recommendations of the Final Report of the North Dakota Commission to Study Racial and Ethnic Bias in the Courts, after review by the Supreme Court;
+> (a) Develop a detailed course of action to implement the recommendations of the final report of the North Dakota commission to study racial and ethnic bias in the courts, after review by the supreme court;
 
-> B. Monitor progress in the North Dakota court system of reducing racial and ethnic bias;
+> (b) Monitor progress in the North Dakota court system of reducing racial and ethnic bias;
 
-> C. Seek funding sources for the implementation of Commission recommendations;
+> (c) Seek funding sources for the implementation of commission recommendations;
 
-> D. Develop and coordinate initiatives designed to broaden access to and improve public understanding of the legal system including through partnerships with the bar, law school and community groups;
+> (d) Develop and coordinate initiatives designed to broaden access to and improve public understanding of the legal system including through partnerships with the bar, law school and community groups;
 
-> E. Devise methods for the public to communicate with the Committee concerns relating to perceived ethnic or racial bias in the North Dakota court system;
+> (e) Devise methods for the public to communicate with the committee concerns relating to perceived ethnic or racial bias in the North Dakota court system;
 
-> F. Recommend action beyond that set forth by the Commission and Supreme Court review where necessary to achieve the goals identified in the Final Report.
+> (f) Recommend action beyond that set forth by the commission and supreme court review where necessary to achieve the goals identified in the final report.
 
 **Section 4. Staffing.**
 
-Staffing for the Committee will be provided by the Office of the State Court Administrator.
+Staffing for the committee will be provided by the office of state court administrator.
 
 **Section 5. Report.**
 
-The Committee shall submit a progress report to the Chief Justice on an annual basis.
+The committee must submit a progress report to the chief justice on an annual basis.
 
 **Section 6. Expenses.**
 
-Committee expenses incurred by members are reimbursed by the Supreme Court.
+Committee expenses incurred by members are reimbursed by the supreme court.
 
 **Section 7. Effective Date.**
 
-This order is effective August 5, 2015, and remains in effect until further order of the Court.
-
-The Supreme Court of the State of North Dakota convened this 5th day of August, with the Honorable Gerald W. VandeWalle, Chief Justice, and the Honorable Dale V. Sandstrom, the Honorable Carol Ronning Kapsner, the Honorable Daniel J. Crothers, and the Honorable Lisa Fair McEvers, Justices, directing the Clerk of the Supreme Court to enter the above order.
-
- Penny Miller
- Clerk
- North Dakota Supreme Court
-
-Reference: Supreme Court No. 20150321
+This order is effective August 5, 2015, and remains in effect until further order of the court.
