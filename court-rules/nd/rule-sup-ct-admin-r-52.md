@@ -6,15 +6,15 @@ This rule provides a framework for the use of contemporaneous audio or audiovisu
 
 **Section 2. In General.**
 
-> (A) Subject to the limitations in Sections 3, 4 and 5, a district or municipal court may conduct a proceeding by reliable electronic means on its own motion or on a party's motion.
+> (a) Subject to the limitations in sections 3, 4 and 5, a district or municipal court may conduct a proceeding by reliable electronic means on its own motion or on a party's motion.
 
-> (B) A party wishing to use reliable electronic means must obtain prior approval from the court after providing notice to other parties.
+> (b) A party wishing to use reliable electronic means must obtain prior approval from the court after providing notice to other parties.
 
-> (C) Parties must coordinate approved reliable electronic means proceedings with the court to facilitate scheduling and ensure equipment compatibility.
+> (c) Parties must coordinate approved reliable electronic means proceedings with the court to facilitate scheduling and ensure equipment compatibility.
 
-> (D) Each site where reliable electronic means are used in a court proceeding must provide equipment or facilities for confidential attorney-client communication.
+> (d) Each site where reliable electronic means are used in a court proceeding must provide equipment or facilities for confidential attorney-client communication.
 
-> (E) A method for electronic transmission of documents must be available at each site where reliable electronic means are used in a court proceeding for use in conjunction with the proceeding.
+> (e) A method for electronic transmission of documents must be available at each site where reliable electronic means are used in a court proceeding for use in conjunction with the proceeding.
 
 **Section 3. Civil Action.**
 
@@ -22,9 +22,9 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 **Section 4. Criminal Action.**
 
-> (A) In a criminal action, a district or municipal court may conduct a hearing, conference, or other proceeding by reliable electronic means, except as otherwise provided in Section 4 (B).
+> (a) In a criminal action, a district or municipal court may conduct a hearing, conference, or other proceeding by reliable electronic means, except as otherwise provided in subsection 4(b).
 
-> (B) Exceptions.
+> (b) Exceptions.
 
 > > (1) A defendant may not plead guilty nor be sentenced by reliable electronic means unless the parties consent.
 
@@ -32,27 +32,27 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 > > (3) An attorney for a defendant must be present at the site where the defendant is located unless the attorney's participation by reliable electronic means from another location is approved by the court with the consent of the defendant. In a guilty plea proceeding, the court may not allow the defendant's attorney to participate from a site separate from the defendant unless:
 
-> > > (a) the court makes a finding on the record that the attorney's participation from the separate site is necessary;
+> > > (A) the court makes a finding on the record that the attorney's participation from the separate site is necessary;
 
-> > > (b) the court confirms on the record that the defendant has knowingly and voluntarily consented to the attorney's participation from a separate site; and
+> > > (B) the court confirms on the record that the defendant has knowingly and voluntarily consented to the attorney's participation from a separate site; and
 
-> > > (c) the court allows confidential attorney-client communication, if requested.
+> > > (C) the court allows confidential attorney-client communication, if requested.
 
 **Section 5. Revocation of Probation Proceedings for Out of State Offenders.**
 
-> (A) When a petition for revocation of probation has been issued for a probationer who is in another state and who has been sentenced by a court having jurisdiction in the other state to a period of incarceration, a North Dakota district court may conduct the revocation of probation hearing by reliable electronic means. Before a district court may conduct a revocation of probation hearing by reliable electronic means for a probationer serving a sentence of incarceration in another state, the district court shall:
+> (a) When a petition for revocation of probation has been issued for a probationer who is in another state and who has been sentenced by a court having jurisdiction in the other state to a period of incarceration, a North Dakota district court may conduct the revocation of probation hearing by reliable electronic means. Before a district court may conduct a revocation of probation hearing by reliable electronic means for a probationer serving a sentence of incarceration in another state, the district court must:
 
-> > (1) confirm on the record that the probationer has knowingly and voluntarily consented to a revocation of probation hearing by reliable electronic means; and
+> > (1) confirm on the record that the probationer has knowingly and voluntarily consented to a revocation of probation hearing by reliable electronic means;
 
 > > (2) confirm on the record that the probationer has knowingly and voluntarily consented to the probationer's attorney's representation from a site separate from the probationer; and
 
 > > (3) allow the probationer opportunity for confidential attorney-client representation.
 
-> (B) If the district court orders probation be revoked, the district court shall state on the record whether the period of incarceration imposed by the other state fully or partially satisfies the sentence imposed by the district court.
+> (b) If the district court orders probation be revoked, the district court must state on the record whether the period of incarceration imposed by the other state fully or partially satisfies the sentence imposed by the district court.
 
 **Section 6. Mental Health Proceeding.**
 
-> (A) In a mental health proceeding, a district court may conduct a proceeding by reliable electronic means and allow the following persons to appear or present testimony:
+> (a) In a mental health proceeding, a district court may conduct a proceeding by reliable electronic means and allow the following persons to appear or present testimony:
 
 > > (1) the respondent or patient;
 
@@ -60,22 +60,22 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 > > (3) legal counsel for a party.
 
-> (B) Notice, Objection, and Waiver.
+> (b) Notice, Objection, and Waiver.
 
 > > (1) Notice. Before holding any mental health proceeding by reliable electronic means, the court must give notice to the petitioner and the respondent. The notice must:
 
-> > > (a) advise the parties of their right to object to the use of reliable electronic means;
+> > > (A) advise the parties of their right to object to the use of reliable electronic means;
 
-> > > (b) inform the respondent that the proceedings may be recorded on video and that, if there is an appeal, the video recording may be made part of the appendix on appeal and is part of the record on appeal.
+> > > (B) inform the respondent that the proceedings may be recorded on video and that, if there is an appeal, the video recording may be made part of the appendix on appeal and is part of the record on appeal.
 
 > > (2) Objection.
 
-> > > (a) Reliable electronic means may not be used in a mental health proceeding if any party objects. The respondent must be given the opportunity to consult with an attorney about the right to object to the use of reliable electronic means.
+> > > (A) Reliable electronic means may not be used in a mental health proceeding if any party objects. The respondent must be given the opportunity to consult with an attorney about the right to object to the use of reliable electronic means.
 
-> > > (b) If the respondent fails to make an objection or fails to make a timely objection to the use of reliable electronic means, the court may nevertheless continue the proceeding for good cause.
+> > > (B) If the respondent fails to make an objection or fails to make a timely objection to the use of reliable electronic means, the court may nevertheless continue the proceeding for good cause.
 
-> > > (c) If the proceeding is continued, the respondent will continue to be held at the facility where the respondent was receiving treatment or, at the choice of the treatment provider in a less restrictive setting, until a face-to-face hearing can be completed.
+> > > (C) If the proceeding is continued, the respondent will continue to be held at the facility where the respondent was receiving treatment or, at the choice of the treatment provider in a less restrictive setting, until a face-to-face hearing can be completed.
 
-> > > (d) A face-to-face hearing must be scheduled to occur within four days, exclusive of weekends and holidays, of the date the objection was made, unless good cause is shown for holding it at a later time.
+> > > (D) A face-to-face hearing must be scheduled to occur within four days, exclusive of weekends and holidays, of the date the objection was made, unless good cause is shown for holding it at a later time.
 
-> > (3) Waiver. Upon mutual consent of the parties, and with the approval of the court, notice requirements in a mental health proceeding may be waived to allow for the conduct of proceedings without prior notice or with notice that does not conform to Section 5 (B) (1).
+> > (3) Waiver. Upon mutual consent of the parties, and with the approval of the court, notice requirements in a mental health proceeding may be waived to allow for the conduct of proceedings without prior notice or with notice that does not conform to subsection 5(b)(1).
