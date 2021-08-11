@@ -6,7 +6,7 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 
 **Section 2. Definition.**
 
-> (a) Litigation means any civil or disciplinary action or proceeding, including any appeal from an administrative agency, any review of a referee order by the district court, and any appeal to the Supreme Court.
+> (a) Litigation means any civil or disciplinary action or proceeding, including any appeal from an administrative agency, any review of a referee order by the district court, and any appeal to the supreme court.
 
 > (b) Vexatious litigant means a person who habitually, persistently, and without reasonable grounds engages in conduct that:
 
@@ -52,15 +52,15 @@ If the presiding judge finds that there is a basis to conclude that a person is 
 
 **Section 6. Appeal.**
 
-A pre-filing order entered by a presiding judge designating a person as a vexatious litigant may be appealed to the Supreme Court under N.D.C.C. § 28-27-02 and N.D.R.App.P. 4.
+A pre-filing order entered by a presiding judge designating a person as a vexatious litigant may be appealed to the supreme court under N.D.C.C. § 28-27-02 and N.D.R.App.P. 4.
 
 **Section 7. Supreme Court Order.**
 
-The Supreme Court may, on the Court's own motion or the motion of any party to an appeal, enter a pre-filing order prohibiting a vexatious litigant from filing any new litigation in the courts of this state as a self-represented party without first obtaining leave of a judge of the court where the litigation is proposed to be filed. If the Supreme Court finds that there is a basis to conclude that a person is a vexatious litigant and that a pre-filing order should be issued, the Court must issue a proposed pre-filing order along with the proposed findings supporting the issuance of the pre-filing order. The person who would be designated as a vexatious litigant in the proposed order will have 14 days to file a written response to the proposed order and findings. If no response is filed within 14 days, or if the Supreme Court concludes following a response and any subsequent hearing that there is a basis for issuing the order, the pre-filing order may be issued.
+The supreme court may, on the court's own motion or the motion of any party to an appeal, enter a pre-filing order prohibiting a vexatious litigant from filing any new litigation in the courts of this state as a self-represented party without first obtaining leave of a judge of the court where the litigation is proposed to be filed. If the supreme court finds that there is a basis to conclude that a person is a vexatious litigant and that a pre-filing order should be issued, the court must issue a proposed pre-filing order along with the proposed findings supporting the issuance of the pre-filing order. The person who would be designated as a vexatious litigant in the proposed order will have 14 days to file a written response to the proposed order and findings. If no response is filed within 14 days, or if the supreme court concludes following a response and any subsequent hearing that there is a basis for issuing the order, the pre-filing order may be issued.
 
 **Section 8. Sanctions; New Litigation.**
 
-> (a) Disobedience of a pre-filing order entered pursuant to this rule may be punished as a contempt of court.
+> (a) Disobedience of a pre-filing order entered under this rule may be punished as a contempt of court.
 
 > (b) A judge may permit the filing in the courts of this state of new litigation or any documents in existing litigation by a vexatious litigant subject to a pre-filing order only if it appears that the litigation or document has merit and has not been filed for the purpose of harassment or delay.
 
@@ -68,8 +68,8 @@ The Supreme Court may, on the Court's own motion or the motion of any party to a
 
 **Section 9. Roster.**
 
-The clerk of court must provide a copy of any pre-filing order issued under this rule to the State Court Administrator, who will maintain a list of vexatious litigants subject to pre-filing orders.
+The clerk of court must provide a copy of any pre-filing order issued under this rule to the state court administrator, who will maintain a list of vexatious litigants subject to pre-filing orders.
 
-Section 10. Effect of Pre-filing Order.
+**Section 10. Effect of Pre-filing Order.**
 
-A pre-filing order entered under this rule supercedes any other order limiting or enjoining a person's ability to file or serve papers or pleadings in any North Dakota State court litigation.
+A pre-filing order entered under this rule supercedes any other order limiting or enjoining a person's ability to file or serve papers or pleadings in any North Dakota state court litigation.
