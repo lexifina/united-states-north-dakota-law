@@ -2,27 +2,27 @@
 
 **Section 1. Authority.**
 
-Under N.D. Const. Art. VI, § 3, and consistent with N.D.C.C. §§ 27-01-01 and 27-02-05.1, the Supreme Court hereby adopts the following Administrative Rule relating to minimum standards for municipal courts in North Dakota (N.D.C.C. ch. 40-18, NDCC).
+Under N.D. Const. Art. VI, § 3, and consistent with N.D.C.C. §§ 27-01-01 and 27-02-05.1, the supreme court this rule relating to minimum standards for municipal courts in North Dakota (N.D.C.C. ch. 40-18, NDCC).
 
 **Section 2. Statement of Policy.**
 
-It is the policy of the North Dakota Judicial System to provide minimum standards and greater uniformity in municipal court services in North Dakota in order to protect the independence of municipal court judges in their decisions in individual cases.
+It is the policy of the North Dakota judicial system to provide minimum standards and greater uniformity in municipal court services in North Dakota in order to protect the independence of municipal court judges in their decisions in individual cases.
 
 **Section 3. Mandatory Minimum Standards.**
 
-> A. Each municipality in which a municipal court is established shall ensure the court has access to current versions of the following:
+> (a) Each municipality in which a municipal court is established must ensure the court has access to current versions of the following:
 
-> > a. A complete set of properly legislated municipal ordinances.
+> > (1) A complete set of properly legislated municipal ordinances.
 
-> > b. The North Dakota Code of Judicial Conduct.
+> > (2) The North Dakota Code of Judicial Conduct.
 
-> > c. The North Dakota Rules of Criminal Procedure.
+> > (3) The North Dakota Rules of Criminal Procedure.
 
-> > d. The North Dakota Municipal Court Benchbook.
+> > (4) The North Dakota Municipal Court Benchbook.
 
-> > e. North Dakota Century Code Chapter 39-08, Chapter 40-18, and Title 12.1.
+> > (5) North Dakota Century Code Chapter 39-08, Chapter 40-18, and Title 12.1.
 
-> B. Each municipality shall provide the municipal court judge with access to a formal courtroom or a space clearly designated as a courtroom. Each courtroom must be furnished with at least the following:
+> (b) Each municipality mustprovide the municipal court judge with access to a formal courtroom or a space clearly designated as a courtroom. Each courtroom must be furnished with at least the following:
 
 > > (1) One judge's desk.
 
@@ -50,7 +50,7 @@ It is the policy of the North Dakota Judicial System to provide minimum standard
 
 The following minimum standards are strongly recommended for all municipal courts:
 
-> a. *Judge Compensation.* Each municipality should provide judicial compensation which is not less than the following standards:
+> (a) *Judge Compensation.* Each municipality should provide judicial compensation which is not less than the following standards:
 City by Population Size
 MinimumAnnualSalary
 MinimumMonthlySalary
@@ -75,17 +75,17 @@ Cities Below 1,500 Population
 $2,064
 $172
 
-> b. *Support Clerk Services.* Each municipality should provide the municipal court judge in a city over 10,000 population with the assistance of one full-time, separately compensated, clerk of municipal court.
+> (b) *Support Clerk Services.* Each municipality should provide the municipal court judge in a city over 10,000 population with the assistance of one full-time, separately compensated, clerk of municipal court.
 
-> c. *Prosecution Services.* Each municipality should provide for prosecution of each contested case by a city attorney in municipal court.
+> (c) *Prosecution Services.* Each municipality should provide for prosecution of each contested case by a city attorney in municipal court.
 
-> d. *Bail Bond Procedure.* Each municipal court judge should prepare a written bail schedule and procedure which shall be publicly posted in the courtroom and in the police department.
+> (d) *Bail Bond Procedure.* Each municipal court judge should prepare a written bail schedule and procedure which must be publicly posted in the courtroom and in the police department.
 
-> e. *Judicial Robe.* If requested by the municipal court judge, each municipality should furnish the municipal court judge with a judicial robe which is suitable to identify and enhance the dignity of court proceedings.
+> (e) *Judicial Robe.* If requested by the municipal court judge, each municipality should furnish the municipal court judge with a judicial robe which is suitable to identify and enhance the dignity of court proceedings.
 
-> f. *Standardized Forms and Record Keeping.* Each municipality should provide the municipal court judge with court forms and record keeping equipment and supplies as identified by the State Court Administrator.
+> (f) *Standardized Forms and Record Keeping.* Each municipality should provide the municipal court judge with court forms and record keeping equipment and supplies as identified by the state court administrator.
 
-> g. *Municipal Court Budgets.* Each municipality should provide the municipal court judge with a separate municipal court budget. The municipal court budget should include appropriate funds for the following:
+> (g) *Municipal Court Budgets.* Each municipality should provide the municipal court judge with a separate municipal court budget. The municipal court budget should include appropriate funds for the following:
 
 > > (1) Judge compensation.
 
@@ -103,10 +103,10 @@ $172
 
 > > (8) Telephone expenses.
 
-Section 5. Continuing Education of Municipal Court Judges.
+**Section 5. Continuing Education of Municipal Court Judges.**
 
-Each municipality shall provide reimbursement of travel and lodging expenses for municipal court judges and alternate municipal court judges to attend training programs provided by the Judicial Branch Education Commission in accordance with N.D. Sup. Ct. Admin. R. 36 and N.D.C.C.§40-18-22.
+Each municipality must provide reimbursement of travel and lodging expenses for municipal court judges and alternate municipal court judges to attend training programs provided by the judicial branch education commission in accordance with N.D. Sup. Ct. Admin. R. 36 and N.D.C.C.§40-18-22.
 
 **Section 6. Certification of Compliance.**
 
-Before January 1 of each year, the judge of each municipal court shall certify to the State Court Administrator that the municipal court meets the minimum standards in Section 3 and has made its best efforts, in cooperation with city government, to meet the minimum standards in Section 4. A municipal judge should not hold court until compliance with this certification requirement has been met.
+Before January 1 of each year, the judge of each municipal court must certify to the state court administrator that the municipal court meets the minimum standards in section 3 and has made its best efforts, in cooperation with city government, to meet the minimum standards in section 4. A municipal judge should not hold court until compliance with this certification requirement has been met.
