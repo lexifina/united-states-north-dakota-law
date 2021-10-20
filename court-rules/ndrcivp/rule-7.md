@@ -22,7 +22,7 @@
 
 > > (A) be in writing, unless made during a hearing or trial;
 
-> > (B) state with particularity the grounds for seeking the order,
+> > (B) state with particularity the grounds for seeking the order; and
 
 > > (C) state the relief sought.
 
