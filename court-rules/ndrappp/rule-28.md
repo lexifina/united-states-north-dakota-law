@@ -40,7 +40,7 @@
 
 **(e) References to Parties.**  Except as required under Rule 14, counsel should use the parties' actual names or the designations used in the lower court or agency proceeding, or such descriptive terms as "the employee," "the injured person," "the taxpayer," "the purchaser."
 
-**(f) References to the Record.** References to the parts of the record contained in the appendix filed with the appellant's brief must be to the pages of the appendix. If the appendix is prepared after the briefs are filed or if references are made in the briefs to parts of the record not reproduced in the appendix, the references must be to the docket number of that part of the record. A party referring to evidence for which admissibility is in controversy must cite the pages of the appendix or of the transcript at which the evidence was identified, offered, and received or rejected.
+**(f) References to the Record.** References to the record must be made as provided by Rule 30.
 
 **(g) Reproduction of Statutes, Rules, Regulations, and Other Sources.** If the court's determination of the issues presented requires the study of statutes, rules, regulations, etc., the relevant parts must be set out in the brief or in an addendum at the end of the brief.
 
