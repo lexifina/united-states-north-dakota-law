@@ -12,10 +12,12 @@
 
 > (5) the order of an administrative agency is supported by a preponderance of the evidence;
 
-> (6) the summary judgment, directed verdict, or judgment on the pleadings is supported by the record; or,
+> (6) the summary judgment, directed verdict, or judgment on the pleadings is supported by the record;
 
-> (7) a previous controlling appellate decision is dispositive of the appeal.
+> (7) a previous controlling appellate decision is dispositive of the appeal; or
 
-The court may affirm by an opinion citing this rule and indicating which one or more of the above criteria apply and, for Rule 35.1(a)(7), citing any previous controlling appellate decision. The opinion may be in the following form: "Affirmed under N.D.R.App.P. 35.1(a) (1), (2), (3), (4), (5), (6), or (7)."
+> (8) the appellant’s brief does not meet minimum requirements.
+
+The court may affirm by an opinion citing this rule and indicating which one or more of the above criteria apply and, for Rule 35.1(a)(7), citing any previous controlling appellate decision. The opinion may be in the following form: "Affirmed under N.D.R.App.P. 35.1(a) (1), (2), (3), (4), (5), (6), (7) or (8)."
 
 **(b) Reversal by Summary Opinion.** In any case in which the court determines after argument, unless waived, that a previous controlling appellate decision is dispositive of the appeal, the court may reverse by an opinion citing this rule and the controlling appellate decision.
