@@ -18,12 +18,16 @@
 
 > (3) Exceptions for a Witness. Evidence of a witness's character may be admitted under Rules 607, 608, and 609.
 
-**(b) Crimes, Wrongs, or Other Acts.**
+**(b) Other Crimes, Wrongs, or Acts.**
 
-> (1) Prohibited Uses. Evidence of a crime, wrong, or other act is not admissible to prove a person's character in order to show that on a particular occasion the person acted in accordance with the character.
+> (1) Prohibited Uses. Evidence of any other crime, wrong, or act is not admissible to prove a person's character in order to show that on a particular occasion the person acted in accordance with the character.
 
-> (2) Permitted Uses; Notice in a Criminal Case. This evidence may be admissible for another purpose, such as proving motive, opportunity, intent, preparation, plan, knowledge, identity, absence of mistake, or lack of accident. The prosecutor must:
+> (2) Permitted Uses. This evidence may be admissible for another purpose, such as proving motive, opportunity, intent, preparation, plan, knowledge, identity, absence of mistake, or lack of accident.
 
-> > (A) provide reasonable notice of the general nature of any such evidence that the prosecutor intends to offer at trial; and
+> (3) Notice in a Criminal Case. In a criminal case, the prosecutor must:
 
-> > (B) do so before trial or during trial if the court, for good cause, excuses lack of pretrial notice.
+> > (A) provide reasonable notice of any such evidence that the prosecutor intends to offer at trial, so that the defendant has a fair opportunity to meet it;
+
+> > (B) articulate in the notice the permitted purpose for which the prosecutor intends to offer the evidence and the reasoning that supports the purpose; and
+
+> > (C) do so in writing before trial or in any form during trial if the court, for good cause, excuses lack of pretrial notice.
