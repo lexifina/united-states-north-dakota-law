@@ -28,7 +28,7 @@ In a civil action, a district or municipal court may conduct a hearing, conferen
 
 > > (1) A defendant may not plead guilty nor be sentenced by reliable electronic means unless the parties consent.
 
-> > (2) Except when otherwise allowed by rule or law, a witness may not testify by reliable electronic means unless the defendant knowingly and voluntarily waives the right to have the witness testify in person.
+> > (2) Except when otherwise allowed by rule or law, a witness may not testify at trial by reliable electronic means unless the defendant knowingly and voluntarily waives the right to have the witness testify in person.
 
 > > (3) An attorney for a defendant must be present at the site where the defendant is located unless the attorney's participation by reliable electronic means from another location is approved by the court with the consent of the defendant. In a guilty plea proceeding, the court may not allow the defendant's attorney to participate from a site separate from the defendant unless:
 
