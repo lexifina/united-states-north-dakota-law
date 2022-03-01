@@ -2,7 +2,7 @@
 
 (a) Petition, Filing, and Service.
 
-> (1) A party seeking a writ must file a petition with the clerk of the supreme court and serve the petition on all parties to the proceeding in the district court. The party must also provide a copy to the district court judge.
+> (1) A party seeking a writ must file a petition with the clerk of the supreme court and serve the petition on all parties to the proceeding in the district court.  If requesting supervision, the party must also provide a copy to the district court judge.
 
 > (2) The petition must state:
 
@@ -14,11 +14,11 @@
 
 > > (D) the reasons why a writ should issue.
 
-> (3) The petition must be accompanied by a copy of any order or opinion and other parts of the record that are necessary to understand the matters set forth in the petition.
+> (3) The petition must be accompanied by supporting documents. Supporting documents include any order or opinion, parts of the record, or other documents necessary to understand the matters set forth in the petition.
 
 > > (A) If a petition is supported by briefs, declarations, or other documents, they must be served and filed with the petition.
 
-> > (B) Supporting documents must be contained in a separately bound appendix in the format specified in Rule 25, Rule 30(d) and Rule 32(b).
+> > (B) Supporting documents must be attached to the petition as exhibits. Any party may refer to an exhibit by setting forth in parentheses the capital letter “E” followed by the page number of the item in the petition followed by a colon and the specific line or paragraph where the information referred to is located, for example (E6:12:¶3).
 
 (b) Action; Response to Petition; Briefs.
 
