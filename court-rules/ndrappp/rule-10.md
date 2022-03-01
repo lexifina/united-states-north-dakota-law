@@ -12,11 +12,11 @@
 
 > (1) Appellant's Duty to Order. If an appeal is taken in a case in which an evidentiary hearing was held, the appellant must order a transcript of the proceedings as follows:
 
-> > (A) an electronic copy of the transcript in portable document format (PDF) must be ordered for the supreme court;
+> > (A) an electronic copy of the transcript in portable document format (PDF) for filing with the district court as part of the record;
 
-> > (B) one copy of the transcript must be ordered for each self-represented party and each party separately represented;
+> > (B) one copy of the transcript for each self-represented party and each party separately represented;
 
-> > (C) a complete transcript must be ordered, unless a stipulation is obtained from all affected parties specifying the portions that are not required for the purposes of the appeal;
+> > (C) a complete transcript, unless a stipulation is obtained from all affected parties specifying the portions that are not required for the purposes of the appeal;
 
 > > (D) a transcript of any record of jury voir dire is not required, unless specifically requested by a party; and
 
@@ -38,7 +38,7 @@
 
 (c) Preparation of Transcript.
 
-> (1) Time for Furnishing Transcript. Within 60 days after the date the order for transcript is electronically transmitted by the clerk of district court, the person preparing the transcript must complete the transcript and file it electronically with the clerk of the supreme court in portable document format (PDF) unless an extension of time is received under subdivision (d). In expedited appeals, when a transcript is ordered, the person preparing the transcript must promptly complete the transcript and file it electronically with the clerk of the supreme court unless otherwise directed by the supreme court.
+> (1) Time for Furnishing Transcript. Within 60 days after the date the order for transcript is electronically transmitted by the clerk of district court, the person preparing the transcript must complete the transcript and file it electronically with the clerk of district court in portable document format (PDF) unless an extension of time is received under subdivision (d). In expedited appeals, when a transcript is ordered, the person preparing the transcript must promptly complete the transcript and file it electronically with the clerk of the supreme court unless otherwise directed by the supreme court.
 
 > (2) Submission of Transcript.
 
@@ -48,7 +48,7 @@
 
 > > > (ii) proof of service of the transcript must be filed by electronic means with the clerk of the supreme court; and
 
-> > > (iii) an electronic copy of the transcript in portable document format (PDF) must be electronically transmitted to the clerk of the supreme court. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
+> > > (iii) an electronic copy of the transcript in portable document format (PDF) must be filed with the district court as part of the record. All electronic transcripts must contain in a single file all the information contained in the paper transcript, including the cover, table of contents, and certifications, in the same order as in the paper transcript. The electronic transcript must include fixed line number and page numbers corresponding to those in the paper transcript.
 
 > > (B) In an appeal of the determination of an administrative agency, the agency must file an electronic copy of the transcript in portable document format (PDF) or electronically transmit the transcript to the clerk of the supreme court unless the agency certifies the transcript was not prepared on a computer or word processor.
 
@@ -78,15 +78,15 @@
 
 > (5) each question and answer must begin on a new line;
 
-> (6) an indentation for a new speaker or paragraph may not be more than 10 spaces fromthe left margin;
+> (6) an indentation for a new speaker or paragraph may not be more than 10 spaces from the left margin;
 
 > (7) each volume must be indexed as to every witness and exhibit;
 
 > (8) each page must be numbered consecutively;
 
-> (9) the accuracy of the transcript must be certified by the person preparing thetranscript.
+> (9) the accuracy of the transcript must be certified by the person preparing the transcript.
 
-(f) Statement of Evidence When Proceedings Not Recorded or When Transcript Unavailable. If a transcript of a hearing or trial is unavailable, the appellant may prepare a statement of the evidence or proceedings from the best available means, including the appellant's recollection. The statement must be served on the appellee, who may serve objections or proposed amendmentswithin 14 days after being served. The statement and any objections or proposed amendments must then be filed with the district court for settlement and approval. As settled and approved, the statement must be filed with the clerk of the supreme court by the appellant within 60 days after the notice of appeal is filed.
+(f) Statement of Evidence When Proceedings Not Recorded or When Transcript Unavailable. If a transcript of a hearing or trial is unavailable, the appellant may prepare a statement of the evidence or proceedings from the best available means, including the appellant's recollection. The statement must be served on the appellee, who may serve objections or proposed amendments within 14 days after being served. The statement and any objections or proposed amendments must then be filed with the district court for settlement and approval. As settled and approved, the statement must be filed with the clerk of the supreme court by the appellant within 60 days after the notice of appeal is filed.
 
 (g) Agreed Statement as Record on Appeal. In place of the record on appeal as defined in subdivision (a) , the parties may prepare, sign, and file with the district court  a statement of the case showing how the issues presented by the appeal arose and were decided in the district court. The statement must set forth only those facts averred and proved or sought to be proved that are essential to the supreme court's resolution of the issues. If the statement is truthful, it, together with any additions that the district court may consider necessary to a full presentation of the issues on appeal, must be approved by the district court and must then be certified to the supreme court as the record on appeal. The clerk of district court must then file the statement with the supreme court within the time provided by Rule 11.
 
