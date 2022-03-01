@@ -4,7 +4,7 @@
 
 > (1) Prospective Jurors. When a 12-person jury is to be impaneled, the court must call for examination not more than the number of prospective jurors that equals the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties, unless otherwise stipulated by the parties and approved by the court. When a six-person jury is to be impaneled, the court may call for examination a number of prospective jurors equal to the number of jurors necessary for the jury plus the number of peremptory challenges available to the parties. If, after the parties have exercised their challenges, there are more jurors than required by Rule 23, the excess jurors must be excused in the inverse order in which they were called.
 
-> (2) Examination. The court must permit the defendant or the defendant's attorney and the prosecuting attorney to participate in the examination of prospective jurors. The court may allow individual examination of prospective jurors in chambers.
+> (2) Examination. The court must permit the defendant or the defendant's attorney and the prosecuting attorney to participate in the examination of prospective jurors. The court may allow individual examination of prospective jurors in chambers or a closed courtroom for a compelling reason after applying and announcing on the record the factors establishing the overriding interest for courtroom closure.
 
 **(b) Challenges.**
 
