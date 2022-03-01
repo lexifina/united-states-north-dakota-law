@@ -8,25 +8,23 @@
 
 > > **(A) In general.** Filing may be accomplished by mail or delivery addressed to the clerk or by electronic means as provided in these rules, but filing is not timely unless the clerk receives the documents within the time fixed for filing. If a document submitted for filing is rejected, the time for filing is tolled from the time of submission to the time the rejection notice is sent. A corrected document will be considered timely filed if submitted and served within three days after the notice of rejection is sent.
 
-> > **(B) Brief, appendix, transcript or petition for rehearing.** A brief, appendix, transcript, or petition for rehearing is considered filed on the day of electronic filing, or mailing or deposit with a third-party commercial carrier.
+> > **(B) Brief, transcript or petition for rehearing.** A brief, transcript, or petition for rehearing is considered filed on the day of electronic filing, or mailing or deposit with a third-party commercial carrier.
 
 > > **(C) Electronic filing.** Documents must be filed by electronic means to the extent provided and under procedures established in these rules. Self-represented litigants and prisoners are exempt from the electronic filing requirement and may file paper documents in person, by mail, or by third party commercial carrier. A document filed by electronic means in compliance with these rules constitutes a written document for the purpose of applying these rules.
 
-> > > **(i)** Documents, except an appendix, may be filed electronically with the clerk of the supreme court by facsimile only if e-mail submission is not possible.
+> > > **(i)** Documents may be filed electronically with the clerk of the supreme court by facsimile only if e-mail submission is not possible.
 
 > > > **(ii)** The typed attorney or party name or facsimile signature on a document filed electronically has the same effect as an original manually affixed signature.
 
 > > > **(iii)** A document in compliance with these rules and submitted electronically to the clerk of the supreme court by 11:59 p.m. Bismarck, North Dakota, time is considered filed on the date submitted. Upon receiving an electronic document, the clerk of the supreme court will issue an e-mail confirmation that the document has been received.
 
-> > > **(iv)** A party filing a document electronically must pay a surcharge for internal reproduction of the document by the supreme court if the party files a motion in excess of 20 pages in length -- including attachments, exhibits or appendices -- or an appendix in excess of 100 pages in length. The surcharge is $ 0.50 per page for each page in excess of the limit.
+> > > **(iv)** A party filing a document electronically must pay a surcharge for internal reproduction of the document by the supreme court if the party files a motion in excess of 20 pages in length, including attachments or exhibits. The surcharge is $ 0.50 per page for each page in excess of the limit.
 
 > **(3) Electronic Document Formats.** All documents submitted to the court in electronic form must be in approved word processing format or portable document format (PDF). Documents filed in PDF format must be directly converted from a word processing file, rather than scanned if possible. Documents or parts of documents not available in electronic form may be converted to PDF from scanned images. To the extent practicable, PDF documents converted from scanned images should be text-searchable. Electronically filed documents may not be locked, password protected, or contain embedded files or scripts.
 
 > > **(A)** Approved word processing formats for documents submitted in electronic form are WordPerfect, Word, and ASCII. Parties must obtain permission from the clerk of the supreme court in advance if they seek to submit documents in another word processing format.
 
 > > **(B)** Hard page breaks must separate the cover, table of contents, table of cases, and body of approved word processing format briefs.
-
-> > **(C)** An appendix may be filed electronically in portable document format (PDF). Except for limited excerpts showing a court's reasoning, district court transcripts that have been filed electronically with the supreme court may not be included in an appendix filed electronically.
 
 > **(4) Filing Motion with Justice.** If a motion requests relief that may be granted by a single justice, the justice may receive the motion for filing; the justice must note the filing date on the motion and give it to the clerk.
 
