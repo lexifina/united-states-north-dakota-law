@@ -38,19 +38,7 @@
 
 > > **(B) Page Limit for N.D.R.Civ.P. 54(b) Certification.** An argument on the appropriateness of [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md) certification may not exceed 5 pages. Page limits for [Rule 54(b) ](../ndrcivp/rule-54.md)certification are in addition to the limits set forth in (7)(A).
 
-**(b) Form of an Appendix.** An appendix must comply with [Rule 25 ](rule-25.md)and paragraphs (a) (1), (2), (3), and (4), with the following exceptions:
-
-> (1) the cover of a separately bound appendix must be white;
-
-> (2) an appendix may include a legible photocopy of any document found in the record;
-
-> (3) pages in the appendix must be consecutively numbered beginning on the cover page with the arabic number 1;
-
-> (4) an appendix may be prepared with double sided pages.
-
-The appendix must be 8 ½ by 11 inches in size. Documents of a size other than 8 ½ by 11 inches may be included in the appendix but must be folded or placed in a file or folder within the 8 ½ by 11 inch appendix.
-
-**(c) Form of Other Documents.**
+**(b) Form of Other Documents.**
 
 > **(1)** All paragraphs must be numbered in documents filed with the court except for exhibits, documents prepared before the action was commenced, or documents not prepared by the parties or court. Reference to material in any document that contains paragraph numbers must be to the paragraph number.
 
@@ -64,6 +52,6 @@ The appendix must be 8 ½ by 11 inches in size. Documents of a size other than 8
 
 > > (B) Paragraph (a) (8) does not apply.
 
-**(d) Non-compliance.** Documents not in compliance with this rule will not be filed.
+**(c) Non-compliance.** Documents not in compliance with this rule will not be filed.
 
-**(e) Certificate of Compliance.** A brief must include a certificate by the attorney, or a self-represented party, that the document complies with the page limitation. The person preparing the certificate must rely on the page count of the filed electronic document. The certificate must state the number of pages in the document. An inaccurate certification may subject the filer to sanctions.
+**(d) Certificate of Compliance.** A brief must include a certificate by the attorney, or a self-represented party, that the document complies with the page limitation. The person preparing the certificate must rely on the page count of the filed electronic document. The certificate must state the number of pages in the document. An inaccurate certification may subject the filer to sanctions.
