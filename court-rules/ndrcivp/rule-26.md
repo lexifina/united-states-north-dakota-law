@@ -74,7 +74,7 @@ a summary of the grounds for each opinion;
 
 > > > (i) expressly make the claim; and
 
-> > > (ii) describe the nature of the documents, communications, or tangible things not produced or disclosed, and do so in a matter that, without revealing information itself privileged or protected, will enable other parties to assess the claim.
+> > > (ii) describe the nature of the documents, communications, or tangible things not produced or disclosed, and do so in a manner that, without revealing information itself privileged or protected, will enable other parties to assess the claim.
 
 > > (B) Information Produced. If information is produced in discovery that is subject to a claim of privilege or of protection as trial-preparation material, the party making the claim may notify any party that received the information of the claim and the basis for it. After being notified, a receiving party must promptly return, sequester, or destroy the specified information and any copies it has and may not use or disclose the information until the claim is resolved. A receiving party may promptly present the information to the court under seal for determination of the claim. If the receiving party disclosed the information before being notified, it must take reasonable steps to retrieve it. The producing party must preserve the information until the claim is resolved.
 
