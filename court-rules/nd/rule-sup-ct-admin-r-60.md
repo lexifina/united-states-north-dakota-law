@@ -14,7 +14,7 @@
 
 > **(c) Chair.** The chief justice will appoint a chair from among the members of the committee.
 
-> **(d) Terms.** Committee members serve for a term of three years beginning January 1, 2019. Members are limited to three consecutive terms.
+> **(d) Terms.** Committee members serve for a term of three years beginning January 1, 2019. Members are limited to three consecutive terms. Each member serves until the member’s successor is appointed.
 
 > **(e) Temporary Members.** The chair may temporarily supplement membership to assist the committee in reviewing whether establishment of a specialized docket should be recommended. The presiding judge of the district in which a specialized docket is being reviewed or proposed and the unit administrator of the district must be included as temporary members.
 
