@@ -4,7 +4,7 @@
 
 **(b)** A lawyer may accept credit card payments or electronic funds transfer payments for unearned fees as temporary deposits into the lawyer's general operating account if the funds in which a client or a third-party has an interest are promptly transferred from the general operating account to the client trust account. A lawyer may deposit the lawyer's own funds in a client trust account only for the purpose of paying bank service charges and fees associated with credit card payments or electronic funds transfer payments related to that account, but only in an amount necessary for that purpose.
 
-**(c)** A lawyer shall deposit into a client trust account legal fees and expenses that have been paid in advance, to be withdrawn by the lawyer only as fees are earned or expenses incurred.
+**(c)** Except as provided in Rule 1.5(f), a lawyer shall deposit into a client trust account legal fees and expenses that have been paid in advance, to be withdrawn by the lawyer only as fees are earned or expenses incurred.
 
 **(d)** Upon receiving, in connection with a representation, funds or other property in which a client or third person has an interest, a lawyer shall promptly notify the client or third person. Except as stated in this rule or otherwise permitted by law or by agreement with the client, a lawyer shall promptly deliver to the client or third person any funds or other property that the client or third person is entitled to receive and, upon request by the client or third person, shall promptly render a full accounting regarding such property.
 
@@ -74,4 +74,4 @@ Reports must be made simultaneously with the notice of dishonor* and within the 
 
 [6] Guidance regarding the administration of trust accounts may be available from the Interest on Lawyer Trust Account Committee of the North Dakota Bar Foundation.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 04/26/85 and 08/23/85; and Revised by the State Bar Association of North Dakota on 08/29/86 and approved by the Board of Governors on 09/06/86; Minutes of the Joint Committee on Attorney Standards on 11/14/03, 03/18/05, 06/14/05, 09/09/05, 06/10/08, 09/19/08, 11/07/08, 12/01/08, 03/19/10, 06/15/10, 09/16/11, 12/09/11, 02/26/16.
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 04/26/85 and 08/23/85; and Revised by the State Bar Association of North Dakota on 08/29/86 and approved by the Board of Governors on 09/06/86; Minutes of the Joint Committee on Attorney Standards on 11/14/03, 03/18/05, 06/14/05, 09/09/05, 06/10/08, 09/19/08, 11/07/08, 12/01/08, 03/19/10, 06/15/10, 09/16/11, 12/09/11, 02/26/16, 11/3/20, 6/15/21.
