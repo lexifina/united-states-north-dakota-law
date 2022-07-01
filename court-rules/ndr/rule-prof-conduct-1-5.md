@@ -36,9 +36,13 @@
 
 > (3) the total fee is reasonable.
 
-**(f)** A lawyer may charge for work performed by a legal assistant.
+**(f)** A lawyer may charge a flat, fixed fee or minimum fee for a particular representation with services to be rendered in the future. These funds become the lawyer’s property when paid and may be deposited in the lawyer’s operating account.
 
-**(g)** A lawyer may not split legal fees with a legal assistant nor pay a legal assistant for the referral of legal business. A lawyer may compensate a legal assistant based on the quantity and quality of the legal assistant's work and value of that work to a law practice. The legal assistant's compensation may not be contingent, by advance agreement, upon the outcome of a case or upon the profitability of the lawyer's practice.
+**(g)** Nonrefundable fees and nonrefundable retainers are prohibited. Any agreement that purports to restrict a client’s right to terminate the representation or that unreasonably restricts a client’s right to obtain a refund of unearned or unreasonable fees is prohibited.
+
+**(h)** A lawyer may charge for work performed by a legal assistant.
+
+**(i)** A lawyer may not split legal fees with a legal assistant nor pay a legal assistant for the referral of legal business. A lawyer may compensate a legal assistant based on the quantity and quality of the legal assistant's work and value of that work to a law practice. The legal assistant's compensation may not be contingent, by advance agreement, upon the outcome of a case or upon the profitability of the lawyer's practice.
 
 **Comment**
 
@@ -55,6 +59,8 @@
 **Terms of Payment**
 
 [4] A lawyer may require advance payment of a fee, but is obliged to return any unearned portion. See Rule 1.16(e). A lawyer may accept property in payment for services, such as an ownership interest in an enterprise, providing this does not create a conflict of interest. However, a fee paid in property instead of money may be subject to the requirements of Rule 1.8(a) because such fees often have the essential qualities of a business transaction with the client.
+
+[4a] Subsection (f) permits arrangements for an agreed upon flat, fixed, or minimum fee that is tied to a lawyer’s representation of a client in a particular matter. Payment of this type of fee by a client to the lawyer normally is considered earned when paid, unless the lawyer and the client contemplate that the lawyer will not promptly confer a benefit on the client or promptly perform a legal service for the client.
 
 [5] An agreement may not be made whose terms might induce the lawyer improperly to curtail services for the client or perform them in a way contrary to the client's interest. For example, a lawyer should not enter into an agreement whereby services are to be provided only up to a stated amount when it is foreseeable that more extensive services probably will be required, unless the situation is adequately explained to the client. Otherwise, the client might have to bargain for further assistance in the midst of a proceeding or transaction. However, it is proper to define the extent of services in light of the client's ability to pay. A lawyer should not exploit a fee arrangement based primarily on hourly charges by using wasteful procedures.
 
@@ -80,4 +86,4 @@
 
 [12] A lawyer may not split fees with a legal assistant, whether characterized as splitting of contingent fees, "forwarding" fees or other sharing of legal fees. The lawyer's obligation is to pay the legal assistant according to the employment agreement. There is no general prohibition against a lawyer recognizing the contribution of the legal assistant with a discretionary bonus. Likewise, a lawyer is not prohibited from compensating a legal assistant who aids materially in a practice with compensation greater than that generally paid to legal assistants in the geographic area working in less lucrative law practices.
 
-*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 02/03/84, 03/16/84, 05/23/84, 06/27/84 and 07/27/84; Minutes of Joint Committee on Attorney Standards Meetings of 06/13/95, 09/15/95, 12/01/95, 06/11/96, 11/15/02, 11/19/04, 06/14/05.
+*Reference:* Minutes of the Professional Conduct Subcommittee of the Attorney Standards Committee on 02/03/84, 03/16/84, 05/23/84, 06/27/84 and 07/27/84; Minutes of Joint Committee on Attorney Standards Meetings of 06/13/95, 09/15/95, 12/01/95, 06/11/96, 11/15/02, 11/19/04, 06/14/05, 11/3/20, 6/15/21.
