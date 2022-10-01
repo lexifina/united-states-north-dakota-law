@@ -1,0 +1,6 @@
+# Chapter 50-02-06 - 50-02-06
+
+CHAPTER 50-02-06
+AMERICAN STUDENTS IN FOREIGN MEDICAL SCHOOLS
+[Repealed effective October 1, 2022.]
+1
