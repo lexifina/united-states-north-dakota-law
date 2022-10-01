@@ -1,0 +1,6 @@
+# Chapter 50-03-03 - 50-03-03
+
+CHAPTER 50-03-03
+EMERGENCY MEDICAL TECHNICIANS
+[Repealed effective October 1, 2022.]
+1
