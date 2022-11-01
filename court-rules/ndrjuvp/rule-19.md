@@ -1,6 +1,8 @@
 # N.D.R.Juv.P. 19 — JUVENILE RECORDS
 
-**(a) Records Confidential.**
+**(a) Records Definition.** As used in this rule, “record” has the same meaning as defined in N.D.Sup.Ct.Admin.R41.
+
+**(b) Records Confidential.**
 
 > (1) Juvenile court records are confidential and not open to inspection or release except as provided by N.D.C.C. § 27-20.2-21 and the rules of the supreme court.
 
@@ -8,7 +10,7 @@
 
 > 
 
-**(b) Disclosure of Records.**
+**(c) Disclosure of Records.**
 
 > (1) In General. N.D.C.C. § 27-20.2-21(1) lists the persons and entities who may routinely inspect juvenile court files and records.
 
@@ -36,7 +38,7 @@
 
 > (6) Research. The chief justice may authorize the release of information from juvenile records for research purposes when the Supreme Court has requested such research, or a research project has been proposed, and the chief justice has determined that the research results may be used to improve court response to issues of delinquency, deprivation, minor guardianship, or termination of parental rights.
 
-**(c) Copying Records.**
+**(d) Copying Records.**
 
 > (1) Documents not original to the juvenile court may not be duplicated except:
 
@@ -50,4 +52,4 @@
 
 > 
 
-**(d) Early Destruction of Records.** A party who is the subject of a delinquency or unruly proceeding may petition the court for early destruction of records. The state's attorney of the county in which the records are held must be notified of the request. The judge may order the early destruction upon a showing of good cause to destroy the records by the party. The records may not be destroyed if it is known that the subject of the motion has criminal charges pending before any other court.
+**(e) Early Destruction of Records.** A party who is the subject of a delinquency or unruly proceeding may petition the court for early destruction of records. The state's attorney of the county in which the records are held must be notified of the request. The judge may order the early destruction upon a showing of good cause to destroy the records by the party. The records may not be destroyed if it is known that the subject of the motion has criminal charges pending before any other court.
