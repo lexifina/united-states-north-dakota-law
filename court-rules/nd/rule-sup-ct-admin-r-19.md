@@ -22,11 +22,7 @@
 
 (a) This rule applies to all court records under the jurisdiction of the clerks of district court, municipal judges, and to commissions, boards, committees, and offices under the supervision of the supreme court.
 
-(b) Court records: the sum of all administrative and case records in the judicial branch.
-
-(1) Administrative record: court records that pertain to management, supervision or administration of the court and are not part of a case record.
-
-(2) Case record: any document, action or information that is collected, received or maintained by a clerk of court connected to a judicial proceeding. It may include an index, calendar, docket, register of actions, official record of the proceeding, order, decree, judgment or minute order. These may have been collected in a case management system that is used to track information. Case records may contain both public and confidential information. Case records do not include records that have been disposed of under court records management rules, or records to which a court has access but which are not a part of the court records as defined in this rule.
+(b) As used in this rule, “record” has the same meaning as defined under N.D.Sup.Ct.Admin.R.41.
 
 **Section 4. Permanent Retention Periods.**
 
