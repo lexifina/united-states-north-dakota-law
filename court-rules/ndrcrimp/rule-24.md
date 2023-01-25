@@ -20,7 +20,7 @@
 
 > > (B) 6 peremptory challenges when a 12-person jury is to be impaneled, except when the offense charged is a AA felony, each side is entitled to 10 peremptory challenges.
 
-> If there is more than one defendant, the court may allow the defendants additional peremptory challenges and permit them to be exercised separately or jointly.
+> > (C) If there is more than one defendant, the court may allow the defendants additional peremptory challenges and permit them to be exercised separately or jointly.
 
 **(c) Alternate Jurors.**
 
