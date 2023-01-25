@@ -26,7 +26,7 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 
 **Section 3. Pre-filing Order.**
 
-> (a) The presiding judge may enter a pre-filing order prohibiting a vexatious litigant from filing any new litigation or any new documents in existing litigation in the courts of this state as a self-represented party without first obtaining leave of a judge of the court in the district where the litigation is proposed to be filed. A pre-filing order must contain an exception allowing the person subject to the order to file an application seeking leave to file. A pre-filing order also must contain a requirement that before ruling on the merits of any subsequent filing the court must rule on the application for leave to file.
+> (a) The presiding judge may enter a pre-filing order prohibiting a vexatious litigant from filing any new litigation or any new documents in existing litigation in the courts of this state as a self-represented party without first obtaining leave of a judge of the court where the litigation is proposed to be filed. A pre-filing order must contain an exception allowing the person subject to the order to file an application seeking leave to file. A pre-filing order also must contain a requirement that before ruling on the merits of any subsequent filing the court must rule on the application for leave to file.
 
 > (b) A district judge, referee, disciplinary board member, or judicial conduct commission member may request entry of a pre-filing order by the presiding judge. The presiding judge may enter a pre-filing order relating to a party to an action before the presiding judge.
 
@@ -78,7 +78,15 @@ The supreme court may, on the court's own motion or the motion of any party to a
 
 **Section 10. Roster.**
 
-The clerk of court must provide a copy of any pre-filing order issued under this rule to the state court administrator, who will maintain a list of vexatious litigants subject to pre-filing orders.
+The clerk of court must provide a copy of any pre-filing order issued under this rule to the state court administrator, who will maintain a list ([current list](https://www.ndcourts.gov/Media/Default/legal-resources/rules/ndsupctadminr/58/2023-05-05-Roster-of-Vexatious-Litigants-prefiled-restrict.pdf)) of vexatious litigants subject to pre-filing orders.
+
+Prior Rosters:
+
+- 2023-01-27 Roster of Vexatious Litigants
+- 2022-11-07 Roster of Vexatious Litigants
+- 2022-10-05 Roster of Vexatious Litigants
+- 2022-07-14 Roster of Vexatious Litigants
+- 2022-05-27 Rosterof Vexatious Litigants
 
 **Section 11. Effect of Pre-filing Order.**
 
