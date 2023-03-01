@@ -2,39 +2,29 @@
 
 **SECTION 1. AUTHORITY**
 
-Under N.D. Const. art. VI, § 3, the supreme court has the authority to establish policies and procedures to be followed by all courts of the state. The court also has specific authority to establish policies relating to personnel under N.D.C.C. § 27-02-05.1.
+Under N.D. Const. art. VI, § 3, the supreme court has the authority to establish policies and procedures to be followed by all courts of the state. The court also has specific authority to establish policies relating to personnel under N.D.C.C. § 27-02-05.1 and relating to court records under N.D.C.C. § 27-02-05.2.
 
 **SECTION 2. PRESERVING THE RECORD**
 
-Except in small claims court cases under N.D.C.C. ch. 27-08.1 and in traffic cases under N.D.C.C. § 39-06.1-03, the record of testimony and proceedings of the district court must be preserved using audio-recording devices, video-recording devices, or stenographic shorthand notes. All electronic recording devices must meet the minimum specifications established in administrative policies.
+Except in small claims court cases under N.D.C.C. ch. 27-08.1 and in traffic cases under N.D.C.C. § 39-06.1-03, the record of testimony and proceedings of the district court must be preserved using audio-recording software, video-recording software, or stenographic shorthand notes. All electronic recording software must meet the minimum specifications established in administrative policies.
 
 **SECTION 3. FILING**
 
-The operator of the recording device or court reporter must file the original recording or shorthand notes of the proceeding with the clerk of district court at the conclusion of the trial or proceeding or as soon after as is practical.
-
-The date(s) and case number(s) must be indicated on the recording or shorthand notes in such a manner that the clerk may establish an index and filing system.
+The court reporter must file all shorthand notes of the proceeding with the clerk of district court at the conclusion of the trial or proceeding or as soon after as is practical. All audio recordings and annotations or tags must be maintained in the electronic recording software.
 
 **SECTION 4. ACCESS TO ORIGINALS**
 
 (a) Employees
 
-An employee of the district court, or other individual under contract with the court, who is charged with preparing the transcript may withdraw the original recording or shorthand notes for a reasonable period of time for the purpose of preparing the transcript. The clerk must indicate any withdrawal in the case file.
+An employee of the district court, or other individual under contract with the court, who is charged with preparing the transcript may access audio recordings or shorthand notes for the purpose of preparing the transcript. All audio recordings maintained in the electronic recording software may be accessed through the electronic recording software or a recording may be replicated.
 
 (b) Non-Employees
 
-> (1) If the court reporter who attended the proceeding is not able to prepare the transcript, the court may order that another person be allowed to withdraw the original shorthand notes.
-
-> (2) If the proceeding was recorded electronically, a copy of the original tape will be forwarded for transcription.
+If the court staff who attended the proceeding is not able to prepare the transcript, the court may order that another person be allowed to access the shorthand notes or audio recording.
 
 **SECTION 5. TRANSCRIPT - DUTY TO PREPARE**
 
-(a) Court Reporter
-
-The court reporter of any district court in which a criminal or civil action or proceeding has been tried must prepare a transcript of the original shorthand notes of the action or proceeding, or of any part, upon receiving an order from the court or an order for transcript from the clerk of district court and upon payment of fees as provided by court rule or when requested to do so by any party with the approval of the presiding judge and upon payment of fees as provided by court rule.
-
-(b) Electronic Recordings
-
-Each district must establish procedures to ensure that transcripts of proceedings which are recorded electronically, are prepared in accordance with time lines established in the North Dakota Rules of Appellate Procedure.
+Court staff must prepare a transcript of the proceeding upon receiving an order from the court or an order for transcript from the clerk of district court and upon payment of fees. Each district must establish procedures to ensure that transcripts are prepared in accordance with time lines established in the North Dakota Rules of Appellate Procedure.
 
 **SECTION 6. CRIMINAL ACTION PREPARED AT STATE EXPENSE**
 
@@ -52,7 +42,7 @@ The transcript must be certified by the person preparing the transcript in accor
 
 (a) Individuals Employed by the Judiciary
 
-Court reporters and other individuals employed by the judiciary to make the record must receive a transcript preparation fee as established by administrative policy.
+Court staff must receive a transcript preparation fee as established by administrative policy.
 
 (b) Non-Judicial Employees
 
@@ -60,4 +50,4 @@ If the transcript is prepared by an individual who is not a judicial employee, p
 
 (c) Originals and Copies
 
-The original shorthand notes or recording of the proceeding are the property of the state of North Dakota and must be filed with the clerk of court. The transcript is the property of the state of North Dakota after it has been filed with the clerk of district court or clerk of the supreme court.
+The original shorthand notes or audio recording of the proceeding are the property of the state of North Dakota. The transcript is the property of the state of North Dakota after it has been filed with the clerk of district court.
