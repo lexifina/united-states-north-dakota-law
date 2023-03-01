@@ -20,7 +20,11 @@
 
 **(b) When Not Required.** If the court permits, a defendant need not be present under any of the following circumstances:
 
-> (1) Felony Offense. The offense is punishable by imprisonment for more than one year, and with a represented defendant's written consent, and written acknowledgment that the defendant was advised of the rights listed in Rules 5(b)(1) and (2) and 5(c), the preliminary hearing, the arraignment, and entry of a not guilty plea may occur in the defendant's absence.
+> (1) Felony Offense.
+
+> > (a) The offense is punishable by imprisonment for more than one year, and with a represented defendant's written consent, and written acknowledgment that the defendant was advised of the rights listed in Rules 5(b)(1) and (2) and 5(c), the preliminary hearing, the arraignment, and entry of a not guilty plea may occur in the defendant's absence.
+
+> > (B) The offense is classified as a C felony under N.D.C.C. § 12.1-32-01(4), and with a represented defendant's written consent and written acknowledgment that the defendant was advised of the rights listed in Rules 5(b)(1) and (2) and 11(b), entry of a guilty plea or sentencing may occur in the defendant's absence.
 
 > (2) Misdemeanor Offense or Infraction. The offense is punishable by fine or by imprisonment for not more than one year, or both, and with the defendant's written consent and written acknowledgment that the defendant was advised of the rights listed in Rules 5(b)(1) and (3) and 11(b), the arraignment, plea, trial, or sentencing may occur in the defendant's absence.
 
