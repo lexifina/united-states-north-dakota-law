@@ -26,7 +26,7 @@
 
 > > (J) help the public, judiciary, and bar become more aware of the benefits and nature of the mediation process.
 
-(b) Program Management. The family mediation program administrator will manage and oversee the operation of the program under the supervision of the Supreme Court.
+(b) Program Management. The family mediation program administrator will manage and oversee the operation of the program under the supervision of the supreme court.
 
 (c) Research and Evaluation. The program will include evaluation components.
 
@@ -34,7 +34,7 @@
 
 > (1) Request for Mediation. Any party contemplating an appeal may forward a request for post-judgment mediation to the program administrator no later than 60 days after the service of notice of entry of judgment or order, or seven days after service of the notice of appeal, in any eligible case. The request must be simultaneously served on every party under N.D.R.App.P. 25. The time for filing a notice of appeal under N.D.R.App.P. 4 is not affected by any request or assignment for mediation.
 
-> (2) Eligible Cases. Only judgments and orders that are final and appealable to the Supreme Court in the following types of cases are eligible for participation in post-judgment mediation:
+> (2) Eligible Cases. Only judgments and orders that are final and appealable to the supreme court in the following types of cases are eligible for participation in post-judgment mediation:
 
 > > (A) divorce cases involving property or spousal support;
 
@@ -72,7 +72,7 @@
 
 > (6) Ordering of Transcript and Filing of Briefs. To expedite the mediation process and spare the parties as much initial expense as possible, the ordering of the transcript in cases assigned for mediation is extended to 21 days after the filing of the notice of appeal. The time for filing briefs is not automatically tolled pending mediation. In cases in which mediation has been requested, any motions for enlargement of time for briefs must be filed with the clerk of the supreme court under Rule 26(b).
 
-> (7) Mediation Orientation. The post-judgment mediation program will provide up to six hours of combined pre-mediation orientations and mediation. Mediators will be compensated at a rate set annually by the state court administrator. The post-judgment mediation program requires the parties to individually attend a pre-mediation orientation and screening with a designated mediator, and at least one joint mediation session. The program will provide up to six hours of mediation without charge to the parties. Should the parties require additional sessions, they may purchase mediation from the mediator. Parties may also apply to the program administrator for additional mediation sessions and may apply for a fee waiver or sliding scale fee should they qualify based on economic factors. The program administrator will determine whether a party is eligible for a fee waiver or fee reduction based on party income according to a schedule adopted by the Supreme Court. If the parties qualify for a fee reduction and have been approved for additional mediation, any "gap" between the set rate and their ability to pay will be paid to the mediator by the court under this program.
+> (7) Mediation Orientation. The post-judgment mediation program will provide up to six hours of combined pre-mediation orientations and mediation. Mediators will be compensated at a rate set annually by the state court administrator. The post-judgment mediation program requires the parties to individually attend a pre-mediation orientation and screening with a designated mediator, and at least one joint mediation session. The program will provide up to six hours of mediation without charge to the parties. Should the parties require additional sessions, they may purchase mediation from the mediator. Parties may also apply to the program administrator for additional mediation sessions and may apply for a fee waiver or sliding scale fee should they qualify based on economic factors. The program administrator will determine whether a party is eligible for a fee waiver or fee reduction based on party income according to a schedule adopted by the supreme court. If the parties qualify for a fee reduction and have been approved for additional mediation, any "gap" between the set rate and their ability to pay will be paid to the mediator by the court under this program.
 
 > (8) Mediation Statement. On request of the mediator, the parties should each supply to the mediator, at least two days before the scheduled conference, a mediation statement no more than four pages in length. The statement should include:
 
@@ -98,15 +98,15 @@
 
 > (3) Conflicts of Interest and Bias. A mediator may not be removed unless the mediator and/or the parties' petition the program administrator based on bias or conflicts of interest. Parties and attorneys may not request a change of mediator unless they present clear evidence of bias or conflict of interest.
 
-(f) Mediation Outcome. Within seven days after completion of the mediation decision summary in appeals settled in whole or in part under Rule 5, the parties must file a copy of the decision summary and a request for the Supreme Court to take appropriate action, such as dismissal of the appeal under Rule 43 or remand to the district court. If a matter is remanded, the parties must file the appropriate documents with the district court to obtain an amended judgment, which must incorporate all terms of the decision summary. On entry of an amended judgment, the parties must request the Supreme Court to enter an appropriate order. In appeals not settled and terminated from mediation, briefing and oral argument will proceed under the rules. In cases settled by post-judgment mediation prior to the filing of a notice of appeal, the requesting party is responsible for obtaining an amended judgment incorporating all terms of the decision summary from the district court.
-
-(g) Closing.
+**(f) Closing.**
 
 > (1) Mediation Decision Summary. At the close of every mediation case, the mediator and parties must create a written decision summary for the parties that notes any and all agreements made and uses the parties' own language. The parties will have seven days to reconsider the decisions made in mediation. If neither party files a written request to reconsider within seven days, the mediator must immediately send a copy of the decision summary to the parties and their attorneys, along with the Mediation Case Closing Form. (N.D.R.Ct. Appendix I, Form G).
 
-> (2) Evaluation. At the close of every mediation case, the mediator and the parties must complete the required evaluation forms and the mediator must submit those to the program administrator along with closing form, and the mediator's invoice form. The mediator is responsible for collecting fees from the parties if appropriate.
+> (2) *Mediation Outcome.* After completion of the mediation decision summary, the parties must file a copy with the supreme court. If the appeal is settled in whole or in part under Rule 5, the parties must file a request for the supreme court to take appropriate action, such as dismissal of the appeal under Rule 43 or remand to the district court. If a matter is remanded, the parties must file the appropriate documents with the district court to obtain an amended judgment, which must incorporate all terms of the decision summary. On entry of an amended judgment, the parties must request the supreme court to enter an appropriate order. In appeals not settled and terminated from mediation, briefing and oral argument will proceed under the rules. In cases settled by post-judgment mediation prior to the filing of a notice of appeal, the requesting party is responsible for obtaining an amended judgment incorporating all terms of the decision summary from the district court.
 
-> (3) Case Closing/Notification. The mediator must notify program administrator when a mediation case has concluded for any reason, and offer the following reasons:
+> (3) Evaluation. At the close of every mediation case, the mediator and the parties must complete the required evaluation forms and the mediator must submit those to the program administrator along with closing form, and the mediator's invoice form. The mediator is responsible for collecting fees from the parties if appropriate.
+
+> (4) Case Closing/Notification. The mediator must notify program administrator when a mediation case has concluded for any reason, and offer the following reasons:
 
 > > (A) agreement has been reached in whole or part; or
 
