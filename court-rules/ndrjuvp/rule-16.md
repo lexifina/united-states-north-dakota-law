@@ -26,4 +26,4 @@
 
 > (3) an order placing a child in detention or protective care.
 
-**(e) Oral Argument.** After the motion is filed, the court must grant a request for oral argument and require notice to be served on the parties. After the oral argument, which may be informal, the court may deny or grant relief as the evidence warrants.
+**(e) Hearing.** After the motion is filed, the court must grant a request for a hearing and require notice to be served on the parties. After the hearing, which may be informal, the court may deny or grant relief as the evidence warrants.
