@@ -8,6 +8,12 @@ By this rule, the court exercises its authority under N.D.Const. art. XI, § 6 a
 
 The procedures adopted by reference to N.D.C.C. §44-04-18 are to be read applying the definitions provided in this rule. These procedures include the reasonable fees that may be charged, the permitted form of request, the reasonable time for response, the number of copies that will be provided, and other requirements. Under N.D.C.C. §44-04-18(6), any request for records must comply with any applicable court orders or rules relating to discovery or privilege.
 
+*Explanatory Notes to Section 1.*
+
+By adopting the procedures in N.D.C.C. § 44-04-18, the court does not adopt the remedies set forth in that section for delay or denial of access.
+
+Attorney General opinions are instructive, but not binding on the judicial system.
+
 [Cross ref: N.D. Const. Art. I, sec. 9; N.D. Const. Art. I, sec. 12; N.D. Const. Art. XI, sec. 6; 22 N.D.C.C. Ch. 44-04; N.D.C.C. §§ 27–02–08 -10.]
 
 **Section 2. Definitions.**
@@ -70,11 +76,13 @@ The definitions of “court record,” “case record,” and “administrative 
 
 > > > (F) A record maintained in relation to a matter involving:
 
-> > > > (i) an application for a domestic violence protection order under N.D.C.C. § 106 14-07.1-02;
+> > > > (i) an application for a domestic violence protection order under N.D.C.C. § 14-07.1-02;
 
-> > > > (ii) a petition for a disorderly conduct restraining order under N.D.C.C. Ch. 108 12.1-31.2 sought on the basis of alleged domestic violence; or
+> > > > (ii) a petition for a disorderly conduct restraining order under N.D.C.C. Ch. 12.1-31.2 sought on the basis of alleged domestic violence; or
 
-> > > > (iii) a petition for a sexual assault restraining order under N.D.C.C. § 12.1-31-01.2. Orders of the court in these proceedings are confidential only in matters in which the initial petition was dismissed summarily by the court without a contested hearing.
+> > > > (iii) a petition for a sexual assault restraining order under N.D.C.C. § 12.1-31-01.2.
+
+> > > > Orders of the court in these proceedings are confidential only in matters in which the initial petition was dismissed summarily by the court without a contested hearing.
 
 > > > (G) A record of a deferred imposition of sentence under N.D.R.Crim.P. 32.1 or pretrial diversion under N.D.R.Crim.P. 32.2 after the matter has been dismissed.
 
