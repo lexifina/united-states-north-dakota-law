@@ -30,6 +30,6 @@
 
 > > (D) notify the victim or, when appropriate, the victim's guardian or representative.
 
-> (2) Hearing. Before admitting evidence under this rule, the court must conduct an in camera hearing and give the victim and parties a right to attend and be heard. Unless the court orders otherwise, the motion, related materials, and the record of the hearing must be and remain sealed.
+> (2) Hearing. In a civil case, before admitting evidence under this rule, the court must conduct an in camera hearing and give the victim and parties a right to attend and be heard. In a criminal case, the court may conduct an in camera hearing for a compelling reason only after applying and announcing on the record the factors establishing the overriding interest for courtroom closure. Unless the court orders otherwise, the motion, related materials, and the record of the hearing must be and remain sealed.
 
 (d) **Definition of "Victim."** In this rule, "victim" includes an alleged victim.
