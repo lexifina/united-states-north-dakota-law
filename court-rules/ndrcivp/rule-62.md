@@ -1,6 +1,6 @@
 # N.D.R.Civ.P. 62 — STAY OF PROCEEDINGS TO ENFORCE A JUDGMENT
 
-**(a) Automatic Stay.** Except as provided in Rule 62(c) and (d), execution on a judgment and proceedings to enforce it are stayed for 30 days after notice of its entry unless the court orders otherwise.
+**(a) Automatic Stay.** Except as provided in Rule 62(c) and (d), execution on a judgment and proceedings to enforce it are stayed for 30 days after filing notice of entry of judgment or entry of default judgment unless the court orders otherwise.
 
 **(b) Stay by Bond or Other Security.** At any time after judgment is entered, a party may obtain a stay by providing a bond or other security. The stay takes effect when the court approves the bond or other security and remains in effect for the time specified in the bond or other security.
 
