@@ -36,7 +36,7 @@
 
 > (3) Determining the Factual Basis for a Plea. Before entering judgment on a guilty plea, the court must determine that there is a factual basis for the plea.
 
-> (4) Acknowledgment by Defendant. Before entering judgment on a guilty plea, the court must determine that the defendant either:
+> (4) Acknowledgment by Defendant. Except when a court has approved waiver of the defendant’s personal appearance under Rule 43(b), before entering judgment on a guilty plea, the court must determine that the defendant either:
 
 > > (A) acknowledges facts exist that support the guilty plea; or
 
@@ -96,4 +96,4 @@
 
 **(f) Recording the Proceedings.** A verbatim record of the proceedings at which the defendant enters a plea must be made. If there is a plea of guilty, the record must include the court's inquiries and advice to the defendant required under Rule 11(b) and (c).
 
-**(g) Defendant's Presence at Plea Proceeding.** A plea of guilty may be made only by the defendant, in open court, unless the defendant is a corporation, in which case it may be made by counsel; or in a non-felony case, the defendant may petition to enter a plea of guilty as provided in Rule 43(b).
+**(g) Defendant's Presence at Plea Proceeding.** A plea of guilty may be made only by the defendant, in open court, unless the defendant is a corporation, in which case it may be made by counsel; or the defendant may petition to enter a plea of guilty as provided in Rule 43(b).
