@@ -1,0 +1,31 @@
+# Chapter 401 - Senate Bill No. 2124
+
+CHAPTER 401
+SENATE BILL NO. 2124
+(Senators Davison, Dever, Hogan)
+(Representatives Heinert, Sanford)
+AN ACT to amend and reenact subsection  2 of section 44-08-04 of the North Dakota  
+Century Code, relating to meal reimbursement.
+BE IT ENACTED BY THE LEGISLATIVE ASSEMBLY OF NORTH DAKOTA:
+SECTION  1.  AMENDMENT.  Subsection  2  of  section  44-08-04  of  the  North 
+Dakota Century Code is amended and reenacted as follows:
+2. For  travel  within  the  state,  the  following  rates  for  each  quarter  of  any 
+twenty-four-hour period must be used:
+a. First  quarter  is  from  six  a.m.  to  twelve  noon  and  the  sum  must  be 
+sevennine dollars. First quarter reimbursement may not be made if travel  
+began after seven a.m.
+b. Second quarter is from twelve noon to six  p.m. and the sum  must be  
+tenfourteen dollars and fifty cents.
+c. Third quarter is from six p.m. to twelve midnight and the sum must be 
+seventeentwenty  -  two   dollars and fifty cents.
+d. Fourth quarter is from twelve midnight to six a.m. and the sum must be the 
+actual lodging expenses not to exceed an amount established by policy by  
+the director of the office of management and budget plus any additional  
+applicable state or local taxes. The director shall establish a policy to set  
+the lodging reimbursement at an amount equal to  ninety percent of  the 
+rate established by the United States general services administration for  
+lodging reimbursement in this state. A political subdivision may reimburse  
+an elective or appointive officer, employee, representative, or agent for  
+actual lodging expenses.
+Approved April 12, 2023
+Filed April 13, 2023
