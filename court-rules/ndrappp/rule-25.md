@@ -24,7 +24,7 @@
 
 > > **(A)** Approved word processing formats for documents submitted in electronic form are WordPerfect, Word, and ASCII. Parties must obtain permission from the clerk of the supreme court in advance if they seek to submit documents in another word processing format.
 
-> > **(B)** Hard page breaks must separate the cover, table of contents, table of cases, and body of approved word processing format briefs.
+> > **(B)** Page breaks must separate the cover, table of contents, table of cases, and body of briefs.
 
 > **(4) Filing Motion with Justice.** If a motion requests relief that may be granted by a single justice, the justice may receive the motion for filing; the justice must note the filing date on the motion and give it to the clerk.
 
