@@ -20,9 +20,15 @@
 
 > > (A) appellant's contentions and the reasons for them, with citations to the authorities and parts of the record on which the appellant relies; and
 
-> > (B) for each issue, a concise statement of the applicable standard of review (which may appear in the discussion of the issue or under a separate heading placed before the discussion of the issues); and
+> > (B) for each issue:
 
-> > (C) if the appeal is from a judgment ordered under [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md), whether the certification was appropriate; and (8) a short conclusion stating the precise relief sought.
+> > > (i) a concise statement of the applicable standard of review (which may appear in the discussion of the issue or under a separate heading placed before the discussion of the issues);
+
+> > > (ii) citation to the record showing that the issue was preserved for review; or a statement of grounds for seeking review of an issue not preserved; and
+
+> > (C) if the appeal is from a judgment ordered under [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md), whether the certification was appropriate; and
+
+> > (D) a short conclusion stating the precise relief sought.
 
 **(c) Appellee's Brief.** The appellee's brief must conform to the requirements of subdivision (b), except that none of the following need appear unless the appellee is dissatisfied with the appellant's statement:
 
