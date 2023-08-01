@@ -38,6 +38,8 @@
 
 > (6) Research. The chief justice may authorize the release of information from juvenile records for research purposes when the Supreme Court has requested such research, or a research project has been proposed, and the chief justice has determined that the research results may be used to improve court response to issues of delinquency, deprivation, minor guardianship, or termination of parental rights.
 
+> (7) Photographs. A photograph of a child that is stored in  46 the juvenile court database may be released by the juvenile court under N.D.C.C. §§ 27-20.2-21 47 or 27-20.2-22 or upon order of the court.
+
 **(d) Copying Records.**
 
 > (1) Documents not original to the juvenile court may not be duplicated except:
