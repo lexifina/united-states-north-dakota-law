@@ -83,3 +83,5 @@
 > > (E) Home confinement that is monitored by an electronic device is limited to two weeks, unless extended by the court.
 
 **(f) Juvenile Drug Court.** If a child is ordered to participate in the Juvenile Drug Court Program, N.D. Sup. Ct. Admin. R. 56 governs the treatment of the child.
+
+**(g) Photographs.** A child placed on supervised probation may be photographed by  87 juvenile court staff and the photo stored in the juvenile court database until such time as records  88 retention policy requires destruction.
