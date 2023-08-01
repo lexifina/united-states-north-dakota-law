@@ -26,7 +26,7 @@
 
 > **(4) Paper Size, Line Spacing, and Margins.** The brief must be on 8½ by 11 inch paper. Margins must be at least one and one-half inch at the left and at least one inch on all other sides. Pages must be numbered at the bottom, either centered or at the right side. Page numbering must begin on the cover page with the arabic number 1 and continue consecutively to the end of the document.
 
-> **(5) Typeface.** The typeface must be 12 point or larger with no more than 16 characters per inch. The text must be double-spaced, except quotations may be single-spaced and indented. Headings and footnotes may be single-spaced and must be in the same typeface as the text.
+> **(5) Typeface.** The typeface must be 12 point or larger with no more than 16 characters per inch. The text must be double-spaced, except headings and quotations may be single-spaced and indented. Footnotes must be double-spaced and must be in the same typeface as the text.
 
 > **(6) Type Styles.** A brief must be set in a plain, roman style, although italics or boldface may be used for emphasis. Case names must be italicized or underlined.
 
