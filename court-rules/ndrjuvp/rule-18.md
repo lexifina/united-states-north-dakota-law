@@ -66,7 +66,7 @@
 
 > > > (iv) Test results may not be released to any person or agency, with the exception of the child, the child's parents, and juvenile court authorities, without the parents' prior written consent, or as required by law.
 
-> (5) Informal Adjustment. A juvenile court officer, with the consent of the parties involved, may establish drug and alcohol screening as a condition of an informal adjustment consistent with the procedures and conditions set forth in the formal adjudication process.
+> (3) Informal Adjustment. A juvenile court officer, with the consent of the parties involved, may establish drug and alcohol screening as a condition of an informal adjustment consistent with the procedures and conditions set forth in the formal adjudication process.
 
 **(e) Home Confinement in Lieu of Detention.**
 
@@ -84,4 +84,4 @@
 
 **(f) Juvenile Drug Court.** If a child is ordered to participate in the Juvenile Drug Court Program, N.D. Sup. Ct. Admin. R. 56 governs the treatment of the child.
 
-**(g) Photographs.** A child placed on supervised probation may be photographed by  87 juvenile court staff and the photo stored in the juvenile court database until such time as records  88 retention policy requires destruction.
+**(g) Photographs.** A child placed on supervised probation may be photographed by juvenile court staff and the photo stored in the juvenile court database until such time as records retention policy requires destruction.
