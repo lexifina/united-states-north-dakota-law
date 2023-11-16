@@ -54,6 +54,8 @@
 
 > > Judgeship No. 5, with chambers at Grand Forks.
 
+> > Judgeship No. 6, with chambers at Grand Forks.
+
 > (5) *East Central Judicial District.*
 
 > > Judgeship No. 1, with chambers at Fargo.
@@ -73,6 +75,10 @@
 > > Judgeship No. 8, with chambers at Fargo.
 
 > > Judgeship No. 9, with chambers at Fargo.
+
+> > Judgeship No. 10, with chambers at Fargo.
+
+> > Judgeship No. 11, with chambers at Fargo.
 
 > (6) *Southeast Judicial District.*
 
