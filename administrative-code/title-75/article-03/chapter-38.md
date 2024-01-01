@@ -1,0 +1,6 @@
+# Chapter 75-03-38 - 75-03-38
+
+CHAPTER 75-03-38
+AUTISM SPECTRUM DISORDER VOUCHER PROGRAM
+[Repealed effective January 1, 2024]
+1
