@@ -16,7 +16,7 @@ The juvenile policy board will consist of three district judges appointed by the
 
 **Section 4. Development of Long Term Planning for Delivery of Juvenile Court Services.**
 
-Prior to the end of the first fiscal year of each biennium, the juvenile policy board will forward to the supreme court recommendations to update a continuing five-year plan for the delivery of juvenile court services. The plan will establish priority for the delivery of services, identify program needs, recommend cooperative agreements with other state, local or private agencies, and may recommend specific budget items to be included in the judicial system budget request.
+Prior to the end of the first fiscal year of each biennium, the juvenile policy board will review data compiled by the juvenile court coordinator. After the review, the juvenile policy board will provide recommendations for the delivery of services, identify program needs, recommend cooperative agreements with other state, local or private agencies, and may recommend specific budget items to be included in the judicial system budget request.
 
 **Section 5. Establishment or Amendment of Juvenile Court Policies and Procedures.**
 
@@ -38,28 +38,20 @@ Prior to the end of the first fiscal year of each biennium, the juvenile policy 
 
 > > (F) training standards;
 
-> > (G) child welfare.
+> > (G) child welfare;
+
+> > (H) guardianship.
 
 > (3) Any matter relating to pleadings, practice, or procedure including Appellate Procedure, Rules of Evidence, Rules of Criminal Procedure, Rules of Civil Procedure, or special rules of Procedure for the conduct of formal juvenile court hearings will be forwarded to the joint procedure committee, for its consideration, approval and recommendation to the supreme court.
 
 (b) *Operating Procedures.*
 
-The juvenile policy board may issue operating procedures and guidelines to be followed by the juvenile courts in implementing state law or administrative policies which have been approved by the supreme court.
-
-(c) *Notice.*
-
-Before forwarding a recommended policy or adopting a procedure, the juvenile policy board will solicit comments by notifying all district court judges and appropriate district court personnel of the proposed policy or procedure. The notice shall be at least 45 days prior:
-
-> (1) to forwarding the recommendation to the supreme court or the joint procedure committee, or
-
-> (2) to adopting a procedure to implement state law or approved policy.
-
-If it is determined that immediate action is required, the time frame for comment may be suspended and the recommended policy may be forwarded to the supreme court along with the justification of expedited recommendation, or the procedure may be adopted by the juvenile policy board on an interim basis pending comment.
+The juvenile policy board may issue operating procedures and guidelines to be followed by the juvenile courts in implementing state law or administrative policies which will be forwarded to the supreme court for consideration.
 
 **Section 6. Administration.**
 
 (a) It is the intent of this rule to leave the direct supervision of juvenile court employees at the district court level.
 
-It is also the intent to assure the consistent delivery of programs and services through the policy board and the state juvenile services coordinator (or such other person within the state court administrator's office assigned the juvenile portfolio regardless of title).
+It is also the intent to ensure the consistent juvenile court practice delivery of programs and services through the policy board and the state juvenile services coordinator (or such other person within the state court administrator's office assigned the juvenile portfolio regardless of title).
 
-(b) The state juvenile services coordinator will have the responsibility and authority to assure implementation of policies as approved by the supreme court and procedures approved by the board. The coordinator will work with the juvenile courts on a statewide basis and on an individual basis to assure implementation. The oordinator will make recommendations and reports to the judges of the district, the policy board, or the supreme court in matters relating to budget, staffing, personnel, programs, performance and other related matters.
+(b) The state juvenile services coordinator will have the responsibility and authority to ensure implementation of policies as approved by the supreme court and procedures approved by the board. The coordinator will work with the juvenile courts on a statewide basis and on an individual basis to ensure implementation. The coordinator will make recommendations and reports to the policy board, or the supreme court in matters relating to budget, staffing, personnel, programs, performance and other related matters.
