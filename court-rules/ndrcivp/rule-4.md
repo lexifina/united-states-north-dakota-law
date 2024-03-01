@@ -160,7 +160,7 @@
 
 > (3) Number of Publications. Service of the summons by publication may be made by publishing the summons three times, once each week for three successive weeks, in a newspaper published in the county where the action is pending. If no newspaper is published in that county, publication may be made in a newspaper having a general circulation in the county.
 
-> (4) Mailing or Delivering Summons and Complaint. A copy of the summons and complaint, at any time after the filing of the declaration for publication and no later than 14 days after the first publication of the summons, must be deposited in a post office or with a third-party commercial carrier in this state, postage or shipping prepaid, and directed to the defendant to be served at the defendant's last reasonably ascertainable address.
+> (4) Mailing or Delivering Summons and Complaint. A copy of the summons and complaint, at any time after the filing of the declaration for publication and no later than 14 days after the first publication of the summons, must be deposited in a post office or with a third-party commercial carrier, postage or shipping prepaid, and directed to the defendant at the defendant's last reasonably ascertainable address.
 
 > (5) Personal Service Outside State is Equivalent to Publication. After the declaration for publication and the complaint in the action are filed, personal service of the summons and complaint on the defendant out of state is equivalent to and has the same force and effect as the publication and mailing or delivery provided for in paragraphs (e)(3) and (4).
 
@@ -204,11 +204,11 @@
 
 > (3) by other means not prohibited by international agreement, as the court orders.
 
-> (4)Serving a Minor or Incompetent Person. Unless otherwise provided by law, service must be made on a minor or an incompetent person in a place not within any judicial district of the United States in the manner prescribed by paragraphs (2)(A), (2)(B), and (3).
+> (4) Serving a Minor or Incompetent Person. Unless otherwise provided by law, service must be made on a minor or an incompetent person in a place not within any judicial district of the United States in the manner prescribed by paragraphs (2)(A), (2)(B), and (3).
 
 > (5) Serving a Foreign Corporation, Partnership, or Association. Unless otherwise provided by law, service must be made on a foreign corporation, partnership or other unincorporated association, that is subject to suit under a common name, in a place not within any judicial district of the United States in the manner prescribed for individuals in this subdivision except personal delivery under paragraph (2)(C)(i).
 
-**(g) When Service by Publication or Outside State Complete.**Service by publication is complete fifteen days after the first publication of the summons. Personal service of the summons and complaint upon the defendant outside the state is complete fifteen days after the date of service.
+**(g) When Service by Publication or Outside State Complete.** Service by publication is complete fifteen days after the first publication of the summons. Personal service of the summons and complaint upon the defendant outside the state is complete fifteen days after the date of service.
 
 **(h) Amendment of Process or Proof of Service.** The court may allow any process or proof of service to be amended at any time on notice and just terms, unless it clearly appears that the substantial rights of the party against whom the process was issued would be materially prejudiced.
 
@@ -218,7 +218,7 @@
 
 > (2) if served by any other person, by the server's declaration of service;
 
-> (3) if served by publication, by a declaration made as provided in N.D.C.C. § 31-04-06 and a declaration of mailing or a declaration of delivery via a third-party commercial carrier of a copy of the summons and complaint under paragraph (e)(4) of this rule, if the summons and complaint has been deposited;
+> (3) if served by publication, by a declaration made as provided in N.D.C.C. § 31-04-06 and a declaration of that a copy of the summons and complaint has been deposited in a post office or with a third-party commercial carrier, postage or shipping prepaid, and directed to the defendant at the defendant's last reasonably ascertainable address;
 
 > (4) in any other case of service by mail or delivery via a third-party commercial carrier resulting in delivery under paragraph (d)(2) or (d)(3), by a declaration of mailing or a declaration of delivery of a copy of the summons and complaint or other process, with return receipt attached; or
 
