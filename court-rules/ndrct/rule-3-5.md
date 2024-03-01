@@ -12,7 +12,7 @@
 
 > **(5)** A document filed electronically has the same legal effect as a paper document.
 
-> **(6)** Any signature on a document filed electronically is considered that of the officer of the court or party it purports to be for all purposes. If it is established that the documents were transmitted without authority, the court must strike the filing.
+> **(6)** Any signature on a document filed electronically is considered that of the individual it purports to be for purposes of filing. If it is established that the documents were transmitted without authority, the court must strike the filing.
 
 > **(7)** A party who electronically files a proposed order must identify the filing party in the Odyssey filing description field.
 
@@ -42,7 +42,7 @@
 
 > **(2)** Except as provided in N.D.R.Ct. 3.5(e)(4), electronic service of a document is not effective if the party making service learns through any means that the document did not reach the person to be served.
 
-> **(3)** All attorneys must provide at least one e-mail address to the State Board of Law Examiners for accepting electronic service. Designated e-mail service addresses will be posted on the North Dakota Supreme Court website.
+> **(3)** All attorneys must provide at least one e-mail address to the State Board of Law Examiners for accepting electronic service. Designated e-mail service addresses will be posted on the North Dakota supreme court website.
 
 > **(4)** For purposes of computation of time, any document electronically served must be treated as if it were delivered on the date of transmission. If an attorney who is not exempt from electronic service fails to provide an e-mail address for service or fails to accept or open electronically served e-mail, the server's attempt at electronic service constitutes delivery. Service made impossible due to an attorney's failure to provide an e-mail address must be shown by a declaration or certificate of attempted service.
 
