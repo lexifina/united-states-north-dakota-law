@@ -48,7 +48,7 @@ This rule provides a framework for the use of reliable electronic means for proc
 
 **Section 5. Revocation of Probation Proceedings for Out of State Offenders.**
 
-> (a) When a petition for revocation of probation has been issued for a probationer who is in another state and who has been sentenced by a court having jurisdiction in the other state to a period of incarceration, a North Dakota district court may conduct the revocation of probation hearing by reliable electronic means. Before a district court may conduct a revocation of probation hearing by reliable electronic means for a probationer serving a sentence of incarceration in another state, the district court must:
+> (a) When a petition for revocation of probation has been issued for a probationer, a court may conduct the revocation of probation hearing by reliable electronic means. Before a court may conduct a revocation of probation hearing by reliable electronic means for a probationer, the court must:
 
 > > (1) confirm on the record that the probationer has knowingly and voluntarily consented to a revocation of probation hearing by reliable electronic means;
 
@@ -56,7 +56,7 @@ This rule provides a framework for the use of reliable electronic means for proc
 
 > > (3) allow the probationer opportunity for confidential attorney-client communication.
 
-> (b) If the district court orders probation be revoked, the district court must state on the record whether the period of incarceration imposed by the other state fully or partially satisfies the sentence imposed by the district court.
+> (b) If the court orders probation be revoked, the court must state on the record whether the period of incarceration imposed fully or partially satisfies the sentence imposed by the district court.
 
 **Section 6. Mental Health Proceeding.**
 
