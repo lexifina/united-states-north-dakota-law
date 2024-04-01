@@ -16,7 +16,7 @@
 
 > > (C) the title of the case (see [Rule 3(d)](rule-3.md) ) ;
 
-> > (D) the nature of the proceeding (e. g. , Appeal from Summary Judgment) and the name of the court, agency, or board below;
+> > (D) the nature of the proceeding (e.g., Appeal from Summary Judgment) and the name of the court, agency, or board below;
 
 > > (E) the title of the brief, identifying the party or parties for whom the brief is filed;
 
@@ -36,13 +36,13 @@
 
 > > **(A) Page Limit.** A principal brief may not exceed 38 pages, and a reply brief may not exceed 12 pages, excluding any addendum. Footnotes or endnotes must be included in the page count.
 
-> > **(B) Page Limit for N.D.R.Civ.P. 54(b) Certification.** An argument on the appropriateness of [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md) certification may not exceed 5 pages. Page limits for [Rule 54(b) ](../ndrcivp/rule-54.md)certification are in addition to the limits set forth in (7)(A).
+> > **(B) Page Limit for N.D.R.Civ.P. 54(b) Certification.** An argument on the appropriateness of [N.D.R.Civ.P. 54(b)](../ndrcivp/rule-54.md) certification may not exceed 5 pages. Page limits for [Rule 54(b) ](../ndrcivp/rule-54.md)certification are in addition to the limits set forth in (8)(A).
 
 **(b) Form of Other Documents.**
 
 > **(1)** All paragraphs must be numbered in documents filed with the court except for exhibits, documents prepared before the action was commenced, or documents not prepared by the parties or court. Reference to material in any document that contains paragraph numbers must be to the paragraph number.
 
-> **(2) Motion.** [Rule 27](rule-27.md) governs motion content. The form of all motion documents must comply with the requirements of paragraph (c) (4) below.
+> **(2) Motion.** [Rule 27](rule-27.md) governs motion content. The form of all motion documents must comply with the requirements of paragraph (b) (4) below.
 
 > **(3) Petition for Rehearing.** [Rule 40](rule-40.md) governs petition for rehearing content.
 
