@@ -1,0 +1,6 @@
+# Chapter 33-11-05 - 33-11-05
+
+CHAPTER 33-11-05
+BASIC LIFE SUPPORT AIR AMBULANCE LICENSE
+[Repealed effective April 1, 2024]
+1
