@@ -20,8 +20,10 @@
 
 (d) Serving the Notice of Appeal.
 
-> (1) When a notice of appeal is filed, the clerk of the supreme court must promptly file notice of filing with the district court clerk using the Odyssey system and serve notice of the filing by sending a copy of the notice of appeal and any attachments by mail, third-party commercial carrier, or electronic means to each party's counsel of record - excluding the appellant's counsel - or, if a party is self-represented and does not have an e-mail address, to the party's last known address. The clerk of the supreme court must note on each copy the date when the notice of appeal was filed.
+> (1) A party must serve a notice of appeal on each party's counsel of record - excluding the appellant's counsel - or a self-represented party. If a party is self-represented and does not have an e-mail address, a party must serve a notice of appeal to the party's last known address. Proof of service must be filed with the notice of appeal.
 
-> (2) The clerk of the supreme court's failure to serve a copy of the notice of appeal does not affect the validity of the appeal. The clerk of the supreme court must note on the docket the names of the parties to whom the clerk sends copies, and the date they were sent. Service is sufficient despite the death of a party or the party's counsel.
+> (2) The clerk of the supreme court must promptly file a notice of appeal with the district court clerk using the Odyssey system.
 
-> (3) The title of the action is not to be changed as a consequence of the appeal.
+> (3) Service is sufficient despite the death of a party or the party's counsel.
+
+> (4) The title of the action is not to be changed as a consequence of the appeal.
