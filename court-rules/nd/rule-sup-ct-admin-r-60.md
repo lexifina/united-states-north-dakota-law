@@ -6,7 +6,7 @@
 
 > **(b) Membership.** The committee consists of:
 
-> > (1) a justice of the supreme court appointed by the chief justice;
+> > (1) a justice of the supreme court, a state’s attorney, a defense attorney, and a law enforcement officer appointed by the chief justice;
 (2) two district judges appointed by the chief justice upon recommendation by North Dakota Judges Association;
 (3) If agreed to by the department, a representative of the department of human services appointed by the director.
 (4) If agreed to by the department, a representative of the department of corrections and rehabilitation appointed by the director. 
