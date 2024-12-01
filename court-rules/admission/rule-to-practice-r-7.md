@@ -30,11 +30,9 @@
 
 > > e. certification by the lawyer disciplinary authority in each jurisdiction where the applicant has been admitted to the bar disclosing all prior or pending disciplinary proceedings against the applicant in that jurisdiction;
 
-> > f. the affidavits of at least two lawyers from another jurisdiction where the applicant has been admitted to the bar which attest to the applicant's good moral character and fitness to practice law. The affidavits must be from lawyers who practiced law contemporaneously with the applicant; and
+> > f. the affidavits of at least two lawyers from another jurisdiction where the applicant has been admitted to the bar which attest to the applicant's good moral character and fitness to practice law. The affidavits must be from lawyers who practiced law contemporaneously with the applicant;
 
-> > g. verification of 45 hours of approved or approvable course work in Continuing Legal Education, three hours of which shall be in the area of ethics or course work commonly considered professional responsibility, during the 42-month period immediately preceding the application for admission to the bar of this state.
-
-> 3. If the Board determines that the applicant's legal experience does not demonstrate sufficient competency in the practice of law, it shall require the applicant to take an lawyer's examination. The Board shall set the date, time, place and content of each examination.
+> 3. If the Board determines that the applicant's legal experience does not demonstrate sufficient competency in the practice of law, it shall require the applicant to take a lawyer's examination. The Board shall set the date, time, place and content of each examination.
 
 **B. Eligibility by Test Score.**
 
@@ -48,12 +46,20 @@
 
 > > d. has received a scaled score of 150 or above on the Multistate Bar Examination (MBE) taken as a part of and at the same time as the essay or other written bar examination given by another jurisdiction that did not use the UBE on the date of the applicant's examination; and has been admitted to the bar of the jurisdiction in which the MBE examination was written.
 
-> 2. Proof of the UBE or MBE score and a completed application must be received at the offices of the Board within two years of the date of the examination in the jurisdiction where the examination was written.
+> 2. Proof of the UBE or MBE score and a completed application must be received at the offices of the Board within:
+
+> > a. Two years from the date of the examination in the jurisdiction where the examination was written, if the applicant has not been actively engaged in the practice of law.
+
+> > b. Five years from the date of licensure if the applicant has been actively engaged in the practice of law, to an extent deemed by the Board to demonstrate competency.
 
 > 3. An applicant who fails to achieve a passing score after taking six UBE or MBE bar examinations may not be admitted based on eligibility by test score.
 
-**C**. The application for admission by motion must be referred to the Board which shall investigate the same and its sufficiency, including the moral character of the applicant.
+**C**. Continuing Legal Education
 
-**D.** Taking into consideration each applicant's moral character, and the results of the lawyer's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
+> 1. Except for admission under (B)(2)(a), the application must be accompanied by verification of 12 hours of approved or approvable course work in Continuing Legal Education, one hour of which shall be in the area of ethics or course work commonly considered professional responsibility, within the 36-month period immediately preceding the application for admission.
 
-[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016; April 1, 2021.]
+**D.** The application for admission by motion must be referred to the Board which shall investigate the same and its sufficiency, including the moral character of the applicant.
+
+**E.** Taking into consideration each applicant's moral character, and the results of the lawyer's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
+
+[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016; April 1, 2021; December 1, 2024]
