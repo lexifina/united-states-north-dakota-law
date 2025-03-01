@@ -2,7 +2,7 @@
 
 **SECTION 1. Authority**
 
-Under N.D. Const. Art. VI, § 3, the supreme court has the authority to establish policies and procedures to be followed by all courts of the state. The court also has specific authority to establish policies relating to court records under N.D.C.C. §27-02-05.2.
+Under N.D. Const. Art. VI, § 3, the supreme court has the authority to establish policies and procedures to be followed by all courts of the state. The court also has specific authority to establish policies relating to court records under N.D.C.C. §27-02-05.1.
 
 **SECTION 2. Access to Recordings - Copies - On-site Access**
 
@@ -14,7 +14,7 @@ Under N.D. Const. Art. VI, § 3, the supreme court has the authority to establis
 
 > (2) a witness or party has objected and shown good cause why it should not be available;
 
-> (3) it includes testimony of an adult victim or witness in a prosecution under N.D.C.C. ch. 12.1-20, or for charges in which an offense under that chapter is an included offense or an essential element of the charge, unlessthe victim or witness consents;
+> (3) it includes testimony of an adult victim or witness in a prosecution under N.D.C.C. ch. 12.1-20, or for charges in which an offense under that chapter is an included offense or an essential element of the charge, unless the victim or witness consents;
 
 > (4) it includes testimony of a juvenile victim or witness in a proceeding in which illegal sexual activity is an element of the evidence;
 
