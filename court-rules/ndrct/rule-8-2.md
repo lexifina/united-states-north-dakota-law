@@ -42,7 +42,7 @@
 
 > (6) Payment. The interim order must provide for any spousal support payment, child support payment, or combined payment of child support and spousal support, to be paid to and through the State Disbursement Unit. Payment must be in a manner acceptable to the State Disbursement Unit unless otherwise ordered by the court.
 
-> (7) Time for Hearing Upon Notice. If a notice of motion and motion are served to obtain an interim order, the court shall hold a hearing no later than 30 days from the date of filing the motion. If venue is changed before the hearing for an interim order is held, the hearing for an interim order must be held no later than 30 days after venue is changed.
+> (7) Time for Hearing Upon Notice. If a notice of motion and motion are served to obtain an interim order, the court must hold a hearing no later than 30 days from the date of filing the motion. If venue is changed before the hearing for an interim order is held, the hearing for an interim order must be held no later than 30 days after venue is changed.
 
 **(c) Motions for Temporary Modification of Residential Responsibility.**
 
