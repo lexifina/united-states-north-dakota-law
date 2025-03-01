@@ -42,6 +42,8 @@ If a party, other than the party making the demand, objects to any assignment of
 
 **Section 14.** In accordance with N.D.C.C. § 27-05-18, the presiding judge may grant permission to any judge of the district court within the judicial district to hold consecutive jury terms of court in any county in the judicial district upon good cause shown. Permission must be granted by court order with a copy filed with the clerk of the supreme court.
 
-Section 15. Effective Date.
+**Section 15.** The presiding judge must review a complaint or concern brought to the presiding judge’s attention regarding a potential behavioral health issue relating to a judicial officer within the judicial district. If the complaint or concern is related to the presiding judge, it must be referred to the acting presiding judge. Upon review, the presiding judge (or acting presiding judge) may make a referral to the judicial conduct commission or the judicial and lawyer assistance program under N.D.Sup.Ct.Admin.R. 49. Nothing in this rule abrogates any required mandatory disclosure under N.D. Code of Jud. Conduct R. 2.15.
 
-The effective date of this rule is August 1, 2004.
+**Section 16.** Effective Date.
+
+The effective date of this rule is March 1, 2025.
