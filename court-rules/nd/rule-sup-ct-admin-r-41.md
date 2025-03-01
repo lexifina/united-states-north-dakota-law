@@ -54,7 +54,7 @@ The definitions of “court record,” “case record,” and “administrative 
 
 > > (1) A court’s register of actions, docket or index must disclose the existence of any case record that is a confidential record or exempt record. Upon a finding that such disclosure would endanger an individual, a court may delay disclosure for a period of time corresponding to the duration of the likely danger.
 
-> > (2) Case records filed before the March 1, 2009, effective date of N.D.R.Ct. 3.4 may contain information that must be redacted under N.D.R.Ct. 3.4(a). Such case records are confidential records and may be disclosed consistent with N.D.C.C. § 44-04-18.10 (2021).
+> > (2) Case records filed before the March 1, 2009, effective date of N.D.R.Ct. 3.4 may contain information that must be redacted under N.D.R.Ct. 3.4(b)(1). Such case records are confidential records and may be disclosed consistent with N.D.C.C. § 44-04-18.10 (2021).
 
 > > (3) Bulk distribution of case records may be permitted if the records are not confidential records.
 
@@ -88,13 +88,19 @@ The definitions of “court record,” “case record,” and “administrative 
 
 > > > (H) A record of a case in which the court found no probable cause for the issuance of a criminal complaint.
 
-> > > (I) Records containing the following protected information, unless exempted from redaction by N.D.R.Ct. 3.4(c):
+> > > (I) Records containing the following protected information, unless exempted from redaction by N.D.R.Ct. 3.4(b)(3):
 
 > > > > (i) except for the last four digits, social security numbers, taxpayer identification numbers, and financial account numbers,
 
 > > > > (ii) except for the year, birth dates, and
 
-> > > > (iii) except for the initials, the name of an individual known to be a minor, unless the minor is a party, and there is no statute, regulation, or rule mandating nondisclosure.
+> > > > (iii) except for the initials, the name of an individual known to be a minor, unless the minor is a party, including:
+in a non-criminal traffic case;
+in a change of name case;
+in a minor conservatorship case;
+named in a final domestic violence protection order, disorderly conduct restraining order or sexual assault restraining order;
+when the law requires the public disclosure of the minor’s full name; or
+as otherwise ordered by the court.
 
 > > > (J) The property and debt listing of the parties to a divorce as provided by N.D.C.C. § 14-05-24.3.
 
@@ -120,7 +126,7 @@ The definitions of “court record,” “case record,” and “administrative 
 
 > **(c) Administrative Records.**
 
-> > (1) Records maintained concerning individuals who are court employees, or who perform volunteer services for the court, are open in consistent with N.D.C.C. § 44-04-18.1 and N.D. Supreme Court Policy 120.
+> > (1) Records maintained concerning individuals who are court employees, or who perform volunteer services for the court, are open consistent with N.D.C.C. § 44-04-18.1 and N.D. Supreme Court Policy 120.
 
 > > (2) Job applicant records are open to the extent consistent with N.D.C.C. §§ 44-04-18.1, 44-04-18.4, and 44-04-18.27 (2021)
 
