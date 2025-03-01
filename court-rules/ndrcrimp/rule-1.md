@@ -18,4 +18,4 @@
 
 > > (C) the collection of fines and penalties;
 
-> > (D) proceedings under the Uniform Juvenile Court Act, N.D.C.C. ch. 27-20.
+> > (D) proceedings under the Juvenile Court Act, N.D.C.C. ch. 27-20.2, and Delinquency, N.D.C.C. ch. 27-20.4.
