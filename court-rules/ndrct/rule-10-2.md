@@ -1,6 +1,6 @@
 # N.D.R.Ct. 10.2 — SMALL CLAIMS COURT
 
-**(a) Appearances.** The parties to any action in which a hearing has been requested shall appear in person, unless otherwise authorized by the court, and may be represented by a lawyer admitted to practice law before the courts of this state.
+**(a) Appearances.** The parties to any action in which a hearing has been requested must appear in person, unless otherwise authorized by the court, and may be represented by a lawyer admitted to practice law before the courts of this state.
 
 **(b) Legal Entities.** A legal entity may be represented in a small claims court action by the following persons who have been authorized to act on its behalf:
 
