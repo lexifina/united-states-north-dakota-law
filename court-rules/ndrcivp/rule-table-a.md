@@ -5,16 +5,18 @@ The following is a nonexclusive list of statutes pertaining to special statutory
 **North Dakota Century Code**
 
 | 10-19.1 | North Dakota Business Corporation Act—Dissolution |
-| 14-07-12 to  14-07-14 | Transfer of Property When Spouse Abandoned or Imprisoned |
-| 14-09-06 | Habeas Corpus to Determine Custody of Minor [repealed] |
+| 14-07-12 to 14-07-14 | Transfer of Property When Spouse Abandoned or Imprisoned |
 | 14-12.2 | Uniform Interstate Family Support Act |
 | 14-15 | Revised Uniform Adoption Act |
 | 14-20 | Uniform Parentage Act |
 | 16.1-01-08 | Correcting Errors on Ballots |
 | 16.1-16 | Contest of Elections |
-| 18-01-18 to  18-01-27 | Proceedings to Abate Fire Hazards |
+| 18-01-18 to 18-01-27 | Proceedings to Abate Fire Hazards |
 | 27-10 | Contempts |
-| 27-20 | Uniform Juvenile Court Act |
+| 27-20.1 | Guardianship of a Child |
+| 27-20.2 | Juvenile Court Act |
+| 27-20.3 | Child Welfare |
+| 27-20.4 | Delinquency |
 | Title 30.1 | Uniform Probate Code |
 | 32-15 | Eminent Domain |
 | 32-16 | Action for Partition of Real Property |
@@ -36,8 +38,5 @@ The following is a nonexclusive list of statutes pertaining to special statutory
 | 32-37 | Establishing Date and Place of Birth |
 | 40-47-11 | Determination of Board of Adjustment Reviewable |
 | 40-51.2-15 | Review of Determination of Administrative Law Judge by Certiorari |
-| 44-01-10 | Approval of Bond of Public Officer [repealed] |
-| 49-11-12 | Review of Commission's Disapproval of Plan for Railroad Crossing Without Stopping [repealed] |
 | 57-30 | Action by County to Quiet Title |
-| 59-04 | Administration of Trusts [repealed] |
 | 60-06 | Public Warehouses on Railroad Right-of-Way |
