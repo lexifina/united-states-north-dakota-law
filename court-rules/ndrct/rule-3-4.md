@@ -1,59 +1,81 @@
 # N.D.R.Ct. 3.4 — PRIVACY PROTECTION FOR FILINGS MADE WITH THE COURT
 
-**(a) Redacted Filings.**
+**(a) Definitions.**
 
-> (1) In General. Unless the court orders otherwise, in an electronic or paper filing with the court that contains an individual's social-security number, taxpayer-identification number, or birth date, the name of an individual known to be a minor, a financial-account number, a party or nonparty making the filing must include only:
+> (1) “Confidential” means information in a court record as described in Rule 3.4(b)(1) or as ordered by the court, which is protected from public access but remains accessible to the court and the parties.
+
+> (2) “Redact” means to remove confidential information from a court record to protect it.
+
+> (3) “Sealed” means court records that are protected from public access, party access and access by unauthorized court personnel.
+
+**(b) Redacted Filings.**
+
+> (1) In General. Unless the court orders otherwise, a court record that contains an individual's social-security number, taxpayer-identification number, birth date, the name of an individual known to be a minor, or a financial-account number, including any credit, debit, investment or retirement account number, must be redacted to include only:
 
 > > (A) the last four digits of the social-security number and taxpayer-identification number;
 
 > > (B) the year of the individual's birth;
 
-> > (C) the minor's initials; and
+> > (C) the minor's initials;
 
-> > (D) the last four digits of the financial-account number.
+> > (D) the last four digits of the financial-account number; and
 
-> (2) Victim Information. If a victim requests, all victim contact information must be redacted from documents to be filed with the court in a criminal or delinquency case.
+> > (E) if a victim requests, all victim contact information must be redacted from documents to be filed with the court in a criminal or delinquency case.
 
-**(b) Responsibility of Party or Nonparty to Redact.** A party or nonparty making a filing with the court is solely responsible for ensuring that protected information does not appear on the filing.
+> (2) Responsibility of Party or Nonparty to Redact. A party or nonparty making a filing with the court is solely responsible for ensuring that information required to be redacted under Rule 3.4(b)(1) does not appear on the filing.
 
-**(c) Exemptions from the Redaction Requirement.**
+> (3) Exemptions from Redaction Requirement. The redaction requirement does not apply to the following:
 
-The redaction requirement does not apply to the following:
+> > (A) any case record not accessible to the public under N.D. Sup. Ct. Admin. R. 41(3)(b)(6) and (7);
 
-> (1) a financial-account number or real property address that identifies the property allegedly subject to forfeiture in a forfeiture proceeding;
+> > (B) the record of an administrative or agency proceeding;
 
-> (2) the record of an administrative or agency proceeding;
+> > (C) the record of a court or tribunal, if that record was not subject to the redaction requirement when originally filed;
 
-> (3) the record of a court or tribunal, if that record was not subject to the redaction requirement when originally filed;
+> > (D) a filing covered by Rule 3.4(c);
 
-> (4) a filing covered by Rule 3.4 (d);
+> > (E) the name of an individual known to be a minor when the minor is a party, including:
 
-> (5) a court filing that is related to a criminal matter and that is prepared before the filing of a criminal charge or is not filed as part of any docketed criminal case;
+> > > (i) in a non-criminal traffic case;
 
-> (6) an arrest or search warrant;
+> > > (ii) in a change of name case;
 
-> (7) a charging document and a declaration filed in support of a charging document;
+> > > (iii) in a minor conservatorship case;
 
-> (8) the name of an individual known to be a minor when the minor is a party, and there is no statute, regulation or rule mandating nondisclosure; and
+> > > (iv) named in a domestic violence protection order, disorderly conduct restraining order or sexual assault restraining order;
 
-> (9) a defendant's date of birth in a court filing that is related to criminal matters, non-criminal motor vehicle and game and fish matters, and infractions.
+> > > (v) when the law requires the public disclosure of the minor’s full name; or
 
-**(d) Filings Made Under Seal.** The court may order that a filing be made under seal without redaction. The court may later unseal the filing or order the person who made the filing to file a redacted version for the public record.
+> > > (vi) as otherwise ordered by the court.
 
-**(e) Protective Orders.** For good cause, the court may by order in a case:
+> > (F) a defendant's date of birth in a court filing that is related to criminal matters, non-criminal motor vehicle and game and fish matters, and infractions.
 
-> (1) require redaction of additional information; or
+**(c) Procedure to Protect from Public Access.**
 
-> (2) limit or prohibit a nonparty's remote electronic access to a document filed with the court.
+> (1) Parties may not seal otherwise public documents by consent or by labeling them “sealed” or “confidential.”
 
-**(f) Filing a Confidential Information Form.**
+> (2) Motion. A party may move that a filing be designated “confidential” or “sealed.” In its motion, the party must show that protection of the filing is justified under the factors listed in N.D. Sup. Ct. Admin. R. 41(4)(a). A motion to protect a filing from public access, the filing in question, and any supporting documents, must be filed as “confidential” until the court makes its ruling. A court record may not be designated “confidential” or “sealed” under these rules when reasonable redaction will adequately resolve the issues and protect the parties.
 
-> (1) In General. A filing that contains redacted information must be filed together with a confidential information form (shown in Appendix H) that identifies each item of redacted information and specifies an appropriate identifier that uniquely corresponds to each item listed. The form will be confidential except as to the parties or as the court may direct. Any reference in the case to a listed identifier will be construed to refer to the corresponding item of information.
+> (3) Court Order. On motion, or on its own, the court may order that a filing be designated “confidential” or “sealed”. The court may later order that the filing be made public or order the person who made the filing to file a redacted version for the public record.
+
+**(d) Filing a Confidential Information Form.**
+
+> (1) In General. A filing that contains redacted information must be filed together with a confidential information form [(shown in Appendix H)](/Media/Default/legal-resources/rules/ndrct/confidential.pdf) that identifies each item of redacted information and specifies an appropriate identifier that uniquely corresponds to each item listed. The form will be confidential except as to the parties or as the court may direct. Any reference in the case to a listed identifier will be construed to refer to the corresponding item of information.
 
 > (2) Defendant Information. In a criminal case, the prosecutor must file a confidential information form that includes, when known, the defendant's social security number.
 
-**(g) Non-conforming Documents.**
+**(e) Non-conforming Documents.**
 
-> (1) Waiver. A person waives the protection of Rule 3.4 (a) as to the person's own information by filing it without redaction and not under seal.
+> (1) Waiver. A person waives the protection of Rule 3.4(b) as to the person's own information by filing it without redaction or without moving that the information be protected from public access.
 
-> (2) Sanctions. If a party fails to comply with this rule, the court on motion of another party or its own motion, may order the pleading or other document to be returned to the party for reformation prior to filing, with an extension of any deadline to complete the filing. If the document has been filed, and an order to reform is not obeyed, the court may order the document stricken.
+> (2) An individual may apply to the court to redact the individual’s own improperly included protected information from a filed document and the clerk of court must temporarily restrict access to the document pending order by the court.
+
+> (3) If the court finds protected information was improperly included in a filed document, the court must restrict access to the document and may order a properly redacted document to be filed.
+
+**(f) Sanctions.** If a filer fails to comply with this rule, the court, upon its own motion or upon the motion of any party, may impose sanctions. Sanctions may include:
+
+> (1) an order requiring the pleading or other document to be returned to the party for redaction;
+
+> (2) an order striking the document; and
+
+> (3) an award of attorney’s fees and costs to an individual required to bring a motion under Rule 3.4(e)(2).
