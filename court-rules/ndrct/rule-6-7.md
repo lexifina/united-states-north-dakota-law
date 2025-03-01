@@ -1,6 +1,6 @@
 # N.D.R.Ct. 6.7 — JUROR NOTE TAKING
 
-The court may allow jurors to take notes during trial with supplies provided by the court. If note taking is allowed, the court shall give a cautionary instruction informing the jurors:
+The court may allow jurors to take notes during trial with supplies provided by the court. If note taking is allowed, the court must give a cautionary instruction informing the jurors:
 
 > (1) Any notes must pertain to the case;
 
