@@ -1,6 +1,6 @@
 # N.D.R.App.P. 2.2 — TERMINATION OF PARENTAL RIGHTS - EXPEDITED APPEALS
 
-(a) Filing Notice of Expedited Appeal. An appeal from an order terminating parental rights must be taken by filing a notice of expedited appeal with the clerk of the supreme court within 30 days after entry of the order.
+(a) Filing Notice of Expedited Appeal. An appeal from an order terminating parental rights must be taken by filing a notice of expedited appeal with the clerk of the supreme court within 30 days after entry of the order. Extensions of time to file a notice of appeal under this rule are not permitted.
 
 (b) Content of Notice of Appeal. The notice of appeal must:
 
