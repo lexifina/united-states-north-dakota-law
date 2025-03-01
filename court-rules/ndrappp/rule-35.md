@@ -10,7 +10,7 @@
 
 > > (A) The court may order a new trial of the case or of an issue or issues.
 
-> > (B) If an issue or issues have not been tried or, if tried, not determined, the court may remand the case to the district court for a determination of the issue or issues, without relinquishing jurisdiction of the appeal.
+> > (B) If an issue or issues have not been tried or, if tried, not determined, the court may remand the case to the district court for a determination of the issue or issues, without relinquishing jurisdiction of the appeal. In addition, the court may remand and retain jurisdiction in the interests of justice.
 
 > > > (i) The court may defer determination of the appeal until the issue or issues have been determined and certified to the court by the district court. The proceedings and the determination of the district court, upon remand, are part of the record on appeal.
 
@@ -26,6 +26,6 @@
 
 > > (B) order a new trial;
 
-> > (C) remand the case, with proper instructions and its opinion, to the district court.
+> > (C) remand the case, with proper instructions and its opinion, to the district court. The court may retain jurisdiction in the interests of justice.
 
-> **(2) Intermediate Orders.** Upon an appeal from a verdict, judgment, or order, the court may review any intermediate order or ruling which involves the merits or which may haveaffected the verdict or the judgment adversely to the appellant.
+> **(2) Intermediate Orders.** Upon an appeal from a verdict, judgment, or order, the court may review any intermediate order or ruling which involves the merits or which may have affected the verdict or the judgment adversely to the appellant.
