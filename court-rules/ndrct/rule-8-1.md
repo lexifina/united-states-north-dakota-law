@@ -32,7 +32,7 @@
 
 (b) Program Management.
 
-> (1) A full-time administrator will manage and oversee the operation of the program under the auspices of the Supreme Court.
+> (1) A full-time administrator will manage and oversee the operation of the program under the auspices of the supreme court.
 
 > (2) The program administrator will directly report to the state court administrator and will act as a liaison to the district courts, the Joint Committee on Alternative Dispute Resolution, and the Subcommittee on Family Mediation.
 
@@ -50,7 +50,7 @@
 
 > *(2) Referral of Guardianship Proceedings.*
 
-> > (A) any party to a guardianship proceeding may request a referral to family mediation as provided in (c), except as prohibited by this or any other rule or statute. Such requests shall be made during the initial appearance phase of the juvenile guardianship proceeding. When such a request is made, the district judge or referee shall direct the program administrator to assign a mediator to the case, and prepare an order and schedule for mediation.
+> > (A) any party to a guardianship proceeding may request a referral to family mediation as provided in (c), except as prohibited by this or any other rule or statute. Such requests must be made during the initial appearance phase of the juvenile guardianship proceeding. When such a request is made, the district judge or referee must direct the program administrator to assign a mediator to the case, and prepare an order and schedule for mediation.
 
 > *(3) Court Referral.* A district judge or referee assigned to a parental rights and responsibilities proceeding may at any time refer the case to family mediation, except as prohibited by this or any other rule or statute.
 
@@ -84,7 +84,7 @@
 
 > > (C) If the parties require more than six hours of sessions, they may purchase additional mediation sessions from the mediator, who will offer mediation at the hourly rate set annually by the state court administrator.
 
-> > (D) Parties may also apply to the program administrator for additional mediation sessions using Form B and may apply for a fee waiver or sliding scale fee using Form C. The program administrator will determine whether a party is eligible for a fee waiver or fee reduction based on party income according to a schedule adopted by the Supreme Court. If the parties qualify for a fee reduction and have been approved for additional mediation, any gap between the hourly rate set annually by the state court administrator and the parties' ability to pay will be paid to the mediator under this program.
+> > (D) Parties may also apply to the program administrator for additional mediation sessions using Form B and may apply for a fee waiver or sliding scale fee using Form C. The program administrator will determine whether a party is eligible for a fee waiver or fee reduction based on party income according to a schedule adopted by the supreme court. If the parties qualify for a fee reduction and have been approved for additional mediation, any gap between the hourly rate set annually by the state court administrator and the parties' ability to pay will be paid to the mediator under this program.
 
 (d) Mediation Procedure.
 
