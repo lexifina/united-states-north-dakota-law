@@ -16,13 +16,13 @@
 
 > (1) Any hearing of the action must be informal. The court must conduct the hearings and may make its own inquiry during the hearings. The hearings must be of record and all testimony must be under oath or affirmation. A trial by jury is not permitted and attorneys may participate. Attorney's fees and costs may be assessed as provided by law. The rules of evidence do not apply to a summary proceeding.
 
-> (2) The court must hold the initial hearing with both parties present. No interim order may be issued except on notice and hearing unless the court specifically finds exceptional circumstances as set forth in Rule 8.2. No ex parte interim order may be issued unless the moving party executes a declaration setting forth specific facts justifying the issuance of the order. A restraining and eviction order may not be issued ex parte unless the movant also appears personally and good cause is shown for issuance of the order.
+> (2) The court must hold the initial hearing with both parties present. No interim order may be issued except on notice and hearing unless the court specifically finds exceptional circumstances as set forth in [Rule 8.2](rule-8-2.md). No ex parte interim order may be issued unless the moving party executes a declaration setting forth specific facts justifying the issuance of the order. A restraining and eviction order may not be issued ex parte unless the movant also appears personally and good cause is shown for issuance of the order.
 
-> The provisions which may be included in an ex parte interim order are temporary parental rights and responsibilities, parenting time, support and other appropriate expenses, use of real or personal property, restraining and eviction.
+> > (A) The provisions which may be included in an ex parte interim order are temporary parental rights and responsibilities, parenting time, support and other appropriate expenses, use of real or personal property, restraining and eviction.
 
-> A hearing must be scheduled within 14 days of the issuance of the interim order. The party obtaining the ex parte interim order must secure a hearing date and serve the interim order and the order for appearance on the opposing party.
+> > (B) A hearing must be scheduled within 14 days of the issuance of the interim order. The party obtaining the ex parte interim order must secure a hearing date and serve the interim order and the order for appearance on the opposing party.
 
-> The initial hearing, whether in response to an ex parte interim order or otherwise, must be conducted by the court to afford such temporary relief to the parties and the minor children as provided in Rule 8.2(b).
+> > (C) The initial hearing, whether in response to an ex parte interim order or otherwise, must be conducted by the court to afford such temporary relief to the parties and the minor children as provided in [Rule 8.2](rule-8-2.md)(b).
 
 > (3) The court must schedule a final hearing within 60 days after the initial hearing to decide the issues of law and fact. The hearing may be continued as necessary. The court may utilize any services for the protection of persons and property that are available in a non-summary proceeding, including appointment of a guardian ad litem, mediator, or referee. The costs of services may be assessed as provided by law against the parties in the proportion as the court determines just and equitable.
 
@@ -32,6 +32,6 @@
 
 **(f) Judgment or Order.** Based upon the evidence presented, the court must issue a written judgment or order indicating its decision in all cases begun under this rule. A judgment or order may be entered without the appearance of either party at the final hearing. The court may utilize all powers available to a district court which are not in conflict with this rule. The court must make findings of fact and conclusions of law in writing or orally and recorded in open court.
 
-**(g) Appeal.** An appeal to the Supreme Court may be taken by a party as in any civil action.
+**(g) Appeal.** An appeal to the supreme court may be taken by a party as in any civil action.
 
 **(h) Option.** The presiding judge of each judicial district may designate one or more judges or referees who will use the proceeding.
