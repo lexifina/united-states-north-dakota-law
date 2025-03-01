@@ -38,7 +38,7 @@
 
 > (2) The substantial rights of an individual participant, or rights to a fair trial will be prejudiced by the expanded media coverage if it is allowed to continue.
 
-(d) Coverage prohibited. Proceedings held in chambers, proceedings closed to the public, and jury selection may not be photographed, recorded, or broadcast. Conferences between an attorney and client, witness or aide, between attorneys, or between counsel and the court at the bench may not be recorded or received by sound equipment .Close-up photography of jurors is prohibited.
+(d) Coverage prohibited. Proceedings closed to the public and jury selection may not be photographed, recorded, or broadcast. Conferences between an attorney and client, witness or aide, between attorneys, or between counsel and the court at the bench may not be recorded or received by sound equipment .Close-up photography of jurors is prohibited.
 
 (e) No appeal of expanded media coverage decision. A judge's ruling on expanded media coverage is not appealable.
 
