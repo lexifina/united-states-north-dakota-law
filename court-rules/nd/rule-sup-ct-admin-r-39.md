@@ -2,7 +2,7 @@
 
 **SECTION 1. AUTHORITY**
 
-Under N.D. Const. art. VI, § 3, the supreme court has the authority to establish policies and procedures to be followed by all courts of the state. The court also has specific authority to establish policies relating to personnel under N.D.C.C. § 27-02-05.1 and relating to court records under N.D.C.C. § 27-02-05.2.
+Under N.D. Const. art. VI, § 3, the supreme court has the authority to establish policies and procedures to be followed by all courts of the state. The court also has specific authority to establish policies relating to personnel and court records under N.D.C.C. § 27-02-05.1.
 
 **SECTION 2. PRESERVING THE RECORD**
 
