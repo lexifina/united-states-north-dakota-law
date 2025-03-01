@@ -8,7 +8,7 @@
 
 > (B) For retaining counsel to carry on or to contest the proceeding;
 
-If a spouse disposes of, sells, encumbers, or otherwise dissipates assets during the interim period, that spouse shall provide to the other spouse an accounting within 30 days.
+If a spouse disposes of, sells, encumbers, or otherwise dissipates assets during the interim period, that spouse must provide to the other spouse an accounting within 30 days.
 
 (2) Neither spouse may harass the other spouse.
 
@@ -18,7 +18,7 @@ If a spouse disposes of, sells, encumbers, or otherwise dissipates assets during
 
 (5) Each summons must include the following statement in bold print:
 
-**If either spouse violates any of these provisions, that spouse may be in contempt of court.**.
+**If either spouse violates any of these provisions, that spouse may be in contempt of court.**
 
 **(b) Restraining Provisions - Action to Determine Parental Rights and Responsibilities.** A summons in an action to determine parental rights and responsibilities must be issued by the clerk, or by an attorney for a party to the action, and include the following restraining provisions:
 
