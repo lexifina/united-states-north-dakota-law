@@ -14,7 +14,7 @@ Minimum qualifications for magistrates includes:
 
 > (a) United States' citizenship;
 
-> (b) except for duties delegated under subsections 5(a)(3), (4), and (6), admission to practice as an attorney in the state of North Dakota;
+> (b) except for duties delegated under subsections 5(a)(3), (4), (6), and (7), admission to practice as an attorney in the state of North Dakota;
 
 > (c) physical residence in the county of appointment after appointment unless physical residence is waived by the appointing and confirming authorities.
 
@@ -36,15 +36,17 @@ The presiding judge of the judicial district may appoint a magistrate to serve a
 
 > (5) to conduct preliminary examinations under N.D.R.Crim.P. 5.1;
 
-> (6) to perform registrar and clerk duties under the Uniform Probate Code, N.D.C.C. tit. 30.1, particularly N.D.C.C. §§ 30.1-14-02 and 30.1-14-07 in informal probate proceedings and N.D.C.C. § 30.1-15-05 in uncontested formal probate proceedings;
+> (6) to make individual determinations of eligibility for appointment of indigent defense counsel under N.D.C.C. § 54-61-01;
 
-> (7) to conduct preliminary mental health commitment proceedings under N.D.C.C. § 25-03.1-09, notwithstanding and consistent with § 25-03.1-02(3) and (8);
+> (7) to perform registrar and clerk duties under the Uniform Probate Code, N.D.C.C. tit. 30.1, particularly N.D.C.C. §§ 30.1-14-02 and 30.1-14-07 in informal probate proceedings and N.D.C.C. § 30.1-15-05 in uncontested formal probate proceedings;
 
-> (8) to issue temporary domestic violence protection orders under N.D.C.C. ch. 14-07.1;
+> (8) to conduct preliminary mental health commitment proceedings under N.D.C.C. § 25-03.1-09, notwithstanding and consistent with § 25-03.1-02(4) and (10);
 
-> (9) to issue temporary disorderly conduct restraining orders under N.D.C.C. ch. 12.1-31.2; and
+> (9) to issue temporary domestic violence protection orders under N.D.C.C. ch. 14-07.1;
 
-> (10) to issue temporary sexual assault restraining orders under N.D.C.C. § 12.1-31-01.2.
+> (10) to issue temporary disorderly conduct restraining orders under N.D.C.C. ch. 12.1-31.2; and
+
+> (11) to issue temporary sexual assault restraining orders under N.D.C.C. § 12.1-31-01.2.
 
 (b) The duties delegated to each magistrate under this section must be reduced to writing and signed by the presiding judge of the judicial district.
 
@@ -82,4 +84,4 @@ The Code of Judicial Conduct is the standard of conduct which must be observed b
 
 **Section 13. Effective Date.**
 
-This rule, as amended, is effective August 11, 2021.
+This rule, as amended, is effective March 1, 2025.
