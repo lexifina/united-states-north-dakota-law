@@ -44,13 +44,13 @@ The director will:
 
 **Section 4. Mandatory Continuing Education Requirements.**
 
-(a) Each judge of a court of record of this state, including the surrogate judges, justices of the supreme court, and each judicial referee, must complete at least 45 hours of approved course work in continuing judicial education, at least three of which must be in judicial ethics and at least one of which must be in diversity and inclusion, during each three-year period of tenure, commencing July 1, 1993. Continuing education requirements for those with less than one full year of service from the end of the last three-year reporting period will be waived.
+(a) Each judge of a court of record of this state, including the surrogate judges, justices of the supreme court, and each judicial referee, must complete at least 36 hours of approved course work in continuing judicial education, at least three of which must be in judicial ethics, during each three-year period of tenure. Any individual having less than one year of judicial service at the end of a reporting period is exempt from the requirements of this section for that reporting period.
 
-(b) Each municipal judge must complete at least 18 hours of approved course work in continuing education, at least one of which must be in judicial ethics and/or diversity and inclusion during each three-year period of tenure, commencing July 1, 2008. In addition, each new municipal judge must complete a judicial orientation course within the first three months of taking office. Municipal judges serving at least one year, but less than two, from the end of the last three-year reporting period will be required to report six continuing education hours; those serving at least two years, but less than three, will be required to report 12 continuing education hours. Continuing education requirements for those with less than one full year of service will be waived.
+(b) Each municipal judge must complete at least 18 hours of approved course work in continuing education, at least one of which must be in judicial ethics during each three-year period. In addition, each new municipal judge must complete a judicial orientation course within the first three months of taking office. Municipal judges serving at least one year, but less than two, from the end of the last three-year reporting period will be required to report six continuing education hours; those serving at least two years, but less than three, will be required to report 12 continuing education hours. Any individual having less than one year of judicial service at the end of a reporting period is exempt from the requirements of this section for that reporting period.
 
-(c) Each magistrate appointed under N.D.C.C. § 27-05-31 must complete a continuing education program every odd calendar year as provided by the judicial branch education commission.
+(c) Each magistrate appointed under N.D.C.C. § 27-05-31 must complete a continuing education course every odd calendar year as provided by the judicial branch education commission.
 
-(d) Each juvenile court director and court officer must complete at least 40 hours of approved course work during each three-year period, at least one of which must be in diversity and inclusion, commencing July 1, 2005. In addition, each new court officer must complete an orientation program within the first six months of taking office. Officers employed at least one year, but less than two, from the end of the last three-year reporting period will be required to report 13 continuing education hours; those employed at least two years, but less than three, will be required to report 26 continuing education hours. Continuing education requirements for those with less than one full year of employment will be waived.
+(d) Each judge must annually complete a cybersecurity awareness training refresher course when offered by the judicial system.
 
 **Section 5. Duties of Commission.**
 
@@ -64,9 +64,9 @@ The commission will:
 
 > (4) seek, apply for, and administer grants to fund other judicial branch training and continuing educational projects approved by the commission;
 
-> (5) develop a resource library of materials on judicial branch training and continuing education, including bench books, manuals, instructional materials, video tapes, and other judicial aids;
+> (5) develop a resource library of materials on judicial branch training and continuing education, including bench books, manuals, instructional materials, videos, course modules, and other judicial aids;
 
-> (6) receive, review, and grant applications for funds for expenses of attendees for attending judicial branch training and continuing educational programs conducted out of state, in accordance with policies adopted by the commission;
+> (6) receive, review, and grant applications for fully-funded judicial branch training and continuing educational programs conducted out of state, in accordance with policies adopted by the commission;
 
 > (7) draft, review, and recommend appropriate legislation and rules of court relating to judicial branch training and continuing education; and
 
@@ -74,36 +74,35 @@ The commission will:
 
 **Section 6. Crediting Attendance of Programs.**
 
-(a) Consistent with judicial branch education commission policy, the commission will give credit for attendance at a judicial branch training or continuing educational program sponsored or approved for credit by the commission on the basis of one hour for each hour of attendance. If a program attended is not sponsored by a presumptively approved organization, an applicant for credit must furnish the commission a description of the program and the number of qualifying hours. The
-commission will review the information and promptly notify the applicant of the number of credits to be approved.
+(a) The commission must give credit for attendance at a judicial branch training or continuing educational program sponsored or approved for credit by the commission on the basis of one hour for each hour of attendance. If a program attended is not sponsored by a presumptively approved organization, an applicant for credit must furnish the commission a description of the program and the number of qualifying hours. The commission must review the information and promptly notify the applicant of the number of credits to be approved.
 
 (b) The commission will determine what constitutes "approved course work." Courses sponsored by the following organizations and their associated entities must be presumptively approved:
 
 > (1) Accredited law schools;
 
-> (2) American Association for Justice;
+> (2) All Rise;
 
-> (3) American Bar Association;
+> (3) American Association for Justice;
 
-> (4) American Institute for Justice;
+> (4) American Bar Association;
 
-> (5) American Judges Association;
+> (5) American Institute for Justice;
 
-> (6) American Judicature Society;
+> (6) American Judges Association;
 
-> (7) American Law Institute;
+> (7) American Judicature Society;
 
-> (8) American Parole and Probation Association;
+> (8) American Law Institute;
 
-> (9) Defense Research Institute;
+> (9) American Parole and Probation Association;
 
-> (10) Institute for Court Management;
+> (10) Defense Research Institute;
 
-> (11) National Association for Court Management;
+> (11) Institute for Court Management;
 
-> (12) National Association for Presiding Judges and Court Executive Officers;
+> (12) National Association for Court Management;
 
-> (13) National Association of Drug Professionals;
+> (13) National Association for Presiding Judges and Court Executive Officers;
 
 > (14) National Association of Women Judges;
 
@@ -125,13 +124,13 @@ commission will review the information and promptly notify the applicant of the 
 
 > (23) North Dakota Judicial System;
 
-> (24) Office of Juvenile Justice and Delinquency Prevention, U.S. Department of Justice;
+> (24) State Bar Association;
 
-> (25) State Bar Association;
+> (25) Uniform Law Commission.
 
-> (26) Uniform Law Commission.
+> (26) U.S. Department of Justice.
 
-(c) Consistent with judicial branch education commission policy, the commission may grant credit for self-study courses and other educational means approved in advance on a case-by-case basis. Twenty percent of the required hours for any
+(c) The commission may grant credit for self-study sponsored by a presumptively approved provider on a case-by-case basis. Twenty percent of the required hours for any
 reporting period may be acquired through self-study.
 
 **Section 7. Crediting Attendance as Faculty.**
@@ -142,20 +141,20 @@ A judge who serves on a panel may claim the entire time of the panel presentatio
 
 **Section 8. Self-Reporting Requirements.**
 
-Within 30 days after the end of each reporting period, commencing July 1, 1993, each individual subject to the mandatory training or educational requirements of this rule must submit, on a form furnished by the commission, a statement of the courses and hours completed during the reporting period.
+No later than 30 days after the end of each reporting period, each individual subject to the mandatory training or educational requirements of this rule must submit, on a form furnished by the commission, a statement of the courses and hours completed during the reporting period.
 
-**Section 9. Noncompliance.**
+**Section 9. Carry-Over Credits.**
+
+Justices, district judges, referees, and surrogate judges are permitted to count a maximum of 15 hours of education credits earned during the last three months of the prior reporting period under the following conditions:
+
+(a) Individuals wishing to count these credits must notify the director of Education in writing and submit an official report of compliance no later than three months before the end of the prior reporting period.
+
+(b) Additional credits earned after submission of the report of compliance and within the last three months of the prior reporting period may be counted toward the requirements for the next period, provided the credits are not obtained through self-study. The director of education must review and assess all requests for carry-over education credits consistent with Section 6.
+
+**Section 10. Noncompliance.**
 
 The commission may grant an extension of time for completion of the requirements of this rule, including the duty to self report, to an individual who fails to meet the requirements and shows good cause for noncompliance. If the individual fails to comply within the extended time, the commission must report the dereliction to the North Dakota judicial conduct commission or the employee's supervisor for appropriate action against the individual.
 
-**Section 10. Transitional Provisions.**
+**Section 11. Effective Date.**
 
-On July 1, 1993, the judicial training committee of the judicial conference is dissolved and the bylaws of the committee are superseded by this rule.
-
-**Section 11. Repeal.**
-
-Administrative Rule 30.1, Mandatory Continuing Judicial Education for Municipal Court Judges, is repealed by this rule.
-
-**Section 12. Effective Date.**
-
-This rule, as further amended, is effective August 11, 2021.
+This rule, as further amended, is effective March 1, 2025.
