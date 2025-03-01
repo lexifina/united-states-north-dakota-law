@@ -22,9 +22,9 @@
 
 > (1) To request issuance of a subpoena under this section, a party must submit a foreign subpoena to a clerk of court in the county in which discovery is sought to be conducted in this state. A request for the issuance of a subpoena under this rule does not constitute an appearance in the courts of this state.
 
-> (2) When a party submits a foreign subpoena to a clerk of court in this state, the clerk, in accordance with that court's procedure, shall promptly issue a subpoena for service upon the person to which the foreign subpoena is directed.
+> (2) When a party submits a foreign subpoena to a clerk of court in this state, the clerk, in accordance with that court's procedure, will promptly issue a subpoena for service upon the person to which the foreign subpoena is directed.
 
-> (3) A subpoena under Rule 5.1 (b)(2) must:
+> (3) A subpoena under Rule 5.1(b)(2) must:
 
 > > (A) incorporate the terms used in the foreign subpoena; and
 
