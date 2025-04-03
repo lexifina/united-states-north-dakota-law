@@ -26,7 +26,7 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 
 (d) “Vexatious litigant” means a litigant, either self-represented or through an attorney, who:
 
-> (1) In the immediately preceding seven-year period, has commenced, prosecuted, or maintained at least three litigations that:
+> (1) In the immediately preceding seven-year period, has commenced, prosecuted, or maintained at least two litigations that:
 
 > > (A) involved vexatious conduct on the part of the litigant and
 
@@ -40,9 +40,9 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 
 > (3) In any litigation, the person repeatedly:
 
-> > (A) files unmeritorious motions, pleadings, or other papers,;
+> > (A) files unmeritorious motions, pleadings, or other papers;
 
-> > (B) conducts unnecessary discovery,; or
+> > (B) conducts unnecessary discovery; or
 
 > > (C) engages in any other tactics, and such conduct is frivolous or intended to cause unnecessary burden, expense, or delay; or
 
@@ -52,7 +52,7 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 
 (a) At the request of a party or on the court’s own motion, the presiding judge may designate a litigant as a vexatious litigant.
 
-(b) If the presiding judge finds that there is a basis to conclude that a person is a vexatious litigant and that a pre-filing order should be issued, the presiding judge must issue a proposed pre-filing order along with the proposed findings supporting the issuance of the pre-filing order. The person who would be designated as a vexatious litigant in the proposed order will have 14 days to file a written response to the proposed order and findings. If a response is filed, the presiding judge may, in the judge’s discretion, grant a hearing on the proposed order. If no response is filed within 14 days, or if the presiding judge concludes following a response and any subsequent hearing that there is a basis for issuing the order, the presiding judge may issue the pre-filing order.
+(b) If the presiding judge finds by a preponderance of the evidence that there is a basis to conclude that a person is a vexatious litigant and that a pre-filing order should be issued, the presiding judge must issue a proposed pre-filing order along with the proposed findings supporting the issuance of the pre-filing order. The person who would be designated as a vexatious litigant in the proposed order will have 14 days to file a written response to the proposed order and findings. If a response is filed, the presiding judge may, in the judge’s discretion, grant a hearing on the proposed order. If no response is filed within 14 days, or if the presiding judge concludes following a response and any subsequent hearing that there is a basis for issuing the order, the presiding judge may issue the pre-filing order.
 
 (c) The pre-filing order may:
 
@@ -67,6 +67,10 @@ This rule addresses vexatious litigation, which impedes the proper functioning o
 > (1) an exception allowing the person subject to the order to file an application seeking leave to file.
 
 > (2) a requirement that before ruling on the merits of any subsequent filing the court must rule on the application for leave to file.
+
+> (3) an award of all costs of the vexatious litigation against the filing party.
+
+> (4) an award of all reasonable attorneys’ fees and costs associated with responding to the vexatious litigant, including the cost of seeking the prefiling order.
 
 **Section 4. Procedure-New Litigation and Subsequent Filings.**
 
@@ -106,10 +110,22 @@ Self-represented parties who have been declared vexatious litigants will not be 
 
 **Section 9. Roster.**
 
-The clerk of court must provide a copy of any pre-filing order issued under this rule to the state court administrator who will maintain a list ([current list](/Media/Default/legal-resources/rules/ndsupctadminr/58/2023-05-05-Roster-of-Vexatious-Litigants-prefiled-restrict.pdf)) of vexatious litigants subject to pre-filing orders.
+The clerk of court must provide a copy of any pre-filing order issued under this rule to the state court administrator and the United States District Court for the District of North Dakota. The state court administrator must maintain a list ([current list](https://www.ndcourts.gov/Media/Default/legal-resources/rules/ndsupctadminr/58/2026-10-16%20%20Roster%20of%20Vexatious%20Litigants.pdf)) of vexatious litigants subject to pre-filing orders.
 
 Prior Rosters:
 
+- 2026-10-13 Roster of Vexatious Litigants
+- 2026-08-31 Roster of Vexatious Litigants
+- 2026-07-21 Roster of Vexatious Litigants
+- 2026-07-20 Roster of Vexatious Litigants
+- 2026-05-11 Roster of Vexatious Litigants
+- 2026-02-17 Roster of Vexatious Litigants
+- 2026-01-20 Roster of Vexatious Litigants
+- 2026-01-15 Roster of Vexatious Litigants
+- 2025-09-10 Roster of Vexatious Litigants
+- 2025-07-30 Roster of Vexatious Litigants
+- 2024-07-19 Roster of Vexatious Litigants
+- 2023-05-05 Roster of Vexatious Litigants
 - 2023-01-27 Roster of Vexatious Litigants
 - 2022-11-07 Roster of Vexatious Litigants
 - 2022-10-05 Roster of Vexatious Litigants
