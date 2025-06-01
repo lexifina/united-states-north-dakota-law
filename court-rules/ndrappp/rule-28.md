@@ -50,7 +50,7 @@
 
 **(g) Reproduction of Statutes, Rules, Regulations, and Other Sources.** If the court's determination of the issues presented requires the study of statutes, rules, regulations, etc., the relevant parts must be set out in the brief or in an addendum at the end of the brief.
 
-**(h) Oral Arguments Requested.** Any party who desires oral argument must place the words "ORAL ARGUMENT REQUESTED" conspicuously on the cover page of the appellant's, appellee's or cross-appellee's reply brief. Any party requesting oral argument must include in their brief a short statement explaining why oral argument would be helpful to the court.
+**(h) Oral Arguments Requested.** Any party who desires oral argument must place the words "ORAL ARGUMENT REQUESTED" conspicuously on the cover page of the appellant's, appellee's or cross-appellee's reply brief.
 
 **(i) Briefs in a Case Involving a Cross-Appeal.**
 
