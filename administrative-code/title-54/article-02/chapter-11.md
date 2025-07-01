@@ -1,0 +1,6 @@
+# Chapter 54-02-11 - 54-02-11
+
+CHAPTER 54-02-11
+SHORT-TERM CLINICAL EDUCATION
+[Repealed effective July 1, 2025]
+1
