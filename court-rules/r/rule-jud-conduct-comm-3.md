@@ -1,6 +1,6 @@
 # R. Jud. Conduct Comm. 3 — ORGANIZATION AND AUTHORITY OF THE COMMISSION
 
-A. Composition, Panels, and Meetings. The commission consists of seven members as provided under Section 27-23-02, NDCC. The full commission shall meet periodically as determined by the commission to direct disposition of [complaints ](rule-terms.md)under Rule 10D, conduct reviews on the record under Rule 16E, and consider administrative matters. All acts of the commission, except those involving administrative matters, must be concurred in by a majority of its members. Meetings of the commission other than periodic meetings may be called by the chair upon the chair's own motion and shall be called by the chair upon the written request of three members of the commission.
+A. Composition, Panels, and Meetings. The commission consists of seven members as provided under Section 27-23-02, NDCC. The full commission shall meet periodically as determined by the commission to direct disposition of [complaints ](rule-terms.md)under Rules 10D and 10.1D, conduct reviews on the record under Rule 16E, and consider administrative matters. All acts of the commission, except those involving administrative matters, must be concurred in by a majority of its members. Meetings of the commission other than periodic meetings may be called by the chair upon the chair's own motion and shall be called by the chair upon the written request of three members of the commission.
 
 B. Delegation of Duty and Authority. The commission may delegate to disciplinary counsel the duty and authority to:
 
