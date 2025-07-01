@@ -36,7 +36,7 @@ The term "disposition" means:
 
 (a) transfer of a record to the possession of the state archivist under the procedure in section 12;
 
-(b) if the record is confidential, destruction by a method that renders the content irretrievable, such as burning, shredding, pulverizing, sanitizing or overwriting; or
+(b) if the record is confidential, destruction by a method that renders the content irretrievable, such as burning, shredding, pulverizing, sanitizing or overwriting, anonymization; or
 
 (c) if the record is not confidential, destruction by ordinary means, such as landfill, recycling or deleting.
 
