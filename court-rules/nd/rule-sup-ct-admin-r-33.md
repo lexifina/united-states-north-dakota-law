@@ -10,21 +10,23 @@ It is the intent of the North Dakota judicial system to formalize a process wher
 
 > (a) There is established within the North Dakota judicial system a personnel policy board.
 
-> (b) The personnel policy board will consist of eight voting members:
+> (b) The personnel policy board will consist of nine voting members:
 
 > > (1) one judge elected by the district court judges;
 
-> > (2) one judge elected by the administrative council;
+> > (2) one presiding judge elected by the administrative council;
 
 > > (3) one justice/judge appointed by the chief justice;
 
 > > (4) one supreme court department or division head appointed by the chief justice;
 
-> > (5) two district court employees elected by the district court employees, who are not trial court administrators;
+> > (5) two district court employees elected by the district court employees, who are not unit court administrators;
 
 > > (6) one supreme court employee elected by the supreme court employees; and
 
-> > (7) one court administrator appointed by the chief justice.
+> > (7) one unit court administrator appointed by the chief justice.
+
+> > (8) one district court supervisor elected by the district court employees, who is not a unit court administrator or lead employee.
 
 > (c) The board will elect a chair and a vice-chair from among its membership. The vice-chair will serve in the absence of the chair. The chair and vice-chair may vote on all matters before the board.
 
