@@ -28,7 +28,7 @@
 
 > (5) Disposition. The court must determine the child understands the court’s authority to make a disposition if the court accepts the admission, including:
 
-> > (A) the authority to impose a disposition necessary to ensure the child receives appropriate treatment or rehabilitation, repair harm caused to the victim or community, ensure safety of the community, such order may include: the periodic testing for the use of illicit drugs or alcohol, treatment, participation in a juvenile drug court program, probation supervision and conditions, suspension of driving privileges, commitment to the division of juvenile services, monetary restitution, community service, or may order a child over eighteen years of age to serve a term of probation under the supervision of the department of corrections and rehabilitation,
+> > (A) the authority to impose a disposition necessary to ensure the child receives appropriate treatment or rehabilitation, repair harm caused to the victim or community, ensure safety of the community, such order may include: the periodic testing for the use of illicit drugs or alcohol, treatment, participation in a juvenile treatment court program, probation supervision and conditions, suspension of driving privileges, commitment to the division of juvenile services, monetary restitution, community service, or may order a child over eighteen years of age to serve a term of probation under the supervision of the department of corrections and rehabilitation,
 
 > > (B) the potential for offender registration, for the loss of firearm possession rights, and that a juvenile who is not a United States citizen may be removed from the United States, denied citizenship, and denied admission to the United States in the future, and
 
