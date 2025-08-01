@@ -24,7 +24,7 @@
 
 > (3) In referring a child to a community service placement, the court officer must ensure that:
 
-> > (A) the work being performed is in compliance with child labor laws;
+> > (A) the work being performed complies with child labor laws;
 
 > > (B) the child is covered under worker's compensation by the agency, workplace or North Dakota Court System.
 
@@ -82,6 +82,6 @@
 
 > > (E) Home confinement that is monitored by an electronic device is limited to two weeks, unless extended by the court.
 
-**(f) Juvenile Drug Court.** If a child is ordered to participate in the Juvenile Drug Court Program, N.D. Sup. Ct. Admin. R. 56 governs the treatment of the child.
+**(f) Juvenile Treatment Court.** If a child is ordered to participate in the Juvenile Treatment Court Program, N.D. Sup. Ct. Admin. R. 60 and the Juvenile Treatment Court Program Manual governs the treatment of the child.
 
 **(g) Photographs.** A child placed on supervised probation may be photographed by juvenile court staff and the photo stored in the juvenile court database until such time as records retention policy requires destruction.
