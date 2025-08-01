@@ -76,13 +76,15 @@ The definitions of “court record,” “case record,” and “administrative 
 
 > > > (F) A record maintained in relation to a matter involving:
 
-> > > > (i) an application for a domestic violence protection order under N.D.C.C. § 14-07.1-02;
+> > > > (i) an application for a domestic violence protection order under N.D.C.C. § 14-07.1-02 or N.D.C.C. Ch. 14-07.7;
 
-> > > > (ii) a petition for a disorderly conduct restraining order under N.D.C.C. Ch. 12.1-31.2 sought on the basis of alleged domestic violence; or
+> > > > (ii) a petition for a disorderly conduct restraining order under N.D.C.C. Ch. 12.1-31.2 or N.D.C.C. Ch. 14-07.7 sought on the basis of alleged domestic violence; or
 
-> > > > (iii) a petition for a sexual assault restraining order under N.D.C.C. § 12.1-31-01.2.
+> > > > (iii) a petition for a sexual assault restraining order under N.D.C.C. § 12.1-31-01.2 or N.D.C.C. Ch. 14-07.7.
 
-> > > > Orders of the court in these proceedings are confidential only in matters in which the initial petition was dismissed summarily by the court without a contested hearing.
+> > > > Except as required by N.D.C.C. § 14-07.7-03, orders of the court in these proceedings are accessible to the public.
+
+> > > > Orders of the court are confidential only in matters in which the initial petition was dismissed summarily by the court without a contested hearing.
 
 > > > (G) A record of a deferred imposition of sentence under N.D.R.Crim.P. 32.1 or pretrial diversion under N.D.R.Crim.P. 32.2 after the matter has been dismissed.
 
@@ -104,9 +106,11 @@ as otherwise ordered by the court.
 
 > > > (J) The property and debt listing of the parties to a divorce as provided by N.D.C.C. § 14-05-24.3.
 
-> > > (K) Any criminal record ordered sealed under N.D.C.C. Ch. 12-60.1;
+> > > (K) Any criminal record ordered sealed or closed under N.D.C.C. Ch. 12-60.1;
 
 > > > (L) Any employment, household or financial information provided in an application for indigent defense services.
+
+> > > (M) Eviction records sealed under N.D.C.C. § 47-32-05.
 
 > > (7) The following case records are exempt records:
 
@@ -172,7 +176,7 @@ Warrants. Under N.D.R.Crim.P. 41(c)(1)(D), a search warrant must be executed wit
 
 > > (2) The court must decide whether there are sufficient grounds to overcome the presumption of openness of case records and prohibit access according to applicable law.
 
-> > (3) In deciding whether to restrict access the court must consider that thepresumption of openness may only be overcome by an overriding interest. The court must articulate this interest along with specific findings sufficient to allow a reviewing court to determine whether the closure order was properly entered. Considerations should include:
+> > (3) In deciding whether to restrict access the court must consider that the presumption of openness may only be overcome by an overriding interest. The court must articulate this interest along with specific findings sufficient to allow a reviewing court to determine whether the closure order was properly entered. Considerations should include:
 
 > > > (A) the risk of injury to individuals,
 
