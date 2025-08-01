@@ -2,7 +2,7 @@
 
 **Section 1. Authority.**
 
-Under N.D. Const. Art. VI, § 3, and consistent with N.D.C.C. §§ 27-01-01 and 27-02-05.1, the supreme court this rule relating to minimum standards for municipal courts in North Dakota (N.D.C.C. ch. 40-18, NDCC).
+Under N.D. Const. Art. VI, § 3, and consistent with N.D.C.C. §§ 27-01-01 and 27-02-05.1, the supreme court this rule relating to minimum standards for municipal courts in North Dakota (N.D.C.C. ch. 40-18.1).
 
 **Section 2. Statement of Policy.**
 
@@ -20,7 +20,7 @@ It is the policy of the North Dakota judicial system to provide minimum standard
 
 > > (4) The North Dakota Municipal Court Benchbook.
 
-> > (5) North Dakota Century Code Chapter 39-08, Chapter 40-18, and Title 12.1.
+> > (5) North Dakota Century Code Chapter 39-08, Chapter 40-18.1, and Title 12.1.
 
 > (b) Each municipality mustprovide the municipal court judge with access to a formal courtroom or a space clearly designated as a courtroom. Each courtroom must be furnished with at least the following:
 
@@ -105,7 +105,7 @@ $172
 
 **Section 5. Continuing Education of Municipal Court Judges.**
 
-Each municipality must provide reimbursement of travel and lodging expenses for municipal court judges and alternate municipal court judges to attend training programs provided by the judicial branch education commission in accordance with N.D. Sup. Ct. Admin. R. 36 and N.D.C.C.§40-18-22.
+Each municipality must provide reimbursement of travel and lodging expenses for municipal court judges and alternate municipal court judges to attend training programs provided by the judicial branch education commission according to N.D. Sup. Ct. Admin. R. 36 and N.D.C.C.§ 40-18.1-26.
 
 **Section 6. Certification of Compliance.**
 
