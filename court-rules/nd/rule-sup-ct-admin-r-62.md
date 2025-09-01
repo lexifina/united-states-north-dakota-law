@@ -1,6 +1,6 @@
 # N.D. Sup. Ct. Admin. R. 62 — Administrative Rule 62 - RURAL ATTORNEY RECRUITMENT AND RETENTION PROGRAM
 
-**Section 1. Authority and Purpose.** Under N.D. Const. art. VI, § 3, and N.D.C.C. ch. 27-02.2, the supreme court through this rule establishes a Rural Attorney Recruitment Program to assist counties and municipalities in recruiting attorneys.
+**Section 1. Authority and Purpose.** Under N.D. Const. art. VI, § 3, and N.D.C.C. ch. 27-02.2, the supreme court through this rule establishes a Rural Attorney Recruitment and Retention Program to assist counties and municipalities in recruiting and retaining attorneys.
 
 **Section 2. County or Municipality Application.** A county or municipality interested in participating in the program must submit an application to the supreme court. The application must include:
 
