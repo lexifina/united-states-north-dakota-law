@@ -24,7 +24,7 @@ Section 3. Definitions.
 
 > > (4) The Judicial Nominating Committee established by N.D. Const. Art. VI, § 13 and N.D.C.C. § 27-25-02.
 
-> (b) “Meeting” means a formal or informal gathering or work session, whether in person or through any electronic means of a quorum of the members. “Meeting” does not include:
+> (b) “Meeting” means a formal or informal gathering or work session, whether in person or through any electronic means of a quorum of the members. A “quorum” is one-half or more of the members of a committee or workgroup, or any smaller number if sufficient for a committee or workgroup to transact business. “Meeting” does not include:
 
 > > (1) A chance or social gathering at which public business is not considered;
 
@@ -37,6 +37,8 @@ Section 3. Definitions.
 Explanatory Note to Section 3.
 
 Court proceedings and internal staff meetings do not fall under the definitions of committee or workgroup meeting.
+
+The definition of “quorum” is derived from N.D.C.C. § 44-04-17.1.
 
 Section 4. Access to Public Meetings.
 
@@ -110,9 +112,7 @@ Section 7. Action by E-Mail.
 
 > (a) Action may be taken by e-mail on a proposal between meetings if:
 
-> > (1) The proposal was discussed and considered at a previous meeting but
-
-> > additional information was needed; or
+> > (1) The proposal was discussed and considered at a previous meeting but additional information was needed; or
 
 > > (2) The chair concludes that prompt action is needed.
 
