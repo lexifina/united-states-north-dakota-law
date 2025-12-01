@@ -106,7 +106,7 @@ as otherwise ordered by the court.
 
 > > > (J) The property and debt listing of the parties to a divorce as provided by N.D.C.C. § 14-05-24.3.
 
-> > > (K) Any criminal record ordered sealed or closed under N.D.C.C. Ch. 12-60.1;
+> > > (K) Any criminal record ordered sealed or closed under N.D.C.C. Ch. 12-60.1.
 
 > > > (L) Any employment, household or financial information provided in an application for indigent defense services.
 
@@ -166,13 +166,19 @@ For certain case types, including juvenile court and mental health cases, all re
 
 Parties who enter into bulk distribution agreements with the court may have access to birthdate, street address and social security number information upon certifying compliance with laws governing the security of protected information. Such laws include the federal Fair Credit Reporting Act, the Gramm Leach Bliley Act, the USA Patriot Act and the Driver’s Privacy Protection Act.
 
-Warrants. Under N.D.R.Crim.P. 41(c)(1)(D), a search warrant must be executed within ten days. In contrast, an arrest warrant may be outstanding for months or years. All records supporting issuance of a search warrant are confidential pending return of the search warrant. Under N.D.C.C. § 29-05-32 and N.D.C.C. § 29-29-22, the district court may declare confidential the complaint, any associated arrest or search warrant, and supporting records. Unless there is an order under N.D.C.C. §29-29-22, a search warrant and supporting records are only confidential until the warrant has been executed. An arrest warrant and supporting records are not confidential without an order under N.D.C.C. §29-05-32.
+Warrants. Under N.D.R.Crim.P. 41(c)(1)(D), a search warrant must be executed within ten days. In contrast, an arrest warrant may be outstanding for months or years. All records supporting issuance of a search warrant are confidential pending return of the search warrant. Under N.D.C.C. § 29-05-32 and N.D.C.C. § 29-29-22, the district court may declare confidential the complaint, any associated arrest or search warrant, and supporting records. Unless there is an order under N.D.C.C. § 29-29-22, a search warrant and supporting records are only confidential until the warrant has been executed. An arrest warrant and supporting records are not confidential without an order under N.D.C.C. § 29-05-32.
 
 **Section 4. Limiting Access to Case Records**
 
 > **(a) Request to Restrict Access.**
 
-> > (1) A request to the court to declare a case record to be a confidential record may be made by any party to a case, by the individual about whom information is present in the case record, or on the court's own motion on notice as provided in subsection 5(f)(3).
+> > (1) A request to the court to declare a case record to be a confidential record may be made on notice as provided in subsection 4(c):
+
+> > (A) by any party to a case;
+
+> > (B) by the individual about whom information is present in the case record; or
+
+> > (C) on the court's own motion.
 
 > > (2) The court must decide whether there are sufficient grounds to overcome the presumption of openness of case records and prohibit access according to applicable law.
 
