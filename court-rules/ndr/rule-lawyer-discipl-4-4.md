@@ -1,6 +1,6 @@
 # N.D.R. Lawyer Discipl. 4.4 — RECIPROCAL DISCIPLINE.
 
-A. **Discipline or Disability Inactive Status Elsewhere**. Upon being disciplined or transferred to disability inactive status in another jurisdiction, a lawyer admitted to practice in North Dakota shall promptly inform counsel of such action. Upon notification that a lawyer within the jurisdiction of the court has been disciplined or transferred to disability inactive status in another jurisdiction, counsel shall obtain a certified copy of the disciplinary order or order transferring to disability inactive status and file it with the board.
+A. **Discipline or Disability Inactive Status Elsewhere**. Upon being disciplined or transferred to disability inactive status in another jurisdiction, a lawyer admitted to practice in North Dakota shall promptly inform counsel of such action. Upon notification that a lawyer within the jurisdiction of the court has been disciplined or transferred to disability inactive status in another jurisdiction, counsel shall obtain a copy of the disciplinary order or order transferring to disability inactive status from or verified by the issuing jurisdiction and file it with the board.
 
 B. **Notice To The Lawyer**. Upon receipt of a certified copy of an order demonstrating that a lawyer admitted to practice in North Dakota has been disciplined or transferred to disability inactive status in another jurisdiction, the board shall immediately serve upon the lawyer:
 
