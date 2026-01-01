@@ -42,11 +42,11 @@ The presiding judge of the judicial district may appoint a magistrate to serve a
 
 > (8) to conduct preliminary mental health commitment proceedings under N.D.C.C. § 25-03.1-09, notwithstanding and consistent with § 25-03.1-02(4) and (10);
 
-> (9) to issue temporary domestic violence protection orders under N.D.C.C. ch. 14-07.1;
+> (9) to issue temporary domestic violence protection orders under N.D.C.C. ch. 14-07.7;
 
-> (10) to issue temporary disorderly conduct restraining orders under N.D.C.C. ch. 12.1-31.2; and
+> (10) to issue temporary disorderly conduct restraining orders under N.D.C.C. ch. 14.07.7; and
 
-> (11) to issue temporary sexual assault restraining orders under N.D.C.C. § 12.1-31-01.2.
+> (11) to issue temporary sexual assault restraining orders under N.D.C.C. ch. 14-07.7.
 
 (b) The duties delegated to each magistrate under this section must be reduced to writing and signed by the presiding judge of the judicial district.
 
