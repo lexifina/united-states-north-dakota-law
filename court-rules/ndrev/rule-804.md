@@ -32,7 +32,7 @@ This subdivision (a) does not apply if the statement's proponent procured or wro
 
 > > (A) a reasonable person in the declarant's position would have made only if the person believed it to be true because, when made, it was so contrary to the declarant's proprietary or pecuniary interest or had so great a tendency to invalidate the declarant's claim against someone else or to expose the declarant to civil or criminal liability; and
 
-> > (B) if it is offered in a criminal case to exculpate the accused, is supported by corroborating circumstances that clearly indicate its trustworthiness as a statement that tends to expose the declarant to criminal liability.
+> > (B) if offered in a criminal case as one that tends to expose the declarant to criminal liability and to exculpate the accused, is supported by corroborating circumstances that clearly indicate its trustworthiness after considering the totality of circumstances under which it was made and any evidence that supports or undermines it.
 
 > A statement or confession offered against the accused in a criminal case, made by a codefendant or other person implicating both the declarant and the accused, is not within this exception.
 
