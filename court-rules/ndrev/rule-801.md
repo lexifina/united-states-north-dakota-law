@@ -39,3 +39,5 @@ The following definitions apply under this Article:
 > > (E) was made by the party's coconspirator during and in furtherance of the conspiracy.
 
 The statement must be considered but does not by itself establish the declarant's authority under (C); the existence or scope of the relationship under (D); or the existence of the conspiracy or participation in it under (E).
+
+If a party’s claim, defense, or potential liability is directly derived from a declarant or the declarant’s principal, a statement that would be admissible against the declarant or the principal under this rule is also admissible against the party.
