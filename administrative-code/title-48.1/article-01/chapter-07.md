@@ -1,0 +1,6 @@
+# Chapter 48.1-01-07 - 48.1-01-07
+
+CHAPTER 48.1-01-07
+RENDERING PLANTS - COLLECTION OF DEAD ANIMALS
+[Repealed effective April 1, 2026]
+1
