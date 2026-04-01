@@ -2,7 +2,7 @@
 
 **(a) Roster of Parenting Investigators.** The state court administrator will maintain and monitor a roster of persons satisfying the qualifications under subdivision (b) to serve as parenting investigators. The roster must include the parenting investigator's name and address. The roster must be updated and published on an annual basis and be available for inspection in the clerk of district court's office. The state court administrator may establish a reasonable fee for placement on the roster and a reasonable yearly renewal fee. Parenting investigators appointed to provide services under this rule must be selected from the roster.
 
-**(b)** **Initial Qualifications.** To qualify as a parenting investigator and be listed on the roster under N.D.C.C. §§14-09-06.3, a person must provide the state court administrator a written application with documentation indicating the person:
+**(b)** **Initial Qualifications.** To qualify as a parenting investigator and be listed on the roster under N.D.C.C. § 14-09-06.3, a person must provide the state court administrator a written application with documentation indicating the person:
 
 > (1) has the communication skills necessary to successfully conduct an interview, prepare a written report, and make an oral presentation;
 
@@ -48,7 +48,7 @@
 
 **(g) Post Investigation Duties.** The parenting investigator, by order of the court, may assist in parenting rights and responsibilities issues after submission of the report.
 
-**(h) Record retention**. A parenting investigator must retain all records relating to a case for two years following the entry of judgment. After the retention period expires, the records must be destroyed by a method that renders the content irretrievable, such as burning, shredding, or overwriting.
+**(h) Record Retention**. A parenting investigator must retain all records relating to a case for two years following the entry of judgment. After the retention period expires, the records must be destroyed by a method that renders the content irretrievable, such as burning, shredding, or overwriting.
 
 **(i) Parenting Investigator Review Board.** The Parenting Investigator Review Board consists of nine members: three judges and one lawyer appointed by the chief justice, two lawyers appointed by the Board of Governors of the State Bar Association, and three lay parenting investigators who are or have been listed in good standing on the parenting investigator roster and who are appointed by the chief justice after consultation with the president of the State Bar Association. Board members are appointed for three-year terms and may serve no more than three consecutive three-year terms. Of the members initially appointed and as determined by lot at the first meeting, one-third of the members will serve for one year, one-third will serve for two years, and one-third will serve for three years. Subject to the three term limit, each member is eligible for reappointment and serves until the member's successor is appointed. The chief justice appoints the boardchair. Expenses incurred by members in the performance of duties are reimbursed by the appointing authority.
 
@@ -66,7 +66,7 @@
 
 > (3) In reviewing a complaint, the panel must consider whether the allegations in the complaint indicate any of the following forms of misconduct:
 
-> > (A) failure to fulfill responsibilities required under subdivisions (c), (d), or (e);
+> > (A) failure to fulfill responsibilities required under subdivisions (e), (f), or (g);
 
 > > (B) violation of the **code of conduct**for parenting investigators, which is included and incorporated in this rule as an appendix;
 
