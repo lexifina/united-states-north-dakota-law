@@ -30,17 +30,17 @@
 
 The director will:
 
-> (1) assist the commission in planning an integrated, education program for all personnel involved in providing judicial services to the citizens of North Dakota from any municipal, district or appellate court of the state of North Dakota, or any municipal subdivision;
+> (a) assist the commission in planning an integrated, education program for all personnel involved in providing judicial services to the citizens of North Dakota from any municipal, district or appellate court of the state of North Dakota, or any municipal subdivision;
 
-> (2) provide all administrative assistance for the presentation of educational conferences and programs;
+> (b) provide all administrative assistance for the presentation of educational conferences and programs;
 
-> (3) assist the commission in making application for and administering special grant programs;
+> (c) assist the commission in making application for and administering special grant programs;
 
-> (4) assist the commission in developing cooperative agreements with other states and organizations, such as the National Judicial College, that are qualified to provide judicial education conferences and demonstration projects;
+> (d) assist the commission in developing cooperative agreements with other states and organizations, such as the National Judicial College, that are qualified to provide judicial education conferences and demonstration projects;
 
-> (5) promote effective teaching techniques for the presentation of materials at judicial conferences and institutes;
+> (e) promote effective teaching techniques for the presentation of materials at judicial conferences and institutes;
 
-> (6) perform other additional duties assigned by the commission from time to time.
+> (f) perform other additional duties assigned by the commission from time to time.
 
 **Section 4. Mandatory Continuing Education Requirements.**
 
@@ -48,7 +48,7 @@ The director will:
 
 (b) Each municipal judge must complete at least 18 hours of approved course work in continuing education, at least one of which must be in judicial ethics during each three-year period. In addition, each new municipal judge must complete a judicial orientation course within the first three months of taking office. Municipal judges serving at least one year, but less than two, from the end of the last three-year reporting period will be required to report six continuing education hours; those serving at least two years, but less than three, will be required to report 12 continuing education hours. Any individual having less than one year of judicial service at the end of a reporting period is exempt from the requirements of this section for that reporting period.
 
-(c) Each magistrate appointed under N.D.C.C. § 27-05-31 must complete a continuing education course every odd calendar year as provided by the judicial branch education commission.
+(c) Each magistrate appointed under N.D.C.C. § 27-05-31 must complete a continuing education course every odd calendar year as provided by the judicial branch education commission. If a magistrate is a judicial referee, this continuing education is not required.
 
 (d) Each judge must annually complete a cybersecurity awareness training refresher course when offered by the judicial system.
 
@@ -56,21 +56,21 @@ The director will:
 
 The commission will:
 
-> (1) develop high quality judicial branch training and continuing education programs in this state for individuals involved in providing judicial services to the citizens of North Dakota from any municipal, district or appellate court of the state of North Dakota, or any municipal subdivision, to enhance performance of their duties in the unified judicial system and their professional growth, and to provide them with a reasonable opportunity to fulfill any mandatory continuing educational requirements;
+> (a) develop high quality judicial branch training and continuing education programs in this state for individuals involved in providing judicial services to the citizens of North Dakota from any municipal, district or appellate court of the state of North Dakota, or any municipal subdivision, to enhance performance of their duties in the unified judicial system and their professional growth, and to provide them with a reasonable opportunity to fulfill any mandatory continuing educational requirements;
 
-> (2) develop and cooperate with other states, Canadian provinces, and judicial branch training and continuing educational organizations, in presenting regional training and educational programs;
+> (b) develop and cooperate with other states, Canadian provinces, and judicial branch training and continuing educational organizations, in presenting regional training and educational programs;
 
-> (3) develop and recommend to the supreme court a biennial budget for mandatory judicial branch training and continuing education;
+> (c) develop and recommend to the supreme court a biennial budget for mandatory judicial branch training and continuing education;
 
-> (4) seek, apply for, and administer grants to fund other judicial branch training and continuing educational projects approved by the commission;
+> (d) seek, apply for, and administer grants to fund other judicial branch training and continuing educational projects approved by the commission;
 
-> (5) develop a resource library of materials on judicial branch training and continuing education, including bench books, manuals, instructional materials, videos, course modules, and other judicial aids;
+> (e) develop a resource library of materials on judicial branch training and continuing education, including bench books, manuals, instructional materials, videos, course modules, and other judicial aids;
 
-> (6) receive, review, and grant applications for fully-funded judicial branch training and continuing educational programs conducted out of state, in accordance with policies adopted by the commission;
+> (f) receive, review, and grant applications for fully-funded judicial branch training and continuing educational programs conducted out of state, in accordance with policies adopted by the commission;
 
-> (7) draft, review, and recommend appropriate legislation and rules of court relating to judicial branch training and continuing education; and
+> (g) draft, review, and recommend appropriate legislation and rules of court relating to judicial branch training and continuing education; and
 
-> (8) perform such related functions as may be necessary or desirable to improve the delivery of judicial branch training and continuing educational services to the unified judicial system of this state.
+> (h) perform such related functions as may be necessary or desirable to improve the delivery of judicial branch training and continuing educational services to the unified judicial system of this state.
 
 **Section 6. Crediting Attendance of Programs.**
 
@@ -154,7 +154,3 @@ Justices, district judges, referees, and surrogate judges are permitted to count
 **Section 10. Noncompliance.**
 
 The commission may grant an extension of time for completion of the requirements of this rule, including the duty to self report, to an individual who fails to meet the requirements and shows good cause for noncompliance. If the individual fails to comply within the extended time, the commission must report the dereliction to the North Dakota judicial conduct commission or the employee's supervisor for appropriate action against the individual.
-
-**Section 11. Effective Date.**
-
-This rule, as further amended, is effective March 1, 2025.
