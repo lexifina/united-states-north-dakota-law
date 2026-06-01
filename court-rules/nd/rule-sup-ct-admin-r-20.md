@@ -78,10 +78,6 @@ The Code of Judicial Conduct is the standard of conduct which must be observed b
 
 **Section 12. Continuing Education.**
 
-(a) Each magistrate appointed under N.D.C.C. § 27-05-31 must attend a continuing education program every odd calendar year as provided by the judicial branch education commission. The magistrate must be reimbursed for necessary expenses, travel, and subsistence by the judicial system.
+(a) Each magistrate appointed under N.D.C.C. § 27-05-31 must attend a continuing education program every odd calendar year as provided by the judicial branch education commission. The magistrate must be reimbursed for necessary expenses, travel, and subsistence by the judicial system. If a magistrate is a judicial referee, this continuing education is not required.
 
 (b) If any magistrate fails to attend an educational session without being excused by the state court administrator, the state court administrator will report such fact to the presiding judge of the judicial district and to the judicial conduct commission, for such action as it considers appropriate.
-
-**Section 13. Effective Date.**
-
-This rule, as amended, is effective March 1, 2025.
