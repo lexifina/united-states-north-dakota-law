@@ -2,13 +2,13 @@
 
 **A. Eligibility by Practice.**
 
-> 1.Any person who is a licensed member of the bar of another state or the District of Columbia may apply for admission by motion if that person:
+> 1. Any person who is a licensed member of the bar of another United States jurisdiction may apply for admission by motion if that person:
 
 > > a. meets the requirements of Rules 1 and 2;
 
-> > b. has been a licensed member of the bar of another state or the District of Columbia for at least five (5) years;
+> > b. has been a licensed member of the bar of another United States jurisdiction for at least five years;
 
-> > c. has for at least four (4) of the last five (5) years immediately preceding the application for admission on motion been actively engaged, to an extent deemed by the Board to demonstrate competency in the practice of law, in one or more of the following:
+> > c. has for at least four of the last five years immediately preceding the application for admission on motion been actively engaged, to an extent deemed by the Board to demonstrate competency in the practice of law, in one or more of the following:
 
 > > > (1) the private practice of law;
 
@@ -24,7 +24,7 @@
 
 > > b. certification of admission and good standing to practice by the admitting authority in each jurisdiction that the applicant has identified in a. as having admitted the applicant to the bar;
 
-> > c. an affidavit disclosing the place or places in the other state or states or the District of Columbia where the applicant has practiced law;
+> > c. an affidavit disclosing the place or places in the other United States jurisdiction where the applicant has practiced law;
 
 > > d. the name and post office address, whenever possible, of at least one judge of a court ofgeneral jurisdiction who, during the specified period, has presided in a court before which the applicant has practiced law;
 
@@ -40,19 +40,19 @@
 
 > > a. meets the requirements of Rules 1 and 2;
 
-> > b. has received a scaled score of 85 or above on the Multistate Professional Responsibility Examination (MPRE) within five years of filing an application;
+> > b. has received a scaled score of 85 or above on the Multistate Professional Responsibility Examination (MPRE) within seven years of filing an application;
 
-> > c. has received a scaled score of 260 or above on the Uniform Bar Examination (UBE) given in another jurisdiction; or
+> > c. has received a scaled score of 260 or above on the Uniform Bar Examination (UBE) or a 610 or above on the Next Gen Uniform Bar Examination (NGUBE) given in another jurisdiction; or
 
 > > d. has received a scaled score of 150 or above on the Multistate Bar Examination (MBE) taken as a part of and at the same time as the essay or other written bar examination given by another jurisdiction that did not use the UBE on the date of the applicant's examination; and has been admitted to the bar of the jurisdiction in which the MBE examination was written.
 
-> 2. Proof of the UBE or MBE score and a completed application must be received at the offices of the Board within:
+> 2. Proof of the UBE, MBE, or NGUBE score and a completed application must be received at the offices of the Board within:
 
 > > a. Two years from the date of the examination in the jurisdiction where the examination was written, if the applicant has not been actively engaged in the practice of law.
 
 > > b. Five years from the date of licensure if the applicant has been actively engaged in the practice of law, to an extent deemed by the Board to demonstrate competency.
 
-> 3. An applicant who fails to achieve a passing score after taking six UBE or MBE bar examinations may not be admitted based on eligibility by test score.
+> 3. An applicant who fails to achieve a passing score after taking six UBE, NextGen UBE, or MBE bar examinations may not be admitted based on eligibility by test score.
 
 **C**. Continuing Legal Education
 
@@ -62,4 +62,4 @@
 
 **E.** Taking into consideration each applicant's moral character, and the results of the lawyer's examination, if required, the Board shall make a recommendation to the Supreme Court regarding the admission of each applicant to the bar.
 
-[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016; April 1, 2021; December 1, 2024]
+[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; October 1, 2016; April 1, 2021; December 1, 2024; June 1, 2026]
