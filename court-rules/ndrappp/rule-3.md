@@ -12,11 +12,9 @@
 
 > (1) specify the party or parties taking the appeal;
 
-> (2) designate the judgment, order, or part thereof being appealed;
+> (2) designate the judgment, order, or part thereof being appealed; and
 
-> (3) name the court to which the appeal is taken; and
-
-> (4) include a concise preliminary statement of issues.
+> (3) name the court to which the appeal is taken.
 
 (d) Serving the Notice of Appeal.
 
