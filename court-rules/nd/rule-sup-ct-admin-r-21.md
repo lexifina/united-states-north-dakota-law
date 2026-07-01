@@ -4,7 +4,7 @@
 
 **Section 2. Definitions.** As used in this rule:
 
-(a) "Good cause," for exclusion under subsection 21(4)(b)(2), means expanded media coverage having a substantial effect on the objector which would be qualitatively different from the effect on members of the general public and from coverage by other types of media.
+(a) "Good cause," for exclusion under subsection (4)(b)(2), means expanded media coverage having a substantial effect on the objector which would be qualitatively different from the effect on members of the general public and from coverage by other types of media.
 
 (b) "Judge" means the presiding officer in a judicial proceeding.
 
@@ -32,19 +32,19 @@
 
 > (5) Expanded media coverage would include under cover agents or relocated witnesses.
 
-(c) Judge's authority to limit or end media coverage.The judge may limit or end expanded media coverage at any time during a proceeding, if the judge determines on the record, or by written findings:
+(c) Judge's authority to limit or end media coverage. The judge may limit or end expanded media coverage at any time during a proceeding, if the judge determines on the record, or by written findings:
 
 > (1) The requirements of this rule or additional guidelines imposed by the judge have been violated; or
 
 > (2) The substantial rights of an individual participant, or rights to a fair trial will be prejudiced by the expanded media coverage if it is allowed to continue.
 
-(d) Coverage prohibited. Proceedings closed to the public and jury selection may not be photographed, recorded, or broadcast. Conferences between an attorney and client, witness or aide, between attorneys, or between counsel and the court at the bench may not be recorded or received by sound equipment .Close-up photography of jurors is prohibited.
+(d) Coverage prohibited. Proceedings closed to the public and jury selection may not be photographed, recorded, or broadcast. Conferences between an attorney and client, witness or aide, between attorneys, or between counsel and the court at the bench may not be recorded or received by sound equipment. Close-up photography of jurors is prohibited.
 
 (e) No appeal of expanded media coverage decision. A judge's ruling on expanded media coverage is not appealable.
 
 **Section 5. Requests.** Expanded media coverage must be requested as provided in this section:
 
-(a) Appellate court proceeding.A media representative must request expanded media coverage from the supreme court at least two business days before the scheduled proceeding and must set forth which type of coverage is sought, including whether live coverage is sought. The request must be made by electronic means, with copies to counsel of record. The court may determine the coverage of any proceeding.
+(a) Appellate court proceeding. A media representative must request expanded media coverage from the supreme court at least two business days before the scheduled proceeding and must set forth which type of coverage is sought, including whether live coverage is sought. The request must be made by electronic means, with copies to counsel of record. The court may determine the coverage of any proceeding.
 
 (b) Trial court proceeding. A media representative must request media coverage through the Odyssey case management system from the judge of the trial court before which the proceeding is scheduled at least seven days before the proceeding and must set forth which type of coverage is sought, including whether live coverage is sought. Notice of the request for coverage must be given to all counsel of record and any self-represented litigants. The notice must be in writing and filed with proof of service with the clerk of the appropriate court. If the proceeding is scheduled less than seven days in advance, a request for coverage and notice of request must be given as soon as practicable.
 
@@ -56,7 +56,7 @@
 
 **Section 6. Objections to coverage in trial court proceeding.** A party to a proceeding objecting to expanded media coverage in a trial court must file a written objection with the court, stating the grounds for the objection at least three days before the scheduled proceeding. Notice of the objection must be sent to the media representative who requested the coverage.
 
-The judge must rule on an objection before the scheduled proceeding or at the time the objection is raised. The judge may rule on the written objection and timely filed responses or the judge May give counsel, parties, witnesses, and requesting media personnel an opportunity to present additional evidence by affidavit or by other means as the judge may direct. The judge may extend or reduce the time for filing an objection. The judge may extend the right of objection to a person not specifically provided for in this rule.
+The judge must rule on an objection before the scheduled proceeding or at the time the objection is raised. The judge may rule on the written objection and timely filed responses or the judge may give counsel, parties, witnesses, and requesting media personnel an opportunity to present additional evidence by affidavit or by other means as the judge may direct. The judge may extend or reduce the time for filing an objection. The judge may extend the right of objection to a person not specifically provided for in this rule.
 
 **Section 7. Equipment and media personnel.** Unless the court directs otherwise, equipment used in a judicial proceeding is limited to two professional-quality video cameras operated by one person each and two audio systems for radio broadcasts. Two still photographers are allowed in a judicial proceeding. If media pooling is necessary because of these limitations on equipment and personnel, it is the sole mandatory responsibility of the media and must be arranged before coverage without calling on the court to mediate. Every effort must be made for the joint use of broadcasting equipment within the courtroom. Wires, microphones, and similar equipment must be placed as unobtrusively as possible within the courtroom at least fifteen minutes before the proceeding and must be secured or taped down when appropriate. Artificial lighting and flashbulbs are not permitted. Only equipment that does not produce distracting noises is allowed in the courtroom. Media coverage outside the courtroom must be handled with care and discretion, but need not be pooled or held to the restrictions of this rule, except as provided in Section 8.
 
@@ -79,7 +79,3 @@ The quantity and types of equipment permitted in the courtroom is in the discret
 **Section 9. Decorum.** The decorum and dignity of the court, the courtroom, and the proceedings must be maintained at all times. Court customs must be followed. Media personnel must dress appropriately for the proceedings. Movement about the courtroom is limited, and efforts must be made not to leave the courtroom while proceedings are in progress. Loud talking is not permitted while proceedings are in progress.
 
 In addition to specific responsibilities provided in this rule, judges must take whatever steps are necessary to ensure that expanded media coverage is conducted without compromising the safety of persons having business before the court.
-
-**Section 10. North Dakota Advisory Commission on Electronic Media in the Courtroom.** The North Dakota advisory commission on electronic media in the courtroom is appointed by the chief justice, and consists of two members of the North Dakota bar association, three members of the North Dakota judicial conference, one member representing news photographers, two members of the North Dakota broadcasters association, one member of the North Dakota newspaper association, one member of the North Dakota association for justice, and, if appointed as a member, one of the people designated in section 3. The associations or their presidents recommend their members for appointment. Members serve staggered three-year terms, and are eligible for reappointment. A member may not serve more than three consecutive terms. A former member who served three consecutive terms is eligible for reappointment after a six-year break in service. The chief justice designates the chair.
-
-The commission must receive and consider complaints from any person concerning the rules directed to it by the supreme court, and, if the complaint cannot be satisfactorily resolved by the commission, submit a report to the supreme court.
