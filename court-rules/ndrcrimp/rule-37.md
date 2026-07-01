@@ -38,20 +38,20 @@
 
 > (2) The municipal court clerk's failure to serve a copy of the notice of appeal does not affect the validity of the appeal. The municipal court clerk must note on the docket the names of the parties to whom the clerk sends copies and the date they were sent. Service is sufficient despite the death of a party or the party's counsel.
 
-**(h) Transmittal to District Court.** Within seven days after the notice of appeal is filed, the municipal court clerk, or the judge if there is no clerk, must transmit to the clerk of district court all documents filed in the action, which must be docketed by the clerk of district court without charge to the appellant.
+**(h) Transmittal to District Court.** Within seven days after the notice of appeal is filed, the municipal court clerk, or the judge if there is no clerk, must transmit to the clerk of district court, the record of the proceedings. All documents filed in the action and the recording required under N.D. Sup. Ct. Admin. R. 30 must be docketed by the clerk of district court without charge to the appellant.
 
 **(i) Designation of Parties on Appeal.** A party appealing is the appellant and an opposing party is the appellee, but the title of the action is not changed as a consequence of the appeal.
 
-**(j) Effect and Scope of Appeal.** A perfected appeal to the district court transfers the action for trial anew. An appeal from a judgment of conviction constitutes an appeal from any verdict of guilty upon which the judgment is rendered.
+**(j) Effect and Scope of Appeal.** A perfected appeal to the district court transfers the action for appellate review based solely on the record, as provided by law and these rules. An appeal may be taken from a judgment of conviction or order deferring imposition of sentence.
 
 **(k) Supervision in District Court.** The supervision and control of the proceedings on appeal will be in the district court from the time an appeal is taken except as otherwise provided in these rules. The district court, at any time after an appeal is taken, may:
 
 > (1) hear a motion to dismiss the appeal;
 
-> (2) conduct a trial anew and affirm, reverse, modify or vacate the municipal court judgment or order;
+> (2) review the municipal court judgment or order based solely on the record as provided and affirm, reverse, modify, or vacate the judgment or order;
 
 > (3) correct an illegal sentence or a sentence imposed in an illegal manner; and
 
 > (4) order judgment to be entered in the district court.
 
-**(l) Summary Affirmance.** If the appellant fails to appear at the trial anew, the district court must summarily affirm the judgment and enter it as a judgment of the district court unless the appellant on motion within seven days after the date set for the trial anew shows good cause for failure to appear.
+**(l) Summary Affirmance.** If the appellant fails to comply with applicable law or these rules or fails to prosecute the appeal, the district court may summarily affirm the judgment or dismiss the appeal.
