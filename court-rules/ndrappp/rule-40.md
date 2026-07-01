@@ -16,6 +16,6 @@
 
 > > (C) issue any other appropriate order.
 
-**(b) Form of Petition; Length.** A petition for rehearing must comply in form with [Rule 32](rule-32.md). A petition for rehearing must contain all applicable items listed in [Rule 28(b)](rule-28.md). A petition for rehearing may not exceed 10 pages, excluding any addendum. Footnotes or endnotes must be included in the page count.
+**(b) Form of Petition; Length.** A petition for rehearing must comply in form with [Rule 32](rule-32.md). A petition for rehearing must contain all applicable items listed in [Rule 28(b)](rule-28.md). A petition for rehearing or answer may not exceed 10 pages, excluding any addendum. Footnotes or endnotes must be included in the page count.
 
 **(c) Service and Filing.** Copies of a petition for rehearing must be served and filed as prescribed by [Rule 25](rule-25.md) and [Rule 31(b)](rule-31.md).
