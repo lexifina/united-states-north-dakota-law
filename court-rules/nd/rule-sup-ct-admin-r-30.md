@@ -2,7 +2,7 @@
 
 **Section 1. Authority.**
 
-Under N.D. Const. Art. VI, § 3, and consistent with N.D.C.C. §§ 27-01-01 and 27-02-05.1, the supreme court this rule relating to minimum standards for municipal courts in North Dakota (N.D.C.C. ch. 40-18.1).
+Under N.D. Const. Art. VI, § 3, and consistent with N.D.C.C. §§ 27-01-01 and 27-02-05.1, the supreme court adopts this rule relating to minimum standards for municipal courts in North Dakota (N.D.C.C. ch. 40-18.1).
 
 **Section 2. Statement of Policy.**
 
@@ -44,11 +44,21 @@ It is the policy of the North Dakota judicial system to provide minimum standard
 
 > > (10) Technology resources sufficient to meet the needs of the court.
 
+> > (11) Equipment necessary to electronically record and store the record of court proceedings.
+
 > > Each courtroom or designated space must have a separation between the public and court participants, accomplished by chair placement or a railing.
 
-**Section 4. Recommended Minimum Standards.**
+> (c) Court Support Services. Each municipality must provide sufficient support staff to effectively conduct municipal court business.
 
-The following minimum standards are strongly recommended for all municipal courts:
+> (d) Prosecution Services. Each municipality must provide for prosecution of each contested case and any proceeding in a class B misdemeanor case by a city prosecutor employed or contracted with the city.
+
+> (e) Standardized Forms and Record Keeping. Each municipality must provide the municipal court judge with court forms and record keeping equipment and supplies as identified by the state court administrator.
+
+> (f) Judicial Robe. If requested by the municipal court judge, each municipality must furnish the municipal court judge with a judicial robe which is suitable to identify and enhance the dignity of court proceedings.
+
+**Section 4. Recommended Minimum Standards for Judges and Staff.**
+
+The following minimum standards are recommended for all municipal courts:
 
 > (a) *Judge Compensation.* Each municipality should provide judicial compensation which is not less than the following standards:
 City by Population Size
@@ -75,17 +85,11 @@ Cities Below 1,500 Population
 $2,064
 $172
 
-> (b) *Support Clerk Services.* Each municipality should provide the municipal court judge in a city over 10,000 population with the assistance of one full-time, separately compensated, clerk of municipal court.
+> (b) *Support Clerk Services.* Each municipality should provide the municipal court judge with the assistance of one full-time or part-time, clerk of municipal court.
 
-> (c) *Prosecution Services.* Each municipality should provide for prosecution of each contested case by a city attorney in municipal court.
+> (c) *Bail Bond Procedure.* Each municipal court judge should prepare a written bail schedule and procedure which must be publicly posted in the courtroom and in the police department.
 
-> (d) *Bail Bond Procedure.* Each municipal court judge should prepare a written bail schedule and procedure which must be publicly posted in the courtroom and in the police department.
-
-> (e) *Judicial Robe.* If requested by the municipal court judge, each municipality should furnish the municipal court judge with a judicial robe which is suitable to identify and enhance the dignity of court proceedings.
-
-> (f) *Standardized Forms and Record Keeping.* Each municipality should provide the municipal court judge with court forms and record keeping equipment and supplies as identified by the state court administrator.
-
-> (g) *Municipal Court Budgets.* Each municipality should provide the municipal court judge with a separate municipal court budget. The municipal court budget should include appropriate funds for the following:
+> (d) *Municipal Court Budgets.* Each municipality should provide the municipal court judge with a separate municipal court budget. The municipal court budget should include appropriate funds for the following:
 
 > > (1) Judge compensation.
 
@@ -105,8 +109,24 @@ $172
 
 **Section 5. Continuing Education of Municipal Court Judges.**
 
-Each municipality must provide reimbursement of travel and lodging expenses for municipal court judges and alternate municipal court judges to attend training programs provided by the judicial branch education commission according to N.D. Sup. Ct. Admin. R. 36 and N.D.C.C.§ 40-18.1-26.
+Each municipality must provide reimbursement of travel and lodging expenses for municipal court judges, alternate municipal court judges, and court staff to attend training programs to attend training programs provided by the judicial branch education commission according to N.D. Sup. Ct. Admin. R. 36 and N.D.C.C. § 40-18.1-26.
 
-**Section 6. Certification of Compliance.**
+**Section 6. Caseload and Financial Reporting.**
 
-Before January 1 of each year, the judge of each municipal court must certify to the state court administrator that the municipal court meets the minimum standards in section 3 and has made its best efforts, in cooperation with city government, to meet the minimum standards in section 4. A municipal judge should not hold court until compliance with this certification requirement has been met.
+By January 31 of each year, each municipal court must report the following to the North Dakota Supreme Court through a form provided by the State Court Administrator:
+
+> (a) Caseload data (number and category of cases filed, disposed, pending).
+
+> (b) Disposition types (e.g. convictions, dismissals, deferred imposition).
+
+> (c) Trial by jury transfers to district court.
+
+> (d) Number of appeals to district court.
+
+> (e) Financial amounts assessed and collected (fines, fees, costs).
+
+> (f) Outstanding receivables or uncollected balances.
+
+**Section 7. Certification of Compliance.**
+
+Before January 31 of each year, the judge of each municipal court must certify to the state court administrator that the municipal court meets the minimum standards in section 3 and has submitted the required data in section 6. The judge must also certify that the municipal court has made its best efforts, in cooperation with city government, to meet the minimum standards in section 4. A municipal judge may not hold court until compliance with this certification requirement has been met.
