@@ -18,13 +18,13 @@
 
 > > (C) writs of habeas corpus filed by indigent defendants;
 
-> > (D) mental health commitments in which the appellant is indigent;
+> > (D) mental health commitments in which counsel is court-appointed;
 
 > > (E) juvenile cases in which counsel is court-appointed;
 
 > > (F) other civil cases in which an indigent party is entitled to court-appointed counsel as a result of the indigency;
 
-> > (G) in any other case in which an appellant has been declared indigent by order of any state court for the purpose of any action relating to the appeal;and
+> > (G) in any other case in which an appellant has been declared indigent by order of any state court for the purpose of any action relating to the appeal; and
 
 > > (H) by order of the supreme court upon consideration of a Petition To Waive Filing Fee Upon Showing Of Indigency (in the form shown in appendix A).
 
