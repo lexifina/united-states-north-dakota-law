@@ -33,3 +33,5 @@
 > (3) set aside a judgment for fraud on the court.
 
 **(e) Bills and Writs Abolished.** The following are abolished: bills of review, bills in the nature of bills of review, and writs of coram nobis, coram vobis, and audita querela.
+
+**(f) Applicability to Municipal Courts.** This rule applies to municipal courts for purposes of granting relief from a judgment or order, correcting clerical mistakes, and addressing the grounds for relief identified in this rule.
