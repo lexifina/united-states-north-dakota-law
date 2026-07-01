@@ -1,6 +1,6 @@
 # N.D. Sup. Ct. Admin. R. 17 — Administrative Rule 17 - RULE RELATING TO DISTRICT JUDGE SELF-DISQUALIFICATION PROCEDURE
 
-Section 1. Whenever a district judge or municipal judge for whom an alternate judge has not been appointed under statute determines, for any reason, that it is inappropriate to preside in an assigned case, the judge must refer the case to the presiding judge of the judicial district for reassignment.
+Section 1. Whenever a district judge for whom an alternate judge has not been appointed under statute determines, for any reason, that it is inappropriate to preside in an assigned case, the judge must refer the case to the presiding judge of the judicial district for reassignment.
 
 Section 2. If a presiding judge determines, for any reason, that it is inappropriate for the presiding judge to preside in an assigned case, the presiding judge shall refer the case to the clerk of the supreme court for reassignment by the chief justice.
 
