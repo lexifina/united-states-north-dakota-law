@@ -58,6 +58,6 @@
 
 **(e) [Reserved]**
 
-**(f) Recording the Proceedings.** Except in municipal courts, a verbatim record must be made of all proceedings at the motion hearing, including any findings of fact and conclusions of law made orally by the court.
+**(f) Recording the Proceedings.** A verbatim record must be made of all proceedings at the motion hearing, including any findings of fact and conclusions of law made orally by the court.
 
 **(g) Defendant's Continued Custody or Release Status.** If the court grants a motion to dismiss based on a defect in instituting the prosecution, in the complaint, in the indictment, or in the information, it may order the defendant to be held in custody or that bail be continued for a specified time until a new indictment, information, or complaint is filed.
