@@ -16,6 +16,8 @@ A judicial officer and lawyer assistance committee is established to oversee the
 
 Information regarding a judicial officer’s, lawyer's, or a student's participation in the assistance program and any communications made to or information received by a committee member, peer counselor, or program staff of the program are confidential and may not be disclosed without the consent of the affected party. Confidentiality under this section does not prohibit the disclosure of information when disclosure is considered reasonably necessary to prevent the commission of an act that is believed likely to result in imminent death or imminent substantial bodily harm.
 
-**Section 5.** **Immunity**.
+**Section 5.** Privilege; Immunity.
 
-A committee member, peer counselor, or program staff in the assistance program is immune from suit for any conduct in the course of the person's official duties. Any person who in good faith reports information in connection with the program is immune from suit for reporting the information. A judicial officer or lawyer who participates in the program as a committee member, peer counselor, or program staff has qualified immunity from disciplinary complaints for conduct in the course of the participant's official duties as a participant in the program.
+> (a) Communications made by any person who in good faith reports information in connection with the program are absolutely privileged, and no civil proceeding predicated thereon may be instituted against the person providing information.
+
+> (b) A judicial officer or lawyer who participates in the program as a committee member, peer counselor, or program staff has qualified immunity from disciplinary complaints for conduct in the course of the participant's official duties as a participant in the program.
