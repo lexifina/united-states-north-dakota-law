@@ -58,7 +58,7 @@
 
 **(d) Continuing Training.** Training requirements may be attained through course work and attendance at state and national ADR conferences. The neutral is responsible for maintaining attendance records and must disclose the information to program administrators and the parties to any dispute. The neutral must submit continuing education credit information to the state court administrator's office every three years.
 
-**(e) Certification of Training Programs.** Neutrals must attend initial and continuing training programs that are approved by the Joint Committee on Alternative Dispute Resolution.
+**(e) Certification of Training Programs.** Neutrals must attend initial and continuing training programs that are approved by the state court administrator.
 
 **(f) Disclaimer.** Each roster must include the following disclaimer:
 
@@ -78,29 +78,29 @@ The qualifications for listing a neutral on a roster are minimum standards, and 
 
 > *Advisory Comment*
 
-> A mediator is subject to this complaint procedure when providing any mediation services. The complaint procedure applies whether the services are court ordered or not, and whether the services are or are not under North Dakota Rules of Court. The Alternative Dispute Resolution Review Board will consider the full context of the alleged misconduct, including whether the mediator was subject to other applicable codes of ethics, or was representing a mediation organization at the time of the alleged misconduct.
+> A mediator is subject to this complaint procedure when providing any mediation services. The complaint procedure applies whether the services are court ordered or not, and whether the services are or are not under North Dakota Rules of Court. The Alternative Dispute Resolution Review Panel will consider the full context of the alleged misconduct, including whether the mediator was subject to other applicable codes of ethics, or was representing a mediation organization at the time of the alleged misconduct.
 
-> *(3) Board*
+> *(3) Temporary Panel*
 
-> The Alternative Dispute Resolution Review Board will consist of three experienced mediators appointed by the chief justice of the North Dakota supreme court after consultation with the president of the State Bar Association of North Dakota. At least one member appointed must be a non-lawyer mediator. Each member will serve for a term not to exceed three years; however, at the time of the creation of the board one member will serve one year before being eligible for reappointment, one member will serve two years before being eligible for reappointment and one member will serve three years before being eligible for reappointment. No member may serve more than two consecutive three year terms. The chief justice will designate a chair of the board.
+> The temporary Alternative Dispute Resolution Review Panel will consist of three experienced mediators appointed by the chief justice of the North Dakota supreme court after consultation with the president of the state bar association of North Dakota. At least one member appointed must be a non-lawyer mediator. Each member will serve until a complaint is resolved. The chief justice will designate a chair of the panel.
 
-> *(4) Procedure*
+> *(4) Complaints-Procedure*
 
-> > (A) A complaint must be in writing, signed by the complainant, and mailed or delivered to the Alternative Dispute Resolution Review Board. The complaint must identify the mediator and make a short and plain statement of the conduct forming the basis of the complaint.
+> > (A) A complaint must be in writing, signed by the complainant, and mailed or delivered to the Alternative Dispute Resolution Review Panel. The complaint must identify the mediator and make a short and plain statement of the conduct forming the basis of the complaint.
 
-> > (B) The board will review the complaint to determine whether the allegations, if true, constitute a violation of the Code of Ethics.
+> > (B) The panel will review the complaint to determine whether the allegations, if true, constitute a violation of the Code of Ethics.
 
 > > (C) If the allegations of the complaint do not constitute a violation of the Code of Ethics, the complaint must be dismissed and the complainant and the mediator must be notified in writing.
 
-> > (D) If the board concludes that the allegations of the complaint, if true, constitute a violation of the Code of Ethics, the board will undertake such review, investigation, and action it considers appropriate. In all such cases, the board must send to the mediator, by certified mail, a copy of the complaint, a list identifying the ethical rules that may have been violated, and a request for a written response to the allegations and to any specific questions posed by the board. It may not be considered a violation of the Code of Ethics for the mediator to disclose notes, records, or recollections of the mediation process complained of as part of the complaint procedure. Confidentiality will be upheld by the board and only the records and notes relevant to the complaint will be considered in order to protect the parties and the integrity of the mediation process. Except for good cause shown, if the mediator fails to respond to the complaint in writing within 30 days, the allegations will be considered admitted.
+> > (D) If the panel concludes that the allegations of the complaint, if true, constitute a violation of the Code of Ethics, the panel will undertake such review, investigation, and action it considers appropriate. In all such cases, the panel  must send to the mediator, by certified mail, a copy of the complaint, a list identifying the ethical rules that may have been violated, and a request for a written response to the allegations and to any specific questions posed by the panel. It may not be considered a violation of the Code of Ethics for the mediator to disclose notes, records, or recollections of the mediation process complained of as part of the complaint procedure. Confidentiality will be upheld by the panel and only the records and notes relevant to the complaint will be considered in order to protect the parties and the integrity of the mediation process. Except for good cause shown, if the mediator fails to respond to the complaint in writing within 30 days, the allegations will be considered admitted.
 
-> > (E) The board, at its discretion, may refer the complainant and mediator to mediation conducted by a neutral and qualified mediator to resolve the issues raised by the complainant. Mediation may proceed only if both the complainant and mediator consent. If the complaint is resolved through mediation, the board must dismiss the complaint, unless the resolution includes sanctions to be imposed by the board. If no agreement is reached in mediation, the board will determine whether to proceed further.
+> > (E) The panel, at its discretion, may refer the complainant and mediator to mediation conducted by a neutral and qualified mediator to resolve the issues raised by the complainant. Mediation may proceed only if both the complainant and mediator consent. If the complaint is resolved through mediation, the panel must dismiss the complaint, unless the resolution includes sanctions to be imposed by the panel. If no agreement is reached in mediation, the panel will determine whether to proceed further.
 
-> > (F) After review and investigation, the board must advise the complainant and mediator of the board's action in writing by certified mail sent to their respective last known addresses. Upon request within 14 days from receipt of the board's action on the complaint, the mediator and the complainant are entitled to a hearing before the board to contest proposed sanctions or findings, and have the right to bring or defend against all charges, to be represented by an attorney, and to examine and cross-examine witnesses. The board will receive evidence that the board considers necessary to understand and determine the dispute. Relevancy must be liberally construed in favor of admission. The board must make an electronic recording of the proceedings. The board at its own initiative, or by request of the complainant or mediator, may issue subpoenas for the attendance of witnesses and the production of documents and other evidentiary matter. The board's decision is final.
+> > (F) After review and investigation, the panel must advise the complainant and mediator of the panel's action in writing by certified mail sent to their respective last known addresses. Upon request within 14 days from receipt of the panel's action on the complaint, the mediator and the complainant are entitled to a hearing before the panel to contest proposed sanctions or findings, and have the right to bring or defend against all charges, to be represented by an attorney, and to examine and cross-examine witnesses. The panel will receive evidence that the panel considers necessary to understand and determine the dispute. Relevancy must be liberally construed in favor of admission. The panel must make an electronic recording of the proceedings. The panel at its own initiative, or by request of the complainant or mediator, may issue subpoenas for the attendance of witnesses and the production of documents and other evidentiary matter. The panel's decision is final.
 
 > *(5) Sanctions*
 
-> > (A) The board may impose sanctions, including but not limited to:
+> > (A) The panel may impose sanctions, including:
 
 > > > (i) issuing a private reprimand;
 
@@ -118,22 +118,20 @@ The qualifications for listing a neutral on a roster are minimum standards, and 
 
 > *(6) Confidentiality*
 
-> > (A) Unless and until sanctions are imposed, all files, records, and proceedings of the board that relate to or arise out of any complaint shall be confidential, except:
+> > (A) Unless and until sanctions are imposed, all files, records, and proceedings of the panel that relate to or arise out of any complaint shall be confidential, except:
 
-> > > (i) as between board members and staff;
+> > > (i) as between panel members and staff;
 
-> > > (ii) on request of the mediator, the file maintained by the board, excluding its work product, must be provided to the mediator;
+> > > (ii) on request of the mediator, the file maintained by the panel, excluding its work product, must be provided to the mediator;
 
 > > > (iii) as otherwise required or permitted by rule or statute; and
 
 > > > (iv) to the extent that the mediator and complainant both waive confidentiality.
 
-> > (B) If sanctions are imposed against any mediator under Section III A (2)-(5), the sanction must be of public record, and the board file must remain confidential.
+> > (B) If sanctions are imposed against any mediator under subdivision (g)(5)(A)(ii)-(v), the sanction must be of public record, and the panel file must remain confidential.
 
-> > (C) Nothing in this rule may be construed to require the disclosure of the mental processes or communications of the board or staff.
+> > (C) Nothing in this rule may be construed to require the disclosure of the mental processes or communications of the panel or staff.
 
-> *(7) Privilege; Immunity*
+> *(7) Privilege.*
 
-> > (A) Privilege. A statement made in these proceedings is absolutely privileged and may not serve as a basis for liability in any civil lawsuit brought against the person who made the statement.
-
-> > (B) Immunity. Board members and staff are immune from suit for any conduct in the course of their official duties.
+> > A statement made in these proceedings is absolutely privileged and may not serve as a basis for liability in any civil lawsuit brought against the person who made the statement.
