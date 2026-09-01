@@ -46,19 +46,19 @@
 
 **(c) Motions for Temporary Modification of Residential Responsibility.**
 
-> (1) No interim orders to modify residential responsibility may be heard unless the moving party files a motion to modify residential responsibility under N.D.C.C. 14-09-06.6 and Rule 3.2 and a motion for a temporary modification of residential responsibility under this rule and demonstrates the following:
+> (1) A party may move for temporary modification of equal residential responsibility under this rule and Rule 3.2. A party may move for temporary modification of primary residential responsibility under this rule, Rule 3.2, and N.D.C.C. § 14-09-06.6.
+
+> (2) No interim orders to modify residential responsibility may be heard unless the moving party demonstrates the following:
 
 > > (A) that there exists a threat of imminent danger to a minor child of the party; or
 
 > > (B) that there are present circumstances indicating that an interim order is necessary to protect a minor child of the parties; and
 
-> > (C) that good cause exists for the court to issue an order setting the matter on for hearing on shorter notice than provided under these rules and that a waiver for the requirements of Rule 8.3.1 is necessary.
+> > (C) that good cause exists for the court to issue an order setting the matter on for hearing on shorter notice than provided under these rules and that a waiver of the requirements of Rule 8.3.1 is necessary.
 
-> If the moving party is able to demonstrate that the above criteria are met, the court must notify the parties and schedule the matter for a hearing on shortened notice as soon as possible.
+> (3) If the moving party demonstrates that the criteria in paragraph (2) are met, the court must notify the parties and schedule the matter for a hearing on shortened notice as soon as possible. If the court does not find that the moving party has met the criteria for an interim order, the parties will be notified to proceed under Rule 8.3.1.
 
-> If the court does not find that the moving party has met the criteria for an interim order the parties will be notified to proceed under Rule 8.3.1.
-
-> (2) Motions requesting a temporary modification of residential responsibility must include the following notice:
+> (4) Motions requesting a temporary modification of residential responsibility must include the following notice:
 
 > > PLEASE TAKE NOTICE that the moving party has requested expedited review of this Motion for Temporary Modification of Residential Responsibility and has requested that the court hold a hearing on this matter immediately. If the court grants a hearing on this motion, you will receive a Notice of Hearing with the specific time and date of the hearing. Any response to the motion for interim order must be received at least 24 hours in advance of the time scheduled for the hearing.
 
@@ -66,7 +66,7 @@
 
 > (1) Financial Statement. In any proceedings under this rule, each party must file an itemized financial statement prepared as illustrated in appendix B.
 
-> (2) Declaration. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by declaration. Evidence presented by declaration may not be considered unless the party offering the declaration makes the declarant available for cross-examination. A party wishing to exercise his or her right to cross-examine any non-party declarant must notify the party proffering the declaration testimony at least 24 hours before the start of the hearing or may be considered to have waived the right to cross examination.
+> (2) Declaration. Unless the court otherwise orders, evidence either in support of or in opposition to the interim order must be presented by declaration. Evidence presented by declaration may not be considered unless the party offering the declaration makes the declarant available for cross-examination. A party wishing to exercise his or her right to cross-examine any non-party declarant must notify the party proffering the declaration testimony at least 24 hours before the start of the hearing or may be considered to have waived the right to cross-examination.
 
 > (3) Time for Service and Filing.
 
