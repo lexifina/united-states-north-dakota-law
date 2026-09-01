@@ -12,7 +12,7 @@ A. Pro Hac Vice Admission - Generally. Pro hac vice admission is required for al
 
 > > > (3) files a copy of the motion and affidavit with the State Board of Law Examiners at the same time they are filed with the appropriate individual identified in Section A(1)(a)(2);
 
-> > > (4) remits to the State Board of Law Examiners the fee required for an lawyer who has been licensed in this state for five years or more or certifies the lawyer has paid the fee to the State Board of Law Examiners during that calendar year; and
+> > > (4) remits to the State Board of Law Examiners the fee required for a lawyer who has been licensed in this state for five years or more or certifies the lawyer has paid the fee to the State Board of Law Examiners during that calendar year; and
 
 > > > (5) obtains permission from the court, hearing officer, or presiding officer.
 
@@ -62,7 +62,7 @@ B. Pro Hac Vice Admission - Foreign Lawyers
 
 > 1. Except as otherwise provided in this Section, a foreign lawyer seeking to appear as counsel in an action in a trial court of this state or before an administrative agency or tribunal in this state must comply with the provisions of Section A. A foreign lawyer is a person admitted in a non-United States jurisdiction and who is a member of a recognized legal profession in that jurisdiction, the members of which are admitted to practice as lawyers or counselors at law or the equivalent and are subject to effective regulation and discipline by a duly constituted professional body or a public authority, and who is not disbarred, suspended or the equivalent thereof from practice in any jurisdiction.
 
-> 2. A court, agency, or tribunal in this state may permit a foreign lawyer to appear with an associate lawyer in a particular proceeding pending before the court, agency, or tribunal in a defined role as a lawyer, advisor or consultant in that proceeding, provided that the associate lawyer is responsible to the client, responsible for the conduct of the proceeding, responsible for independently advising the client on the substantive law of a United States jurisdiction and procedural issued in the proceeding, and for advising the client whether the associate lawyer's judgment differs from that of the foreign lawyer.
+> 2. A court, agency, or tribunal in this state may permit a foreign lawyer to appear with an associate lawyer in a particular proceeding pending before the court, agency, or tribunal in a defined role as a lawyer, advisor or consultant in that proceeding, provided that the associate lawyer is responsible to the client, responsible for the conduct of the proceeding, responsible for independently advising the client on the substantive law of a United States jurisdiction and procedural issues in the proceeding, and for advising the client whether the associate lawyer's judgment differs from that of the foreign lawyer.
 
 > 3. In determining whether to permit a foreign lawyer to appear in a proceeding as a lawyer, advisor, or consultant, or in an advisory or consultative role, the court, hearing officer, or presiding officer shall consider any factors relating to the lawyer's possible appearance, including:
 
@@ -78,9 +78,9 @@ B. Pro Hac Vice Admission - Foreign Lawyers
 
 > > f. the extent to which it is possible to define the scope of the foreign lawyer's authority in the matter so as to facilitate its fair and efficient resolution, including by a limitation on the foreign lawyer's authority to advise the client on the law of a United States jurisdiction except in consultation with the associate lawyer.
 
-> 4. The court, agency or tribunal may limit the activities of the foreign lawyer or require further action by the associate lawyer, as appropriate, in light of considerations under paragraph 3. It may, for example, require the associate lawyer to sign all pleadings and other documents submitted to the court or to other parties or to be present at all depositions and conferences among counsel.
+> 4. The court, agency, or tribunal may limit the activities of the foreign lawyer or require further action by the associate lawyer, as appropriate, in light of considerations under paragraph 3. It may, for example, require the associate lawyer to sign all pleadings and other documents submitted to the court or to other parties or to be present at all depositions and conferences among counsel.
 
-C. Registration. A nonresident lawyer must register under this section if the lawyer is employed in North Dakota as in-house counsel exclusively for a corporation or its subsidiaries or affiliates, an association, or a business whose lawful activities are other than the practice of law or the provision of legal services. The lawyer must be admitted and licensed to practice law in another state or the District of Columbia, but not licensed in North Dakota, and, except for the time requirements in Rule 7A, must be otherwise qualified for admission to the practice of law in this state.
+C. Registration. A nonresident lawyer must register under this section if the lawyer is employed in North Dakota as in-house counsel exclusively for a corporation or its subsidiaries or affiliates, an association, or any other lawful business, and the lawyer has a systematic and continuous presence in the state as permitted under Rule 5.5(c)(1) of the North Dakota Rules of Professional Conduct. The lawyer must be admitted and licensed to practice law in another state or the District of Columbia, but not licensed in North Dakota, and, except for the time requirements in Rule 7(A), must be otherwise qualified for admission to the practice of law in this state.
 
 > 1. Registration Requirements. A lawyer must file with the State Board of Law Examiners the following:
 
@@ -106,11 +106,11 @@ C. Registration. A nonresident lawyer must register under this section if the la
 
 > 2. Frequency of Registration. Registration is required for each calendar year in which a nonresident lawyer provides legal services in this state as provided in this rule and N.D.R. Prof. Conduct 5.5.
 
-> 3. Continuing Legal Education Requirements. Each nonresident lawyer who is registered as in-house counsel under this section must complete not fewer than 45 hours of approved coursework in Continuing Legal Education during each three-year period the lawyer is registered and must file a report as provided in the North Dakota Rules for Continuing Legal Education.
+> 3. Continuing Legal Education Requirements. Each nonresident lawyer who is registered as in-house counsel under this section must complete not fewer than 36 hours of approved coursework in Continuing Legal Education during each three-year period the lawyer is registered and must file a report as provided in the North Dakota Rules for Continuing Legal Education.
 
-> 4. Limitation on Registration. A nonresident lawyer may provide legal services under this rule for five years or until the lawyer becomes eligible for admission based on practice as provided by Rule 7A, whichever is earlier. After that time, the lawyer must apply for and be admitted to the practice of law in North Dakota to provide any legal services in this state.
+> 4. Limitation on Registration. A nonresident lawyer may provide legal services under this rule for five years or until the lawyer becomes eligible for admission based on practice as provided by Rule 7(A), whichever is earlier. After that time, the lawyer must apply for and be admitted to the practice of law in North Dakota to provide any legal services in this state.
 
-> 5. Automatic Termination of Registration. Permission to render legal services based on registration expires at the end of each calendar year, if employment by the employer filing the affidavit required by this rule is terminated, or if the nonresident lawyer becomes eligible for admission under Rule 7A.
+> 5. Automatic Termination of Registration. Permission to render legal services based on registration expires at the end of each calendar year, if employment by the employer filing the affidavit required by this rule is terminated, or if the nonresident lawyer becomes eligible for admission under Rule 7(A).
 
 > 6. Pro Hac Vice Admission Separate. If a nonresident lawyer registered as in-house counsel under this section desires to appear, either in person, by signing pleadings, or by being designated as counsel in actions filed in courts, administrative agencies, or other tribunals in this state, a separate motion for pro hac vice admission is required under this rule. However, a separate fee is not required, provided in-house counsel has registered under this rule.
 
