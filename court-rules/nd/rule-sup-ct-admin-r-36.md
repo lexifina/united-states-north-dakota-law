@@ -83,7 +83,13 @@ A judge who serves on a panel may claim the entire time of the panel presentatio
 
 **Section 5. Self-Reporting Requirements.**
 
-No later than 30 days after the end of each reporting period, each individual subject to the mandatory training or educational requirements of this rule must submit, on a form furnished by the commission, a statement of the courses and hours completed during the reporting period.
+> (a) No later than 30 days after the end of each reporting period, each individual subject to the mandatory training or educational requirements of this rule must submit, on a form furnished by the commission, a statement of the courses and hours completed during the reporting period.
+
+> (b) Waiver for Municipal Court Judges. A municipal court judge is not required to submit the statement required under Section 5(a) for a reporting period if:
+
+> > (1) the judge earned all course hours required under Section 2(b) for that reporting period through courses provided by the North Dakota Court System; and
+
+> > (2) the judge’s attendance at, and completion of, those courses has been verified by North Dakota Court System staff.
 
 **Section 6. Carry-Over Credits.**
 
