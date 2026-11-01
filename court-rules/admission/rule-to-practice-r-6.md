@@ -8,7 +8,7 @@ A. All applicants for admission by bar examination:
 
 > 3. must receive a scaled score of 260 or above on the Uniform Bar Examination (UBE) or a 610 or above on the Next Gen Uniform Bar Examination (NGUBE) on the North Dakota bar examination; and
 
-> 4. must receive a scaled score of 85 or above on the Multistate Professional Responsibility Examination (MPRE) within five years of filing an application.
+> 4. must receive a scaled score of 85 or above on the Multistate Professional Responsibility Examination (MPRE) within seven years of filing an application.
 
 B. Until July 2027, the North Dakota bar examination will be the UBE, consisting of the Multistate Bar Examination (MBE), the Multistate Essay Examination (MEE), and the Multistate Performance Test (MPT), prepared by and given according to the standards established by the National Conference of Bar Examiners. Starting in July 2027, the North Dakota bar examination will be the NGUBE, prepared by and given according to the standards established by the National Conference of Bar Examiners.
 
@@ -24,4 +24,4 @@ G. An applicant who fails to achieve a passing score after taking six UBE, MBE o
 
 H. If a negative recommendation or decision is based on the grounds that the applicant has failed to pass the bar examination, upon written request, and payment of a reasonable copying fee, the applicant shall be provided copies of the appropriate score or exam information, prepared by or under the supervision of the National Conference of Bar Examiners, for that part of the applicant's examination. Any inspection and copying of the examination prepared and scored by or under the supervision of the National Conference of Bar Examiners will be as permitted by the guidelines and limitations prescribed by the National Conference of Bar Examiners or its designee.
 
-[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; September 29, 2021; June 1, 2026.]
+[Amended effective August 1, 2001; March 1, 2009; September 1, 2010; April 1, 2013; September 29, 2021; June 1, 2026; November 1, 2026.]
