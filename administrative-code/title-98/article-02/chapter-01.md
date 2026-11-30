@@ -1,0 +1,14 @@
+# Chapter 98-02-01 - 98-02-01
+
+ARTICLE 98-02
+UNIFORM RULES OF ADMINISTRATIVE PROCEDURE FOR ADJUDICATIVE 
+PROCEEDINGS 
+Chapter
+98-02-01 Definitions [Reserved]
+98-02-02 Prehearing Procedure
+98-02-03 Hearing Procedure
+98-02-04 Posthearing Procedure
+CHAPTER 98-02-01
+DEFINITIONS
+[Reserved]
+1
