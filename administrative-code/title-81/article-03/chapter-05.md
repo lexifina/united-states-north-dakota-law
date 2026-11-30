@@ -1,0 +1,6 @@
+# Chapter 81-03-05 - 81-03-05
+
+CHAPTER 81-03-05
+INCOME TAX ON CORPORATIONS
+[Superseded by Chapter 81-03-05.1]
+1
